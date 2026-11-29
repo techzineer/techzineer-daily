@@ -1,6 +1,302 @@
 {
   "posts": [
     {
+      "id": "p-saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin",
+      "storyId": "saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin",
+      "title": "Saskatchewan Premier Discusses Economic Impacts and Trade During Regina Meeting",
+      "cat": "Business",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin-thumb.jpg",
+      "poster": "videos/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin.jpg",
+      "video": "videos/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin.mp4",
+      "vvideo": "videos/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin-vertical.mp4",
+      "vposter": "videos/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin-vertical.jpg",
+      "link": "https://techzineer.com/news/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin/",
+      "created": "2026-11-29T23:21:01.399Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Saskatchewan Premier Scott Moe met with Carney in Regina to discuss trade, electricity, and the provincial economy.\n\nPremier Moe noted that recent United States tariffs have caused significant negative effects on several provincial industries. Specifically, the forestry, manufacturing, and honey sectors have been notably impacted by these trade barriers.\n\nTrade tariffs and economic shifts directly influence manufacturing output and industrial sector stability.\n\nFull story: https://techzineer.com/news/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Trade tariffs impacting industry ⚠️\n\nPremier Moe discusses the negative effects of US tariffs on Saskatchewan's manufacturing, forestry, and honey sectors.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Saskatchewan Premier Scott Moe recently met in Regina to discuss how US tariffs are impacting the local economy. The forestry, manufacturing, and honey sectors are among those seeing significant negative effects.\n\nRead it in 60 seconds: https://techzineer.com/news/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Saskatchewan Premier discusses how US tariffs are impacting manufacturing and forestry sectors. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Saskatchewan Premier Discusses Trade and Economic Impacts #Shorts\n\nPremier Moe met in Regina to discuss how US tariffs are affecting Saskatchewan's manufacturing, forestry, and honey sectors. Read more here: https://techzineer.com/news/saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies",
+      "storyId": "mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies",
+      "title": "MDA Space Ltd. Finalizes Purchase of Blue Canyon Technologies",
+      "cat": "Business",
+      "co": "MDA Space",
+      "region": "global",
+      "thumb": "videos/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies-thumb.jpg",
+      "poster": "videos/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies.jpg",
+      "video": "videos/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies.mp4",
+      "vvideo": "videos/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies-vertical.mp4",
+      "vposter": "videos/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies-vertical.jpg",
+      "link": "https://techzineer.com/news/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies/",
+      "created": "2026-11-29T23:21:12.448Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "MDA Space Ltd. has finalized its acquisition of Blue Canyon Technologies. This strategic move is designed to expand the company's manufacturing presence and business reach.\n\nThe acquisition aims to help the organization meet expected demand from the United States government for various defense space missions. This expansion in aerospace manufacturing is expected to impact the demand for specialized hardware and high-reliability electrical systems.\n\nFull story: https://techzineer.com/news/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "MDA Space expands its reach! 🚀\n\nThe acquisition of Blue Canyon Technologies aims to meet US defense space mission demands.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "MDA Space Ltd. has officially finished its purchase of Blue Canyon Technologies to expand its manufacturing presence. This move is intended to help meet expected demand from the US government for defense space missions.\n\nRead it in 60 seconds: https://techzineer.com/news/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "MDA Space acquires Blue Canyon Technologies to meet US defense space mission demands. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "MDA Space Finalizes Purchase of Blue Canyon Technologies #Shorts\n\nMDA Space Ltd. has completed its acquisition of Blue Canyon Technologies to expand manufacturing and meet US defense space mission demands. Read more here: https://techzineer.com/news/mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
+      "storyId": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
+      "title": "Manitoba Businesses to Receive Over $29.2M for Automation and Equipment Upgrades",
+      "cat": "Business",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment-thumb.jpg",
+      "poster": "videos/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment.jpg",
+      "video": "videos/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment.mp4",
+      "vvideo": "videos/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment-vertical.mp4",
+      "vposter": "videos/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment-vertical.jpg",
+      "link": "https://techzineer.com/news/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment/",
+      "created": "2026-11-29T23:21:23.845Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The federal government has allocated more than $29.2 million toward 24 distinct projects throughout Manitoba. This funding is designed to help local companies purchase modern machinery and automation technologies.\n\nThe initiative focuses on increasing production capacities, moving manufacturing processes in-house, and enabling businesses to enter new markets through enhanced industrial capabilities.\n\nFull story: https://techzineer.com/news/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Big boost for Manitoba manufacturing! 🚀\n\nOver $29.2M is being allocated to 24 projects for automation and equipment upgrades.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Manitoba businesses are set to receive over $29.2 million to upgrade their machinery and automation technology. This funding supports 24 projects aimed at increasing production and industrial capabilities.\n\nRead it in 60 seconds: https://techzineer.com/news/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Manitoba gets $29.2M for automation and equipment upgrades! 🇨🇦\n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Manitoba Businesses to Receive $29.2M for Automation #Shorts\n\nThe federal government is providing over $29.2 million for 24 projects in Manitoba to fund modern machinery and automation. Learn how this supports local manufacturing: https://techzineer.com/news/manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-developing-profitable-system-integration-strategies-across-the-automat",
+      "storyId": "developing-profitable-system-integration-strategies-across-the-automat",
+      "title": "Developing Profitable System Integration Strategies Across the Automation Life Cycle",
+      "cat": "Business",
+      "co": "Industry",
+      "region": "global",
+      "thumb": "videos/developing-profitable-system-integration-strategies-across-the-automat-thumb.jpg",
+      "poster": "videos/developing-profitable-system-integration-strategies-across-the-automat.jpg",
+      "video": "videos/developing-profitable-system-integration-strategies-across-the-automat.mp4",
+      "vvideo": "videos/developing-profitable-system-integration-strategies-across-the-automat-vertical.mp4",
+      "vposter": "videos/developing-profitable-system-integration-strategies-across-the-automat-vertical.jpg",
+      "link": "https://techzineer.com/news/developing-profitable-system-integration-strategies-across-the-automat/",
+      "created": "2026-11-29T23:21:33.316Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "A new framework for system integration emphasizes planning from the initial stages to improve downstream decision-making. This approach covers the entire automation life cycle to drive better operational outcomes.\n\nBy integrating systems early, organizations can create strategies that eventually pay for themselves through improved ROI. The framework includes five specific implementation tips and two real-world examples.\n\nFull story: https://techzineer.com/news/developing-profitable-system-integration-strategies-across-the-automat/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Maximize your automation ROI ⚙️\n\nLearn how early integration planning improves long-term decision-making across the entire life cycle.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Are you planning your system integration for long-term profitability? A new framework shows how early planning across the automation life cycle can improve ROI and decision-making.\n\nRead it in 60 seconds: https://techzineer.com/news/developing-profitable-system-integration-strategies-across-the-automat/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Boost your automation ROI with early integration planning. 🛠️\n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Developing Profitable System Integration Strategies #Shorts\n\nLearn how a new framework for system integration improves decision-making and ROI across the automation life cycle. Read more here: https://techzineer.com/news/developing-profitable-system-integration-strategies-across-the-automat/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027",
+      "storyId": "gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027",
+      "title": "GXO Logistics Plans to Expand Robotics Deployments Throughout 2027",
+      "cat": "Robotics",
+      "co": "GXO",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027/",
+      "created": "2026-11-29T23:21:44.704Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "GXO Logistics has announced plans to increase its use of robotic technologies throughout 2027. The strategic shift focuses on scaling the company's existing portfolio of automated solutions.\n\nWhile specific technology providers have not been named, the expansion aims to bolster current robotic capabilities. This move signals a growing demand for automated systems and integration services within the industry.\n\nFull story: https://techzineer.com/news/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "GXO is scaling up! 🤖\n\nThe logistics giant plans to expand its robotics deployments throughout 2027. This move focuses on scaling existing automated solutions.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "GXO Logistics is planning to expand its robotics deployments throughout 2027. This strategic move aims to scale their existing portfolio of automated solutions. \n\nRead it in 60 seconds: https://techzineer.com/news/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "GXO Logistics is expanding its robotics deployments through 2027 to scale automated solutions. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "GXO Logistics to Expand Robotics Deployments Through 2027 #Shorts\n\nGXO plans to scale its existing portfolio of automated solutions throughout 2027. This expansion signals growing demand for automated systems. Full story: https://techzineer.com/news/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-labour-groups-criticize-bill-c-39-regarding-strike-protections",
+      "storyId": "labour-groups-criticize-bill-c-39-regarding-strike-protections",
+      "title": "Labour groups criticize Bill C-39 regarding strike protections",
+      "cat": "Business",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/labour-groups-criticize-bill-c-39-regarding-strike-protections/",
+      "created": "2026-11-29T23:21:57.065Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Union representatives are protesting proposed changes in Bill C-39, which would grant the labour minister authority to terminate work stoppages in sectors like railways and ports if national interests are threatened. Critics argue these powers do not sufficiently safeguard the fundamental right to strike.\n\nLabor disputes in transport sectors can significantly disrupt industrial supply chains and manufacturing operations.\n\nFull story: https://techzineer.com/news/labour-groups-criticize-bill-c-39-regarding-strike-protections/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New strike protection concerns ⚠️\n\nUnion groups are criticizing Bill C-39 regarding its impact on workers' rights. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Labor groups are raising concerns over Bill C-39 and its potential impact on strike protections in the transport sector. Since these disputes can disrupt manufacturing supply chains, this is a development to watch. \n\nRead it in 60 seconds: https://techzineer.com/news/labour-groups-criticize-bill-c-39-regarding-strike-protections/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Bill C-39 is facing criticism from labor groups over new strike termination powers. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Labour groups criticize Bill C-39 strike protections #Shorts\n\nUnion representatives are protesting proposed changes to Bill C-39 regarding work stoppages in transport sectors. Read the full report here: https://techzineer.com/news/labour-groups-criticize-bill-c-39-regarding-strike-protections/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-prevost-introduces-zero-emission-h3-45-electric-motorcoach",
+      "storyId": "prevost-introduces-zero-emission-h3-45-electric-motorcoach",
+      "title": "Prevost introduces zero-emission H3-45 electric motorcoach",
+      "cat": "Drives & Motors",
+      "co": "Prevost",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/prevost-introduces-zero-emission-h3-45-electric-motorcoach/",
+      "created": "2026-11-29T23:22:09.273Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Prevost has unveiled the H3-45 Electric, a new zero-emission motorcoach. The model utilizes the existing H-Series platform but incorporates an integrated electric propulsion system from Volvo.\n\nThis propulsion technology was specifically designed to meet motorcoach requirements by combining established design with new electric drive capabilities. This development highlights the integration of specialized electric propulsion systems into heavy vehicle platforms.\n\nFull story: https://techzineer.com/news/prevost-introduces-zero-emission-h3-45-electric-motorcoach/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Zero-emission motorcoach alert! ⚡️\nPrevost unveils the H3-45 Electric featuring Volvo propulsion technology.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Prevost is moving toward zero emissions with the new H3-45 Electric motorcoach. It uses the H-Series platform paired with a specialized electric propulsion system from Volvo.\n\nRead it in 60 seconds: https://techzineer.com/news/prevost-introduces-zero-emission-h3-45-electric-motorcoach/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Prevost unveils the H3-45 Electric motorcoach featuring Volvo electric propulsion technology. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Prevost Unveils Zero-Emission H3-45 Electric Motorcoach #Shorts\n\nPrevost's new H3-45 Electric utilizes the H-Series platform with an integrated Volvo electric propulsion system. Learn how this technology meets heavy vehicle requirements at https://techzineer.com/news/prevost-introduces-zero-emission-h3-45-electric-motorcoach/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ontario-provides-over-3-6m-to-modernize-atlas-engineered-products",
+      "storyId": "ontario-provides-over-3-6m-to-modernize-atlas-engineered-products",
+      "title": "Ontario Provides Over $3.6M to Modernize Atlas Engineered Products",
+      "cat": "Business",
+      "co": "Atlas Engineered Pro",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products/",
+      "created": "2026-11-29T23:22:20.699Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Ontario government is investing more than $3.6 million into Atlas Engineered Products to upgrade its operations. This modernization initiative focuses on business improvements and technological upgrades.\n\nThe project is expected to generate 10 new employment opportunities while securing 11 current roles. Additionally, the investment aims to provide support for 50 other positions within the company's workforce.\n\nFull story: https://techzineer.com/news/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Ontario invests $3.6M in manufacturing 🇨🇦\n\nAtlas Engineered Products is modernizing operations to support dozens of jobs. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "The Ontario government is providing over $3.6 million to help Atlas Engineered Products modernize its operations. This investment is set to create new jobs and support many existing roles within the company. \n\nRead it in 60 seconds: https://techzineer.com/news/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Ontario invests $3.6M to modernize Atlas Engineered Products and support jobs. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Ontario Invests $3.6M to Modernize Atlas Engineered Products #Shorts\n\nAtlas Engineered Products is receiving over $3.6 million for operational upgrades. This modernization will create new jobs and support the existing workforce. Full story: https://techzineer.com/news/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
       "storyId": "schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
       "title": "Schneider Electric and Arup team up on AI-driven energy tech for buildings",

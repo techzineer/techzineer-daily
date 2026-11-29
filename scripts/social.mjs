@@ -16,6 +16,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { askAI, aiAvailable } from "./ai.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const NEWS = path.join(ROOT, "public", "news.json");
@@ -25,8 +26,6 @@ const STATUS = process.env.SOCIAL_STATUS_FILE || path.join(ROOT, "data", "social
 const STATS = process.env.SOCIAL_STATS_FILE || path.join(ROOT, "data", "social-stats.json");
 const CONFIG = process.env.APP_CONFIG_FILE || path.join(ROOT, "public", "config.json");
 const SITE = (process.env.SITE_URL || "").replace(/\/$/, "");
-const GH_TOKEN = process.env.GITHUB_TOKEN;
-const GH_MODELS = (process.env.GH_MODEL || "openai/gpt-4o-mini,openai/gpt-4o").split(",");
 const GRAPH = process.env.META_GRAPH_URL || "https://graph.facebook.com/v21.0";
 const LI_API = process.env.LINKEDIN_API_URL || "https://api.linkedin.com";
 const DRY = process.env.SOCIAL_DRY_RUN === "1";
@@ -76,7 +75,7 @@ function templateCaptions(st, s) {
   };
 }
 async function aiCaptions(st, s) {
-  if (!GH_TOKEN) return null;
+  if (!aiAvailable()) return null;
   const prompt = `You write social posts for TechZineer Daily, an industrial automation news app for engineers, technicians and sales people in North America.
 Story headline: ${st.title}
 Summary: ${st.body}
@@ -90,15 +89,9 @@ Write one post per platform, in plain text, no markdown, factual (only use facts
 - tiktok: under 150 characters before hashtags: ${s.channels.tiktok.tags}
 - youtube: first line is a title under 90 characters ending with #Shorts, then a blank line and a 2-3 sentence description with the link, then: ${s.channels.youtube.tags}
 Return only JSON: {"linkedin":"...","instagram":"...","facebook":"...","tiktok":"...","youtube":"..."}`;
-  for (const model of GH_MODELS) {
+  for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const r = await fetch(process.env.GH_MODELS_URL || "https://models.github.ai/inference/chat/completions", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${GH_TOKEN}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ model: model.trim(), temperature: 0.4, max_tokens: 900, messages: [{ role: "user", content: prompt }] })
-      });
-      if (!r.ok) { log(`captions: ${model} ${r.status}`); continue; }
-      const txt = (await r.json()).choices?.[0]?.message?.content || "";
+      const txt = await askAI(prompt, { maxTokens: 900, temperature: 0.4 });
       const j = JSON.parse(txt.slice(txt.indexOf("{"), txt.lastIndexOf("}") + 1));
       if (PLATFORMS.every(p => typeof j[p] === "string" && j[p].length > 10)) return j;
     } catch (e) { log("captions:", e.message); }

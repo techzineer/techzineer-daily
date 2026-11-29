@@ -8,6 +8,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { askAI, aiAvailable, aiName } from "./ai.mjs";
 import Parser from "rss-parser";
 import { tintFor } from "./brands.mjs";
 
@@ -17,12 +18,7 @@ const FEEDS_FILE = process.env.FEEDS_FILE || path.join(ROOT, "scripts", "feeds.j
 const BLOCK_FILE = process.env.BLOCK_FILE || path.join(ROOT, "public", "blocklist.json");
 const HEALTH_FILE = process.env.HEALTH_FILE || path.join(ROOT, "data", "sources-status.json");   // per-source health for the Control room
 
-// AI for summaries. FREE by default: GitHub Models via the workflow's built-in GITHUB_TOKEN.
-// Optional: set ANTHROPIC_API_KEY to use Claude instead (paid, a few dollars a month).
-const API_KEY = process.env.ANTHROPIC_API_KEY;
-const MODEL = process.env.CLAUDE_MODEL || "claude-haiku-5-5";
-const GH_TOKEN = process.env.GITHUB_TOKEN;
-const GH_MODELS = (process.env.GH_MODEL || "openai/gpt-4o-mini,openai/gpt-4o").split(",");
+// AI for summaries: see scripts/ai.mjs (free Cloudflare Workers AI by default; Claude if ANTHROPIC_API_KEY is set).
 const DRY_RUN = !!process.env.DRY_RUN;
 const MAX_NEW_PER_RUN = +(process.env.MAX_NEW || 10);   // caps API cost per run
 const MAX_AGE_DAYS = 4;                                  // ignore older feed items
@@ -148,7 +144,7 @@ Return ONLY a JSON object, no other text:
 }
 Copyright rules: never copy sentences or the original headline; rewrite everything in your own words, never reuse more than 4 words in a row from the text, and use no quotations.`;
 
-  const text = API_KEY ? await askClaude(prompt) : await askGitHub(prompt);
+  const text = await askAI(prompt, { maxTokens: 600, temperature: 0.3 });
   const json = text.match(/\{[\s\S]*\}/)?.[0];
   if (!json) throw new Error("No JSON in reply");
   return JSON.parse(json);
@@ -167,33 +163,6 @@ function sanitize(st) {
   return st;
 }
 
-async function askClaude(prompt) {
-  const res = await fetch((process.env.ANTHROPIC_BASE_URL || "https://api.anthropic.com") + "/v1/messages", {
-    method: "POST",
-    headers: { "x-api-key": API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-    body: JSON.stringify({ model: MODEL, max_tokens: 600, messages: [{ role: "user", content: prompt }] })
-  });
-  if (!res.ok) throw new Error(`Claude API ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  const data = await res.json();
-  return data.content?.map(c => c.text || "").join("") || "";
-}
-
-let ghModelIdx = 0;
-async function askGitHub(prompt) {
-  while (ghModelIdx < GH_MODELS.length) {
-    const model = GH_MODELS[ghModelIdx].trim();
-    const res = await fetch(process.env.GH_MODELS_URL || "https://models.github.ai/inference/chat/completions", {
-      method: "POST",
-      headers: { "Authorization": `Bearer ${GH_TOKEN}`, "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({ model, temperature: 0.3, max_tokens: 600, messages: [{ role: "user", content: prompt }] })
-    });
-    if (res.ok) { const d = await res.json(); return d.choices?.[0]?.message?.content || ""; }
-    const body = (await res.text()).slice(0, 200);
-    if ((res.status === 400 || res.status === 404) && /model/i.test(body)) { log(`model ${model} unavailable, trying next`); ghModelIdx++; continue; }
-    throw new Error(`GitHub Models API ${res.status}: ${body}`);
-  }
-  throw new Error("No GitHub model available (set GH_MODEL)");
-}
 
 async function loadBlocklist() {
   try { return JSON.parse(await fs.readFile(BLOCK_FILE, "utf8")); } catch { return { stories: [], companies: [], sources: [], keywords: [] }; }
@@ -223,8 +192,8 @@ async function main() {
   }
   log(`${fresh.length} new stories after de-duplication`);
   if (DRY_RUN) { fresh.slice(0, 15).forEach(f => log("  •", f.title, "—", f.src)); return; }
-  if (!API_KEY && !GH_TOKEN) { log("No AI available: run inside GitHub Actions (free) or set ANTHROPIC_API_KEY."); return; }
-  log(`summaries by ${API_KEY ? "Claude (" + MODEL + ")" : "GitHub Models (free)"}`);
+  if (!aiAvailable()) { log("No AI available: add the CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN secrets."); return; }
+  log(`summaries by ${aiName()}`);
 
   const added = [];
   for (const item of fresh) {

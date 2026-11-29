@@ -3,18 +3,17 @@
 // worldwide) and adds them to public/events.json as "pending". Nothing appears in the app or on the website
 // until you approve it in the Control room (Events). Past events are hidden automatically.
 //
-//   node scripts/events.mjs          (runs inside the news workflow, free GitHub Models)
+//   node scripts/events.mjs          (runs inside the news workflow, free Cloudflare Workers AI)
 
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import Parser from "rss-parser";
+import { askAI, aiAvailable } from "./ai.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = process.env.EVENTS_FILE || path.join(ROOT, "public", "events.json");
 const SEEN = process.env.EVENTS_SEEN_FILE || path.join(ROOT, "data", "events-seen.json");
-const GH_TOKEN = process.env.GITHUB_TOKEN;
-const MODELS = (process.env.GH_MODEL || "openai/gpt-4o-mini,openai/gpt-4o").split(",");
 const MAX_NEW_ARTICLES = 20;
 const log = (...a) => console.log("[events]", ...a);
 
@@ -33,20 +32,10 @@ const norm = s => String(s || "").toLowerCase().replace(/\b(20\d\d|the|show|expo
 const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
 const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "") && !isNaN(Date.parse(s));
 
-async function ask(prompt) {
-  for (const model of MODELS) {
-    const r = await fetch(process.env.GH_MODELS_URL || "https://models.github.ai/inference/chat/completions", {
-      method: "POST", headers: { Authorization: `Bearer ${GH_TOKEN}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ model: model.trim(), temperature: 0, max_tokens: 400, messages: [{ role: "user", content: prompt }] })
-    });
-    if (r.ok) return (await r.json()).choices?.[0]?.message?.content || "";
-    log(`model ${model}: ${r.status}`);
-  }
-  throw new Error("no AI model available");
-}
+const ask = prompt => askAI(prompt, { maxTokens: 400, temperature: 0 });
 
 async function main() {
-  if (!GH_TOKEN && !process.env.GH_MODELS_URL) { log("no AI available, skipping"); return; }
+  if (!aiAvailable()) { log("no AI available, skipping"); return; }
   const data = await readJSON(FILE, { items: [] }), seen = new Set((await readJSON(SEEN, { links: [] })).links);
   const parser = new Parser({ timeout: 15000 });
   const today = new Date().toISOString().slice(0, 10);

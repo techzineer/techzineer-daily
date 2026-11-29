@@ -12,7 +12,6 @@ on:
 
 permissions:
   contents: write
-  models: read        # free AI summaries via GitHub Models
 
 concurrency:
   group: repo-writer          # shared with the social robot so they never save at the same time
@@ -71,14 +70,16 @@ jobs:
       - name: Fetch feeds and write summaries
         if: ${{ !inputs.publish_only }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}     # free AI (Cloudflare Workers AI)
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           # ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional paid alternative
         run: node scripts/update-news.mjs
 
       - name: Find upcoming trade shows and events (wait for your approval)
         if: ${{ !inputs.publish_only }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}     # free AI (Cloudflare Workers AI)
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/events.mjs || echo "events step skipped"
 
       - name: Restore existing videos from the live site
@@ -95,7 +96,8 @@ jobs:
       - name: Prepare social posts for your approval
         if: ${{ !inputs.publish_only }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}     # free AI (Cloudflare Workers AI)
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/social.mjs prep
 
       - name: Keep only recent videos

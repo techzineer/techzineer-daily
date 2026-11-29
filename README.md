@@ -7,7 +7,7 @@ Everything runs on free services:
 | Job | Free tool |
 |---|---|
 | Find news | RSS feeds + Google News |
-| Write 60-word summaries | **GitHub Models** (free AI, built into GitHub Actions) |
+| Write 60-word summaries | **Cloudflare Workers AI** (free: 10,000 neurons a day on your Cloudflare account) |
 | Ava's voice | **Chatterbox Turbo**, a free open-source, human-like AI voice (MIT licence) that runs on GitHub's computers. Kokoro is kept as a backup. |
 | Make the videos | `scripts/make_video.py` (ffmpeg + Python) |
 | Run it every 6 hours, post hourly | **GitHub Actions** (free and unlimited for public repos; private repos get 2,000 free minutes a month) |
@@ -186,7 +186,7 @@ This follows common news-aggregator practice but isn't legal advice. Consider a 
 | Re-make one video on your computer | `python3 scripts/make_video.py --news public/news.json --out public/videos --id <story-id> --update-json` |
 
 ## Limits of the free setup
-- **GitHub Models** has daily free limits. If a run hits the limit, it stops summarizing and picks up again next run. The log will say `API 429`.
+- **Cloudflare Workers AI** has a free daily allowance (10,000 neurons, resets at midnight UTC; about 15-20 per story). On the Free plan, going over just pauses summaries until the next day: nothing is ever billed. (GitHub Models, used before, was retired by GitHub in July 2026.)
 - **Netlify free** includes a monthly bandwidth allowance. Each video is about 1.3 MB, so that covers a lot of views for a new app. Check your usage in Netlify if it takes off.
 - Ava is an animated character, not a photo-real human. That keeps it free and clearly labelled as an AI presenter.
 - Summaries are rewritten by AI from the feed text and always link to the original article.

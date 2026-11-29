@@ -1,58 +1,6 @@
 {
  "items": [
   {
-   "id": "rockwell-opens-automation-fair-2026-in-boston-with-15-000-at",
-   "title": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees",
-   "body": "Rockwell Automation kicked off Automation Fair 2026 in Boston, running November 16–19 with around 15,000 people expected. The theme is the 'Future of Industrial Operations' — plants that are smarter, more adaptable and more autonomous. Rockwell and its PartnerNetwork members are running live demos, technical sessions and an expo floor covering AI, software, cybersecurity and smart manufacturing.",
-   "why": "Biggest North American automation show of the year — expect new product launches to hit distributor catalogs soon.",
-   "cat": "Events",
-   "co": "Rockwell",
-   "src": "Rockwell Automation",
-   "url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/rockwell-automation-brings-the-future-into-focus-at-automation-f.html",
-   "date": "2026-11-16",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "na",
-   "country": "US",
-   "tint": [
-    "#b0213a",
-    "#3b0812"
-   ]
-  },
-  {
-   "id": "siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e",
-   "title": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool",
-   "body": "Siemens announced that Simatic AX now handles motion control engineering for the first time. Engineers can set up technology objects in a document-based, code-first way with PLCopen support and built-in Git version control. Since June, the tool has also supported ladder logic and the S7-1200 G2 controller. Siemens says it is aimed at the growing wave of engineers coming from IT backgrounds.",
-   "why": "Software-defined automation is moving from buzzword to shipping product.",
-   "cat": "PLCs & Controls",
-   "co": "Siemens",
-   "src": "Siemens Press",
-   "url": "https://press.siemens.com/global/en/node/7500",
-   "date": "2026-11-17",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "global",
-   "tint": [
-    "#00a0a0",
-    "#003c40"
-   ]
-  },
-  {
-   "id": "schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
-   "title": "Schneider Electric and Arup team up on AI-driven energy tech for buildings",
-   "body": "Schneider Electric has signed a strategic partnership with engineering firm Arup to co-develop next-generation energy technologies for buildings, industrial sites and city infrastructure. The work will focus on AI-based solutions, microgrids and testing new electrical system designs. Schneider brings electrification, digital and energy-management know-how, while Arup contributes engineering and design capability. Both software and hardware are in scope.",
-   "why": "Microgrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.",
-   "cat": "Electrical & Power",
-   "co": "Schneider",
-   "src": "Interfax / Schneider release",
-   "url": "https://en.interfax.com.ua/news/press-release/1238792.html",
-   "date": "2026-11-16",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "global",
-   "tint": [
-    "#3dcd58",
-    "#0b4f1f"
-   ]
-  },
-  {
    "id": "coming-up-sps-2026-in-nuremberg-nov-24-26",
    "title": "Coming up: SPS 2026 in Nuremberg, Nov 24–26",
    "body": "SPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24–26 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.",
@@ -70,74 +18,6 @@
    ]
   },
   {
-   "id": "china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
-   "title": "China blocks SoftBank's purchase of ABB's robotics business in China",
-   "body": "Chinese authorities have blocked SoftBank Group from acquiring ABB's robotics operations inside China, a wrinkle in the larger deal for SoftBank to buy ABB Robotics. ABB had originally planned to spin robotics off as a separate listed company before agreeing to sell it to SoftBank. ABB Robotics' business-area president is also set to leave by the end of 2026 as the divestment proceeds.",
-   "why": "Ownership of one of the 'big four' robot makers is in flux — watch for support and channel changes.",
-   "cat": "Robotics",
-   "co": "ABB",
-   "src": "Evertiq",
-   "url": "https://evertiq.com/search?query=ABB",
-   "date": "2026-11-05",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "asia",
-   "tint": [
-    "#ff2a2a",
-    "#4d0005"
-   ]
-  },
-  {
-   "id": "abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
-   "title": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M",
-   "body": "ABB is forming a joint venture with Mitsubishi Electric's carved-out low-voltage power distribution business, taking a 51% controlling stake for about JPY 79 billion (roughly US$495M). The business covers circuit breakers, contactors, motor starters, metering and small UPS units. ABB says it will become Japan's low-voltage market leader. Closing is expected in the second half of 2027, pending approvals.",
-   "why": "Consolidation in LV distribution — the same category as breakers and starters you quote every day.",
-   "cat": "Business",
-   "co": "ABB",
-   "src": "Engineering.com",
-   "url": "https://www.engineering.com/abb-and-mitsubishi-electric-form-low-voltage-power-joint-venture/",
-   "date": "2026-11-06",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "asia",
-   "tint": [
-    "#ff2a2a",
-    "#4d0005"
-   ]
-  },
-  {
-   "id": "tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
-   "title": "TeSys Tera motor management rolls out wider — TeSys T is being retired",
-   "body": "Schneider Electric's TeSys Tera intelligent motor management system is reaching more channels, including RS. It combines motor protection, control and monitoring in one modular device, tracking current, voltage, power and power factor for predictive diagnostics, and links to EcoStruxure. Schneider claims up to 80% less motor downtime. The older TeSys T platform is being discontinued, so retrofit demand should grow.",
-   "why": "TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.",
-   "cat": "Drives & Motors",
-   "co": "Schneider",
-   "src": "Control Engineering",
-   "url": "https://www.controleng.com/products/improved-motor-protection-and-diagnostics-for-industry/",
-   "date": "2026-11-03",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "global",
-   "tint": [
-    "#3dcd58",
-    "#0b4f1f"
-   ]
-  },
-  {
-   "id": "rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
-   "title": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform",
-   "body": "Rockwell Automation unveiled FactoryTalk Conductor, software that connects AI agents, skills and workflows across the whole automation lifecycle — from design to operation. It made its public debut at Automation Fair 2026 and is expected to be commercially available in Q1 2027. Rockwell cites its own research showing about one-third of manufacturing operations are already AI-augmented.",
-   "why": "Every big vendor now has an 'AI agent' story. This is Rockwell's.",
-   "cat": "AI & Software",
-   "co": "Rockwell",
-   "src": "Rockwell Automation",
-   "url": "https://www.rockwellautomation.com/en-au/company/news/press-releases/Rockwell-Automation-Introduces-FactoryTalk-Conductor-an-AI-Native-Orchestration-Platform-for-Industrial-Automation.html",
-   "date": "2026-10-21",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "global",
-   "tint": [
-    "#b0213a",
-    "#3b0812"
-   ]
-  },
-  {
    "id": "siemens-eigen-engineering-agent-now-open-to-600-000-tia-port",
    "title": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
    "body": "Siemens' Eigen Engineering Agent is now generally available. Unlike AI that only suggests code, it plans, writes, configures and validates automation engineering tasks end-to-end inside TIA Portal, using the full project context. Engineers can describe a machine in plain language — its stations, devices and behaviour — and the agent generates a complete project following Siemens' best-practice framework.",
@@ -152,23 +32,6 @@
    "tint": [
     "#00a0a0",
     "#003c40"
-   ]
-  },
-  {
-   "id": "new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a",
-   "title": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
-   "body": "Rockwell's Automation Fair expo floor features a batch of new products, including the CompactLogix 5390 controller, the Armor PowerFlex 330 integrated drive-motor, the 140ME motor protective switching device, PanelView Pro and OptixPanel Pro graphic terminals, 1445 condition monitoring, and an EtherNet/IP in-cabinet wiring solution. Software additions include FactoryTalk Optix 1.9 and FactoryTalk Design Workbench.",
-   "why": "Useful for competitor cross-referencing against Schneider M241/M262, Altivar and Magelis lines.",
-   "cat": "Products",
-   "co": "Rockwell",
-   "src": "Rockwell Automation",
-   "url": "https://www.rockwellautomation.com/en-au/events/automation-fair/expo/new-products-solutions.html",
-   "date": "2026-11-16",
-   "addedAt": "2026-11-21T19:00:00Z",
-   "region": "global",
-   "tint": [
-    "#b0213a",
-    "#3b0812"
    ]
   },
   {
@@ -231,6 +94,143 @@
    "tint": [
     "#ff2a2a",
     "#4d0005"
+   ]
+  },
+  {
+   "id": "siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e",
+   "title": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool",
+   "body": "Siemens announced that Simatic AX now handles motion control engineering for the first time. Engineers can set up technology objects in a document-based, code-first way with PLCopen support and built-in Git version control. Since June, the tool has also supported ladder logic and the S7-1200 G2 controller. Siemens says it is aimed at the growing wave of engineers coming from IT backgrounds.",
+   "why": "Software-defined automation is moving from buzzword to shipping product.",
+   "cat": "PLCs & Controls",
+   "co": "Siemens",
+   "src": "Siemens Press",
+   "url": "https://press.siemens.com/global/en/node/7500",
+   "date": "2026-11-17",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "global",
+   "tint": [
+    "#00a0a0",
+    "#003c40"
+   ]
+  },
+  {
+   "id": "rockwell-opens-automation-fair-2026-in-boston-with-15-000-at",
+   "title": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees",
+   "body": "Rockwell Automation kicked off Automation Fair 2026 in Boston, running November 16–19 with around 15,000 people expected. The theme is the 'Future of Industrial Operations' — plants that are smarter, more adaptable and more autonomous. Rockwell and its PartnerNetwork members are running live demos, technical sessions and an expo floor covering AI, software, cybersecurity and smart manufacturing.",
+   "why": "Biggest North American automation show of the year — expect new product launches to hit distributor catalogs soon.",
+   "cat": "Events",
+   "co": "Rockwell",
+   "src": "Rockwell Automation",
+   "url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/rockwell-automation-brings-the-future-into-focus-at-automation-f.html",
+   "date": "2026-11-16",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "id": "schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
+   "title": "Schneider Electric and Arup team up on AI-driven energy tech for buildings",
+   "body": "Schneider Electric has signed a strategic partnership with engineering firm Arup to co-develop next-generation energy technologies for buildings, industrial sites and city infrastructure. The work will focus on AI-based solutions, microgrids and testing new electrical system designs. Schneider brings electrification, digital and energy-management know-how, while Arup contributes engineering and design capability. Both software and hardware are in scope.",
+   "why": "Microgrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.",
+   "cat": "Electrical & Power",
+   "co": "Schneider",
+   "src": "Interfax / Schneider release",
+   "url": "https://en.interfax.com.ua/news/press-release/1238792.html",
+   "date": "2026-11-16",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
+   "id": "new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a",
+   "title": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+   "body": "Rockwell's Automation Fair expo floor features a batch of new products, including the CompactLogix 5390 controller, the Armor PowerFlex 330 integrated drive-motor, the 140ME motor protective switching device, PanelView Pro and OptixPanel Pro graphic terminals, 1445 condition monitoring, and an EtherNet/IP in-cabinet wiring solution. Software additions include FactoryTalk Optix 1.9 and FactoryTalk Design Workbench.",
+   "why": "Useful for competitor cross-referencing against Schneider M241/M262, Altivar and Magelis lines.",
+   "cat": "Products",
+   "co": "Rockwell",
+   "src": "Rockwell Automation",
+   "url": "https://www.rockwellautomation.com/en-au/events/automation-fair/expo/new-products-solutions.html",
+   "date": "2026-11-16",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "global",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "id": "abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "title": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M",
+   "body": "ABB is forming a joint venture with Mitsubishi Electric's carved-out low-voltage power distribution business, taking a 51% controlling stake for about JPY 79 billion (roughly US$495M). The business covers circuit breakers, contactors, motor starters, metering and small UPS units. ABB says it will become Japan's low-voltage market leader. Closing is expected in the second half of 2027, pending approvals.",
+   "why": "Consolidation in LV distribution — the same category as breakers and starters you quote every day.",
+   "cat": "Business",
+   "co": "ABB",
+   "src": "Engineering.com",
+   "url": "https://www.engineering.com/abb-and-mitsubishi-electric-form-low-voltage-power-joint-venture/",
+   "date": "2026-11-06",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "asia",
+   "tint": [
+    "#ff2a2a",
+    "#4d0005"
+   ]
+  },
+  {
+   "id": "china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "title": "China blocks SoftBank's purchase of ABB's robotics business in China",
+   "body": "Chinese authorities have blocked SoftBank Group from acquiring ABB's robotics operations inside China, a wrinkle in the larger deal for SoftBank to buy ABB Robotics. ABB had originally planned to spin robotics off as a separate listed company before agreeing to sell it to SoftBank. ABB Robotics' business-area president is also set to leave by the end of 2026 as the divestment proceeds.",
+   "why": "Ownership of one of the 'big four' robot makers is in flux — watch for support and channel changes.",
+   "cat": "Robotics",
+   "co": "ABB",
+   "src": "Evertiq",
+   "url": "https://evertiq.com/search?query=ABB",
+   "date": "2026-11-05",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "asia",
+   "tint": [
+    "#ff2a2a",
+    "#4d0005"
+   ]
+  },
+  {
+   "id": "tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "title": "TeSys Tera motor management rolls out wider — TeSys T is being retired",
+   "body": "Schneider Electric's TeSys Tera intelligent motor management system is reaching more channels, including RS. It combines motor protection, control and monitoring in one modular device, tracking current, voltage, power and power factor for predictive diagnostics, and links to EcoStruxure. Schneider claims up to 80% less motor downtime. The older TeSys T platform is being discontinued, so retrofit demand should grow.",
+   "why": "TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.",
+   "cat": "Drives & Motors",
+   "co": "Schneider",
+   "src": "Control Engineering",
+   "url": "https://www.controleng.com/products/improved-motor-protection-and-diagnostics-for-industry/",
+   "date": "2026-11-03",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
+   "id": "rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "title": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform",
+   "body": "Rockwell Automation unveiled FactoryTalk Conductor, software that connects AI agents, skills and workflows across the whole automation lifecycle — from design to operation. It made its public debut at Automation Fair 2026 and is expected to be commercially available in Q1 2027. Rockwell cites its own research showing about one-third of manufacturing operations are already AI-augmented.",
+   "why": "Every big vendor now has an 'AI agent' story. This is Rockwell's.",
+   "cat": "AI & Software",
+   "co": "Rockwell",
+   "src": "Rockwell Automation",
+   "url": "https://www.rockwellautomation.com/en-au/company/news/press-releases/Rockwell-Automation-Introduces-FactoryTalk-Conductor-an-AI-Native-Orchestration-Platform-for-Industrial-Automation.html",
+   "date": "2026-10-21",
+   "addedAt": "2026-11-21T19:00:00Z",
+   "region": "global",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
    ]
   },
   {

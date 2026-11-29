@@ -196,11 +196,13 @@ async function main() {
   log(`summaries by ${aiName()}`);
 
   const added = [];
+  let aiFails = 0;
   for (const item of fresh) {
     if (added.length >= MAX_NEW_PER_RUN) break;
     try {
       const meta = await pageMeta(item.link);
       const s = await summarize(item, meta.description);
+      aiFails = 0;
       if (!s.relevant || !s.enough || !s.body) { log(`  - skipped: ${item.title.slice(0, 70)}`); continue; }
       const story = {
         id: slug(s.title || item.title),
@@ -220,7 +222,8 @@ async function main() {
       log(`  + ${story.cat.padEnd(16)} ${story.title}`);
     } catch (e) {
       log(`  ! error on "${item.title.slice(0, 60)}": ${e.message}`);
-      if (/API 401|API 403|API 429/.test(e.message)) break;   // bad key or free limit reached: stop, try next run
+      if (/refused|used up|API 401|API 403|API 429/.test(e.message)) break;   // bad key or free limit reached: stop, try next run
+      if (++aiFails >= 4) { log("  AI failed 4 times in a row: stopping summaries for this run"); break; }
     }
   }
 

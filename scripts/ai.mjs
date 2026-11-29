@@ -13,7 +13,7 @@ const ACCOUNT = (process.env.CLOUDFLARE_ACCOUNT_ID || "").trim();
 const CF_TOKEN = (process.env.CLOUDFLARE_API_TOKEN || "").trim();
 const ANTHROPIC = (process.env.ANTHROPIC_API_KEY || "").trim();
 // Models on Cloudflare's free list, cheapest good one first (about 15 neurons per story summary)
-const CF_MODELS = (process.env.CF_AI_MODELS || "@cf/google/gemma-4-26b-a4b-it,@cf/zai-org/glm-4.7-flash").split(",").map(s => s.trim()).filter(Boolean);
+const CF_MODELS = (process.env.CF_AI_MODELS || "@cf/google/gemma-4-26b-a4b-it,@cf/zai-org/glm-4.7-flash,@cf/meta/llama-3.3-70b-instruct-fp8-fast").split(",").map(s => s.trim()).filter(Boolean);
 const CLAUDE_MODEL = process.env.CLAUDE_MODEL || "claude-haiku-5-5";
 const URL_OVERRIDE = process.env.AI_URL;         // for tests only
 
@@ -22,33 +22,43 @@ export const aiName = () => ANTHROPIC ? `Claude (${CLAUDE_MODEL})` : `Cloudflare
 
 let modelIdx = 0, dailyLimitHit = false, refused = "";
 
+let noThinkOk = true;   // ask "thinking" models to answer directly; dropped if Cloudflare rejects the setting
+
 async function askCloudflare(prompt, { maxTokens, temperature }) {
   if (dailyLimitHit) throw new Error("Cloudflare's free AI allowance for today is used up");
   if (refused) throw new Error(refused);
   const url = URL_OVERRIDE || `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(ACCOUNT)}/ai/v1/chat/completions`;
+  let budget = maxTokens, roomRetry = false;
   while (modelIdx < CF_MODELS.length) {
     const model = CF_MODELS[modelIdx];
+    const body = { model, temperature, max_tokens: budget, messages: [{ role: "user", content: prompt }] };
+    if (noThinkOk) { body.chat_template_kwargs = { enable_thinking: false }; body.reasoning_effort = "low"; }
     const res = await fetch(url, {
       method: "POST",
       headers: { Authorization: `Bearer ${CF_TOKEN}`, "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ model, temperature, max_tokens: maxTokens, messages: [{ role: "user", content: prompt }] }),
+      body: JSON.stringify(body),
       signal: AbortSignal.timeout(90000)
     });
     const text = await res.text();
     let data = null; try { data = JSON.parse(text); } catch {}
     if (res.ok && data) {
-      const msg = data.choices?.[0]?.message || {};
+      const ch = data.choices?.[0] || {}, msg = ch.message || {};
       const out = typeof msg.content === "string" ? msg.content : Array.isArray(msg.content) ? msg.content.map(p => p.text || "").join("") : "";
       if (out.trim()) return out;
-      throw new Error("The AI returned an empty answer");
+      const thought = msg.reasoning_content || msg.reasoning || "";
+      // A "thinking" model can spend the whole allowance thinking: give it more room once, then try the next model
+      if (!roomRetry) { roomRetry = true; budget = Math.max(maxTokens * 4, 2500); console.log(`[ai] ${model} gave no answer (finish: ${ch.finish_reason || "?"}, thinking: ${thought.length} chars); retrying with more room`); continue; }
+      console.log(`[ai] ${model} still gave no answer; trying the next model`);
+      modelIdx++; budget = maxTokens; roomRetry = false; continue;
     }
     const why = (data?.errors?.[0]?.message || data?.error?.message || text).slice(0, 200);
     if (res.status === 401 || res.status === 403) throw new Error(refused = `Cloudflare refused the AI request (${res.status}). The CLOUDFLARE_API_TOKEN needs "Workers AI: Read" permission. ${why}`);
     if (res.status === 429 || /neuron|daily|quota|limit/i.test(why)) { dailyLimitHit = true; throw new Error(`Cloudflare's free AI allowance for today is used up: ${why}`); }
+    if (noThinkOk && res.status === 400 && /chat_template|reasoning|enable_thinking|additional|unknown|unrecognized|not allowed/i.test(why)) { console.log(`[ai] Cloudflare rejected the no-thinking setting (${why}); sending without it`); noThinkOk = false; continue; }
     if ([400, 404].includes(res.status) && /model|not found|paid|plan/i.test(why)) { console.log(`[ai] model ${model} unavailable (${why}), trying the next one`); modelIdx++; continue; }
     throw new Error(`Cloudflare AI ${res.status}: ${why}`);
   }
-  throw new Error("No Cloudflare AI model available (set CF_AI_MODELS)");
+  throw new Error("No Cloudflare AI model gave an answer (set CF_AI_MODELS)");
 }
 
 async function askClaude(prompt, { maxTokens, temperature }) {

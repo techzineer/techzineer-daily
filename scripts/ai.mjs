@@ -20,10 +20,11 @@ const URL_OVERRIDE = process.env.AI_URL;         // for tests only
 export const aiAvailable = () => !!(ANTHROPIC || (ACCOUNT && CF_TOKEN) || URL_OVERRIDE);
 export const aiName = () => ANTHROPIC ? `Claude (${CLAUDE_MODEL})` : `Cloudflare Workers AI (${CF_MODELS[0]})`;
 
-let modelIdx = 0, dailyLimitHit = false;
+let modelIdx = 0, dailyLimitHit = false, refused = "";
 
 async function askCloudflare(prompt, { maxTokens, temperature }) {
   if (dailyLimitHit) throw new Error("Cloudflare's free AI allowance for today is used up");
+  if (refused) throw new Error(refused);
   const url = URL_OVERRIDE || `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(ACCOUNT)}/ai/v1/chat/completions`;
   while (modelIdx < CF_MODELS.length) {
     const model = CF_MODELS[modelIdx];
@@ -42,7 +43,7 @@ async function askCloudflare(prompt, { maxTokens, temperature }) {
       throw new Error("The AI returned an empty answer");
     }
     const why = (data?.errors?.[0]?.message || data?.error?.message || text).slice(0, 200);
-    if (res.status === 401 || res.status === 403) throw new Error(`Cloudflare refused the AI request (${res.status}). The CLOUDFLARE_API_TOKEN needs "Workers AI: Read" permission. ${why}`);
+    if (res.status === 401 || res.status === 403) throw new Error(refused = `Cloudflare refused the AI request (${res.status}). The CLOUDFLARE_API_TOKEN needs "Workers AI: Read" permission. ${why}`);
     if (res.status === 429 || /neuron|daily|quota|limit/i.test(why)) { dailyLimitHit = true; throw new Error(`Cloudflare's free AI allowance for today is used up: ${why}`); }
     if ([400, 404].includes(res.status) && /model|not found|paid|plan/i.test(why)) { console.log(`[ai] model ${model} unavailable (${why}), trying the next one`); modelIdx++; continue; }
     throw new Error(`Cloudflare AI ${res.status}: ${why}`);

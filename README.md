@@ -69,7 +69,7 @@ The app has three editions: **North America**, **India** and **Asia**, plus **Gl
 
 ## Control room (admin dashboard)
 
-Your private dashboard lives at `https://YOUR-SITE.netlify.app/admin/` (search engines are told not to list it).
+Your private dashboard lives at `https://techzineer.com/admin/` (search engines are told not to list it).
 
 **One-time setup (5 minutes)**
 1. On GitHub: avatar → Settings → Developer settings → Fine-grained tokens → Generate new token.

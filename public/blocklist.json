@@ -1,8 +1,64 @@
 {
   "_help": "Managed from the admin dashboard. Stories matching any rule are removed and never come back.",
-  "stories": [],
+  "stories": [
+    "saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin",
+    "mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies",
+    "labour-groups-criticize-bill-c-39-regarding-strike-protections",
+    "prevost-introduces-zero-emission-h3-45-electric-motorcoach",
+    "keita-takayama-appointed-president-of-ishida-canada",
+    "ford-and-unifor-seek-exemptions-from-new-canadian-tailpipe-emission-ru"
+  ],
   "companies": [],
   "sources": [],
   "keywords": [],
-  "log": []
+  "log": [
+    {
+      "at": "2026-11-29T23:41:28Z",
+      "title": "Saskatchewan Premier Discusses Economic Impacts and Trade During Regina Meeting",
+      "note": "Removed when the stricter filter was added",
+      "id": "saskatchewan-premier-discusses-economic-impacts-and-trade-during-regin",
+      "src": "",
+      "reason": "Not relevant"
+    },
+    {
+      "at": "2026-11-29T23:41:28Z",
+      "title": "MDA Space Ltd. Finalizes Purchase of Blue Canyon Technologies",
+      "note": "Removed when the stricter filter was added",
+      "id": "mda-space-ltd-finalizes-purchase-of-blue-canyon-technologies",
+      "src": "",
+      "reason": "Not relevant"
+    },
+    {
+      "at": "2026-11-29T23:41:28Z",
+      "title": "Labour groups criticize Bill C-39 regarding strike protections",
+      "note": "Removed when the stricter filter was added",
+      "id": "labour-groups-criticize-bill-c-39-regarding-strike-protections",
+      "src": "",
+      "reason": "Not relevant"
+    },
+    {
+      "at": "2026-11-29T23:41:28Z",
+      "title": "Prevost introduces zero-emission H3-45 electric motorcoach",
+      "note": "Removed when the stricter filter was added",
+      "id": "prevost-introduces-zero-emission-h3-45-electric-motorcoach",
+      "src": "",
+      "reason": "Not relevant"
+    },
+    {
+      "at": "2026-11-29T23:41:28Z",
+      "title": "Keita Takayama Appointed President of Ishida Canada",
+      "note": "Removed when the stricter filter was added",
+      "id": "keita-takayama-appointed-president-of-ishida-canada",
+      "src": "",
+      "reason": "Not relevant"
+    },
+    {
+      "at": "2026-11-29T23:41:28Z",
+      "title": "Ford and Unifor Seek Exemptions From New Canadian Tailpipe Emission Rules",
+      "note": "Removed when the stricter filter was added",
+      "id": "ford-and-unifor-seek-exemptions-from-new-canadian-tailpipe-emission-ru",
+      "src": "",
+      "reason": "Not relevant"
+    }
+  ]
 }

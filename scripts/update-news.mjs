@@ -20,6 +20,7 @@ const HEALTH_FILE = process.env.HEALTH_FILE || path.join(ROOT, "data", "sources-
 
 // AI for summaries: see scripts/ai.mjs (free Cloudflare Workers AI by default; Claude if ANTHROPIC_API_KEY is set).
 const DRY_RUN = !!process.env.DRY_RUN;
+const MIN_SCORE = +(process.env.MIN_SCORE || 7);       // AI usefulness score (0-10) a story needs to be published
 const MAX_NEW_PER_RUN = +(process.env.MAX_NEW || 10);   // caps API cost per run
 const MAX_AGE_DAYS = 4;                                  // ignore older feed items
 const KEEP_DAYS = 21, KEEP_MAX = 80, KEEP_MIN = 20;      // how much history the app keeps
@@ -121,6 +122,17 @@ async function readFeeds() {
   return items.sort((a, b) => (a.type === b.type ? 0 : a.type === "publisher" ? -1 : 1) || new Date(b.date) - new Date(a.date));
 }
 
+// Free first pass: obvious non-news is dropped before any AI is used
+const JUNK = [
+  [/\bmarket\b.{0,40}\b(20[3-9]\d|forecast|size|share|outlook|cagr|report)\b/i, "market research report"],
+  [/\b(stocks?|shares)\b.{0,30}\b(watch|buy|sell|worth|pick|gain|lift|fall|rally|surge)|\b(TSXV?|NYSE|NASDAQ|ASX):\s?[A-Z]/i, "stock tips"],
+  [/^\s*(opinion|editorial|letter|column|commentary|[A-Z]{3,}):/i, "opinion piece"],
+  [/\b(under 40|award(s|ed)?|honou?red|obituary|dies at)\b/i, "awards or people"],
+  [/\b(strike|lockout|picket|labou?r (group|union|dispute|action))\b|(?<!european )\bunions?\b/i, "labour dispute"],
+  [/\b(premier|minister|senator|mp|mla|election|parliament)\b.{0,40}\b(talks?|meets?|discuss|says|calls?)\b/i, "politics"]
+];
+function junkTitle(t) { for (const [re, why] of JUNK) if (re.test(t || "")) return why; return ""; }
+
 async function summarize(item, extraDesc) {
   const prompt = `You write for TechZineer Daily, a short-news app for industrial automation and electrical professionals (technicians, electricians, electrical contractors, integrators, distributors, engineers).
 
@@ -132,7 +144,8 @@ TEXT: ${(item.snippet + " " + (extraDesc || "")).trim() || "(none)"}
 
 Return ONLY a JSON object, no other text:
 {
-  "relevant": true/false,   // false if not about industrial automation, controls, drives, robotics, electrical equipment and power (switchgear, UPS, power distribution, power quality, grid and utilities, solar and storage, EV charging, data-centre power, electrical codes and safety), OT security, manufacturing tech, or the companies that make them
+  "score": 0-10,            // how useful this is to automation and electrical professionals (rules below)
+  "relevant": true/false,   // true only if score is 7 or more
   "enough": true/false,     // false if the text above is too thin to write an accurate summary
   "title": "clear headline, max 14 words, your own wording",
   "body": "55-65 word summary in your own words. Plain, factual, no hype. Only facts stated above.",
@@ -142,6 +155,12 @@ Return ONLY a JSON object, no other text:
   "global": true/false,     // true if the news matters to readers worldwide (e.g. a global product launch or company results), false if it is mainly local to one country or region
   "country": "two-letter country code (CA, US, MX, IN, DE, ...) if the story is mainly about one country (a plant, a law, a local event), otherwise empty"
 }
+Scoring rules (be strict; most general news scores low):
+- 9-10: new automation or electrical products, PLCs, drives, motors, robots, sensors, switchgear, UPS, protection, software for controls; major news from automation or electrical companies (Schneider, Siemens, Rockwell, ABB, Eaton, Mitsubishi, Omron, Beckhoff, Hubbell, Legrand and similar): launches, acquisitions, results, recalls
+- 7-8: concrete projects people in the trade will work on or bid for (new plants, factory automation, substations, grid upgrades, battery storage, EV charging, data-centre power); electrical codes, standards and safety rules; OT cybersecurity; skills and training for electricians and technicians; government funding specifically for automation or electrical work
+- 3-6: general manufacturing, trade, tariffs or economy news with no automation or electrical angle; vehicle launches; company news outside the industry
+- 0-2: politics, labour disputes and strikes, executive appointments or awards at companies outside automation and electrical, stock tips and share-price stories, market research reports ("market to 2035"), opinion columns, accidents and crime, anything outside industry
+When unsure, score lower.
 Copyright rules: never copy sentences or the original headline; rewrite everything in your own words, never reuse more than 4 words in a row from the text, and use no quotations.`;
 
   const text = await askAI(prompt, { maxTokens: 600, temperature: 0.3 });
@@ -199,11 +218,14 @@ async function main() {
   let aiFails = 0;
   for (const item of fresh) {
     if (added.length >= MAX_NEW_PER_RUN) break;
+    const junk = junkTitle(item.title);
+    if (junk) { log(`  - skipped (${junk}): ${item.title.slice(0, 70)}`); continue; }
     try {
       const meta = await pageMeta(item.link);
       const s = await summarize(item, meta.description);
       aiFails = 0;
-      if (!s.relevant || !s.enough || !s.body) { log(`  - skipped: ${item.title.slice(0, 70)}`); continue; }
+      const score = Number(s.score);
+      if (!(score >= MIN_SCORE) || !s.enough || !s.body) { log(`  - skipped (score ${isNaN(score) ? "?" : score}): ${item.title.slice(0, 70)}`); continue; }
       const story = {
         id: slug(s.title || item.title),
         cat: CATS.includes(s.cat) ? s.cat : "Business",

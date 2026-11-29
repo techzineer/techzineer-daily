@@ -1,0 +1,20 @@
+{
+  "lastRun": "2026-11-29T21:53:54.761Z",
+  "connected": {
+    "linkedin": false,
+    "instagram": false,
+    "facebook": false,
+    "tiktok": false,
+    "youtube": false
+  },
+  "results": {},
+  "runs": [
+    {
+      "at": "2026-11-29T21:53:54.761Z",
+      "posted": 0,
+      "ready": 0,
+      "failed": 0
+    }
+  ],
+  "errors": []
+}

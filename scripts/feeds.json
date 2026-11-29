@@ -1,0 +1,114 @@
+{
+  "_help": "News sources per edition. Set \"enabled\": false to pause an edition (India and Asia are ready but off until launch). 'publisher' = a site's own RSS feed; 'google' = a Google News search in that country. A broken feed is skipped and logged.",
+  "regions": {
+    "na": {
+      "name": "North America",
+      "enabled": true,
+      "google_locale": {
+        "hl": "en-CA",
+        "gl": "CA",
+        "ceid": "CA:en"
+      },
+      "publisher": [
+        {
+          "name": "Control Engineering",
+          "url": "https://www.controleng.com/feed/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/feed/"
+        },
+        {
+          "name": "Plant Engineering",
+          "url": "https://www.plantengineering.com/feed/"
+        },
+        {
+          "name": "Canadian Manufacturing",
+          "url": "https://www.canadianmanufacturing.com/feed/"
+        },
+        {
+          "name": "Manufacturing AUTOMATION",
+          "url": "https://www.automationmag.com/feed/"
+        },
+        {
+          "name": "Design Engineering",
+          "url": "https://www.design-engineering.com/feed/"
+        }
+      ],
+      "google": [
+        "industrial automation",
+        "PLC controller automation",
+        "variable frequency drive OR VFD industrial",
+        "Schneider Electric automation",
+        "Rockwell Automation",
+        "Siemens Digital Industries automation",
+        "ABB robotics OR ABB motion",
+        "OT cybersecurity industrial control systems",
+        "manufacturing automation Canada",
+        "manufacturing automation United States",
+        "manufacturing Ontario automation",
+        "Canada manufacturing investment plant",
+        "Quebec manufacturing automation",
+        "Canada tariffs manufacturing",
+        "CSA electrical standard update",
+        "Canadian electrical distributor",
+        "Alberta manufacturing technology",
+        "British Columbia manufacturing automation",
+        "switchgear OR \"power distribution\" electrical industry",
+        "UPS uninterruptible power supply data center",
+        "electrical contractors Canada",
+        "Canadian Electrical Code update",
+        "Ontario electricity grid IESO",
+        "Hydro One OR Ontario Power Generation project",
+        "EV charging infrastructure Canada",
+        "battery energy storage project Canada",
+        "data center power electrical",
+        "Schneider Electric power OR energy",
+        "Eaton electrical",
+        "Siemens Smart Infrastructure",
+        "ABB Electrification",
+        "site:ebmag.com",
+        "site:ecmweb.com",
+        "site:tdworld.com",
+        "arc flash electrical safety"
+      ]
+    },
+    "in": {
+      "name": "India",
+      "enabled": false,
+      "google_locale": {
+        "hl": "en-IN",
+        "gl": "IN",
+        "ceid": "IN:en"
+      },
+      "publisher": [],
+      "google": [
+        "industrial automation India",
+        "Schneider Electric India",
+        "Siemens India automation",
+        "ABB India",
+        "Rockwell Automation India",
+        "manufacturing automation India",
+        "L&T electrical automation"
+      ]
+    },
+    "asia": {
+      "name": "Asia",
+      "enabled": false,
+      "google_locale": {
+        "hl": "en-SG",
+        "gl": "SG",
+        "ceid": "SG:en"
+      },
+      "publisher": [],
+      "google": [
+        "industrial automation Asia",
+        "factory automation Japan",
+        "industrial robots China",
+        "manufacturing automation Southeast Asia",
+        "Mitsubishi Electric automation",
+        "Omron automation"
+      ]
+    }
+  }
+}

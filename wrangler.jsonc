@@ -1,0 +1,16 @@
+// Cloudflare settings for techzineer.com. The robot publishes with these, so the
+// two domains stay attached on every update. No secrets live in this file.
+{
+  "name": "techzineer",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./cfdist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "techzineer.com", "custom_domain": true },
+    { "pattern": "www.techzineer.com", "custom_domain": true }
+  ],
+  "workers_dev": true
+}

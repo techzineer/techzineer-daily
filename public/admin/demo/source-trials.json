@@ -1,0 +1,39 @@
+{
+ "updatedAt": "2026-11-29T16:17:00Z",
+ "trials": {
+  "ebmag-com-demo": {
+   "status": "ready",
+   "method": "rss",
+   "feedUrl": "https://www.ebmag.com/feed/",
+   "query": "",
+   "feedTitle": "Electrical Business",
+   "region": "na",
+   "site": "https://www.ebmag.com/",
+   "checkedAt": "2026-11-29T16:17:00Z",
+   "samples": [
+    {
+     "title": "Demo headline: new arc-flash labelling guidance for Canadian plants",
+     "link": "https://www.ebmag.com/",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Demo headline: utility upgrades substation equipment in the region",
+     "link": "https://www.ebmag.com/",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Demo headline: contractors report demand for EV charger installs",
+     "link": "https://www.ebmag.com/",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  "example-news-demo": {
+   "status": "nothing",
+   "error": "No news found on this site yet. It may not publish news, or it blocks robots.",
+   "region": "na",
+   "site": "https://news.example.com/",
+   "checkedAt": "2026-11-29T16:17:00Z"
+  }
+ }
+}

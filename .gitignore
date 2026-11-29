@@ -1,0 +1,11 @@
+node_modules/
+.env
+.DS_Store
+tts/
+public/videos/
+ios/
+android/
+cfdist/
+dist/
+.media/
+public/learn/

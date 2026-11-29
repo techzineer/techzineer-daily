@@ -1,0 +1,142 @@
+/* Skeuomorphic skin for the TechZineer control room: a real control cabinet.
+   Painted steel enclosure, brushed-aluminium header, raised push buttons, glass pilot lamps,
+   recessed inputs and LCD readouts. Loaded after admin.css; colour still only means status. */
+:root{
+  --encl:#c9ceca; --door:#e3e6e2; --white:#f1f3f0; --soft:#dde1dc; --line:#a9b0aa; --border:#b9bfba;
+  --metal:linear-gradient(180deg,#f4f6f5 0%,#d5dbdc 48%,#c3cacc 52%,#dde2e3 100%);
+  --brush:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,rgba(0,0,0,.035) 1px 2px,rgba(255,255,255,0) 2px 4px);
+  --raise:0 1px 0 rgba(255,255,255,.9) inset,0 -1px 0 rgba(0,0,0,.12) inset,0 2px 0 rgba(0,0,0,.18),0 4px 8px -2px rgba(0,0,0,.25);
+  --sink:inset 0 2px 4px rgba(0,0,0,.22),inset 0 0 0 1px rgba(0,0,0,.08),0 1px 0 rgba(255,255,255,.8);
+  --screw:radial-gradient(circle at 45% 40%,#f2f4f4 0 1.5px,#9aa3a8 2.5px,#6e777c 4px,rgba(0,0,0,.25) 4.6px,transparent 5.2px);
+}
+html[data-theme="dark"]{
+  --encl:#1a1f22; --door:#252b2f; --white:#2d3439; --soft:#22292d; --line:#3d474d; --border:#3a444a;
+  --metal:linear-gradient(180deg,#4a5257 0%,#353c41 48%,#2b3135 52%,#3a4247 100%);
+  --raise:0 1px 0 rgba(255,255,255,.12) inset,0 -1px 0 rgba(0,0,0,.4) inset,0 2px 0 rgba(0,0,0,.5),0 4px 8px -2px rgba(0,0,0,.6);
+  --sink:inset 0 2px 5px rgba(0,0,0,.6),inset 0 0 0 1px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.06);
+  --screw:radial-gradient(circle at 45% 40%,#8c969b 0 1.5px,#4c555a 2.5px,#2c3337 4px,rgba(0,0,0,.5) 4.6px,transparent 5.2px);
+}
+
+/* enclosure: textured painted steel */
+body{background:
+  radial-gradient(ellipse at 50% -10%,rgba(255,255,255,.35),transparent 60%),
+  repeating-radial-gradient(circle at 30% 20%,rgba(0,0,0,.012) 0 1px,transparent 1px 3px),
+  var(--encl)}
+
+/* header: brushed aluminium nameplate with screws */
+.top{background:var(--brush),var(--metal);color:#1e262c;border-bottom:1px solid #8d9599;
+  box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 3px 8px rgba(0,0,0,.25)}
+.top::before,.top::after{content:"";position:absolute;top:50%;width:11px;height:11px;margin-top:-5.5px;background:var(--screw)}
+.top::before{left:5px}.top::after{right:5px}
+html[data-theme="dark"] .top{color:#e4eae7;border-bottom-color:#111}
+.brand{text-shadow:0 1px 0 rgba(255,255,255,.7)}
+html[data-theme="dark"] .brand{text-shadow:0 -1px 0 rgba(0,0,0,.7)}
+.room{color:#4f5a60;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.clock{color:#7CFC9A;background:#0d1512;padding:5px 10px;border-radius:6px;font-family:Plate,sans-serif;font-weight:400;letter-spacing:.08em;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.7);text-shadow:0 0 6px rgba(124,252,154,.6)}
+.conn{background:linear-gradient(#3b444b,#262d32);box-shadow:var(--raise);border:1px solid #1b2023}
+.tile{box-shadow:var(--raise)}
+.pill{box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 1px 2px rgba(0,0,0,.3)}
+.theme{background:linear-gradient(#3b444b,#232a2f);box-shadow:var(--raise);border:1px solid #1b2023}
+
+/* pilot lamps: domed glass with a highlight */
+.lamp{width:14px;height:14px;background:radial-gradient(circle at 35% 30%,#e6eaeb 0 15%,#9aa3a6 45%,#5d666a 100%);
+  box-shadow:0 0 0 2px #2b3238,0 0 0 3px #8d9599,inset 0 -2px 3px rgba(0,0,0,.35)}
+.lamp.on{background:radial-gradient(circle at 35% 30%,#d8ffe6 0 14%,#38d27a 40%,#13703f 100%);box-shadow:0 0 0 2px #2b3238,0 0 0 3px #8d9599,0 0 12px 2px rgba(56,210,122,.75)}
+.lamp.amber{background:radial-gradient(circle at 35% 30%,#fff3cf 0 14%,#ffbf2e 40%,#a86a00 100%);box-shadow:0 0 0 2px #2b3238,0 0 0 3px #8d9599,0 0 12px 2px rgba(255,191,46,.7)}
+.lamp.red{background:radial-gradient(circle at 35% 30%,#ffd9d4 0 14%,#ff4a3a 40%,#8c1a12 100%);box-shadow:0 0 0 2px #2b3238,0 0 0 3px #8d9599,0 0 14px 3px rgba(255,74,58,.75)}
+
+/* publish: big green push button under a hinged safety cover */
+.push{background:radial-gradient(ellipse at 50% 20%,#5fe39a,#1f9d5a 55%,#146b3d);border:2px solid #0f4f2e;
+  box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 4px 0 #0c3f25,0 6px 10px rgba(0,0,0,.35);text-shadow:0 -1px 0 rgba(0,0,0,.4)}
+.push:not(:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 1px 0 #0c3f25,0 2px 4px rgba(0,0,0,.35)}
+.push:disabled{background:linear-gradient(#6b767e,#4c565d);border-color:#3a4248;box-shadow:0 3px 0 #2b3238}
+.cover{box-shadow:0 3px 0 rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.5),inset 0 0 0 2px rgba(0,0,0,.2);
+  background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 45%),repeating-linear-gradient(135deg,#f6c324 0 10px,#1e262c 10px 20px)}
+
+/* alarm strip: annunciator windows */
+.alarms{background:linear-gradient(#b5bcb7,#c3c9c4);border-bottom:1px solid #8d9599;box-shadow:inset 0 2px 4px rgba(0,0,0,.2)}
+html[data-theme="dark"] .alarms{background:linear-gradient(#121618,#1a1f22);border-bottom-color:#000}
+.alarm{background:linear-gradient(#fbfcfb,#e3e7e3);box-shadow:var(--raise);border:1px solid #9aa29c}
+.alarm.red{background:linear-gradient(#ffe4e0,#f6c3bc)}.alarm.amber{background:linear-gradient(#fff4d6,#f6dfa0)}
+html[data-theme="dark"] .alarm{background:linear-gradient(#384147,#2a3136);border-color:#151a1d}
+html[data-theme="dark"] .alarm.red{background:linear-gradient(#5a2622,#3e1a17)}
+html[data-theme="dark"] .alarm.amber{background:linear-gradient(#58451a,#3c2f12)}
+
+/* nav: tabs cut into the cabinet door */
+.nav button{background:linear-gradient(#d4d9d5,#bfc5c0);margin-right:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -6px 8px -6px rgba(0,0,0,.25);border:1px solid #a3aaa4;border-bottom:0;color:#4a555b}
+.nav button.on{background:var(--door);box-shadow:inset 0 1px 0 rgba(255,255,255,.9);color:var(--ink);position:relative;z-index:1;margin-bottom:-1px;padding-bottom:11px}
+html[data-theme="dark"] .nav button{background:linear-gradient(#2b3237,#20262a);border-color:#3a444a;color:#93a1a6;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+html[data-theme="dark"] .nav button.on{background:var(--door);color:var(--ink)}
+.n{box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 1px 2px rgba(0,0,0,.3)}
+
+/* the door itself, with four corner screws */
+.view{border:1px solid #a3aaa4;position:relative;
+  background:var(--screw) 8px 8px/12px 12px no-repeat,var(--screw) calc(100% - 8px) 8px/12px 12px no-repeat,
+             var(--screw) 8px calc(100% - 8px)/12px 12px no-repeat,var(--screw) calc(100% - 8px) calc(100% - 8px)/12px 12px no-repeat,
+             linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0) 30%),var(--door);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 6px 18px -6px rgba(0,0,0,.35)}
+html[data-theme="dark"] .view{border-color:#3a444a;background:var(--screw) 8px 8px/12px 12px no-repeat,var(--screw) calc(100% - 8px) 8px/12px 12px no-repeat,var(--screw) 8px calc(100% - 8px)/12px 12px no-repeat,var(--screw) calc(100% - 8px) calc(100% - 8px)/12px 12px no-repeat,linear-gradient(180deg,rgba(255,255,255,.04),transparent 30%),var(--door)}
+
+/* panels: raised sub-plates */
+.panel,.face,.edition,.day{background:linear-gradient(180deg,#fafbfa,var(--white));border:1px solid var(--border);box-shadow:var(--raise)}
+html[data-theme="dark"] .panel,html[data-theme="dark"] .face,html[data-theme="dark"] .edition,html[data-theme="dark"] .day{background:linear-gradient(180deg,#333b40,var(--white))}
+.sec{text-shadow:0 1px 0 rgba(255,255,255,.8);letter-spacing:.01em}
+html[data-theme="dark"] .sec{text-shadow:0 -1px 0 rgba(0,0,0,.6)}
+
+/* buttons: raised and press down */
+.btn{background:linear-gradient(#4a545b,#2b3238);border:1px solid #1b2023;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 2px 0 #151a1d,0 3px 6px rgba(0,0,0,.25);text-shadow:0 -1px 0 rgba(0,0,0,.5);transition:transform .06s}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 0 0 #151a1d,0 1px 2px rgba(0,0,0,.3)}
+.btn.primary{background:linear-gradient(#ffd75a,#e8b40f);border-color:#a37d00;color:#1e262c;text-shadow:0 1px 0 rgba(255,255,255,.5);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 2px 0 #8a6a00,0 3px 6px rgba(0,0,0,.25)}
+.btn.ok{background:linear-gradient(#3fc479,#1a8a4e);border-color:#0f5a32;box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 2px 0 #0c4627,0 3px 6px rgba(0,0,0,.25)}
+.btn.danger{background:linear-gradient(#e2564a,#b02c22);border-color:#7a1a14;box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 2px 0 #6a1510,0 3px 6px rgba(0,0,0,.25)}
+.btn.ghost{background:linear-gradient(#fbfcfb,#dfe3df);color:var(--ink);border:1px solid #9aa29c;text-shadow:0 1px 0 #fff;box-shadow:0 1px 0 #fff inset,0 2px 0 #a3aaa4,0 3px 6px rgba(0,0,0,.15)}
+html[data-theme="dark"] .btn.ghost{background:linear-gradient(#3d464c,#2c3338);border-color:#151a1d;color:#e4eae7;text-shadow:0 -1px 0 #000;box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 0 #111,0 3px 6px rgba(0,0,0,.4)}
+
+/* inputs: recessed into the plate */
+input,select,textarea{background:linear-gradient(#e9ece8,#f7f8f6 30%);border:1px solid #a3aaa4;box-shadow:var(--sink)}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#1b2125;border-color:#11161a}
+.knob input[type=range]{box-shadow:none;background:none}
+
+/* toggle: rocker switch */
+.toggle{background:linear-gradient(#8e979c,#b2babe);box-shadow:var(--sink);border:1px solid #6d777c}
+.toggle i{background:radial-gradient(circle at 40% 30%,#ffffff,#d5dadc 60%,#a9b1b5);box-shadow:0 2px 3px rgba(0,0,0,.45),inset 0 -1px 1px rgba(0,0,0,.2)}
+.toggle[aria-checked="true"]{background:linear-gradient(#167a44,#2fb56a)}
+
+/* production line: glass sight tanks and steel pipes */
+.line{background:var(--brush),linear-gradient(#d8ddd9,#c6ccc7);box-shadow:var(--sink);border:1px solid #a3aaa4}
+html[data-theme="dark"] .line{background:linear-gradient(#1f2529,#171c1f)}
+.tank{background:linear-gradient(90deg,rgba(255,255,255,.55) 0 8%,rgba(255,255,255,0) 22%,rgba(255,255,255,0) 78%,rgba(0,0,0,.08)),linear-gradient(#f8faf9,#e6eae7);
+  border:3px solid #8d9599;box-shadow:0 0 0 2px #c3c9c4,0 4px 8px rgba(0,0,0,.25),inset 0 -10px 14px -6px rgba(31,157,90,.25)}
+html[data-theme="dark"] .tank{background:linear-gradient(90deg,rgba(255,255,255,.12) 0 8%,transparent 22%),linear-gradient(#2f373c,#232a2e);border-color:#4c565c;box-shadow:0 0 0 2px #1a1f22,0 4px 8px rgba(0,0,0,.5)}
+.tank b{text-shadow:0 1px 0 rgba(255,255,255,.8)}
+.station.hot .tank{border-color:#c98a00;box-shadow:0 0 0 2px #c3c9c4,0 0 14px 2px rgba(255,191,46,.45),inset 0 -10px 14px -6px rgba(255,191,46,.35)}
+.pipe{background:linear-gradient(#e8eced,#9aa3a8 50%,#c9cfd2);box-shadow:0 1px 2px rgba(0,0,0,.3)}
+
+/* LCD readouts */
+.readout{background:linear-gradient(160deg,rgba(255,255,255,.08),transparent 40%),#0e1513;border:2px solid #2b3238;
+  box-shadow:inset 0 3px 10px rgba(0,0,0,.85),0 0 0 3px #8d9599,0 0 0 4px #c3c9c4,0 4px 8px rgba(0,0,0,.25)}
+.readout b{color:#ffcf3d;text-shadow:0 0 8px rgba(255,207,61,.45)}
+
+/* robot buttons: mushroom heads on a collar */
+.rbtn{background:linear-gradient(#eef1ee,#d3d8d4);box-shadow:var(--raise);border:1px solid #a3aaa4}
+html[data-theme="dark"] .rbtn{background:linear-gradient(#353d42,#262d31);border-color:#151a1d}
+.mush{background:radial-gradient(circle at 35% 28%,#c9ffe0 0 10%,#4fd28a 30%,#1f9d5a 60%,#0f5a32);box-shadow:0 5px 0 #0c3f25,0 0 0 5px #2b3238,0 0 0 7px #9aa3a8,0 8px 12px rgba(0,0,0,.35)}
+
+/* misc */
+.chip{background:linear-gradient(#fbfcfb,#e3e7e3);box-shadow:0 1px 0 #fff inset,0 1px 2px rgba(0,0,0,.15)}
+html[data-theme="dark"] .chip{background:linear-gradient(#3a4247,#2b3236);box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 1px 2px rgba(0,0,0,.4)}
+.seg{box-shadow:var(--sink)}
+.seg button.on{background:linear-gradient(#ffffff,#e6e9e6);box-shadow:var(--raise)}
+html[data-theme="dark"] .seg button.on{background:linear-gradient(#444d53,#333a3f)}
+.plate{background:linear-gradient(#4a545b,#22292d);box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 1px 2px rgba(0,0,0,.4)}
+.bars .track{box-shadow:var(--sink)}
+.bars .track i{background-image:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,0) 55%)}
+.notice{box-shadow:var(--sink)}
+.slot{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 1px 2px rgba(0,0,0,.15)}
+.time,.rule li,.srcs li,.tags span{box-shadow:var(--sink)}
+.toast{background:linear-gradient(#3b444b,#232a2f);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.modal{background:rgba(20,26,30,.55)}
+.sheet{box-shadow:0 20px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.8)}
+.top{padding-left:24px;padding-right:24px}
+@media (max-width:720px){.top{padding-left:20px;padding-right:20px}}

@@ -1,0 +1,46 @@
+name: Post approved social media
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # every hour: posts anything you approved whose time has come
+  workflow_dispatch: {}      # the admin dashboard also starts it after you approve a post for "now"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writer          # shared with the news robot so they never save at the same time
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+
+      - name: Post to connected platforms
+        env:
+          SITE_URL: ${{ secrets.SITE_URL }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}     # Facebook Page + its linked Instagram
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+        run: node scripts/social.mjs post
+
+      - name: Collect views, likes and comments
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}         # optional, free: YouTube views/likes/comments
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}     # optional, free: app views
+        run: node scripts/social.mjs stats
+
+      - name: Save results
+        run: |
+          if [ -z "$(git status --porcelain data)" ]; then echo "Nothing new."; exit 0; fi
+          git config user.name "techzineer-bot"
+          git config user.email "techzineer-bot@users.noreply.github.com"
+          git add data/social-status.json data/social-stats.json
+          git commit -m "Social posting results $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash
+          git push

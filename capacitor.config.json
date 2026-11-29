@@ -1,0 +1,10 @@
+{
+  "appId": "com.techzineer.daily",
+  "appName": "TechZineer Daily",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "allowsLinkPreview": false,
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}

@@ -1,0 +1,603 @@
+{
+ "settings": {
+  "requireApproval": true,
+  "tz": "America/Toronto",
+  "channels": {
+   "linkedin": {
+    "on": true,
+    "times": [
+     "08:30",
+     "12:15"
+    ],
+    "tags": "#IndustrialAutomation #Manufacturing #PLC"
+   },
+   "instagram": {
+    "on": true,
+    "times": [
+     "11:30",
+     "19:00"
+    ],
+    "tags": "#automation #engineering #robotics #manufacturing #techzineer"
+   },
+   "facebook": {
+    "on": true,
+    "times": [
+     "13:00"
+    ],
+    "tags": "#Automation #Manufacturing"
+   },
+   "tiktok": {
+    "on": true,
+    "times": [
+     "18:30"
+    ],
+    "tags": "#automation #engineering #technews #robotics"
+   },
+   "youtube": {
+    "on": true,
+    "times": [
+     "17:00"
+    ],
+    "tags": "#Shorts #Automation #Engineering"
+   }
+  }
+ },
+ "posts": [
+  {
+   "id": "p-coming-up-sps-2026-in-nuremberg-nov-24-26",
+   "storyId": "coming-up-sps-2026-in-nuremberg-nov-24-26",
+   "title": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326",
+   "cat": "Events",
+   "co": "Industry",
+   "region": "global",
+   "thumb": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26-thumb.jpg",
+   "poster": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26.jpg",
+   "video": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26.mp4",
+   "vvideo": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26-vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326\n\nSPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24\u201326 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.\n\nWhy it matters: Next week's headlines \u2014 good time to prep content or customer talking points.\n\nFull story: https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26\n\n#IndustrialAutomation #Manufacturing #PLC",
+     "at": "2026-11-19T13:30:00.000Z"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326 \u26a1\n\nNext week's headlines \u2014 good time to prep content or customer talking points.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer",
+     "at": "2026-11-19T16:30:00.000Z"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326\n\nNext week's headlines \u2014 good time to prep content or customer talking points.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26\n\n#Automation #Manufacturing",
+     "at": "2026-11-19T18:00:00.000Z"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326 \u26a1 Next week's headlines \u2014 good time to prep content or customer talking points.\n\n#automation #engineering #technews #robotics",
+     "at": "2026-11-19T23:30:00.000Z"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326 #Shorts\n\nSPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24\u201326 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.\n\nWhy it matters: Next week's headlines \u2014 good time to prep content or customer talking points.\n\nFull story: https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26\n\n#Shorts #Automation #Engineering",
+     "at": "2026-11-19T22:00:00.000Z",
+     "done": true,
+     "doneAt": "2026-11-19T22:25:00.000Z"
+    }
+   },
+   "state": "approved",
+   "approvedAt": "2026-11-18T15:29:00.000Z",
+   "vposter": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26-vertical.jpg"
+  },
+  {
+   "id": "p-china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "storyId": "china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "title": "China blocks SoftBank's purchase of ABB's robotics business in China",
+   "cat": "Robotics",
+   "co": "ABB",
+   "region": "asia",
+   "thumb": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business--thumb.jpg",
+   "poster": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business-.jpg",
+   "video": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business-.mp4",
+   "vvideo": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business--vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China\n\nChinese authorities have blocked SoftBank Group from acquiring ABB's robotics operations inside China, a wrinkle in the larger deal for SoftBank to buy ABB Robotics. ABB had originally planned to spin robotics off as a separate listed company before agreeing to sell it to SoftBank. ABB Robotics' business-area president is also set to leave by the end of 2026 as the divestment proceeds.\n\nWhy it matters: Ownership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nFull story: https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-\n\n#IndustrialAutomation #Manufacturing #PLC",
+     "at": "2026-11-20T13:30:00.000Z"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China \u26a1\n\nOwnership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer",
+     "at": "2026-11-20T16:30:00.000Z"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China\n\nOwnership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-\n\n#Automation #Manufacturing",
+     "at": "2026-11-20T18:00:00.000Z"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China \u26a1 Ownership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\n#automation #engineering #technews #robotics",
+     "at": "2026-11-20T23:30:00.000Z",
+     "done": true,
+     "doneAt": "2026-11-20T23:55:00.000Z"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China #Shorts\n\nChinese authorities have blocked SoftBank Group from acquiring ABB's robotics operations inside China, a wrinkle in the larger deal for SoftBank to buy ABB Robotics. ABB had originally planned to spin robotics off as a separate listed company before agreeing to sell it to SoftBank. ABB Robotics' business-area president is also set to leave by the end of 2026 as the divestment proceeds.\n\nWhy it matters: Ownership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nFull story: https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-\n\n#Shorts #Automation #Engineering",
+     "at": "2026-11-20T22:00:00.000Z",
+     "done": true,
+     "doneAt": "2026-11-20T22:25:00.000Z"
+    }
+   },
+   "state": "approved",
+   "approvedAt": "2026-11-18T15:29:00.000Z",
+   "vposter": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business--vertical.jpg"
+  },
+  {
+   "id": "p-abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "storyId": "abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "title": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M",
+   "cat": "Business",
+   "co": "ABB",
+   "region": "asia",
+   "thumb": "videos/abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo-thumb.jpg",
+   "poster": "videos/abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo.jpg",
+   "video": "videos/abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "created": "2026-11-22T15:29:26.384Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M\n\nABB is forming a joint venture with Mitsubishi Electric's carved-out low-voltage power distribution business, taking a 51% controlling stake for about JPY 79 billion (roughly US$495M). The business covers circuit breakers, contactors, motor starters, metering and small UPS units. ABB says it will become Japan's low-voltage market leader. Closing is expected in the second half of 2027, pending approvals.\n\nWhy it matters: Consolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nFull story: https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo\n\n#IndustrialAutomation #Manufacturing #PLC",
+     "at": "2026-11-21T13:30:00.000Z"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M \u26a1\n\nConsolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer",
+     "at": "2026-11-21T16:30:00.000Z"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M\n\nConsolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo\n\n#Automation #Manufacturing",
+     "at": "2026-11-21T18:00:00.000Z"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M \u26a1 Consolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\n#automation #engineering #technews #robotics",
+     "at": "2026-11-21T23:30:00.000Z",
+     "done": true,
+     "doneAt": "2026-11-21T23:55:00.000Z"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M #Shorts\n\nABB is forming a joint venture with Mitsubishi Electric's carved-out low-voltage power distribution business, taking a 51% controlling stake for about JPY 79 billion (roughly US$495M). The business covers circuit breakers, contactors, motor starters, metering and small UPS units. ABB says it will become Japan's low-voltage market leader. Closing is expected in the second half of 2027, pending approvals.\n\nWhy it matters: Consolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nFull story: https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo\n\n#Shorts #Automation #Engineering",
+     "at": "2026-11-21T22:00:00.000Z",
+     "done": true,
+     "doneAt": "2026-11-21T22:25:00.000Z"
+    }
+   },
+   "state": "approved",
+   "approvedAt": "2026-11-18T15:29:00.000Z"
+  },
+  {
+   "id": "p-tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "storyId": "tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "title": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired",
+   "cat": "Drives & Motors",
+   "co": "Schneider",
+   "region": "global",
+   "thumb": "videos/tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being-thumb.jpg",
+   "poster": "videos/tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being.jpg",
+   "video": "videos/tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "created": "2026-11-22T15:29:26.384Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired\n\nSchneider Electric's TeSys Tera intelligent motor management system is reaching more channels, including RS. It combines motor protection, control and monitoring in one modular device, tracking current, voltage, power and power factor for predictive diagnostics, and links to EcoStruxure. Schneider claims up to 80% less motor downtime. The older TeSys T platform is being discontinued, so retrofit demand should grow.\n\nWhy it matters: TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nFull story: https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being\n\n#IndustrialAutomation #Manufacturing #PLC",
+     "at": "2026-11-22T13:30:00.000Z"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired \u26a1\n\nTeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer",
+     "at": "2026-11-22T16:30:00.000Z"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired\n\nTeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being\n\n#Automation #Manufacturing",
+     "at": "2026-11-22T18:00:00.000Z"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired \u26a1 TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\n#automation #engineering #technews #robotics",
+     "at": "2026-11-22T23:30:00.000Z"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired #Shorts\n\nSchneider Electric's TeSys Tera intelligent motor management system is reaching more channels, including RS. It combines motor protection, control and monitoring in one modular device, tracking current, voltage, power and power factor for predictive diagnostics, and links to EcoStruxure. Schneider claims up to 80% less motor downtime. The older TeSys T platform is being discontinued, so retrofit demand should grow.\n\nWhy it matters: TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nFull story: https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being\n\n#Shorts #Automation #Engineering",
+     "at": "2026-11-22T22:00:00.000Z"
+    }
+   },
+   "state": "approved",
+   "approvedAt": "2026-11-18T15:29:00.000Z"
+  },
+  {
+   "id": "p-rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "storyId": "rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "title": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform",
+   "cat": "AI & Software",
+   "co": "Rockwell",
+   "region": "global",
+   "thumb": "videos/rockwell-previews-factorytalk-conductor-an-ai-native-orchest-thumb.jpg",
+   "poster": "videos/rockwell-previews-factorytalk-conductor-an-ai-native-orchest.jpg",
+   "video": "videos/rockwell-previews-factorytalk-conductor-an-ai-native-orchest.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "created": "2026-11-22T15:29:26.384Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform\n\nRockwell Automation unveiled FactoryTalk Conductor, software that connects AI agents, skills and workflows across the whole automation lifecycle \u2014 from design to operation. It made its public debut at Automation Fair 2026 and is expected to be commercially available in Q1 2027. Rockwell cites its own research showing about one-third of manufacturing operations are already AI-augmented.\n\nWhy it matters: Every big vendor now has an 'AI agent' story. This is Rockwell's.\n\nFull story: https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest\n\n#IndustrialAutomation #Manufacturing #PLC",
+     "at": "2026-11-23T13:30:00.000Z"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform \u26a1\n\nEvery big vendor now has an 'AI agent' story. This is Rockwell's.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer",
+     "at": "2026-11-23T16:30:00.000Z"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform\n\nEvery big vendor now has an 'AI agent' story. This is Rockwell's.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest\n\n#Automation #Manufacturing",
+     "at": "2026-11-23T18:00:00.000Z"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform \u26a1 Every big vendor now has an 'AI agent' story. This is Rockwell's.\n\n#automation #engineering #technews #robotics",
+     "at": "2026-11-23T23:30:00.000Z"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform #Shorts\n\nRockwell Automation unveiled FactoryTalk Conductor, software that connects AI agents, skills and workflows across the whole automation lifecycle \u2014 from design to operation. It made its public debut at Automation Fair 2026 and is expected to be commercially available in Q1 2027. Rockwell cites its own research showing about one-third of manufacturing operations are already AI-augmented.\n\nWhy it matters: Every big vendor now has an 'AI agent' story. This is Rockwell's.\n\nFull story: https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest\n\n#Shorts #Automation #Engineering",
+     "at": "2026-11-23T22:00:00.000Z"
+    }
+   },
+   "state": "approved",
+   "approvedAt": "2026-11-18T15:29:00.000Z"
+  },
+  {
+   "id": "p-demo-rejected",
+   "storyId": "demo",
+   "title": "Old trade show recap",
+   "state": "rejected",
+   "rejectedAt": "2026-11-20T15:29:00.000Z"
+  },
+  {
+   "id": "p-siemens-eigen-engineering-agent-now-open-to-600-000-tia-port",
+   "storyId": "siemens-eigen-engineering-agent-now-open-to-600-000-tia-port",
+   "title": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
+   "cat": "AI & Software",
+   "co": "Siemens",
+   "region": "global",
+   "thumb": "videos/siemens-eigen-engineering-agent-now-open-to-600-000-tia-port-thumb.jpg",
+   "poster": "videos/siemens-eigen-engineering-agent-now-open-to-600-000-tia-port.jpg",
+   "video": "videos/siemens-eigen-engineering-agent-now-open-to-600-000-tia-port.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=siemens-eigen-engineering-agent-now-open-to-600-000-tia-port",
+   "created": "2026-11-17T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
+     "at": "2026-11-17T15:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
+     "at": "2026-11-17T16:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
+     "at": "2026-11-17T15:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
+     "at": "2026-11-17T20:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-17T20:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
+     "at": "2026-11-17T22:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-17T22:00:50.287593+00:00"
+    }
+   }
+  },
+  {
+   "id": "p-new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a",
+   "storyId": "new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a",
+   "title": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+   "cat": "Products",
+   "co": "Rockwell",
+   "region": "global",
+   "thumb": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a-thumb.jpg",
+   "poster": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a.jpg",
+   "video": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a",
+   "created": "2026-11-14T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+     "at": "2026-11-14T13:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+     "at": "2026-11-14T16:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+     "at": "2026-11-14T20:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+     "at": "2026-11-14T20:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-14T20:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "New hardware on show: CompactLogix 5390, Armor PowerFlex 330 and more",
+     "at": "2026-11-14T19:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-14T19:00:50.287593+00:00"
+    }
+   }
+  },
+  {
+   "id": "p-nist-s-updated-ot-security-guide-sp-800-82r4-open-for-commen",
+   "storyId": "nist-s-updated-ot-security-guide-sp-800-82r4-open-for-commen",
+   "title": "NIST's updated OT security guide (SP 800-82r4) open for comment until Nov 30",
+   "cat": "Cybersecurity",
+   "co": "NIST",
+   "region": "na",
+   "thumb": "videos/nist-s-updated-ot-security-guide-sp-800-82r4-open-for-commen-thumb.jpg",
+   "poster": "videos/nist-s-updated-ot-security-guide-sp-800-82r4-open-for-commen.jpg",
+   "video": "videos/nist-s-updated-ot-security-guide-sp-800-82r4-open-for-commen.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=nist-s-updated-ot-security-guide-sp-800-82r4-open-for-commen",
+   "created": "2026-11-11T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "NIST's updated OT security guide (SP 800-82r4) open for comment until Nov 30",
+     "at": "2026-11-11T10:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "NIST's updated OT security guide (SP 800-82r4) open for comment until Nov 30",
+     "at": "2026-11-11T13:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "NIST's updated OT security guide (SP 800-82r4) open for comment until Nov 30",
+     "at": "2026-11-11T18:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "NIST's updated OT security guide (SP 800-82r4) open for comment until Nov 30",
+     "at": "2026-11-12T01:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-12T01:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "NIST's updated OT security guide (SP 800-82r4) open for comment until Nov 30",
+     "at": "2026-11-11T19:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-11T19:00:50.287593+00:00"
+    }
+   }
+  },
+  {
+   "id": "p-new-ot-threat-report-hackers-directly-targeted-us-water-cont",
+   "storyId": "new-ot-threat-report-hackers-directly-targeted-us-water-cont",
+   "title": "New OT threat report: hackers directly targeted US water control systems",
+   "cat": "Cybersecurity",
+   "co": "Trellix",
+   "region": "na",
+   "thumb": "videos/new-ot-threat-report-hackers-directly-targeted-us-water-cont-thumb.jpg",
+   "poster": "videos/new-ot-threat-report-hackers-directly-targeted-us-water-cont.jpg",
+   "video": "videos/new-ot-threat-report-hackers-directly-targeted-us-water-cont.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=new-ot-threat-report-hackers-directly-targeted-us-water-cont",
+   "created": "2026-11-08T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "New OT threat report: hackers directly targeted US water control systems",
+     "at": "2026-11-08T13:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "New OT threat report: hackers directly targeted US water control systems",
+     "at": "2026-11-08T18:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "New OT threat report: hackers directly targeted US water control systems",
+     "at": "2026-11-08T18:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "New OT threat report: hackers directly targeted US water control systems",
+     "at": "2026-11-08T20:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-08T20:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "New OT threat report: hackers directly targeted US water control systems",
+     "at": "2026-11-08T22:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-08T22:00:50.287593+00:00"
+    }
+   }
+  },
+  {
+   "id": "p-schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again",
+   "storyId": "schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again",
+   "title": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
+   "cat": "Business",
+   "co": "Schneider",
+   "region": "global",
+   "thumb": "videos/schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again-thumb.jpg",
+   "poster": "videos/schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again.jpg",
+   "video": "videos/schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again",
+   "created": "2026-11-05T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
+     "at": "2026-11-05T13:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
+     "at": "2026-11-05T18:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
+     "at": "2026-11-05T18:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
+     "at": "2026-11-05T23:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-05T23:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
+     "at": "2026-11-05T19:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-05T19:00:50.287593+00:00"
+    }
+   }
+  },
+  {
+   "id": "p-abb-robotics-and-nvidia-map-out-how-physical-ai-will-change-",
+   "storyId": "abb-robotics-and-nvidia-map-out-how-physical-ai-will-change-",
+   "title": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
+   "cat": "Robotics",
+   "co": "ABB",
+   "region": "global",
+   "thumb": "videos/abb-robotics-and-nvidia-map-out-how-physical-ai-will-change--thumb.jpg",
+   "poster": "videos/abb-robotics-and-nvidia-map-out-how-physical-ai-will-change-.jpg",
+   "video": "videos/abb-robotics-and-nvidia-map-out-how-physical-ai-will-change-.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=abb-robotics-and-nvidia-map-out-how-physical-ai-will-change-",
+   "created": "2026-11-02T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
+     "at": "2026-11-02T15:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
+     "at": "2026-11-02T16:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
+     "at": "2026-11-02T15:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
+     "at": "2026-11-02T23:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-02T23:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
+     "at": "2026-11-02T22:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-11-02T22:00:50.287593+00:00"
+    }
+   }
+  },
+  {
+   "id": "p-siemens-merges-four-automation-units-into-one-led-by-rainer-",
+   "storyId": "siemens-merges-four-automation-units-into-one-led-by-rainer-",
+   "title": "Siemens merges four automation units into one, led by Rainer Brehm",
+   "cat": "Business",
+   "co": "Siemens",
+   "region": "global",
+   "thumb": "videos/siemens-merges-four-automation-units-into-one-led-by-rainer--thumb.jpg",
+   "poster": "videos/siemens-merges-four-automation-units-into-one-led-by-rainer-.jpg",
+   "video": "videos/siemens-merges-four-automation-units-into-one-led-by-rainer-.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=siemens-merges-four-automation-units-into-one-led-by-rainer-",
+   "created": "2026-10-30T15:45:50.287593+00:00",
+   "state": "approved",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Siemens merges four automation units into one, led by Rainer Brehm",
+     "at": "2026-10-30T13:30:50.287593+00:00"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Siemens merges four automation units into one, led by Rainer Brehm",
+     "at": "2026-10-30T16:30:50.287593+00:00"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Siemens merges four automation units into one, led by Rainer Brehm",
+     "at": "2026-10-30T18:00:50.287593+00:00"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Siemens merges four automation units into one, led by Rainer Brehm",
+     "at": "2026-10-30T20:30:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-10-30T20:30:50.287593+00:00"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Siemens merges four automation units into one, led by Rainer Brehm",
+     "at": "2026-10-30T22:00:50.287593+00:00",
+     "done": true,
+     "doneAt": "2026-10-30T22:00:50.287593+00:00"
+    }
+   }
+  }
+ ]
+}

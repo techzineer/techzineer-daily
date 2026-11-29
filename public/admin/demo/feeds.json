@@ -1,0 +1,117 @@
+{
+  "_help": "News sources per edition. Set \"enabled\": false to pause an edition (India and Asia are ready but off until launch). 'publisher' = a site's own RSS feed; 'google' = a Google News search in that country. A broken feed is skipped and logged.",
+  "regions": {
+    "na": {
+      "name": "North America",
+      "enabled": true,
+      "google_locale": {
+        "hl": "en-CA",
+        "gl": "CA",
+        "ceid": "CA:en"
+      },
+      "publisher": [
+        {
+          "name": "Control Engineering",
+          "url": "https://www.controleng.com/feed/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/feed/"
+        },
+        {
+          "name": "Plant Engineering",
+          "url": "https://www.plantengineering.com/feed/"
+        }
+      ],
+      "google": [
+        "industrial automation",
+        "PLC controller automation",
+        "variable frequency drive OR VFD industrial",
+        "Schneider Electric automation",
+        "Rockwell Automation",
+        "Siemens Digital Industries automation",
+        "ABB robotics OR ABB motion",
+        "OT cybersecurity industrial control systems",
+        "manufacturing automation Canada",
+        "manufacturing automation United States"
+      ],
+      "trial": [
+        {
+          "id": "ebmag-com-demo",
+          "site": "https://www.ebmag.com/",
+          "name": "Electrical Business",
+          "addedAt": "2026-11-29T10:17:00Z"
+        },
+        {
+          "id": "example-news-demo",
+          "site": "https://news.example.com/",
+          "name": "",
+          "addedAt": "2026-11-29T13:17:00Z"
+        },
+        {
+          "id": "plantservices-demo",
+          "site": "https://www.plantservices.com/",
+          "name": "Plant Services",
+          "addedAt": "2026-11-29T17:17:00Z"
+        }
+      ]
+    },
+    "in": {
+      "name": "India",
+      "enabled": false,
+      "google_locale": {
+        "hl": "en-IN",
+        "gl": "IN",
+        "ceid": "IN:en"
+      },
+      "publisher": [],
+      "google": [
+        "industrial automation India",
+        "Schneider Electric India",
+        "Siemens India automation",
+        "ABB India",
+        "Rockwell Automation India",
+        "manufacturing automation India",
+        "L&T electrical automation"
+      ]
+    },
+    "asia": {
+      "name": "Asia",
+      "enabled": false,
+      "google_locale": {
+        "hl": "en-SG",
+        "gl": "SG",
+        "ceid": "SG:en"
+      },
+      "publisher": [],
+      "google": [
+        "industrial automation Asia",
+        "factory automation Japan",
+        "industrial robots China",
+        "manufacturing automation Southeast Asia",
+        "Mitsubishi Electric automation",
+        "Omron automation"
+      ]
+    }
+  },
+  "sourceLog": [
+    {
+      "at": "2026-11-29T17:17:00Z",
+      "action": "Added for checking",
+      "site": "https://www.plantservices.com/",
+      "name": "Plant Services"
+    },
+    {
+      "at": "2026-11-29T13:17:00Z",
+      "action": "Added for checking",
+      "site": "https://news.example.com/",
+      "name": ""
+    },
+    {
+      "at": "2026-11-29T10:17:00Z",
+      "action": "Added for checking",
+      "site": "https://www.ebmag.com/",
+      "name": "Electrical Business"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "items": {
+  "what-is-a-vfd-demo1": {
+   "status": "live",
+   "video": "learn/what-is-a-vfd-demo1.mp4",
+   "poster": "learn/what-is-a-vfd-demo1.jpg",
+   "vvideo": "learn/what-is-a-vfd-demo1-vertical.mp4",
+   "dur": 58.4,
+   "portrait": false,
+   "upload": "upload-what-is-a-vfd-demo1",
+   "at": "2026-11-28T15:06:00Z"
+  },
+  "npn-vs-pnp-demo3": {
+   "status": "failed",
+   "error": "This file has no video track",
+   "upload": "upload-npn-vs-pnp-demo3",
+   "at": "2026-11-27T12:05:00Z"
+  }
+ }
+}

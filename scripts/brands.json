@@ -1,0 +1,32 @@
+{
+  "_help": "Company colours used behind video reports, app cards and website cards. Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. Stories with no match use the TechZineer colours.",
+  "default": ["#f6c324", "#1e262c"],
+  "brands": [
+    {"names": ["Schneider", "Schneider Electric"], "c": ["#3dcd58", "#0b4f1f"]},
+    {"names": ["Siemens", "Siemens Digital Industries"], "c": ["#00a0a0", "#003c40"]},
+    {"names": ["Rockwell", "Rockwell Automation", "Allen-Bradley"], "c": ["#b0213a", "#3b0812"]},
+    {"names": ["ABB"], "c": ["#ff2a2a", "#4d0005"]},
+    {"names": ["Mitsubishi", "Mitsubishi Electric"], "c": ["#e60012", "#4a0006"]},
+    {"names": ["Emerson"], "c": ["#1f6fc0", "#001f3d"]},
+    {"names": ["Honeywell"], "c": ["#ee3124", "#4f0f0b"]},
+    {"names": ["Omron"], "c": ["#1a73c9", "#00264d"]},
+    {"names": ["Yokogawa"], "c": ["#1666b0", "#002244"]},
+    {"names": ["Eaton"], "c": ["#1a6fc4", "#002a52"]},
+    {"names": ["Danfoss"], "c": ["#e2000f", "#4d0005"]},
+    {"names": ["Beckhoff"], "c": ["#ef1c25", "#50080b"]},
+    {"names": ["Phoenix Contact"], "c": ["#00a3ad", "#003c40"]},
+    {"names": ["Bosch", "Bosch Rexroth", "Rexroth"], "c": ["#ea0016", "#4d0007"]},
+    {"names": ["Fanuc"], "c": ["#ffd100", "#5a4700"]},
+    {"names": ["Yaskawa"], "c": ["#1a74c4", "#002849"]},
+    {"names": ["KUKA"], "c": ["#ff6a13", "#5c2000"]},
+    {"names": ["Festo"], "c": ["#0091dc", "#003352"]},
+    {"names": ["SICK"], "c": ["#007fc3", "#002d47"]},
+    {"names": ["Hitachi"], "c": ["#e60027", "#4a000d"]},
+    {"names": ["Nvidia", "NVIDIA"], "c": ["#76b900", "#253a00"]},
+    {"names": ["Universal Robots", "Teradyne"], "c": ["#29a3d6", "#0a3a4f"]},
+    {"names": ["GE Vernova", "GE"], "c": ["#005e60", "#00292a"]},
+    {"names": ["Microsoft"], "c": ["#2b88d8", "#0a2a45"]},
+    {"names": ["AVEVA"], "c": ["#6c3fc4", "#24124a"]},
+    {"names": ["Hexagon"], "c": ["#1aa0e0", "#073b52"]}
+  ]
+}

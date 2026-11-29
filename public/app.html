@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TechZineer Daily — Automation &amp; Electrical News in 60 Seconds</title>
+<meta name="description" content="Automation and electrical news in 60 words. PLCs, drives, power, robotics, OT security and more — swipe, read, done.">
+<meta name="theme-color" content="#d9ddd8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="TechZineer Daily — Automation &amp; Electrical News in 60 Seconds">
+<meta property="og:description" content="PLCs, drives, robotics and OT security news — summarized to 60 words.">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="mark"><i aria-hidden="true"></i>TechZineer<b>Daily</b></span>
+    <div class="right">
+      <div class="globewrap">
+        <button class="globe" id="globeBtn" aria-label="Choose your region" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span id="globeTag"></span></button>
+        <div class="gmenu" id="gmenu" role="menu" hidden>
+          <p>News from your country comes first</p>
+          <span class="gsec">North America</span>
+          <button role="menuitemradio" data-loc="CA">🇨🇦 Canada</button>
+          <button role="menuitemradio" data-loc="US">🇺🇸 United States</button>
+          <button role="menuitemradio" data-loc="MX">🇲🇽 Mexico</button>
+          <span class="gsec">Asia</span>
+          <button role="menuitemradio" data-loc="IN">🇮🇳 India</button>
+          <button role="menuitemradio" data-loc="ASIA">🌏 Rest of Asia</button>
+        </div>
+      </div>
+      <button class="aa" data-settings aria-label="Reading settings">Aa</button>
+      <div class="readout" id="counter" aria-live="polite"></div>
+    </div>
+  </div>
+  <nav class="chips" id="chips" aria-label="Topics"></nav>
+</header>
+
+<main class="feed" id="feed">
+  <section class="slide"><div class="card skeleton"></div></section>
+</main>
+<nav class="tabs" aria-label="Views">
+  <button class="tab on" data-tab="read"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Read</button>
+  <button class="tab" data-tab="watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m10 9.5 4.5 2.5-4.5 2.5z" fill="currentColor"/></svg>Watch</button>
+  <button class="tab" data-tab="learn" id="learnTab" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5v4.2c0 1.6 2.5 3.3 5.5 3.3s5.5-1.7 5.5-3.3v-4.2"/><path d="M21.5 9.5v5"/></svg><span>Learn</span></button>
+  <button class="tab" data-tab="listen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>Listen</button>
+  <button class="tab" data-tab="events"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/></svg>Events</button>
+  <button class="tab" data-tab="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Saved<span class="count" id="savedCount" hidden></span></button>
+</nav>
+<div class="hint" id="hint">Swipe up for the next story</div>
+<div class="toast" id="toast"></div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<!-- Listen mode mini player -->
+<div class="player" id="player" hidden>
+  <div class="pbar"><i id="pbar"></i></div>
+  <span class="lamp" aria-hidden="true"></span>
+  <div class="pinfo"><span class="pcat" id="pcat"></span><span class="ptitle" id="ptitle"></span></div>
+  <button class="pbtn" data-p="prev" aria-label="Previous story"><svg viewBox="0 0 24 24"><path d="M19 5v14L9 12zM5 5h3v14H5z"/></svg></button>
+  <button class="pbtn main" data-p="toggle" id="ptoggle" aria-label="Pause"></button>
+  <button class="pbtn" data-p="next" aria-label="Next story"><svg viewBox="0 0 24 24"><path d="M5 5v14l10-7zM16 5h3v14h-3z"/></svg></button>
+  <button class="pbtn x" data-p="close" aria-label="Stop listening"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+
+<!-- Learn: short explainer lessons -->
+<div class="sheet" id="learnSheet" role="dialog" aria-modal="true" aria-labelledby="lnTitle">
+  <div class="panel evpanel">
+    <div class="evhead"><h3 id="lnTitle">Learn</h3><button class="evx" data-close aria-label="Close">✕</button></div>
+    <p class="evsub" id="lnSub">Short lessons on automation products and how they work.</p>
+    <div class="lnchips" id="lnChips"></div>
+    <div id="lnList"></div>
+  </div>
+</div>
+
+<!-- Trade shows and events -->
+<div class="sheet" id="eventsSheet" role="dialog" aria-modal="true" aria-labelledby="evTitle">
+  <div class="panel evpanel">
+    <div class="evhead"><h3 id="evTitle">Trade shows &amp; events</h3><button class="evx" data-close aria-label="Close">✕</button></div>
+    <p class="evsub" id="evSub"></p>
+    <div id="evList"><p class="evsub">Loading…</p></div>
+    <p class="evnote">Dates can change. Always confirm on the organizer's website before you travel.</p>
+  </div>
+</div>
+
+<!-- Reading settings -->
+<div class="sheet" id="settings">
+  <div class="panel">
+    <h3>Reading settings</h3>
+    <p class="slabel">Text size</p>
+    <div class="seg"><button data-set="size:s" class="t-s">A</button><button data-set="size:m" class="t-m">A</button><button data-set="size:l" class="t-l">A</button></div>
+    <p class="slabel">Edition</p>
+    <div class="seg"><button data-set="region:na">North America</button><button data-set="region:in">India</button><button data-set="region:asia">Asia</button></div>
+    <p class="slabel">Appearance</p>
+    <div class="seg"><button data-set="theme:auto">Auto</button><button data-set="theme:light">Day</button><button data-set="theme:dark">Night</button></div>
+    <button class="srow" data-topics>Choose my topics</button>
+    <button class="srow" id="installBtn" hidden>Add to Home Screen</button>
+    <p class="sabout">Summaries are written by AI from the publisher's article and always link to the source. Video reports are AI narrated.</p>
+    <button class="btn" data-close>Done</button>
+  </div>
+</div>
+
+<!-- First visit: pick topics -->
+<div class="sheet" id="welcome">
+  <div class="panel">
+    <span class="mark big"><i aria-hidden="true"></i>TechZineer<b>Daily</b></span>
+    <h3>Automation and electrical news in 60 seconds</h3>
+    <p class="slabel">Your edition</p>
+    <div class="seg wseg"><button data-set="region:na">North America</button><button data-set="region:in">India</button><button data-set="region:asia">Asia</button></div>
+    <p class="wsub">Pick the topics you care about. They'll come first in your feed.</p>
+    <div class="wchips"></div>
+    <button class="btn wide" data-welcome="save">Continue</button>
+    <button class="linkbtn" data-welcome="skip">Skip for now</button>
+  </div>
+</div>
+
+<!-- Share image preview (when the phone can't share images directly) -->
+<div class="sheet" id="shareSheet">
+  <div class="panel">
+    <h3>Share this story</h3>
+    <img id="shareImg" alt="Share image for this story">
+    <p class="wsub">Press and hold the image to save it, then post it with the text below.</p>
+    <textarea id="shareText" rows="3" readonly></textarea>
+    <div class="bacts"><button class="btn" data-copytext>Copy text</button><button class="btn ghost" data-close>Close</button></div>
+  </div>
+</div>
+
+<div class="sheet" id="iosSheet">
+  <div class="panel">
+    <h3>Add TechZineer Daily to your Home Screen</h3>
+    <ol>
+      <li>Tap the <b>Share</b> button in Safari</li>
+      <li>Scroll and tap <b>Add to Home Screen</b></li>
+      <li>Tap <b>Add</b>, and it opens like an app</li>
+    </ol>
+    <button class="btn" data-close>Got it</button>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

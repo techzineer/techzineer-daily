@@ -1,0 +1,62 @@
+name: Build iPhone app (for testing)
+
+# Run by hand: Actions → "Build iPhone app (for testing)" → Run workflow.
+# Produces TechZineerDaily.ipa (unsigned). Install it on your iPhone with Sideloadly
+# from your Windows laptop using your free Apple ID (re-install every 7 days).
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+
+      - name: Install Capacitor (wraps the web app as a native iPhone app)
+        run: |
+          npm ci
+          npm install --no-save @capacitor/core@latest @capacitor/cli@latest @capacitor/ios@latest @capacitor/assets@latest
+
+      - name: Point the app at your live site (so news updates without reinstalling)
+        env:
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          node -e '
+            const fs=require("fs"); const c=JSON.parse(fs.readFileSync("capacitor.config.json"));
+            const u=process.env.SITE_URL||"";
+            if (/^https:\/\//.test(u)) { c.server={ url:u, cleartext:false }; console.log("Live site:", u); }
+            else console.log("No SITE_URL secret: the app uses the stories bundled at build time.");
+            fs.writeFileSync("capacitor.config.json", JSON.stringify(c,null,2));'
+
+      - name: Create the iOS project
+        run: |
+          rm -rf www && cp -r public www && cp www/app.html www/index.html && rm -rf www/news www/admin www/about www/privacy   # the app only, no website pages
+          npx cap add ios
+          npx capacitor-assets generate --ios --iconBackgroundColor '#0b0f14' --splashBackgroundColor '#0b0f14' || echo "Icon step skipped"
+          npx cap sync ios
+
+      - name: Build (unsigned; Sideloadly signs it with your Apple ID)
+        run: |
+          cd ios/App
+          if [ -d App.xcworkspace ]; then TARGET="-workspace App.xcworkspace"; else TARGET="-project App.xcodeproj"; fi
+          xcodebuild $TARGET -scheme App -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tail -20
+          APP=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -1)
+          mkdir -p Payload && cp -R "$APP" Payload/
+          zip -qry "$GITHUB_WORKSPACE/TechZineerDaily.ipa" Payload
+          ls -lh "$GITHUB_WORKSPACE/TechZineerDaily.ipa"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TechZineerDaily-iPhone-app
+          path: TechZineerDaily.ipa
+          retention-days: 14

@@ -1,0 +1,333 @@
+{
+ "posts": [
+  {
+   "id": "p-learn-what-is-a-vfd-demo1",
+   "storyId": "learn-what-is-a-vfd-demo1",
+   "kind": "lesson",
+   "title": "What is a VFD? Explained in 60 seconds",
+   "cat": "Drives & Motors",
+   "co": "TechZineer Learn",
+   "region": "global",
+   "poster": "learn/what-is-a-vfd-demo1.jpg",
+   "video": "learn/what-is-a-vfd-demo1.mp4",
+   "vvideo": "learn/what-is-a-vfd-demo1-vertical.mp4",
+   "link": "https://techzineer.com/learn/what-is-a-vfd-demo1/",
+   "created": "2026-11-28T15:06:00Z",
+   "platforms": {
+    "youtube": {
+     "on": true,
+     "caption": "What is a VFD? Explained in 60 seconds\n\nHow a variable frequency drive controls motor speed.\n\n#Shorts #Automation #Engineering"
+    },
+    "linkedin": {
+     "on": true,
+     "caption": "What is a VFD? Explained in 60 seconds\n\nHow a variable frequency drive controls motor speed.\n\nWatch the full lesson: https://techzineer.com/learn/what-is-a-vfd-demo1/\n\n#IndustrialAutomation #Engineering #Learning"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "What is a VFD?"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "What is a VFD?"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "What is a VFD?"
+    }
+   }
+  },
+  {
+   "id": "p-rockwell-opens-automation-fair-2026-in-boston-with-15-000-at",
+   "storyId": "rockwell-opens-automation-fair-2026-in-boston-with-15-000-at",
+   "title": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees",
+   "cat": "Events",
+   "co": "Rockwell",
+   "region": "na",
+   "thumb": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at-thumb.jpg",
+   "poster": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at.jpg",
+   "video": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at.mp4",
+   "vvideo": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at-vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=rockwell-opens-automation-fair-2026-in-boston-with-15-000-at",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees\n\nRockwell Automation kicked off Automation Fair 2026 in Boston, running November 16\u201319 with around 15,000 people expected. The theme is the 'Future of Industrial Operations' \u2014 plants that are smarter, more adaptable and more autonomous. Rockwell and its PartnerNetwork members are running live demos, technical sessions and an expo floor covering AI, software, cybersecurity and smart manufacturing.\n\nWhy it matters: Biggest North American automation show of the year \u2014 expect new product launches to hit distributor catalogs soon.\n\nFull story: https://techzineer-daily.netlify.app/?story=rockwell-opens-automation-fair-2026-in-boston-with-15-000-at\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees \u26a1\n\nBiggest North American automation show of the year \u2014 expect new product launches to hit distributor catalogs soon.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees\n\nBiggest North American automation show of the year \u2014 expect new product launches to hit distributor catalogs soon.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=rockwell-opens-automation-fair-2026-in-boston-with-15-000-at\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees \u26a1 Biggest North American automation show of the year \u2014 expect new product launches to hit distributor catalogs soon.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees #Shorts\n\nRockwell Automation kicked off Automation Fair 2026 in Boston, running November 16\u201319 with around 15,000 people expected. The theme is the 'Future of Industrial Operations' \u2014 plants that are smarter, more adaptable and more autonomous. Rockwell and its PartnerNetwork members are running live demos, technical sessions and an expo floor covering AI, software, cybersecurity and smart manufacturing.\n\nWhy it matters: Biggest North American automation show of the year \u2014 expect new product launches to hit distributor catalogs soon.\n\nFull story: https://techzineer-daily.netlify.app/?story=rockwell-opens-automation-fair-2026-in-boston-with-15-000-at\n\n#Shorts #Automation #Engineering"
+    }
+   },
+   "vposter": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at-vertical.jpg"
+  },
+  {
+   "id": "p-siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e",
+   "storyId": "siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e",
+   "title": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool",
+   "cat": "PLCs & Controls",
+   "co": "Siemens",
+   "region": "global",
+   "thumb": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e-thumb.jpg",
+   "poster": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e.jpg",
+   "video": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e.mp4",
+   "vvideo": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e-vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool\n\nSiemens announced that Simatic AX now handles motion control engineering for the first time. Engineers can set up technology objects in a document-based, code-first way with PLCopen support and built-in Git version control. Since June, the tool has also supported ladder logic and the S7-1200 G2 controller. Siemens says it is aimed at the growing wave of engineers coming from IT backgrounds.\n\nWhy it matters: Software-defined automation is moving from buzzword to shipping product.\n\nFull story: https://techzineer-daily.netlify.app/?story=siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool \u26a1\n\nSoftware-defined automation is moving from buzzword to shipping product.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool\n\nSoftware-defined automation is moving from buzzword to shipping product.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool \u26a1 Software-defined automation is moving from buzzword to shipping product.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Siemens adds motion control to Simatic AX, its 'IT-style' PLC engineering tool #Shorts\n\nSiemens announced that Simatic AX now handles motion control engineering for the first time. Engineers can set up technology objects in a document-based, code-first way with PLCopen support and built-in Git version control. Since June, the tool has also supported ladder logic and the S7-1200 G2 controller. Siemens says it is aimed at the growing wave of engineers coming from IT backgrounds.\n\nWhy it matters: Software-defined automation is moving from buzzword to shipping product.\n\nFull story: https://techzineer-daily.netlify.app/?story=siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e\n\n#Shorts #Automation #Engineering"
+    }
+   },
+   "vposter": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e-vertical.jpg"
+  },
+  {
+   "id": "p-schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
+   "storyId": "schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
+   "title": "Schneider Electric and Arup team up on AI-driven energy tech for buildings",
+   "cat": "Electrical & Power",
+   "co": "Schneider",
+   "region": "global",
+   "thumb": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech-thumb.jpg",
+   "poster": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech.jpg",
+   "video": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech.mp4",
+   "vvideo": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech-vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=schneider-electric-and-arup-team-up-on-ai-driven-energy-tech",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Schneider Electric and Arup team up on AI-driven energy tech for buildings\n\nSchneider Electric has signed a strategic partnership with engineering firm Arup to co-develop next-generation energy technologies for buildings, industrial sites and city infrastructure. The work will focus on AI-based solutions, microgrids and testing new electrical system designs. Schneider brings electrification, digital and energy-management know-how, while Arup contributes engineering and design capability. Both software and hardware are in scope.\n\nWhy it matters: Microgrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.\n\nFull story: https://techzineer-daily.netlify.app/?story=schneider-electric-and-arup-team-up-on-ai-driven-energy-tech\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Schneider Electric and Arup team up on AI-driven energy tech for buildings \u26a1\n\nMicrogrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Schneider Electric and Arup team up on AI-driven energy tech for buildings\n\nMicrogrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=schneider-electric-and-arup-team-up-on-ai-driven-energy-tech\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Schneider Electric and Arup team up on AI-driven energy tech for buildings \u26a1 Microgrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Schneider Electric and Arup team up on AI-driven energy tech for buildings #Shorts\n\nSchneider Electric has signed a strategic partnership with engineering firm Arup to co-develop next-generation energy technologies for buildings, industrial sites and city infrastructure. The work will focus on AI-based solutions, microgrids and testing new electrical system designs. Schneider brings electrification, digital and energy-management know-how, while Arup contributes engineering and design capability. Both software and hardware are in scope.\n\nWhy it matters: Microgrids and AI energy management are becoming a bigger part of Schneider's pitch beyond classic automation.\n\nFull story: https://techzineer-daily.netlify.app/?story=schneider-electric-and-arup-team-up-on-ai-driven-energy-tech\n\n#Shorts #Automation #Engineering"
+    }
+   },
+   "vposter": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech-vertical.jpg"
+  },
+  {
+   "id": "p-coming-up-sps-2026-in-nuremberg-nov-24-26",
+   "storyId": "coming-up-sps-2026-in-nuremberg-nov-24-26",
+   "title": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326",
+   "cat": "Events",
+   "co": "Industry",
+   "region": "global",
+   "thumb": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26-thumb.jpg",
+   "poster": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26.jpg",
+   "video": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26.mp4",
+   "vvideo": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26-vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326\n\nSPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24\u201326 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.\n\nWhy it matters: Next week's headlines \u2014 good time to prep content or customer talking points.\n\nFull story: https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326 \u26a1\n\nNext week's headlines \u2014 good time to prep content or customer talking points.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326\n\nNext week's headlines \u2014 good time to prep content or customer talking points.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326 \u26a1 Next week's headlines \u2014 good time to prep content or customer talking points.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326 #Shorts\n\nSPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24\u201326 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.\n\nWhy it matters: Next week's headlines \u2014 good time to prep content or customer talking points.\n\nFull story: https://techzineer-daily.netlify.app/?story=coming-up-sps-2026-in-nuremberg-nov-24-26\n\n#Shorts #Automation #Engineering"
+    }
+   },
+   "vposter": "videos/coming-up-sps-2026-in-nuremberg-nov-24-26-vertical.jpg"
+  },
+  {
+   "id": "p-china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "storyId": "china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "title": "China blocks SoftBank's purchase of ABB's robotics business in China",
+   "cat": "Robotics",
+   "co": "ABB",
+   "region": "asia",
+   "thumb": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business--thumb.jpg",
+   "poster": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business-.jpg",
+   "video": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business-.mp4",
+   "vvideo": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business--vertical.mp4",
+   "link": "https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-",
+   "created": "2026-11-22T15:29:26.383Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China\n\nChinese authorities have blocked SoftBank Group from acquiring ABB's robotics operations inside China, a wrinkle in the larger deal for SoftBank to buy ABB Robotics. ABB had originally planned to spin robotics off as a separate listed company before agreeing to sell it to SoftBank. ABB Robotics' business-area president is also set to leave by the end of 2026 as the divestment proceeds.\n\nWhy it matters: Ownership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nFull story: https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China \u26a1\n\nOwnership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China\n\nOwnership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China \u26a1 Ownership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "China blocks SoftBank's purchase of ABB's robotics business in China #Shorts\n\nChinese authorities have blocked SoftBank Group from acquiring ABB's robotics operations inside China, a wrinkle in the larger deal for SoftBank to buy ABB Robotics. ABB had originally planned to spin robotics off as a separate listed company before agreeing to sell it to SoftBank. ABB Robotics' business-area president is also set to leave by the end of 2026 as the divestment proceeds.\n\nWhy it matters: Ownership of one of the 'big four' robot makers is in flux \u2014 watch for support and channel changes.\n\nFull story: https://techzineer-daily.netlify.app/?story=china-blocks-softbank-s-purchase-of-abb-s-robotics-business-\n\n#Shorts #Automation #Engineering"
+    }
+   },
+   "vposter": "videos/china-blocks-softbank-s-purchase-of-abb-s-robotics-business--vertical.jpg"
+  },
+  {
+   "id": "p-abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "storyId": "abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "title": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M",
+   "cat": "Business",
+   "co": "ABB",
+   "region": "asia",
+   "thumb": "videos/abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo-thumb.jpg",
+   "poster": "videos/abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo.jpg",
+   "video": "videos/abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo",
+   "created": "2026-11-22T15:29:26.384Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M\n\nABB is forming a joint venture with Mitsubishi Electric's carved-out low-voltage power distribution business, taking a 51% controlling stake for about JPY 79 billion (roughly US$495M). The business covers circuit breakers, contactors, motor starters, metering and small UPS units. ABB says it will become Japan's low-voltage market leader. Closing is expected in the second half of 2027, pending approvals.\n\nWhy it matters: Consolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nFull story: https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M \u26a1\n\nConsolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M\n\nConsolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M \u26a1 Consolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "ABB buys 51% of Mitsubishi Electric's low-voltage business for ~$495M #Shorts\n\nABB is forming a joint venture with Mitsubishi Electric's carved-out low-voltage power distribution business, taking a 51% controlling stake for about JPY 79 billion (roughly US$495M). The business covers circuit breakers, contactors, motor starters, metering and small UPS units. ABB says it will become Japan's low-voltage market leader. Closing is expected in the second half of 2027, pending approvals.\n\nWhy it matters: Consolidation in LV distribution \u2014 the same category as breakers and starters you quote every day.\n\nFull story: https://techzineer-daily.netlify.app/?story=abb-buys-51-of-mitsubishi-electric-s-low-voltage-business-fo\n\n#Shorts #Automation #Engineering"
+    }
+   }
+  },
+  {
+   "id": "p-tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "storyId": "tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "title": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired",
+   "cat": "Drives & Motors",
+   "co": "Schneider",
+   "region": "global",
+   "thumb": "videos/tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being-thumb.jpg",
+   "poster": "videos/tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being.jpg",
+   "video": "videos/tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being",
+   "created": "2026-11-22T15:29:26.384Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired\n\nSchneider Electric's TeSys Tera intelligent motor management system is reaching more channels, including RS. It combines motor protection, control and monitoring in one modular device, tracking current, voltage, power and power factor for predictive diagnostics, and links to EcoStruxure. Schneider claims up to 80% less motor downtime. The older TeSys T platform is being discontinued, so retrofit demand should grow.\n\nWhy it matters: TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nFull story: https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired \u26a1\n\nTeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired\n\nTeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired \u26a1 TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "TeSys Tera motor management rolls out wider \u2014 TeSys T is being retired #Shorts\n\nSchneider Electric's TeSys Tera intelligent motor management system is reaching more channels, including RS. It combines motor protection, control and monitoring in one modular device, tracking current, voltage, power and power factor for predictive diagnostics, and links to EcoStruxure. Schneider claims up to 80% less motor downtime. The older TeSys T platform is being discontinued, so retrofit demand should grow.\n\nWhy it matters: TeSys T end-of-life = migration quotes. Good reason to call MCC and water/wastewater customers.\n\nFull story: https://techzineer-daily.netlify.app/?story=tesys-tera-motor-management-rolls-out-wider-tesys-t-is-being\n\n#Shorts #Automation #Engineering"
+    }
+   }
+  },
+  {
+   "id": "p-rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "storyId": "rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "title": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform",
+   "cat": "AI & Software",
+   "co": "Rockwell",
+   "region": "global",
+   "thumb": "videos/rockwell-previews-factorytalk-conductor-an-ai-native-orchest-thumb.jpg",
+   "poster": "videos/rockwell-previews-factorytalk-conductor-an-ai-native-orchest.jpg",
+   "video": "videos/rockwell-previews-factorytalk-conductor-an-ai-native-orchest.mp4",
+   "vvideo": "",
+   "link": "https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest",
+   "created": "2026-11-22T15:29:26.384Z",
+   "platforms": {
+    "linkedin": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform\n\nRockwell Automation unveiled FactoryTalk Conductor, software that connects AI agents, skills and workflows across the whole automation lifecycle \u2014 from design to operation. It made its public debut at Automation Fair 2026 and is expected to be commercially available in Q1 2027. Rockwell cites its own research showing about one-third of manufacturing operations are already AI-augmented.\n\nWhy it matters: Every big vendor now has an 'AI agent' story. This is Rockwell's.\n\nFull story: https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest\n\n#IndustrialAutomation #Manufacturing #PLC"
+    },
+    "instagram": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform \u26a1\n\nEvery big vendor now has an 'AI agent' story. This is Rockwell's.\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n#automation #engineering #robotics #manufacturing #techzineer"
+    },
+    "facebook": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform\n\nEvery big vendor now has an 'AI agent' story. This is Rockwell's.\n\nRead it in 60 seconds: https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest\n\n#Automation #Manufacturing"
+    },
+    "tiktok": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform \u26a1 Every big vendor now has an 'AI agent' story. This is Rockwell's.\n\n#automation #engineering #technews #robotics"
+    },
+    "youtube": {
+     "on": true,
+     "caption": "Rockwell previews FactoryTalk Conductor, an AI-native orchestration platform #Shorts\n\nRockwell Automation unveiled FactoryTalk Conductor, software that connects AI agents, skills and workflows across the whole automation lifecycle \u2014 from design to operation. It made its public debut at Automation Fair 2026 and is expected to be commercially available in Q1 2027. Rockwell cites its own research showing about one-third of manufacturing operations are already AI-augmented.\n\nWhy it matters: Every big vendor now has an 'AI agent' story. This is Rockwell's.\n\nFull story: https://techzineer-daily.netlify.app/?story=rockwell-previews-factorytalk-conductor-an-ai-native-orchest\n\n#Shorts #Automation #Engineering"
+    }
+   }
+  }
+ ]
+}

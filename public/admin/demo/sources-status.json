@@ -1,0 +1,148 @@
+{
+ "updatedAt": "2026-11-29T16:17:00Z",
+ "sources": {
+  "https://www.controleng.com/feed/": {
+   "name": "Control Engineering",
+   "type": "publisher",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 4,
+   "fails": 0,
+   "error": ""
+  },
+  "https://www.therobotreport.com/feed/": {
+   "name": "The Robot Report",
+   "type": "publisher",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 4,
+   "fails": 0,
+   "error": ""
+  },
+  "https://www.plantengineering.com/feed/": {
+   "name": "Plant Engineering",
+   "type": "publisher",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 4,
+   "fails": 0,
+   "error": ""
+  },
+  "q:industrial automation": {
+   "name": "industrial automation",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 0,
+   "fails": 0,
+   "error": ""
+  },
+  "q:PLC controller automation": {
+   "name": "PLC controller automation",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 3,
+   "fails": 0,
+   "error": ""
+  },
+  "q:variable frequency drive OR VFD industrial": {
+   "name": "variable frequency drive OR VFD industrial",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-28T12:17:00Z",
+   "ok": false,
+   "items": 0,
+   "fails": 4,
+   "error": "Status code 503 (demo)"
+  },
+  "q:Schneider Electric automation": {
+   "name": "Schneider Electric automation",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 0,
+   "fails": 0,
+   "error": ""
+  },
+  "q:Rockwell Automation": {
+   "name": "Rockwell Automation",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 3,
+   "fails": 0,
+   "error": ""
+  },
+  "q:Siemens Digital Industries automation": {
+   "name": "Siemens Digital Industries automation",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 3,
+   "fails": 0,
+   "error": ""
+  },
+  "q:ABB robotics OR ABB motion": {
+   "name": "ABB robotics OR ABB motion",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 0,
+   "fails": 0,
+   "error": ""
+  },
+  "q:OT cybersecurity industrial control systems": {
+   "name": "OT cybersecurity industrial control systems",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 3,
+   "fails": 0,
+   "error": ""
+  },
+  "q:manufacturing automation Canada": {
+   "name": "manufacturing automation Canada",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 3,
+   "fails": 0,
+   "error": ""
+  },
+  "q:manufacturing automation United States": {
+   "name": "manufacturing automation United States",
+   "type": "google",
+   "region": "na",
+   "lastChecked": "2026-11-29T16:17:00Z",
+   "lastOk": "2026-11-29T16:17:00Z",
+   "ok": true,
+   "items": 0,
+   "fails": 0,
+   "error": ""
+  }
+ }
+}

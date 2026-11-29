@@ -1,0 +1,18 @@
+{
+  "name": "techzineer-daily",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Industrial automation news in 60 words: an installable web app with AI summaries.",
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update-news.mjs",
+    "dry-run": "DRY_RUN=1 node scripts/update-news.mjs",
+    "serve": "npx --yes serve public"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

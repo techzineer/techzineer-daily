@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2b3238">
+<title>TechZineer Control Room</title>
+<link rel="icon" href="../icons/favicon.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="tile" aria-hidden="true"></span><b>TechZineer</b><span class="pill">Daily</span><span class="room">Control room</span></div>
+  <div class="top-right">
+    <span class="clock" id="clock" aria-label="Local time"></span>
+    <button class="theme" id="themeBtn" aria-label="Switch to dark theme" title="Light or dark theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+    </button>
+    <button class="conn" id="connectBtn"><i class="lamp" id="connLamp"></i><span id="connText">Demo mode</span></button>
+    <div class="guard" id="guard">
+      <button class="cover" id="cover" aria-label="Lift the cover to publish"><span>Publish</span></button>
+      <button class="push" id="publishBtn" disabled>Publish<small id="dirtyCount"></small></button>
+    </div>
+  </div>
+</header>
+
+<div class="alarms" id="alarms" role="status" aria-live="polite"></div>
+
+<nav class="nav" role="tablist" aria-label="Sections">
+  <button class="on" data-view="overview">Overview</button>
+  <button data-view="approvals">Approvals <span class="n" id="nApprove"></span></button>
+  <button data-view="calendar">Calendar</button>
+  <button data-view="analytics">Analytics</button>
+  <button data-view="events">Events <span class="n" id="nEvents"></span></button>
+  <button data-view="sources">Sources <span class="n" id="nSources"></span></button>
+  <button data-view="learn">Learn <span class="n muted" id="nLearn"></span></button>
+  <button data-view="channels">Channels</button>
+  <button data-view="controls">Robots &amp; app</button>
+  <button data-view="stories">App stories <span class="n muted" id="nStories"></span></button>
+  <button data-view="rules">Block rules</button>
+  <button data-view="log">Takedown log</button>
+</nav>
+
+<main>
+  <div class="notice" id="notice" hidden></div>
+
+  <!-- OVERVIEW -->
+  <section class="view" id="view-overview">
+    <div class="line" id="line" aria-label="Content production line"></div>
+
+    <h2 class="sec">Channels</h2>
+    <div class="faces" id="faces"></div>
+
+    <div class="split">
+      <div class="panel">
+        <h2 class="sec">Needs you now</h2>
+        <div id="needs"></div>
+      </div>
+      <div class="panel">
+        <h2 class="sec">Posts per day <small>last 14 days</small></h2>
+        <div id="trend" class="trend"></div>
+        <h2 class="sec">Robots</h2>
+        <dl class="health" id="health"></dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROVALS -->
+  <section class="view" id="view-approvals" hidden>
+    <div class="bar">
+      <p class="help">New stories wait here. Nothing is posted until you approve it.</p>
+      <button class="btn ghost" id="approveAll">Approve all with suggested times</button>
+    </div>
+    <div id="inbox" class="inbox"></div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section class="view" id="view-calendar" hidden>
+    <div class="bar">
+      <div class="weeknav"><button class="btn ghost sq" id="wkPrev" aria-label="Previous week">‹</button><b id="wkLabel"></b><button class="btn ghost sq" id="wkNext" aria-label="Next week">›</button><button class="btn ghost" id="wkToday">Today</button></div>
+      <div class="legend"><span><i class="dot s-scheduled"></i>Scheduled</span><span><i class="dot s-ready"></i>Post by hand</span><span><i class="dot s-posted"></i>Posted</span><span><i class="dot s-failed"></i>Failed</span></div>
+    </div>
+    <p class="help tip">Drag a post to another day, or tap it to change the time or caption.</p>
+    <div class="week" id="week"></div>
+  </section>
+
+  <!-- ANALYTICS -->
+  <section class="view" id="view-analytics" hidden>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Period"><button data-range="7" class="on">7 days</button><button data-range="30">30 days</button><button data-range="90">90 days</button></div>
+      <div class="pfilter" id="pfilter" role="group" aria-label="Platforms"></div>
+    </div>
+    <div class="readouts" id="readouts"></div>
+    <div class="split">
+      <div class="panel pad"><h2 class="sec">Views by platform</h2><div id="byPlatform"></div></div>
+      <div class="panel pad"><h2 class="sec">Daily views <small id="trendNote"></small></h2><div id="viewTrend" class="chart"></div></div>
+    </div>
+    <div class="panel pad"><h2 class="sec">Top posts</h2><div class="tablewrap"><table class="toptable"><thead><tr><th>Post</th><th>Platforms</th><th class="r">Views</th><th class="r">Likes</th><th class="r">Comments</th><th class="r">Shares</th><th class="r">Engagement</th></tr></thead><tbody id="topPosts"></tbody></table></div></div>
+    <div class="split three">
+      <div class="panel pad"><h2 class="sec">Best topics <small>avg. engagement per post</small></h2><div id="byTopic"></div></div>
+      <div class="panel pad"><h2 class="sec">Best companies</h2><div id="byCompany"></div></div>
+      <div class="panel pad"><h2 class="sec">Best time to post <small>avg. views by hour</small></h2><div id="byHour" class="chart"></div><button class="btn ghost small" id="useBest">Use best times in Channels</button></div>
+    </div>
+    <div class="split">
+      <div class="panel pad"><h2 class="sec">Latest comments</h2><div id="comments"></div></div>
+      <div class="panel pad"><h2 class="sec">Your app <small id="appNote"></small></h2><div id="appStats"></div></div>
+    </div>
+  </section>
+
+  <!-- LEARN -->
+  <section class="view" id="view-learn" hidden>
+    <p class="help">Your explainer videos. Upload one here and the robot makes a website copy, a thumbnail and a vertical copy for YouTube Shorts, then publishes it to <b>techzineer.com/learn</b> and the app's <b>Learn</b> tab. A Shorts and LinkedIn draft waits in <b>Approvals</b> for you.</p>
+    <h2 class="sec first">Upload a lesson</h2>
+    <form class="panel pad srcform" id="learnForm">
+      <label>Video file <small>MP4, MOV, M4V or WebM, up to 75 MB. Tip: export at 720p. Up to 3 minutes also makes a YouTube Shorts copy.</small><input type="file" name="file" accept="video/mp4,video/quicktime,video/x-m4v,video/webm,.mp4,.mov,.m4v,.webm" required></label>
+      <label>Title<input name="title" maxlength="120" required placeholder="e.g. What is a VFD? Explained in 60 seconds"></label>
+      <label>Short description <small>shown under the video</small><textarea name="about" maxlength="400" rows="2" placeholder="e.g. How a variable frequency drive controls motor speed, and where it saves energy."></textarea></label>
+      <div class="evgrid">
+        <label>Topic<select name="topic" id="lTopic"></select></label>
+        <label class="check"><input type="checkbox" name="share" checked> Make a Shorts / LinkedIn draft</label>
+      </div>
+      <p class="help">Only upload videos you made yourself. Don't use other channels' clips, logos, music or names.</p>
+      <div class="row"><span class="help" id="lStatus" aria-live="polite"></span><button class="btn primary">Upload lesson</button></div>
+    </form>
+    <h2 class="sec">Your lessons</h2>
+    <div id="learnList"></div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="view" id="view-sources" hidden>
+    <p class="help">The websites and magazines the robot reads every 6 hours. Add a new one and the robot checks it first: it brings back sample headlines and nothing is published until you approve it.</p>
+    <h2 class="sec">New sources to approve</h2>
+    <div id="srcPending"></div>
+    <h2 class="sec">Add a website or magazine</h2>
+    <form class="panel pad srcform" id="srcForm">
+      <label>Website address<input name="site" required maxlength="200" inputmode="url" placeholder="e.g. https://www.ebmag.com" autocomplete="off"></label>
+      <div class="evgrid">
+        <label>Name <small>optional</small><input name="name" maxlength="40" placeholder="e.g. Electrical Business"></label>
+        <label>Edition<select name="region" id="srcRegion"></select></label>
+      </div>
+      <p class="help">Paste the home page or news page. You don't need a feed address. LinkedIn profiles can't be added because LinkedIn blocks robots; use the company's own newsroom instead.</p>
+      <div class="row"><button class="btn primary">Add for checking</button></div>
+    </form>
+    <h2 class="sec">All sources and their health</h2>
+    <div class="panel pad tablewrap" id="srcHealth"></div>
+    <h2 class="sec">Source history <small>for reference and troubleshooting</small></h2>
+    <div class="panel pad tablewrap" id="srcLog"></div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="view" id="view-events" hidden>
+    <p class="help">Trade shows in the app's Events tab and on the website. The news robot finds new ones in the news and they wait here until you approve them. Past events disappear automatically.</p>
+    <h2 class="sec">Waiting for approval</h2>
+    <div id="evPending"></div>
+    <h2 class="sec">Add an event</h2>
+    <form class="panel pad evform" id="evForm">
+      <label>Event name<input name="name" required maxlength="100" placeholder="e.g. Automation Expo 2027"></label>
+      <div class="evgrid">
+        <label>Starts<input name="start" type="date" required></label>
+        <label>Ends<input name="end" type="date"></label>
+        <label>City<input name="city" maxlength="40" placeholder="City"></label>
+        <label>Province / state<input name="region" maxlength="4" placeholder="ON"></label>
+        <label>Country<select name="country"><option value="CA">Canada</option><option value="US">United States</option><option value="MX">Mexico</option><option value="IN">India</option><option value="DE">Germany</option><option value="GB">United Kingdom</option><option value="IT">Italy</option><option value="CN">China</option><option value="JP">Japan</option></select></label>
+        <label>Venue<input name="venue" maxlength="80" placeholder="Convention centre"></label>
+      </div>
+      <label>Organizer's website<input name="url" type="url" required placeholder="https://"></label>
+      <label>One-line description<input name="about" maxlength="120"></label>
+      <div class="row"><button class="btn primary">Add event</button></div>
+    </form>
+    <h2 class="sec">Live in the app and website</h2>
+    <div id="evLive"></div>
+  </section>
+
+  <!-- ROBOTS & APP -->
+  <section class="view" id="view-controls" hidden>
+    <div class="grid2">
+      <div class="panel pad">
+        <h2 class="sec first">Robots</h2>
+        <div class="robots">
+          <button class="rbtn" data-run="news"><span class="mush"></span><b>Fetch news now</b><small>Finds new stories and makes videos (10–20 min)</small></button>
+          <button class="rbtn" data-run="post"><span class="mush"></span><b>Post due posts now</b><small>Sends anything scheduled up to now</small></button>
+          <button class="rbtn" data-run="publish"><span class="mush"></span><b>Republish the app</b><small>Pushes your latest changes live (2–3 min)</small></button>
+        </div>
+        <div class="knob">
+          <label for="vpr">Videos per news run <b id="vprVal"></b></label>
+          <input type="range" id="vpr" min="0" max="8" step="1">
+          <small>Each takes about 3 minutes. 0 = text only.</small>
+        </div>
+        <div class="line2"><div><b>Vertical videos</b><small>9:16 copies for Reels, TikTok and Shorts</small></div><button class="toggle" role="switch" id="vertToggle" aria-label="Vertical videos"><i></i></button></div>
+      </div>
+      <div class="panel pad">
+        <h2 class="sec first">Breaking news</h2>
+        <p class="help">Pins one story to the top of the app with a red Breaking badge.</p>
+        <div id="breaking"></div>
+        <h2 class="sec">Message to readers</h2>
+        <div id="bannerCfg"></div>
+      </div>
+    </div>
+    <div class="panel pad">
+      <h2 class="sec first">Editions and news sources</h2>
+      <p class="help">Switch editions on when you launch them. Changes apply at the next news run (or press Fetch news now).</p>
+      <div class="editions" id="editions"></div>
+    </div>
+    <div class="grid2">
+      <div class="panel pad">
+        <h2 class="sec first">App analytics</h2>
+        <p class="help">Counts story views and video plays with GoatCounter: no cookies, no personal data. Make a free account at goatcounter.com and enter its code (the part before .goatcounter.com).</p>
+        <form class="inline" id="gcForm"><input id="gcCode" placeholder="e.g. techzineer" aria-label="GoatCounter code" pattern="[a-z0-9-]{2,40}"><button class="btn">Save</button></form>
+      </div>
+      <div class="panel pad">
+        <h2 class="sec first">Control room address</h2>
+        <p class="help" id="addrNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section class="view" id="view-channels" hidden>
+    <div class="master panel">
+      <div><h3>Approval required</h3><p>Every post waits for you. Turn off only if you trust the robot to post on its own.</p></div>
+      <button class="toggle" id="reqApproval" role="switch" aria-checked="true" aria-label="Approval required"><i></i></button>
+    </div>
+    <div class="chan" id="chanList"></div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="view" id="view-stories" hidden>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search headlines, companies, sources" aria-label="Search stories">
+      <select id="fRegion" aria-label="Edition"><option value="">All editions</option><option value="na">North America</option><option value="in">India</option><option value="asia">Asia</option><option value="global">Global</option></select>
+      <select id="fCat" aria-label="Topic"><option value="">All topics</option></select>
+    </div>
+    <div id="storyList" class="list"></div>
+  </section>
+
+  <!-- RULES -->
+  <section class="view" id="view-rules" hidden>
+    <p class="help">Stories matching any rule are removed from the app and never come back.</p>
+    <div class="rules">
+      <div class="rule panel" data-kind="companies"><h3>Companies</h3><p>Name in the headline, summary or company tag.</p><form><input placeholder="e.g. Acme Corp" aria-label="Add company"><button class="btn">Add</button></form><ul></ul></div>
+      <div class="rule panel" data-kind="sources"><h3>News sources</h3><p>A publisher or website.</p><form><input placeholder="e.g. example.com" aria-label="Add source"><button class="btn">Add</button></form><ul></ul></div>
+      <div class="rule panel" data-kind="keywords"><h3>Keywords</h3><p>Any word or phrase.</p><form><input placeholder="e.g. lawsuit" aria-label="Add keyword"><button class="btn">Add</button></form><ul></ul></div>
+    </div>
+  </section>
+
+  <!-- LOG -->
+  <section class="view" id="view-log" hidden>
+    <p class="help">Every removal with its reason, for when a company asks for proof.</p>
+    <div class="tablewrap panel"><table><thead><tr><th>Date</th><th>Story</th><th>Reason</th><th>Note</th></tr></thead><tbody id="logBody"></tbody></table></div>
+  </section>
+</main>
+
+<!-- dialogs -->
+<div class="modal" id="editModal" role="dialog" aria-modal="true" aria-labelledby="edTitle"><div class="panel sheet" id="editBody"></div></div>
+<div class="modal" id="postModal" role="dialog" aria-modal="true" aria-labelledby="pnTitle"><div class="panel sheet" id="postBody"></div></div>
+
+<div class="modal" id="removeModal" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+  <form class="panel sheet" id="removeForm">
+    <h2 id="rmTitle">Remove story from the app</h2>
+    <p class="quote" id="rmStory"></p>
+    <label>Reason<select id="rmReason"><option>Not relevant</option><option>Company request</option><option>Inaccurate</option><option>Duplicate</option><option>Other</option></select></label>
+    <label>Note (optional)<input id="rmNote" placeholder="e.g. Email from Acme PR, Nov 21"></label>
+    <label class="check"><input type="checkbox" id="rmBlockCo"> Also block all stories about <b id="rmCo"></b></label>
+    <label class="check"><input type="checkbox" id="rmBlockSrc"> Also block everything from <b id="rmSrc"></b></label>
+    <div class="row"><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn danger">Remove story</button></div>
+  </form>
+</div>
+
+<div class="modal" id="connectModal" role="dialog" aria-modal="true" aria-labelledby="cnTitle">
+  <form class="panel sheet" id="connectForm">
+    <h2 id="cnTitle">Connect to your GitHub project</h2>
+    <p class="help">Changes are saved to your app's GitHub repository. The key stays on this device only.</p>
+    <label>Repository<input id="cnRepo" placeholder="your-github-name/techzineer-daily" required autocomplete="off"></label>
+    <label>Branch<input id="cnBranch" value="main" required></label>
+    <label>App address <small>only if the Control room has its own address</small><input id="cnSite" placeholder="https://techzineer-daily.netlify.app" autocomplete="off"></label>
+    <label>Access key (fine-grained token)<input id="cnToken" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+    <details><summary>How to create the access key</summary>
+      <ol>
+        <li>GitHub → your avatar → <b>Settings → Developer settings → Fine-grained tokens → Generate new token</b>.</li>
+        <li>Repository access: <b>Only select repositories</b> → your app's repository.</li>
+        <li>Permissions: <b>Contents: Read and write</b> and <b>Actions: Read and write</b>. Nothing else.</li>
+        <li>Set an expiry (e.g. 90 days), generate, and paste it here.</li>
+      </ol>
+    </details>
+    <div class="row"><button type="button" class="btn ghost" id="disconnectBtn">Disconnect</button><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn primary">Connect</button></div>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="admin.js" defer></script>
+<script src="admin-analytics.js" defer></script>
+<script src="admin-controls.js" defer></script>
+<script src="admin-events.js" defer></script>
+<script src="admin-sources.js" defer></script>
+<script src="admin-learn.js" defer></script>
+</body>
+</html>

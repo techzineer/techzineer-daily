@@ -1,0 +1,17 @@
+{
+    "banner": {
+        "on": false,
+        "text": "",
+        "link": "",
+        "kind": "info"
+    },
+    "breaking": {
+        "id": "",
+        "until": ""
+    },
+    "goatcounter": "",
+    "robot": {
+        "videosPerRun": 4,
+        "vertical": true
+    }
+}

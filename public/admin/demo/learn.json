@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": "what-is-a-vfd-demo1",
+   "title": "What is a VFD? Explained in 60 seconds",
+   "about": "How a variable frequency drive controls motor speed, and where it saves energy.",
+   "topic": "Drives & Motors",
+   "share": true,
+   "addedAt": "2026-11-28T15:00:00Z",
+   "upload": {
+    "branch": "upload-what-is-a-vfd-demo1",
+    "path": "incoming/what-is-a-vfd-demo1.mp4",
+    "size": 41800000
+   }
+  },
+  {
+   "id": "plc-scan-cycle-demo2",
+   "title": "The PLC scan cycle, step by step",
+   "about": "Inputs, logic, outputs: what happens inside a PLC every few milliseconds.",
+   "topic": "PLCs & Controls",
+   "share": true,
+   "addedAt": "2026-11-29T18:40:00Z",
+   "upload": {
+    "branch": "upload-plc-scan-cycle-demo2",
+    "path": "incoming/plc-scan-cycle-demo2.mp4",
+    "size": 23100000
+   }
+  },
+  {
+   "id": "npn-vs-pnp-demo3",
+   "title": "NPN vs PNP sensors",
+   "about": "Which one to wire, and why it matters.",
+   "topic": "Sensors",
+   "share": true,
+   "addedAt": "2026-11-27T12:00:00Z",
+   "upload": {
+    "branch": "upload-npn-vs-pnp-demo3",
+    "path": "incoming/npn-vs-pnp-demo3.mov",
+    "size": 70100000
+   }
+  }
+ ]
+}

@@ -18,7 +18,7 @@ const OPEN = [/^\/admin\/manifest\.webmanifest$/, /^\/admin\/icon-\d+\.png$/];  
 
 const SEC_HEADERS = {
   "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
-  "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer",
+  "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "same-origin",
   "Strict-Transport-Security": "max-age=63072000; includeSubDomains", "Cache-Control": "no-store",
   "X-Robots-Tag": "noindex, nofollow", "Cross-Origin-Opener-Policy": "same-origin"
 };
@@ -91,8 +91,10 @@ async function validSession(request, env) {
 
 const safeNext = n => (typeof n === "string" && /^\/admin(\/[A-Za-z0-9._\-\/]*)?(\?[A-Za-z0-9=&._\-]*)?$/.test(n) && !n.startsWith("/admin/__")) ? n : "/admin/";
 function sameOrigin(request, url) {
+  const site = request.headers.get("Sec-Fetch-Site");             // set by the browser itself; pages can't fake it
+  if (site) return site === "same-origin" || site === "none";
   const o = request.headers.get("Origin");
-  if (o) return o === url.origin;
+  if (o && o !== "null") return o === url.origin;
   const r = request.headers.get("Referer");
   return !r || r.startsWith(url.origin + "/");
 }

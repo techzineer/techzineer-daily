@@ -16,8 +16,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:14:55.839Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
@@ -34,8 +35,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:18:13.449Z",
       "score": 8,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "states-targeting-massive-energy-storage-growth-for-continuous-power-av",
@@ -52,8 +54,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:18:36.225Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
@@ -71,8 +74,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:18:43.433Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
@@ -90,8 +94,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:18:46.061Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "nigeria-launches-3mw-solar-facility-at-abia-state-university",
@@ -109,8 +114,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:19:30.677Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -128,8 +134,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:20:45.952Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -147,8 +154,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:21:00.768Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
@@ -165,8 +173,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:21:05.587Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     },
     {
       "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
@@ -184,8 +193,9 @@
       "image": null,
       "addedAt": "2026-11-30T00:21:58.388Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T00:12:43.573Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T00:12:43.573Z",
+      "decidedAt": "2026-11-30T02:01:49.907Z"
     }
   ],
   "decided": [],

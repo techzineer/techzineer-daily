@@ -13,7 +13,7 @@
     "not_found_handling": "none"
   },
   // Private store for the Control room login (created automatically on first publish)
-  "kv_namespaces": [{ "binding": "STORE" }],
+  "kv_namespaces": [{ "binding": "STORE", "id": "3560d92402004fe68f31a4f2bb255923" }],
   "routes": [
     { "pattern": "techzineer.com", "custom_domain": true },
     { "pattern": "www.techzineer.com", "custom_domain": true }

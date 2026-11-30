@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:28:48.024Z",
+  "updatedAt": "2026-11-30T16:12:29.823Z",
   "items": [
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -574,7 +574,13 @@
       "src": "Energy News Beat",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDc2MS1CcTNFenYtMW5PNl8yNlZMSjdTQkMwaWtHaFZzUWxCT2tTLW1LUUhvMk8zQXRMS3JsaFBGdmd6bGdCdHI4aHpOaHNNcUNmLWdTZEYxeHpBcFktYXRfUVRvSFlJZTUtak1xbE1VeU04UjhHNlY2T1p3ckwyb04wTm5pVjRiUUcwZzA4bFFFcGI5bkJPWUhMc0o4NGtUc0FNeGN2ZTc2Si1xYzVjVDJlUzBJWnRMcFlEcDg2aU5WR3J2QkE?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "video": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent.mp4",
+      "poster": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent.jpg",
+      "thumb": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent-thumb.jpg",
+      "videoDur": 33.1,
+      "vvideo": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent-vertical.mp4",
+      "vposter": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent-vertical.jpg"
     },
     {
       "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
@@ -593,7 +599,13 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "video": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation.mp4",
+      "poster": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation.jpg",
+      "thumb": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation-thumb.jpg",
+      "videoDur": 36.3,
+      "vvideo": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation-vertical.mp4",
+      "vposter": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation-vertical.jpg"
     },
     {
       "id": "pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum",
@@ -609,7 +621,13 @@
       "src": "EnergyNow",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWZRZVl2RjRGT1RFNzBQVlVPbFpacFFud1MtWEl6N21MT3NwUG1xUTRzZDFDeV9tT1JnZ2NsLUpadG9WRnlkN1dkSUdNeVdWZW1CMnBfc2FLSl8zU1c5ZGlxNUlfbHV6TS1QN1BCN2dlOWxGMWx5Zk1aTnE1UnBOZDBWWWk2UTd4LUoxam1YUXo5M1U?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "video": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum.mp4",
+      "poster": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum.jpg",
+      "thumb": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum-thumb.jpg",
+      "videoDur": 37.6,
+      "vvideo": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum-vertical.mp4",
+      "vposter": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum-vertical.jpg"
     },
     {
       "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
@@ -628,7 +646,13 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "video": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo.mp4",
+      "poster": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo.jpg",
+      "thumb": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo-thumb.jpg",
+      "videoDur": 33.7,
+      "vvideo": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo-vertical.mp4",
+      "vposter": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo-vertical.jpg"
     },
     {
       "id": "vienna-announces-new-strategic-plan-for-regional-data-center-developme",

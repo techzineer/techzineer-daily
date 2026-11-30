@@ -44,10 +44,12 @@ jobs:
           echo "MAX_VIDEOS_PER_RUN=$(jq -r '.robot.videosPerRun // 4' public/config.json)" >> "$GITHUB_ENV"
           echo "MAKE_VERTICAL=$(jq -r 'if .robot.vertical == false then "false" else "true" end' public/config.json)" >> "$GITHUB_ENV"
 
+      - name: Install website tools (always; the login gatekeeper needs them)
+        run: npm ci
+
       - name: Install tools
         if: ${{ !inputs.publish_only }}
         run: |
-          npm ci
           pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -r scripts/requirements.txt
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg

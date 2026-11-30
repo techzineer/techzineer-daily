@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-30T03:20:53.000Z",
+      "label": null,
+      "region": "in",
+      "country": "IN",
+      "title": "Tamil Nadu relaxes regulations to expand electric vehicle charging infrastructure",
+      "body": "Tamil Nadu is simplifying regulatory requirements for electric vehicle charging stations. The state government has established a goal to implement 20,000 charging facilities by the year 2031. This policy shift aims to facilitate the rapid expansion of the regional charging network to support increasing vehicle adoption.",
+      "why": "Increased EV infrastructure creates significant demand for electrical installation, power distribution, and grid connection work.",
+      "src": "The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHpaWXJpdnpDeFRhVU9HWXRuVGVvYlVBOGl0cTJjQ2syTjVfQS1oYjVpU1BkbEtOYnNOT1Z2NmlyNU1iZzA5aW1VamEwRm40em4tZ0lpYm1oVVRSRWdPdE44Zk1kVTliMUY4NmtjM084SjQ3LW1GYTh4MWppY3dPWEF0dThvc2Z3SEE2Q0gxVzdtMEd3S0V0YlU2UG52NTU3eUlja0JFc0V6LVlCeU5qR1hJanVINGxJQkVYcUNPTElhbVh6?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T03:53:20.487Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-11-30T03:52:29.500Z"
+    },
+    {
       "id": "new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa",
       "cat": "Robotics",
       "co": "Industry",
@@ -9,127 +28,90 @@
       "region": "na",
       "country": "VN",
       "title": "New Vietnam-China joint venture begins automobile and high-tech manufacturing expansion",
-      "body": "A joint venture between Vietnam and China has officially opened an automobile manufacturing facility. The partnership is also initiating construction on new plants dedicated to robotics and semiconductor chip production located near Hanoi. These developments represent a significant expansion of high-tech industrial manufacturing capabilities within the region.",
-      "why": "New semiconductor and robotics plants create significant opportunities for industrial automation and electrical infrastructure projects.",
+      "body": "A joint venture between Vietnam and China has officially opened an automobile manufacturing facility. The partnership is also commencing construction on new production plants located near Hanoi. These upcoming facilities will focus on the manufacturing of robotics and semiconductor chips, expanding the region's industrial and high-tech manufacturing capabilities.",
+      "why": "New semiconductor and robotics plants represent significant upcoming industrial automation and electrical installation projects.",
       "src": "Bangkok Post",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRFlXTmp1UUM4Z05ZYWd0ak5ILXVlTkNIR0x0ZzJaVk96RVczbnZjbFBTSHB3MExxYWNZaU5yNmlob3JuVTJwM2hOalFUSlVMZ3NpdGo4QkM5WFlWTWVPeVNNd05RUEg5Y2JRVFIwVTZQTEZHekFDUy1FbFRpVU9Nc0pTdTdYdnRZVzBMWURkbHc5eFRzdW1ybHBXRE1uRWRtQXptWWFjZ3pPcFFTQUhvdDJoZlpBSlh5d3RzM19OOXRVek9sLTVVWmQxR2JhVEE0NzdhLXEyclB6aXRX?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:28:40.806Z",
+      "addedAt": "2026-11-30T03:53:37.491Z",
       "score": 7,
       "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
+      "foundAt": "2026-11-30T03:52:29.500Z"
     },
     {
-      "id": "ampcontrol-announces-acquisition-of-switchgear-provider-powins",
+      "id": "pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje",
       "cat": "Electrical & Power",
-      "co": "Ampcontrol",
-      "date": "2026-11-29T23:32:50.000Z",
+      "co": "Pacific Hydro",
+      "date": "2026-11-30T02:02:13.000Z",
       "label": null,
       "region": "na",
-      "title": "Ampcontrol announces acquisition of switchgear provider Powins",
-      "body": "Ampcontrol has reached an agreement to purchase Powins, a company specializing in switchgear solutions. This acquisition aims to integrate Powins' expertise into the Ampcontrol portfolio. The move signals a strategic expansion within the electrical power distribution sector, focusing on the specialized hardware used for managing and protecting electrical circuits.",
-      "why": "Acquisitions in switchgear technology impact the supply chain and solution offerings for electrical power distribution.",
-      "src": "Energy Source & Distribution",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbHpmSG9yR2tFV2h4dlRpbE9YcVd3enY4MEtyLU5BVE9SU3ozVUYwc1UyQnBDZW9sVkRxdFNMZWVvb0xWWlNrRkpVUmx6RkhPSjFJVFgwTXNYcWlmUktYRG93TDgzYUlEX3dZcDNyVXFWSGhhTEh3dlFqcm5HM18tem1FaTI?oc=5",
+      "country": "AU",
+      "title": "Pacific Hydro offers 2.3 GW renewable energy and battery storage project pipeline",
+      "body": "Pacific Hydro is seeking buyers for a 2.3 GW portfolio consisting of wind, solar, and battery storage projects. The company cited a shift in strategic priorities as the reason for putting this renewable energy pipeline up for sale. The package includes diverse assets across multiple technologies for grid-scale power generation and storage.",
+      "why": "Large-scale renewable and battery projects drive demand for electrical infrastructure and grid integration work.",
+      "src": "Renew Economy",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZExqT2FXRGVaVERyLWt5V1p4SzQzVHpMZm96VlNHRU1hWHpkbWxvR3FOM256cFYyRVhsd28xNzJwTWdjU1ZnVW1pbG5TMXAyMTFkTFJpNjVMTDQtS19RUGZ4VUhnZU1CRUtOQTZHRWRLQ0Z1TXMwQm8zd1Z2Qjc5YVNEV0ctR2FvbUJwT3VqbmZVU3ltTkZ4N0VEdHJDdk9pRjBmWkJPT3J4NmpjUGlJcWJCQ25JYmgyOXliWWwwdGtzLTU4aFVJbWw1alhPc3FNTTZV0gHTAUFVX3lxTE1kTGpPYVdEZVpURHIta3lXWnhLNDNUekxmb3pWU0dFTWFYemRtbG9HcU4zbnpwVjJFWGx3bzE3MnBNZ2NTVmdVbWlsblMxcDIxMWRMUmk2NUxMNC1LX1FQZnhVSGdlTUJFS05BNkdFZEtDRnVNczBCbzN3VnZCNzlhU0RXRy1HYW9tQnBPdWpuZlVTeW1ORng3RUR0ckN2T2lGMGZaQk9Pcng2amNQaUlxYkJDbkliaDI5eWJZbDB0a3MtNThoVUltbDVqWE9zcU1NNlU?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:29:48.534Z",
-      "score": 8,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
-    },
-    {
-      "id": "schneider-electric-infra-reports-43-drop-in-q2fy27-net-profit",
-      "cat": "Business",
-      "co": "Schneider",
-      "date": "2026-11-29T09:46:14.000Z",
-      "label": null,
-      "region": "in",
-      "country": "IN",
-      "title": "Schneider Electric Infra Reports 43% Drop in Q2FY27 Net Profit",
-      "body": "Schneider Electric Infra has announced its financial results for the second quarter of fiscal year 2027. The company reported a net profit of ₹29.65 crore, marking a significant 43% decrease compared to previous periods. This update provides a snapshot of the current financial performance for this specific industrial entity.",
-      "why": "Financial performance of major electrical equipment players impacts market stability and supply chain expectations.",
-      "src": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORk8tTHdER2tIQkEzRERYRjl1QlZPZ3RHT05oWGc5ckJqWmJmY0QyT20zaWxxRDMybXNZXzVIWEFzeFF2ZmJNQUtxRktCV3J0U0xkM1V2ZkQ2alBxMlY5eTZDS2RYdl92UkVFRnIwQ0hnSGhxdzdjVkJIalZHY05YZVQ2ZUo1Qm9oTG1fMzlnc0ZkQUhTWXowQzVjcURXWU93Y0ljM3lyb09GRHFvVmdJSE1rZ1luLXprREFOVDZaM3FheWNG?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T03:33:50.685Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
-    },
-    {
-      "id": "india-forecasts-creation-of-five-million-manufacturing-jobs-over-next-",
-      "cat": "Business",
-      "co": "Industry",
-      "date": "2026-11-29T02:30:00.000Z",
-      "label": null,
-      "region": "in",
-      "country": "IN",
-      "title": "India Forecasts Creation of Five Million Manufacturing Jobs Over Next Five Years",
-      "body": "India is projected to generate 50 lakh new positions within the manufacturing sector over a five-year period. This significant expansion in industrial capacity will require specific skill sets to support the growing workforce. The development highlights a major shift in the country's industrial landscape and the upcoming demand for trained technical personnel.",
-      "why": "Massive manufacturing growth signals increased demand for skilled electrical technicians and automation specialists.",
-      "src": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWEI4RW5OdHZVQkRyal9GTkIyM00wZlFoblpEVWJuSFdvMTFkaTUyNXc1YlVUcHEzWXVtdWIxWVhQV1ZxZzBwaWlIRlFENjUxVVdscElneHlYckstd09yV0ZFVGxSQ0plQ2tCZDVlaHA3Vmw1d240Ymx5MFdKSUloMW84aTdOZGJucjJNS0ZsdXo1YVFjcHVRWUVUMkNzR0NfeGJJcUhVM0RhSDRIVXAwSVNDeWUyNDcyQUtkZjJldHYwbzZXa01Oc2lMR1poQVE2Y19uSURR0gHbAUFVX3lxTFAyOTJfeWVjc29MTk4tVm5reHVYQWd0ajBzMmJ5a0IzbzVXTldQb3UtYXh0Si04SlpnamVwNjNsNFlQTUp4UTRHWnI0NXNkVkd3WDBWeVhKT0dpWTAxRzZCS2NZTmZadVJ1SDdDN2I2OXkySW8tdDNERGJIUGJPMHNwT29Fa2Y0d1Z5SVdpMk1xYmpzaTBxNG1lZG1OalJMem9RbzNCWDhmOEFtM1dLU0F3LV95eFI1NlJFbjd6VUJyLTEtQVhqX1p2U1FTZlVwLXhKZl9EYUk1RVVmQQ?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T03:35:06.177Z",
+      "addedAt": "2026-11-30T03:53:52.072Z",
       "score": 7,
       "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
+      "foundAt": "2026-11-30T03:52:29.500Z"
     },
     {
-      "id": "siemens-energy-begins-construction-on-new-mississippi-manufacturing-fa",
+      "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
       "cat": "Electrical & Power",
-      "co": "Siemens",
-      "date": "2026-11-28T22:30:00.000Z",
+      "co": "Industry",
+      "date": "2026-11-28T23:56:39.000Z",
       "label": null,
       "region": "na",
       "country": "US",
-      "title": "Siemens Energy Begins Construction on New Mississippi Manufacturing Facility",
-      "body": "Governor Reeves has officially broken ground on a new factory for Siemens Energy located in Mississippi. This development marks the start of construction for the company's latest manufacturing site in the state. The project represents a significant industrial expansion for the energy technology provider within the region.",
-      "why": "New industrial facilities create opportunities for electrical contractors, integrators, and local power infrastructure projects.",
-      "src": "omterra.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmJWVEpzODR5MzBuRm1BQl91dmVpSm1lbXVJZWUzb1NsVlRKUnJUanJtSkMwMl9ZVU9STExjMDRkV01FWVdlcm5VV1dFR3p4R2w5cjRrV0xsVzNIQUl5QlpmZEFmNjk2elNzbjhhandEd1hUVTlxZHBVb2gtM0c0ZFJhd1BaZHFSczFHbElNdjdQQWlKUXRJcDlhdHpad3BPYmNmeHI5RUJXUXdkdEpkOS1wbTZ0NENuVE9DVEhSSFNzUFBSQ3pjWnhn?oc=5",
+      "title": "Data Center Expansion Expected to Drive ERCOT Power Demand Higher by 2030s",
+      "body": "ERCOT anticipates a significant increase in electricity requirements throughout the 2030s. This projected surge in power demand is primarily attributed to the rapid growth of data centers within the region. The trend highlights upcoming challenges and opportunities for managing electrical loads as digital infrastructure continues to expand across the grid.",
+      "why": "Increased data center growth signals upcoming demand for grid upgrades and large-scale electrical infrastructure projects.",
+      "src": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM191RzRRSjZTN2R1X2Z3cTkzTW50U1VOUXd3VmYtS0N6Z2lsWHhTUzl4ZjEwR0UyRmk3SUF0WDJlcEtYZm1oMGFxM0V3cmlXbzFqV2hadnJjcWxQUWVNTGM4OVB1VkRyMThoZzIzR2x0SzdoSFRLc25mRVlIQkN6VjNvY0VjWlFQQ2tubF9JcXk5b214MGhRc2NLUHY?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:35:53.118Z",
+      "addedAt": "2026-11-30T03:59:39.596Z",
       "score": 7,
       "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
+      "foundAt": "2026-11-30T03:52:29.500Z"
     },
     {
-      "id": "schneider-electric-secures-10-billion-bond-amid-shelly-board-takeover-",
-      "cat": "Business",
-      "co": "Schneider",
-      "date": "2026-11-28T15:53:53.000Z",
+      "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",
+      "cat": "Cybersecurity",
+      "co": "Industry",
+      "date": "2026-11-28T08:02:26.000Z",
       "label": null,
       "region": "global",
-      "title": "Schneider Electric Secures $10 Billion Bond Amid Shelly Board Takeover Approval",
-      "body": "Schneider Electric has successfully finalized $10 billion in bond financing. This financial move coincides with the Shelly board of directors expressing support for the terms of a takeover. The company is securing significant capital while navigating major corporate restructuring and acquisition developments as reported by ad-hoc-news.de.",
-      "why": "Major financial moves by Schneider Electric impact global supply chains and industry stability.",
-      "src": "ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeHY0UFpFb3M0bEJ4a05ZTHllTDBkRmowN2lzUXF6MEh5ZWE2V2RLM0JGM1oxaWhILWF3V3lFeVg5Y1plUi1iMU1kZFkzLXZCbE0zYVI5ZnJodG1qT3QxeG5DOEtsLWx1RnFDWDA5TVo0UFNmVTdqWlJ2V1B0ZXRFcV9uQ2JBWk93czlhbzhNcDF4UEV4emN1LTByNUFhb3dNOG9yTDhfSlVpTU9ZYXZVUmVDMDdRWldBWHVFT2l5R3ZENEFOenRsVVctdkhvclQ2X2p0VXU4VWZ2NEpLQXNPaW5GRk1uVzh2Ymp2VnRMSTNMeXE0?oc=5",
+      "title": "US and EU Strengthen Digital Infrastructure Security and Supply Chain Controls",
+      "body": "Following several hacking incidents, the United States and European Union are implementing stricter security regulations for digital infrastructure. These new rules aim to decrease reliance on Chinese-made equipment. The policy shift focuses on gaining greater control over critical supply chains to protect essential systems from future cyber threats and vulnerabilities.",
+      "why": "Changes in supply chain regulations may impact equipment selection and procurement for infrastructure projects.",
+      "src": "https://economy.ac/",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBITEVzY1dHdTMwYWNRaW9iY2FRcHlBZEloYVVabTBINzlWaURTVi02WWpWQXJXSjZ2Zk5YemZVZFBhdUtLRnJLMzF0ZFZVNEd5VFh5aFdmNA?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:37:28.355Z",
-      "score": 9,
+      "addedAt": "2026-11-30T04:09:02.284Z",
+      "score": 7,
       "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
+      "foundAt": "2026-11-30T03:52:29.500Z"
     },
     {
-      "id": "telangana-requests-massive-funding-for-rdss-and-energy-storage-initiat",
+      "id": "telangana-requests-massive-rdss-funding-and-energy-storage-assistance",
       "cat": "Electrical & Power",
       "co": "Industry",
       "date": "2026-11-28T07:14:27.000Z",
       "label": null,
       "region": "in",
       "country": "IN",
-      "title": "Telangana Requests Massive Funding for RDSS and Energy Storage Initiatives",
-      "body": "The state of Telangana is pursuing ₹25,096 crore in approvals for the Revamped Distribution Sector Scheme. Additionally, regional authorities are requesting central government assistance to develop energy storage projects. These initiatives aim to enhance the power distribution infrastructure and support the integration of storage technologies within the state's electrical grid.",
+      "title": "Telangana Requests Massive RDSS Funding and Energy Storage Assistance",
+      "body": "The state of Telangana is seeking approval for ₹25,096 crore under the RDSS scheme. Additionally, the regional government is requesting central assistance to develop various energy storage projects. These initiatives aim to bolster the local power infrastructure and enhance grid stability through significant financial investment and new storage technologies.",
       "why": "Large-scale grid upgrades and energy storage projects create significant opportunities for electrical contractors and infrastructure specialists.",
       "src": "Munsif News 24x7",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DYzZZa2dTRy13RVFNWmRXVWx3eXVRbjN5T0hqYWpmYUVjaG5xNXhaYTBHMHA5YVp4alplRVpBbHlGUFlfTjk5bTQ5VHR4NU9iYTdndkw4NXRNMElmSWFlX2N5cjlIMlRRcEVubWwzeF9jZEZ3b0E?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:41:25.137Z",
+      "addedAt": "2026-11-30T04:09:17.556Z",
       "score": 7,
       "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
+      "foundAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
@@ -140,52 +122,15 @@
       "region": "na",
       "country": "PK",
       "title": "Pakistan holds inaugural summit focused on operational technology cybersecurity",
-      "body": "Pakistan has organized its first summit dedicated to operational technology cybersecurity. The event aims to enhance the protection of the nation's critical infrastructure. This gathering focuses on securing the industrial systems and technologies that support essential services across the country against potential digital threats.",
-      "why": "Securing critical infrastructure via OT cybersecurity is a vital skill for modern industrial professionals.",
+      "body": "Pakistan has organized its first summit dedicated to operational technology cybersecurity. The event aims to enhance the protection of the nation's critical infrastructure. This gathering focuses on securing the systems that manage essential services and industrial processes against digital threats, marking a significant step for the country's industrial security landscape.",
+      "why": "OT security is vital for protecting industrial control systems and critical infrastructure from cyber attacks.",
       "src": "Daily Times",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdHliYzJZT2kxc2JuU1R0SnRHYXlWTjdCVHQ2NkRvSXVvMlJNWUxOZUowOHNHMTV0cklJc1AyUG9Xb2IzT3p2N0hESlFJM3ZPRUhweDM1Y3o1QmZaaGJ2QjhCRzVEMXRnQW13NWg1dWI3eVU1aFAzcHpVVFR3NDJuaG5BVl9hb3YySW00c2ZRQTVybmtUeGVyVjNsOEx5OTU0cFNOMUF5SkIxSjdFZEtqQ25RTzFJS2pfb01SQnRfUTFuUUVqanRjcDVmOU1tM0RYZklJdG43VU5IR2c?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:41:33.095Z",
+      "addedAt": "2026-11-30T04:09:31.058Z",
       "score": 7,
       "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
-    },
-    {
-      "id": "companies-advised-to-assess-electrical-safety-protocols-before-the-upc",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-11-28T05:00:00.000Z",
-      "label": null,
-      "region": "na",
-      "country": "GB",
-      "title": "Companies advised to assess electrical safety protocols before the upcoming year",
-      "body": "Employers are being encouraged to conduct thorough reviews of electrical safety measures within their workplaces. This guidance comes ahead of the new year to ensure compliance and protection. The recommendation focuses on evaluating current safety standards to mitigate risks in industrial and commercial environments before the next calendar cycle begins.",
-      "why": "Safety compliance and risk assessment are critical responsibilities for electrical contractors and facility managers.",
-      "src": "Yahoo News UK",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkh6c1pFWUN1dF9wQVhqSlJQSld1V2FCUkZ6RVBIUkk1ME1YVG1qQWlrTGxSeEJoa0J3VVVNVGlpTDNudnFiQ0VLR1psaWJDMG1BcmltRmFZS1NGaXNwMzhENEU3eGNBZlJGZ1h0aEpTUktwZHIxMHp1Vnh4WXFUcWYxbllRaTBVb1RESA?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T03:42:12.990Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
-    },
-    {
-      "id": "maxell-all-solid-state-battery-integrated-into-yokogawa-process-automa",
-      "cat": "PLCs & Controls",
-      "co": "Yokogawa",
-      "date": "2026-11-28T04:55:08.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Maxell All-Solid-State Battery Integrated into Yokogawa Process Automation PLCs",
-      "body": "Yokogawa has selected Maxell’s all-solid-state battery technology for use in its programmable logic controllers designed for process automation. This integration brings Maxell's specialized battery hardware into Yokogawa's control systems, targeting the specific power requirements of industrial automation environments through the adoption of this new battery type.",
-      "why": "New battery technology in PLCs can improve reliability and lifespan in industrial control systems.",
-      "src": "Batteries News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN0hwa2M2VlFDZzhhUWN6NHEyck1Tczh6WVdPdXlHZUlVdmpKc25maXJ6R2VvckdIb0liUTh2bTMteE0wRXQxSkpOZFkyY0UydFQ3WjA1NDNOVFlpNnhsWlNtampEVEhLc1REMlU1dEpqaUN6djN6WTNhdDBfdHE5N1ViaVc0aFYyRE5pa1hVbFZIcTItaDRTbXg0R3hXV1BJeUUyQm9GWi0zUlJxd2Y4eGVhQmNHN3pWZEpQdHk1Zy1peEcwb1lTbXBjN001MVpOLWhJ?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T03:42:18.621Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:26:22.973Z"
+      "foundAt": "2026-11-30T03:52:29.500Z"
     }
   ],
   "decided": [
@@ -195,7 +140,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSW1uU0pvOW1uSW80ZVluSWxPLVlvZ3BuZUhPRVRCd1JYWEp3THA4dHk5Z3B3MGNzbWRLTGtqYlZVRmMwYmFRTk5BZGM0STVsYWxwMWRqZml2T3plb3NvbFZ2OHM5eTFjczJxYQ?oc=5",
       "src": "Data Center Dynamics",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
@@ -203,7 +148,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1lhVTltRlNtdGE0NlpUdUNocGNFLXF0anRhLUkxZ0ExNUszc0pMZXVNMFVsQnNjLVVSOGNleEtVdnQzZFQwU3pDenphZFhJWXFKMTFkQlpiby03X1ZicDlLZjNFNTdoUVgyS09FSnplVy16djhrZUt5WWRCT1lmN3lxR1ZlYnVCODBtc2VHZThKZGpPYUhPREcxUlNUZy1FV1ZzNXJyNk9DUnY0OFZyc1RB?oc=5",
       "src": "Foro3D",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum",
@@ -211,7 +156,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWZRZVl2RjRGT1RFNzBQVlVPbFpacFFud1MtWEl6N21MT3NwUG1xUTRzZDFDeV9tT1JnZ2NsLUpadG9WRnlkN1dkSUdNeVdWZW1CMnBfc2FLSl8zU1c5ZGlxNUlfbHV6TS1QN1BCN2dlOWxGMWx5Zk1aTnE1UnBOZDBWWWk2UTd4LUoxam1YUXo5M1U?oc=5",
       "src": "EnergyNow",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
@@ -219,7 +164,7 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeGJrREZUVzZmWG5NTWYxeGJkUG5qMTNsblRHYmZ2LXp1UHA4by1DLWk3NTllWVJjM0ZINmtKNjNTTWVYQnRYN3EtZ0F2cmlqck9hX0tlVkRfMmxDQThLNGViWTRKV00zdUZ2bUprb05wTzFkRnhmNWlRbU1FRlp4eF9wVnFSYkRyc0dRY1hMQWMzclhuSUJZdVhRbTVaU3JwSFZHaVJ6WmcxZ19kemh3WnpGTTJVSm1IbW9QVHNZTGlQbEdfZDU2VFVvc1FSYWJfcllSX0VMVUswUE44UUR5cHFTbXBpa0F0VGNJVld3eTJ0ZV9PZ2ZMNnd3MXA?oc=5",
       "src": "ad-hoc-news.de",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",
@@ -227,7 +172,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDc2MS1CcTNFenYtMW5PNl8yNlZMSjdTQkMwaWtHaFZzUWxCT2tTLW1LUUhvMk8zQXRMS3JsaFBGdmd6bGdCdHI4aHpOaHNNcUNmLWdTZEYxeHpBcFktYXRfUVRvSFlJZTUtak1xbE1VeU04UjhHNlY2T1p3ckwyb04wTm5pVjRiUUcwZzA4bFFFcGI5bkJPWUhMc0o4NGtUc0FNeGN2ZTc2Si1xYzVjVDJlUzBJWnRMcFlEcDg2aU5WR3J2QkE?oc=5",
       "src": "Energy News Beat",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "israel-increases-data-centre-development-to-support-ai-goals",
@@ -235,7 +180,7 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zR3FaQi1RYm4zcVR0YXhWb2t1N0NhcU1HSUhoN0tIYmJnXzJVUXZjTWl1ZmNCdXFaT3l1aDNuazBUUjZ3cmh3NDFpdlFvNERySGZWME9PUHFGbnctN3NqQzVnck1aeGJ1enhwQUYteDNYN1FEZUVFTmFB?oc=5",
       "src": "Oz Arab Media",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "ai-data-center-growth-faces-power-supply-and-public-support-challenges",
@@ -243,7 +188,7 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
       "src": "https://economy.ac/",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
@@ -251,7 +196,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWHRGaHNYS1doRlVDOTM4V3pOMFZkcklDTUh6cHNXWm5ZakRGbE5neWctLUZ5U0tPN1lXM3l6QkxFd2FUX0FGSGR2ZzViVlozWTU3V3FnSzVZVTZ3LUpWSHhGTERIR1Q2amJUbWR4LWpuQWZXaDlGVjFFNDV2ZzJVTENUUHBBeHFyeHJiUmI4Sm9XdlFUUDF0NFgzOUNVRlRSR0lfdHhJOEQwSkJKaWJrQno2aXUtXzkxZHdDMmZxaGZqLWx1QWJfOXBPempBSVhPbmZtSjB3UEM2Z21fRjUyTWEzSWRmMmRtdFFwaWxtRdIB9AFBVV95cUxObTlMM2JWUVBiTXE1eHl1aC12TXo1Znl1M3pZSS1md0tWaTBnY0dUMDVlbnpISGo3ZVFkZm5aM3U3a015STNNOUs0a19lYkh0TW54eExfaVlpMHh4dm5IZU1XZm1KNWJSb2tsY2xSRjNBcTluTmZpZVFpN0hNS3h6ZGtONWFkQUVnWm1DYmhmVzlsMHJQdFZMcjVyNkpKaFdWZENnQnVaWUpTODhxOEJGYU9mcVFFYVpMZHF0a3dxN0NxblFJcnlzcGdSeTc1U0d1QktDY3VzRU9PSzBQSjlLajlJUTZzcC1pZXlHM2tuNmtyRVFv?oc=5",
       "src": "Grice Connect",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
@@ -259,7 +204,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejMtZEV5ZHBLODl3dDNLLThFS093SmdPalRBblIxUTZIUDdKRkVDZHdpNG5QM05oS1NDbVpLZFFYMlRPS2s1RTlWc0ljLTBqNDlyakhndXBYQUU1ajlBTEthbUg4TEw5cUtnYm5DT0w3emdMZ3VmQzhwV25URGN0S05tRWtVSHhwNnRIcjlvblFUN0hGMTloczhqeEdxQ2xDUjc0ZkZpNnJVTTA?oc=5",
       "src": "Engineering News-Record",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow",
@@ -267,7 +212,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDZlMm1lRklIVzFsdjZqS3BIT2VranBEcEJwTUR0UjN6Q1RsakMxQ3J5TkJLNTBmcnVENmxPRU5xc1dmOS1jMTloRzl4VnVLaktHSDBkcEQ4U3FRLV9PUGpqT0g5TEwzMlhTVW5jcW9CbHJDVGlSUmlFVHJlOVFDWmRQVGpLLWV3dWg3UmVxWVBfMWFkTXNnWWFLOA?oc=5",
       "src": "42 Freeway",
       "how": "approved",
-      "at": "2026-11-30T03:26:22.973Z"
+      "at": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
@@ -350,5 +295,5 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-11-30T03:26:22.973Z"
+  "updatedAt": "2026-11-30T03:52:29.500Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:12:29.823Z",
+  "updatedAt": "2026-11-30T22:02:24.090Z",
   "items": [
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -668,7 +668,13 @@
       "src": "Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSW1uU0pvOW1uSW80ZVluSWxPLVlvZ3BuZUhPRVRCd1JYWEp3THA4dHk5Z3B3MGNzbWRLTGtqYlZVRmMwYmFRTk5BZGM0STVsYWxwMWRqZml2T3plb3NvbFZ2OHM5eTFjczJxYQ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "video": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme.mp4",
+      "poster": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme.jpg",
+      "thumb": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme-thumb.jpg",
+      "videoDur": 33.3,
+      "vvideo": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme-vertical.mp4",
+      "vposter": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme-vertical.jpg"
     },
     {
       "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",

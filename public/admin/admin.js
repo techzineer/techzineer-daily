@@ -140,6 +140,7 @@ async function load() {
       trials = tr.json; health = hs.json;
       const [la, lm] = await Promise.all([readFile("data/learn.json", { items: [] }), readFile("data/learn-media.json", { items: {} })]);
       learnAdmin = la.json; learnMedia = lm.json;
+      await loadNewsPending();
       notice("");
     } else {
       $("connText").textContent = "Demo mode"; $("connLamp").className = "lamp";
@@ -150,6 +151,7 @@ async function load() {
       events = await getJSON(`${APP()}/events.json`, { items: [] });
       [trials, health] = await Promise.all([getJSON("demo/source-trials.json", { trials: {} }), getJSON("demo/sources-status.json", { sources: {} })]);
       [learnAdmin, learnMedia] = await Promise.all([getJSON("demo/learn.json", { items: [] }), getJSON("demo/learn-media.json", { items: {} })]);
+      await loadNewsPending();
       const demoPending = await getJSON("demo/events-pending.json", { items: [] });
       events.items = [...(events.items || []), ...(demoPending.items || []).filter(x => !(events.items || []).some(y => y.id === x.id))];
       notice("<b>Demo mode</b> with sample posts. Changes show here but aren't saved. Tap <b>Demo mode</b> at the top to connect your GitHub project.", "");
@@ -157,17 +159,21 @@ async function load() {
   } catch (e) {
     notice(`Couldn't load: ${esc(e.message)}. Check the repository name, branch and access key.`, "err");
   }
-  normalise(); dirty.clear(); updateGuard(); fillCats(); renderAll();
+  normalise(); dirty.clear(); updateGuard(); fillCats();
+  if (location.hash === "#news" || (!load.done && reviewOn() && waitingNews().length)) { load.done = true; go("news"); } else renderAll();
+  load.done = true;
 }
 
 /* ---------- render: shell ---------- */
 function renderAll() { renderAlarms(); renderNavCounts(); renderView(); }
+window.addEventListener("hashchange", () => { if (location.hash === "#news") go("news"); });
 function renderNavCounts() {
   const n = pending().length; $("nApprove").textContent = n || "";
+  $("nNews").textContent = reviewOn() ? (waitingNews().length || "") : "";
   const ne = (events.items || []).filter(x => x.status === "pending").length; $("nEvents").textContent = ne || ""; $("nStories").textContent = news.items.length || ""; $("nSources").textContent = trialsReady() || ""; $("nLearn").textContent = (learnAdmin.items || []).filter(it => learnState(it) === "processing").length || "";
 }
 function renderView() {
-  ({ learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
+  ({ news: () => renderNews(), learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
 }
 function go(v) {
   view = v;
@@ -183,7 +189,8 @@ function alarms() {
   const stale = status.lastRun && Date.now() - Date.parse(status.lastRun) > 3 * 3600e3 && approved().length;
   if (stale) list.push({ lvl: "red", text: `Posting robot last ran ${ago(status.lastRun)}`, go: "overview" });
   if (ready.length) list.push({ lvl: "amber", text: `${ready.length} post${ready.length > 1 ? "s" : ""} ready for you to post by hand`, go: "overview" });
-  const n = pending().length; if (n) list.push({ lvl: "amber", text: `${n} stor${n > 1 ? "ies" : "y"} awaiting your approval`, go: "approvals" });
+  const nn = reviewOn() ? newsUndecided() : 0; if (nn) list.push({ lvl: "amber", text: `${nn} news stor${nn > 1 ? "ies" : "y"} waiting for your approval`, go: "news" });
+  const n = pending().length; if (n) list.push({ lvl: "amber", text: `${n} social post${n > 1 ? "s" : ""} awaiting your approval`, go: "approvals" });
   const ne = (events.items || []).filter(x => x.status === "pending").length; if (ne) list.push({ lvl: "amber", text: `${ne} event${ne > 1 ? "s" : ""} found by the robot to review`, go: "events" });
   const nl = learnFailedCount(); if (nl) list.push({ lvl: "red", text: `${nl} lesson video${nl > 1 ? "s" : ""} couldn't be processed`, go: "learn" });
   const ns = trialsReady(); if (ns) list.push({ lvl: "amber", text: `${ns} new source${ns > 1 ? "s" : ""} ready for your review`, go: "sources" });

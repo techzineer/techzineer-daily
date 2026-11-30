@@ -8,6 +8,12 @@
 <meta name="theme-color" content="#2b3238">
 <title>TechZineer Control Room</title>
 <link rel="icon" href="../icons/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TZ Control">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="admin.css">
 </head>
 <body>
@@ -30,8 +36,9 @@
 <div class="alarms" id="alarms" role="status" aria-live="polite"></div>
 
 <nav class="nav" role="tablist" aria-label="Sections">
+  <button data-view="news">News to approve <span class="n" id="nNews"></span></button>
   <button class="on" data-view="overview">Overview</button>
-  <button data-view="approvals">Approvals <span class="n" id="nApprove"></span></button>
+  <button data-view="approvals">Social posts <span class="n" id="nApprove"></span></button>
   <button data-view="calendar">Calendar</button>
   <button data-view="analytics">Analytics</button>
   <button data-view="events">Events <span class="n" id="nEvents"></span></button>
@@ -68,10 +75,17 @@
     </div>
   </section>
 
+  <!-- NEWS TO APPROVE -->
+  <section class="view" id="view-news" hidden>
+    <div class="bar nbar" id="newsBar"></div>
+    <div id="newsList" class="nlist"></div>
+    <div id="newsDone"></div>
+  </section>
+
   <!-- APPROVALS -->
   <section class="view" id="view-approvals" hidden>
     <div class="bar">
-      <p class="help">New stories wait here. Nothing is posted until you approve it.</p>
+      <p class="help">Social posts wait here. Nothing is posted until you approve it.</p>
       <button class="btn ghost" id="approveAll">Approve all with suggested times</button>
     </div>
     <div id="inbox" class="inbox"></div>
@@ -189,6 +203,7 @@
           <input type="range" id="vpr" min="0" max="8" step="1">
           <small>Each takes about 3 minutes. 0 = text only.</small>
         </div>
+        <div class="line2"><div><b>Review stories before they go live</b><small>New stories wait in News to approve until you publish them</small></div><button class="toggle" role="switch" id="reviewToggle" aria-label="Review stories before they go live"><i></i></button></div>
         <div class="line2"><div><b>Vertical videos</b><small>9:16 copies for Reels, TikTok and Shorts</small></div><button class="toggle" role="switch" id="vertToggle" aria-label="Vertical videos"><i></i></button></div>
       </div>
       <div class="panel pad">
@@ -296,5 +311,6 @@
 <script src="admin-events.js" defer></script>
 <script src="admin-sources.js" defer></script>
 <script src="admin-learn.js" defer></script>
+<script src="admin-news.js" defer></script>
 </body>
 </html>

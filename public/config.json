@@ -12,6 +12,7 @@
     "goatcounter": "",
     "robot": {
         "videosPerRun": 4,
-        "vertical": true
+        "vertical": true,
+        "review": true
     }
 }

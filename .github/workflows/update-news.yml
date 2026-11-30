@@ -2,7 +2,7 @@ name: Update news + videos
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours (UTC)
+    - cron: "17 4,10,16,22 * * *"   # every 6 hours; the 10:17 UTC run (5:17 a.m. Toronto, 6:17 in summer) sends the morning email
   workflow_dispatch:         # "Run workflow" button; the admin dashboard also uses it to republish
     inputs:
       publish_only:
@@ -118,6 +118,13 @@ jobs:
         run: |
           ./scripts/cf-prepare.sh public cfdist
           npx --yes wrangler@4 deploy --message "Auto update $(date -u +'%Y-%m-%d %H:%M')"
+
+      - name: Morning email when stories are waiting for approval
+        if: ${{ !inputs.publish_only }}
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python3 scripts/notify.py
 
       - name: Save news and social queue to the repo (text only, videos stay on Cloudflare)
         run: |

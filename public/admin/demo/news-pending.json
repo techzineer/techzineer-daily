@@ -1,0 +1,68 @@
+{
+  "updatedAt": "2026-11-29T19:09:30Z",
+  "items": [
+    {
+      "id": "siemens-adds-ai-assistant-to-tia-portal-demo",
+      "cat": "PLCs & Controls",
+      "co": "Siemens",
+      "date": "2026-11-29T14:09:30Z",
+      "region": "global",
+      "title": "Siemens adds an AI engineering assistant to TIA Portal",
+      "body": "Siemens says its TIA Portal now includes an AI assistant that can draft PLC code blocks, explain existing logic and suggest fixes for common faults. Engineers review every suggestion before download. The feature arrives first for S7-1500 projects, with S7-1200 support planned next year.",
+      "why": "Could cut programming time for integrators and maintenance teams.",
+      "src": "Control Engineering",
+      "url": "https://www.controleng.com/",
+      "image": "",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-11-29T19:09:30Z"
+    },
+    {
+      "id": "eaton-to-build-switchgear-plant-in-ontario-demo",
+      "cat": "Electrical & Power",
+      "co": "Eaton",
+      "date": "2026-11-29T10:09:30Z",
+      "region": "na",
+      "country": "CA",
+      "title": "Eaton plans new switchgear plant in Ontario",
+      "body": "Eaton announced plans for a medium-voltage switchgear plant in southern Ontario to serve utilities and data centres. The company expects production to start in 2028 and says the site will add about 300 jobs. Lead times for switchgear have stretched past a year across North America.",
+      "why": "More local supply could shorten switchgear lead times for Canadian projects.",
+      "src": "Electrical Business",
+      "url": "https://www.ebmag.com/",
+      "image": "https://techzineer.com/icons/icon-512.png",
+      "score": 8,
+      "status": "waiting",
+      "foundAt": "2026-11-29T19:09:30Z"
+    },
+    {
+      "id": "abb-launches-compact-vfd-for-pumps-demo",
+      "cat": "Drives & Motors",
+      "co": "ABB",
+      "date": "2026-11-29T04:09:30Z",
+      "region": "global",
+      "title": "ABB launches compact drive for pumps and fans",
+      "body": "ABB released a compact variable speed drive for pumps and fans from 0.75 to 22 kW. It includes built-in pump cleaning, dry-run protection and Modbus and BACnet as standard. ABB says the smaller frame fits tight panels and installs faster than its previous range.",
+      "why": "A direct competitor in the HVAC and water drive market.",
+      "src": "Plant Engineering",
+      "url": "https://www.plantengineering.com/",
+      "image": "",
+      "score": 8,
+      "status": "waiting",
+      "foundAt": "2026-11-29T19:09:30Z"
+    }
+  ],
+  "decided": [
+    {
+      "id": "x",
+      "title": "Rockwell Automation reports 7% core sales growth",
+      "how": "approved",
+      "at": "2026-11-28T22:09:30Z"
+    },
+    {
+      "id": "y",
+      "title": "Industrial stocks to watch as rates stay high",
+      "how": "rejected",
+      "at": "2026-11-28T22:09:30Z"
+    }
+  ]
+}

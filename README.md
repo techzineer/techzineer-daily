@@ -76,6 +76,12 @@ Your private dashboard lives at `https://techzineer.com/admin/` (search engines 
 2. Repository access: only your app's repository. Permissions: **Contents: Read and write** and **Actions: Read and write**. Set an expiry, e.g. 90 days.
 3. Open the dashboard, tap **Connect**, enter `your-name/your-repo` and paste the token. It's stored only in that browser; tap Connect → Disconnect to wipe it.
 
+**Approve news before it goes live (on by default)**
+- New stories wait under **News to approve**. Tap ✓ Approve or ✕ Skip (tap a headline or summary to fix it), then **Publish**. Approved stories go live in about 5–10 minutes; skipped ones never come back; undecided ones expire after 3 days.
+- Switch it off under **Robots & app → Review stories before they go live** to publish automatically again.
+- **Phone icon:** open techzineer.com/admin in Safari → Share → **Add to Home Screen**. Connect once inside the icon (it keeps its own storage).
+- **Morning email:** the 5:17 a.m. (Toronto) run emails you when stories are waiting. Set up once: turn on 2-Step Verification for the Gmail account, create an app password at myaccount.google.com/apppasswords, then add two GitHub secrets: **`GMAIL_ADDRESS`** (e.g. techzineer@gmail.com) and **`GMAIL_APP_PASSWORD`** (the 16 letters). Optional **`NOTIFY_TO`** sends it to another address.
+
 **Using it**
 - **Remove** a story and pick a reason (Not relevant, Company request, Inaccurate, Duplicate, Other) with an optional note. Removed stories never come back.
 - Tick "Also block all stories about…" to stop a company's news entirely, or add rules for companies, news sources or keywords in **Block rules**.

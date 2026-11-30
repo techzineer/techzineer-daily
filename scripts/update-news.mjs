@@ -16,11 +16,14 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const NEWS_FILE = process.env.NEWS_FILE || path.join(ROOT, "public", "news.json");
 const FEEDS_FILE = process.env.FEEDS_FILE || path.join(ROOT, "scripts", "feeds.json");
 const BLOCK_FILE = process.env.BLOCK_FILE || path.join(ROOT, "public", "blocklist.json");
+const PENDING_FILE = process.env.PENDING_FILE || path.join(ROOT, "data", "news-pending.json");   // stories waiting for your approval
+const CONFIG_FILE = process.env.CONFIG_FILE || path.join(ROOT, "public", "config.json");
 const HEALTH_FILE = process.env.HEALTH_FILE || path.join(ROOT, "data", "sources-status.json");   // per-source health for the Control room
 
 // AI for summaries: see scripts/ai.mjs (free Cloudflare Workers AI by default; Claude if ANTHROPIC_API_KEY is set).
 const DRY_RUN = !!process.env.DRY_RUN;
 const MIN_SCORE = +(process.env.MIN_SCORE || 7);       // AI usefulness score (0-10) a story needs to be published
+const PENDING_DAYS = 3, MAX_WAITING = 40;               // unapproved stories expire after 3 days; at most 40 wait at once
 const MAX_NEW_PER_RUN = +(process.env.MAX_NEW || 10);   // caps API cost per run
 const MAX_AGE_DAYS = 4;                                  // ignore older feed items
 const KEEP_DAYS = 21, KEEP_MAX = 80, KEEP_MIN = 20;      // how much history the app keeps
@@ -199,25 +202,48 @@ async function main() {
   const bl = await loadBlocklist();
   const current = JSON.parse(await fs.readFile(NEWS_FILE, "utf8").catch(() => '{"items":[]}'));
   const existing = current.items || [];
+
+  // Review mode (Control room > Robots & app): new stories wait in data/news-pending.json until you approve them
+  const cfg = JSON.parse(await fs.readFile(CONFIG_FILE, "utf8").catch(() => "{}"));
+  const review = cfg.robot?.review !== false;
+  const pend = JSON.parse(await fs.readFile(PENDING_FILE, "utf8").catch(() => '{"items":[],"decided":[]}'));
+  pend.items = Array.isArray(pend.items) ? pend.items : []; pend.decided = Array.isArray(pend.decided) ? pend.decided : [];
+  const nowIso = new Date().toISOString(), approvedNow = [];
+  const remember = (st, how) => pend.decided.unshift({ id: st.id, title: st.title, url: st.url, src: st.src, how, at: nowIso });
+  pend.items = pend.items.filter(st => {
+    if (st.status === "approved" || (!review && st.status !== "rejected")) {          // approved (or review switched off): publish it
+      const { status, foundAt, decidedAt, score, ...story } = st;
+      story.addedAt = nowIso; approvedNow.push(sanitize(story)); remember(st, "approved"); return false;
+    }
+    if (st.status === "rejected") { remember(st, "rejected"); return false; }
+    if (Date.now() - Date.parse(st.foundAt || 0) > PENDING_DAYS * 864e5) { remember(st, "expired"); return false; }
+    return true;
+  });
+  pend.decided = pend.decided.slice(0, 400);
+  if (approvedNow.length) log(`${approvedNow.length} stories you approved are going live`);
+  const known = [...existing, ...approvedNow, ...pend.items, ...pend.decided];
+
   const candidates = await readFeeds();
   log(`${candidates.length} candidate items from feeds`);
 
   // Drop anything we already have, and duplicates within this batch
   const fresh = [];
   for (const c of candidates) {
-    if (existing.some(e => e.url === c.link || similar(e.title, c.title))) continue;
+    if (known.some(e => e.url === c.link || similar(e.title, c.title))) continue;
     if (fresh.some(f => similar(f.title, c.title))) continue;
     fresh.push(c);
   }
   log(`${fresh.length} new stories after de-duplication`);
   if (DRY_RUN) { fresh.slice(0, 15).forEach(f => log("  •", f.title, "—", f.src)); return; }
-  if (!aiAvailable()) { log("No AI available: add the CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN secrets."); return; }
-  log(`summaries by ${aiName()}`);
 
   const added = [];
+  const room = review ? Math.max(0, Math.min(MAX_NEW_PER_RUN, MAX_WAITING - pend.items.length)) : MAX_NEW_PER_RUN;
+  if (!aiAvailable()) log("No AI available: add the CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN secrets.");
+  else if (!room) log(`${pend.items.length} stories already waiting for your approval: not adding more until you decide`);
+  else log(`summaries by ${aiName()}${review ? " (new stories wait for your approval)" : ""}`);
   let aiFails = 0;
-  for (const item of fresh) {
-    if (added.length >= MAX_NEW_PER_RUN) break;
+  for (const item of (aiAvailable() && room ? fresh : [])) {
+    if (added.length >= room) break;
     const junk = junkTitle(item.title);
     if (junk) { log(`  - skipped (${junk}): ${item.title.slice(0, 70)}`); continue; }
     try {
@@ -240,6 +266,8 @@ async function main() {
       sanitize(story);
       if (blocked(bl, story)) { log(`  - blocked by your rules: ${story.title.slice(0, 60)}`); continue; }
       if (!story.url) { log(`  - skipped (unsafe link): ${item.title.slice(0, 60)}`); continue; }
+      if (known.some(e => e.url === story.url || similar(e.title, story.title))) { log(`  - already have: ${story.title.slice(0, 60)}`); continue; }
+      story.score = score;
       added.push(story);
       log(`  + ${story.cat.padEnd(16)} ${story.title}`);
     } catch (e) {
@@ -252,12 +280,23 @@ async function main() {
   // Merge, sort newest first, trim old stories
   const cutoff = Date.now() - KEEP_DAYS * 864e5;
   const dateOf = n => new Date(n.date || n.addedAt || 0).getTime();
-  let all = [...added, ...existing].filter(st => !blocked(bl, st)).sort((a, b) => dateOf(b) - dateOf(a));
+  let toPublish = added;
+  if (review) {
+    pend.items.push(...added.map(st => ({ ...st, status: "waiting", foundAt: nowIso })));
+    toPublish = [];
+  }
+  toPublish = toPublish.map(({ score, ...st }) => st);
+  pend.updatedAt = nowIso;
+  await fs.mkdir(path.dirname(PENDING_FILE), { recursive: true });
+  await fs.writeFile(PENDING_FILE, JSON.stringify(pend, null, 2) + "\n");
+
+  let all = [...approvedNow, ...toPublish, ...existing].filter(st => !blocked(bl, st)).sort((a, b) => dateOf(b) - dateOf(a));
   for (const st of all) { const t = tintFor(st.co) || tintFor(String(st.src || "").split(/[\/|·]/)[0].trim()); if (t) st.tint = t; else delete st.tint; }   // company colours for cards and videos
   all = all.filter((n, i) => i < KEEP_MIN || dateOf(n) >= cutoff).slice(0, KEEP_MAX);
 
   await fs.writeFile(NEWS_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), items: all }, null, 2) + "\n");
-  log(`done: ${added.length} added, ${all.length} stories in the app`);
+  log(review ? `done: ${added.length} new waiting for approval (${pend.items.length} waiting in total), ${approvedNow.length} published, ${all.length} stories in the app`
+             : `done: ${added.length} added, ${all.length} stories in the app`);
 }
 
 main().catch(e => { console.error(e); process.exit(1); });

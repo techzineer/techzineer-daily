@@ -8,6 +8,7 @@ function renderControls() {
   const r = config.robot || (config.robot = { videosPerRun: 4, vertical: true });
   $("vpr").value = r.videosPerRun ?? 4; $("vprVal").textContent = r.videosPerRun ?? 4;
   $("vertToggle").setAttribute("aria-checked", String(r.vertical !== false));
+  $("reviewToggle").setAttribute("aria-checked", String(r.review !== false));
 
   // breaking news
   const b = config.breaking || {}, live = b.id && (!b.until || Date.parse(b.until) > Date.now()), story = news.items.find(n => n.id === b.id);
@@ -47,7 +48,7 @@ function renderControls() {
   $("gcCode").value = config.goatcounter || "";
   $("addrNote").innerHTML = conn?.site
     ? `This Control room has its own address and reads the app from <b>${esc(conn.site)}</b>.`
-    : `It's at <b>your-app/admin</b> now. For its own address: in Netlify, create a second site, copy its <b>Project ID</b> into a GitHub secret named <code>NETLIFY_ADMIN_SITE_ID</code>, and press <b>Fetch news now</b>. The Control room then moves to the new address and leaves the app site. Open it and fill in <b>App address</b> under Connect.`;
+    : `It's at <b>techzineer.com/admin</b>. On your phone, open it in Safari and tap Share, then <b>Add to Home Screen</b> for a one-tap icon.`;
 }
 
 document.addEventListener("input", e => {
@@ -61,6 +62,7 @@ document.addEventListener("input", e => {
 });
 document.addEventListener("click", async e => {
   const t = e.target, at = s => t.closest(s); let el;
+  if (t.closest("#reviewToggle")) { config.robot.review = config.robot.review === false; markDirty("config"); renderNavCounts(); return renderControls(); }
   if (t.closest("#vertToggle")) { config.robot.vertical = config.robot.vertical === false; markDirty("config"); return renderControls(); }
   if (at("[data-bannertoggle]")) { config.banner.on = !config.banner.on; markDirty("config"); return renderControls(); }
   if ((el = at("[data-bnkind]"))) { config.banner.kind = el.dataset.bnkind; markDirty("config"); return renderControls(); }

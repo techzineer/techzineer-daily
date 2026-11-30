@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:04:58.135Z",
+  "updatedAt": "2026-11-30T05:36:01.467Z",
   "items": [
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -374,7 +374,7 @@
       "video": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi.mp4",
       "poster": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi.jpg",
       "thumb": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-thumb.jpg",
-      "videoDur": 39.0,
+      "videoDur": 39,
       "vvideo": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.mp4",
       "vposter": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.jpg"
     },
@@ -392,7 +392,13 @@
       "src": "DongA Science",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdjNOOTd6VFFLUFFSVUZQdU5Hb1pjRGY0ODNUSndtakdiYjIzQTRlUTQ4SFBjZ3gzQUxndlBZcVpVNDVsU1VoQUp6enRaNlRaNnpMaw?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T02:03:21.716Z"
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "video": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae.mp4",
+      "poster": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae.jpg",
+      "thumb": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-thumb.jpg",
+      "videoDur": 38.5,
+      "vvideo": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.mp4",
+      "vposter": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.jpg"
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
@@ -407,7 +413,13 @@
       "src": "XenoSpectrum",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMjBHWkUwUlNzOTZYMlZrV1dPSVlxcFhCMXRQUjBkbnBxU1lZNUZ2LWhNOFUyX28tbTFZLS02MkhtTzY1MTZqTEswTUpwOGphTWFZQ3dSSS1hS2RTM1NmVmJMTVFzZHlxM1JZ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T02:03:21.716Z"
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "video": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti.mp4",
+      "poster": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti.jpg",
+      "thumb": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-thumb.jpg",
+      "videoDur": 36.7,
+      "vvideo": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.mp4",
+      "vposter": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.jpg"
     },
     {
       "id": "south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
@@ -423,7 +435,13 @@
       "src": "Engineering News-Record",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejMtZEV5ZHBLODl3dDNLLThFS093SmdPalRBblIxUTZIUDdKRkVDZHdpNG5QM05oS1NDbVpLZFFYMlRPS2s1RTlWc0ljLTBqNDlyakhndXBYQUU1ajlBTEthbUg4TEw5cUtnYm5DT0w3emdMZ3VmQzhwV25URGN0S05tRWtVSHhwNnRIcjlvblFUN0hGMTloczhqeEdxQ2xDUjc0ZkZpNnJVTTA?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "video": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat.mp4",
+      "poster": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat.jpg",
+      "thumb": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat-thumb.jpg",
+      "videoDur": 38.6,
+      "vvideo": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat-vertical.mp4",
+      "vposter": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat-vertical.jpg"
     },
     {
       "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
@@ -439,7 +457,13 @@
       "src": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM191RzRRSjZTN2R1X2Z3cTkzTW50U1VOUXd3VmYtS0N6Z2lsWHhTUzl4ZjEwR0UyRmk3SUF0WDJlcEtYZm1oMGFxM0V3cmlXbzFqV2hadnJjcWxQUWVNTGM4OVB1VkRyMThoZzIzR2x0SzdoSFRLc25mRVlIQkN6VjNvY0VjWlFQQ2tubF9JcXk5b214MGhRc2NLUHY?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z"
+      "addedAt": "2026-11-30T05:04:48.053Z",
+      "video": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2.mp4",
+      "poster": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2.jpg",
+      "thumb": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2-thumb.jpg",
+      "videoDur": 35.7,
+      "vvideo": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2-vertical.mp4",
+      "vposter": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2-vertical.jpg"
     },
     {
       "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",

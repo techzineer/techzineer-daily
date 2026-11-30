@@ -1,1 +1,17 @@
-{"items":{}}
+{
+  "items": {
+    "pnp-vs-npn-sensors-s1": {
+      "status": "ready",
+      "failedFor": "first",
+      "error": "",
+      "at": "2026-11-30T16:16:46Z",
+      "video": "studio/pnp-vs-npn-sensors-s1.mp4",
+      "poster": "studio/pnp-vs-npn-sensors-s1.jpg",
+      "dur": 45.5,
+      "size": 8370022,
+      "renderedFor": "2026-11-30T16:30:00Z",
+      "renderedAt": "2026-11-30T16:21:26Z"
+    }
+  },
+  "updatedAt": "2026-11-30T16:21:29Z"
+}

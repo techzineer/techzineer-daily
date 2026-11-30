@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- TechZineer Video studio: draws one frame of a lesson video for any time t (seconds).
+     scripts/studio_render.py loads this page, calls setup(spec) once, then render(t) for every frame. -->
+<style>
+@font-face{font-family:Plate;src:url(../fonts/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Fira;font-weight:400;src:url(../fonts/FiraSans-Regular.ttf)}
+@font-face{font-family:Fira;font-weight:600;src:url(../fonts/FiraSans-SemiBold.ttf)}
+@font-face{font-family:Fira;font-weight:700;src:url(../fonts/FiraSans-Bold.ttf)}
+html,body{margin:0;background:#000}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Fira,sans-serif;color:#eef3fb;
+  background:radial-gradient(circle at 50% 38%,#18345a 0,#0e1a2b 900px)}
+#grid{position:absolute;inset:-80px;background-image:linear-gradient(rgba(142,166,196,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(142,166,196,.07) 1px,transparent 1px);background-size:60px 60px}
+#top{position:absolute;left:60px;right:60px;top:64px;display:flex;align-items:center;justify-content:space-between}
+#brand{display:flex;align-items:center;gap:14px;font-family:Plate;font-size:34px;letter-spacing:.01em}
+#brand i{display:inline-block;width:46px;height:46px}
+#topic{font-size:26px;font-weight:700;color:#0e1a2b;background:#ffb020;padding:8px 18px;border-radius:30px}
+#head{position:absolute;left:60px;right:60px;top:170px;height:160px;display:flex;align-items:center}
+#head h1{margin:0;font-family:Plate;font-size:64px;line-height:1.04;letter-spacing:-.01em}
+#stagewrap{position:absolute;left:60px;top:350px;width:960px;height:960px}
+#stage{width:960px;height:960px;transform-origin:50% 50%}
+#cap{position:absolute;left:70px;right:70px;top:1360px;height:300px;display:flex;align-items:center;justify-content:center;text-align:center}
+#cap p{margin:0;font-size:58px;font-weight:700;line-height:1.22;text-shadow:0 4px 18px rgba(0,0,0,.55)}
+#cap span{display:inline-block;margin:0 .13em;transition:none}
+#cap span.on{color:#ffb020;transform:scale(1.08)}
+#cap span.done{color:#eef3fb}
+#cap span.next{color:rgba(238,243,251,.55)}
+#bar{position:absolute;left:60px;right:60px;bottom:70px;height:10px;border-radius:6px;background:rgba(255,255,255,.12)}
+#bar b{display:block;height:100%;border-radius:6px;background:#ffb020}
+#url{position:absolute;left:0;right:0;bottom:100px;text-align:center;font-size:28px;font-weight:600;color:#9fb3cc}
+#sweep{position:absolute;top:0;bottom:0;width:240px;background:linear-gradient(90deg,transparent,rgba(255,176,32,.28),transparent);left:-300px}
+#ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;background:radial-gradient(circle at 50% 45%,#1b375c 0,#0e1a2b 900px)}
+#ov .d{width:420px;height:420px}
+#ov h2{font-family:Plate;font-size:84px;margin:40px 60px 10px;line-height:1.02}
+#ov p{font-size:40px;font-weight:600;color:#9fb3cc;margin:10px 60px}
+#ov .pill{margin-top:34px;font-size:40px;font-weight:700;background:#ffb020;color:#0e1a2b;padding:16px 38px;border-radius:60px}
+</style></head><body>
+<div id="v">
+  <div id="grid"></div>
+  <div id="top"><div id="brand"><i id="mini"></i>TechZineer Learn</div><div id="topic"></div></div>
+  <div id="head"><h1 id="h"></h1></div>
+  <div id="stagewrap"><div id="stage"></div></div>
+  <div id="cap"><p id="c"></p></div>
+  <div id="url">techzineer.com</div>
+  <div id="bar"><b id="pb"></b></div>
+  <div id="sweep"></div>
+  <div id="ov"></div>
+</div>
+<script>
+"use strict";
+const C = { navy:"#0e1a2b", panel:"#16263d", panel2:"#1d3150", line:"#8ea6c4", mist:"#9fb3cc", amber:"#ffb020", green:"#3dd68c", red:"#ff5d5d", white:"#eef3fb", blue:"#5aa9ff" };
+const clamp = (x,a=0,b=1) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+const E = (t, a, b) => ease((t - a) / Math.max(0.001, b - a));
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const lerp = (a,b,p) => a + (b - a) * p;
+let S = null;
+
+/* ---------- small drawing helpers (SVG strings, 960x960 stage) ---------- */
+const txt = (x,y,s,{size=34,fill=C.white,w=700,anchor="middle",op=1,font="Fira"}={}) =>
+  `<text x="${x}" y="${y}" font-family="${font}" font-weight="${w}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" opacity="${op}">${esc(s)}</text>`;
+const box = (x,y,w,h,{fill=C.panel,stroke=C.line,r=22,sw=3,op=1,glow=0}={}) =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" opacity="${op}"${glow ? ` filter="url(#glow)"` : ""}/>`;
+const line = (pts,{stroke=C.line,sw=6,op=1,dash=""}={}) => `<polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${stroke}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"${dash?` stroke-dasharray="${dash}"`:""}/>`;
+function pathLen(pts){ let L=0; for(let i=1;i<pts.length;i++) L+=Math.hypot(pts[i][0]-pts[i-1][0], pts[i][1]-pts[i-1][1]); return L; }
+function pointAt(pts, d){ for(let i=1;i<pts.length;i++){ const seg=Math.hypot(pts[i][0]-pts[i-1][0], pts[i][1]-pts[i-1][1]); if(d<=seg){ const p=d/seg; return [lerp(pts[i-1][0],pts[i][0],p), lerp(pts[i-1][1],pts[i][1],p)]; } d-=seg; } return pts[pts.length-1]; }
+// moving "current" dots along a wire
+function flow(pts, t, {color=C.amber, gap=46, speed=180, r=8, on=1}={}){
+  if (on <= 0) return ""; const L = pathLen(pts); let s = "";
+  for (let d = (t*speed) % gap; d < L; d += gap){ const [x,y] = pointAt(pts, d); s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${on}"/>`; }
+  return s;
+}
+// draw a wire progressively (0..1)
+function wire(pts, p, opts={}){ if (p <= 0) return ""; const L = pathLen(pts); const keep = []; let acc = 0;
+  keep.push(pts[0]); for(let i=1;i<pts.length;i++){ const seg=Math.hypot(pts[i][0]-pts[i-1][0], pts[i][1]-pts[i-1][1]); if(acc+seg <= L*p){ keep.push(pts[i]); acc+=seg; } else { keep.push(pointAt(pts, L*p)); break; } }
+  return line(keep, opts); }
+const pop = (t, a, d=0.35) => { const x = clamp((t-a)/d); return x<=0 ? 0.0001 : x>=1 ? 1 : ease(x) + Math.sin(x*Math.PI)*0.12; };   // grow in with a small overshoot
+const scaleAt = (cx,cy,k,inner) => `<g transform="translate(${cx} ${cy}) scale(${Math.max(0.0001,k)}) translate(${-cx} ${-cy})">${inner}</g>`;
+const hl = (on, t) => on ? 0.55 + 0.45*Math.sin(t*6) : 0;
+function motor(cx, cy, r, ang, label="M"){
+  let s = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${C.panel2}" stroke="${C.line}" stroke-width="4"/>`;
+  for (let i=0;i<3;i++){ const a = ang + i*2*Math.PI/3; s += `<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(a)*r*0.8}" y2="${cy+Math.sin(a)*r*0.8}" stroke="${C.amber}" stroke-width="10" stroke-linecap="round"/>`; }
+  return s + `<circle cx="${cx}" cy="${cy}" r="${r*0.22}" fill="${C.navy}" stroke="${C.amber}" stroke-width="4"/>` + txt(cx, cy+r+46, label, {size:30, fill:C.mist});
+}
+function wave(x,y,w,h,kind,t,{color=C.amber,cycles=2,sw=5,op=1}={}){
+  let pts = []; const n = 120;
+  for (let i=0;i<=n;i++){ const u=i/n, ph = u*cycles*2*Math.PI - t*4; let v;
+    if (kind==="sine") v = Math.sin(ph); else if (kind==="square") v = Math.sign(Math.sin(ph)) || 1; else if (kind==="flat") v = 0.85;
+    else if (kind==="rect") v = Math.abs(Math.sin(ph)); else v = Math.sin(ph);
+    pts.push([x + u*w, y - v*h/2]); }
+  if (kind==="pwm"){ // PWM pulses whose width follows a sine
+    let d=""; const k = 26; for(let i=0;i<k;i++){ const u0=i/k, duty=0.5+0.45*Math.sin(u0*cycles*2*Math.PI - t*4); const x0=x+u0*w, x1=x0+duty*w/k;
+      d += `M${x0} ${y+h/2} L${x0} ${y-h/2} L${x1} ${y-h/2} L${x1} ${y+h/2} `; }
+    return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${sw-1}" opacity="${op}"/>` + line(pts.map(([a,b])=>[a, y-(y-b)*0.75]), {stroke:C.green, sw:4, op:0.9});
+  }
+  return line(pts, {stroke:color, sw, op});
+}
+function dial(S2, arc=0.78, spin=0){ const cx=S2/2,R=S2*0.46,r=S2*0.34; let t="";
+  for(let i=0;i<60;i++){const a=i/60*2*Math.PI,l=i%5?S2*0.028:S2*0.06;t+=`<line x1="${cx+Math.sin(a)*R}" y1="${cx-Math.cos(a)*R}" x2="${cx+Math.sin(a)*(R-l)}" y2="${cx-Math.cos(a)*(R-l)}" stroke="#8ea6c4" stroke-width="${i%5?S2*0.008:S2*0.016}" stroke-linecap="round" opacity="${i%5?.5:1}"/>`}
+  const e=clamp(arc,0.001,0.999)*2*Math.PI;
+  return `<svg viewBox="0 0 ${S2} ${S2}" width="100%" height="100%"><g transform="rotate(${spin} ${cx} ${cx})">${t}</g><circle cx="${cx}" cy="${cx}" r="${r}" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="${S2*0.055}"/><path d="M${cx} ${cx-r} A${r} ${r} 0 ${arc>0.5?1:0} 1 ${cx+Math.sin(e)*r} ${cx-Math.cos(e)*r}" fill="none" stroke="#ffb020" stroke-width="${S2*0.055}" stroke-linecap="round"/><g transform="translate(${cx-S2*0.18} ${cx-S2*0.18}) scale(${S2*0.36/24})"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#ffb020"/></g></svg>`; }
+
+/* ---------- scene drawers: (visual params, local time lt, duration d) -> SVG body ---------- */
+const DRAW = {
+  title(v, lt, d){
+    const k = pop(lt, 0.05, 0.5);
+    return scaleAt(480, 330, k, `<g transform="translate(300 150)">${dial(360, E(lt,0.1,1.2)*0.78, 0).replace('<svg','<svg width="360" height="360"')}</g>`) +
+      txt(480, 660, v.kicker || "In 60 seconds", {size:44, fill:C.amber, op:E(lt,0.4,0.9)}) +
+      wrapText(v.headline || S.title, 480, 750, 820, 62, {font:"Plate", w:400, op:E(lt,0.6,1.1)});
+  },
+  bullets(v, lt, d){
+    const items = (v.items || []).slice(0, 5); const step = Math.max(0.5, (d*0.8)/Math.max(1, items.length)); let s = "";
+    items.forEach((it, i) => { const a = 0.2 + i*step, p = E(lt, a, a+0.45), y = 120 + i*165;
+      s += `<g transform="translate(${lerp(120,0,p)} 0)" opacity="${p}">${box(40, y, 880, 130, {fill:C.panel, stroke: p>0.99 && lt < a+step ? C.amber : C.line, r:26})}
+        <circle cx="120" cy="${y+65}" r="34" fill="${C.amber}"/><path d="M103 ${y+66} l12 13 l24 -26" fill="none" stroke="${C.navy}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        ${wrapText(it, 190, y+56, 700, 38, {anchor:"start", size:38})}</g>`; });
+    return s;
+  },
+  compare(v, lt, d){
+    const L = v.left || {}, R = v.right || {}; const pl = E(lt,0.1,0.6), pr = E(lt,0.35,0.85), vs = pop(lt, 0.8, 0.4);
+    const col = (o, x, p, color) => `<g transform="translate(${(x<480?-1:1)*lerp(220,0,p)} 0)" opacity="${p}">${box(x, 60, 420, 840, {fill:C.panel, stroke:color, sw:4, r:30})}
+      ${txt(x+210, 150, o.title || "", {size:50, fill:color, font:"Plate", w:400})}
+      ${(o.points||[]).slice(0,4).map((pt,i)=>{ const pp=E(lt, 1.0+i*0.45, 1.4+i*0.45); return `<g opacity="${pp}">${wrapText("• "+pt, x+36, 250+i*155, 350, 34, {anchor:"start", size:34})}</g>`; }).join("")}</g>`;
+    return col(L, 30, pl, C.blue) + col(R, 510, pr, C.amber) + scaleAt(480, 480, vs, `<circle cx="480" cy="480" r="62" fill="${C.navy}" stroke="${C.white}" stroke-width="5"/>${txt(480, 497, "VS", {size:46, font:"Plate", w:400})}`);
+  },
+  sensor(v, lt, d){
+    const pnp = String(v.kind || "PNP").toUpperCase() !== "NPN"; const det = E(lt, 0.6, 1.4), on = det > 0.95 ? 1 : 0;
+    const top = 150, bot = 820; let s = "";
+    s += line([[60,top],[900,top]], {stroke:C.red, sw:8}) + txt(70, top-22, "+24 V", {anchor:"start", fill:C.red, size:34});
+    s += line([[60,bot],[900,bot]], {stroke:C.blue, sw:8}) + txt(70, bot+52, "0 V", {anchor:"start", fill:C.blue, size:34});
+    // sensor body (cylinder facing left), target slides in
+    s += box(150, 400, 240, 150, {fill:C.panel2, r:20}) + `<rect x="120" y="420" width="30" height="110" rx="8" fill="${on?C.amber:C.line}"/>` + txt(270, 485, pnp ? "PNP" : "NPN", {size:44, font:"Plate", w:400}) + txt(270, 525, "sensor", {size:26, fill:C.mist});
+    s += `<rect x="${lerp(-120, 30, det)}" y="430" width="70" height="90" rx="6" fill="#c9d3dc"/>` + txt(lerp(-85,65,det), 560, "metal", {size:24, fill:C.mist});
+    s += `<circle cx="372" cy="418" r="11" fill="${on?C.amber:"#3a4a60"}"/>`;
+    // wires: brown +, blue 0 V, black output
+    s += line([[220,400],[220,top]], {stroke:"#a0522d", sw:7}) + line([[320,550],[320,bot]], {stroke:C.blue, sw:7});
+    const load = [640, 360, 200, 250];
+    s += box(load[0], load[1], load[2], load[3], {fill:C.panel, stroke:on?C.amber:C.line, sw:4}) + txt(740, 455, "PLC", {size:40, font:"Plate", w:400}) + txt(740, 500, "input", {size:30, fill:C.mist}) +
+      `<circle cx="740" cy="560" r="16" fill="${on?C.amber:"#3a4a60"}"/>`;
+    const out = [[390,475],[560,475],[560,load[1]+125],[load[0],load[1]+125]];
+    s += line(out, {stroke:"#111", sw:9}) + line(out, {stroke:"#444", sw:5});
+    if (pnp){ s += line([[740,load[1]+load[3]],[740,bot]], {stroke:C.blue, sw:7});
+      s += flow([[220,top],[220,400]], lt, {on}) + flow(out, lt, {on}) + flow([[740,load[1]+load[3]],[740,bot]], lt, {on});
+      s += txt(480, 930, "Sourcing: switches +24 V to the input", {size:36, fill:C.amber, op:E(lt,1.4,1.9)}); }
+    else { s += line([[740,load[1]],[740,top]], {stroke:C.red, sw:7});
+      s += flow([[740,top],[740,load[1]]], lt, {on}) + flow([...out].reverse(), lt, {on}) + flow([[320,550],[320,bot]], lt, {on});
+      s += txt(480, 930, "Sinking: switches the input to 0 V", {size:36, fill:C.amber, op:E(lt,1.4,1.9)}); }
+    return s;
+  },
+  vfd(v, lt, d){
+    const hz = clamp(+v.hz || 50, 0, 120), hiS = String(v.highlight || v.stage || "").toLowerCase(); let s = "";
+    const blocks = [["ac","AC in",30],["rect","Rectifier",215],["dc","DC bus",400],["inv","Inverter",585],["mot","Motor",770]];
+    blocks.forEach(([k,label,x], i) => { const p = E(lt, 0.15+i*0.3, 0.55+i*0.3); const lit = hiS && (hiS.includes(k) || (k==="rect"&&hiS.includes("rectif")) || (k==="inv"&&hiS.includes("invert")) || hiS==="all");
+      if (k === "mot") { s += `<g opacity="${p}">${motor(850, 330, 80, lt * hz * 0.25, `${Math.round(lerp(0,hz,E(lt,1.6,d*0.8)))} Hz`)}</g>`; return; }
+      s += `<g opacity="${p}">${box(x, 230, 160, 200, {fill:C.panel, stroke: lit ? C.amber : C.line, sw: lit ? 6 : 3, op:1})}${txt(x+80, 470, label, {size:30, fill: lit ? C.amber : C.white})}`;
+      if (k==="ac") s += wave(x+15, 330, 130, 90, "sine", lt, {cycles:2, color:C.blue});
+      if (k==="rect") s += wave(x+15, 330, 130, 90, "rect", lt, {cycles:2});
+      if (k==="dc") s += `<line x1="${x+20}" y1="300" x2="${x+140}" y2="300" stroke="${C.green}" stroke-width="6"/>` + `<rect x="${x+55}" y="330" width="50" height="60" rx="6" fill="none" stroke="${C.line}" stroke-width="4"/>` + txt(x+80, 372, "C", {size:28, fill:C.mist});
+      if (k==="inv") s += wave(x+12, 330, 136, 90, "pwm", lt, {cycles:1.5});
+      s += `</g>`; if (lit) s += box(x-8, 222, 176, 216, {fill:"none", stroke:C.amber, sw:3, op:hl(1,lt)});
+      if (i < 4) s += flow([[x+160, 330],[x+185, 330]], lt, {on:p, gap:22, r:6}); });
+    // speed graph
+    const gp = E(lt, 1.4, 2.0);
+    s += `<g opacity="${gp}">${box(60, 560, 840, 340, {fill:C.navy, stroke:C.panel2})}${txt(100, 610, "Motor speed follows the frequency", {anchor:"start", size:32, fill:C.mist})}`;
+    const pts = []; for (let i=0;i<=60;i++){ const u=i/60; pts.push([100+u*760, 860 - 210*Math.min(u*1.6,1)*(hz/120)*clamp((lt-1.6)/(d*0.6))]); }
+    s += line(pts, {stroke:C.amber, sw:6}) + txt(860, 650, `${Math.round(hz*clamp((lt-1.6)/(d*0.6)))} Hz`, {anchor:"end", size:48, font:"Plate", w:400, fill:C.amber}) + `</g>`;
+    return s;
+  },
+  plc_scan(v, lt, d){
+    const steps = (v.steps && v.steps.length >= 3 ? v.steps : ["Read inputs","Run program","Write outputs","Housekeeping"]).slice(0,5);
+    const n = steps.length, cx = 480, cy = 450, R = 300, cyc = Math.max(1.2, (d-0.6)/2), cur = Math.floor(((lt-0.4)/cyc*n)) % n; let s = "";
+    s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${C.panel2}" stroke-width="40"/>`;
+    const a0 = ((lt-0.4)/cyc) * 2*Math.PI; const e = Math.max(0, a0 % (2*Math.PI));
+    s += `<path d="M${cx} ${cy-R} A${R} ${R} 0 ${e>Math.PI?1:0} 1 ${cx+Math.sin(e)*R} ${cy-Math.cos(e)*R}" fill="none" stroke="${C.amber}" stroke-width="40" stroke-linecap="round" opacity="${lt>0.4?1:0}"/>`;
+    steps.forEach((st, i) => { const a = (i+0.5)/n*2*Math.PI, x = cx+Math.sin(a)*R, y = cy-Math.cos(a)*R, act = lt > 0.4 && i === cur, k = pop(lt, 0.1+i*0.15, 0.4);
+      s += scaleAt(x, y, k*(act?1.1:1), `${box(x-150, y-58, 300, 116, {fill: act ? C.amber : C.panel, stroke: act ? C.amber : C.line, r:58})}${txt(x, y+12, st, {size:32, fill: act ? C.navy : C.white})}`); });
+    s += txt(cx, cy-10, v.center || "Scan cycle", {size:46, font:"Plate", w:400}) + txt(cx, cy+44, v.time || "repeats every few ms", {size:30, fill:C.mist});
+    return s;
+  },
+  analog(v, lt, d){
+    const lo = +v.rangeLo || 0, hi = +v.rangeHi || 100, unit = v.unit || "%", target = clamp(+v.value || 12, 4, 20);
+    const mA = lerp(4, target, E(lt, 0.8, d*0.7)), eng = lo + (mA-4)/16*(hi-lo); let s = "";
+    s += box(40, 120, 230, 230, {fill:C.panel2, r:115}) + txt(155, 250, v.device || "PT", {size:54, font:"Plate", w:400}) + txt(155, 400, "transmitter", {size:28, fill:C.mist});
+    s += box(690, 110, 230, 250, {fill:C.panel}) + txt(805, 210, "PLC", {size:46, font:"Plate", w:400}) + txt(805, 260, "analog in", {size:28, fill:C.mist});
+    const loop = [[270,200],[690,200]], back = [[690,300],[270,300]];
+    s += line(loop, {stroke:C.red, sw:7}) + line(back, {stroke:C.blue, sw:7}) + flow(loop, lt, {speed: 60+mA*12}) + flow(back, lt, {speed: 60+mA*12});
+    s += box(390, 150, 200, 210, {fill:C.navy, stroke:C.amber, sw:4}) + txt(490, 250, mA.toFixed(1), {size:66, font:"Plate", w:400, fill:C.amber}) + txt(490, 300, "mA", {size:32, fill:C.mist});
+    // scale bar 4..20 mA ↔ range
+    const bx = 80, bw = 800, by = 560, u = (mA-4)/16;
+    s += box(bx, by, bw, 60, {fill:C.panel, r:30}) + `<rect x="${bx}" y="${by}" width="${Math.max(60, bw*u)}" height="60" rx="30" fill="${C.amber}"/>`;
+    s += txt(bx, by+110, "4 mA", {anchor:"start", size:34}) + txt(bx+bw, by+110, "20 mA", {anchor:"end", size:34});
+    s += txt(bx, by+155, `${lo} ${unit}`, {anchor:"start", size:30, fill:C.mist}) + txt(bx+bw, by+155, `${hi} ${unit}`, {anchor:"end", size:30, fill:C.mist});
+    s += txt(480, 820, `${eng.toFixed(eng < 10 ? 1 : 0)} ${unit}`, {size:72, font:"Plate", w:400});
+    s += txt(480, 890, v.note || "4 mA = live zero, so 0 mA means a broken wire", {size:30, fill:C.mist, op:E(lt, d*0.55, d*0.7)});
+    return s;
+  },
+  motor_start(v, lt, d){
+    const kind = String(v.kind || "compare").toLowerCase(); const curves = [];
+    const dol = u => u < 0.08 ? (u/0.08)*7 : u < 0.45 ? 7 - (u-0.08)/0.37*6 : 1;
+    const soft = u => u < 0.55 ? 1 + (u/0.55)*2.2 : u < 0.7 ? 3.2 - (u-0.55)/0.15*2.2 : 1;
+    const vfdc = u => u < 0.1 ? u/0.1*1.2 : u < 0.6 ? 1.2 + 0.1*Math.sin(u*20) : 1;
+    if (kind==="dol"||kind==="compare") curves.push(["Direct on line (DOL)", dol, C.red]);
+    if (kind==="soft"||kind==="compare") curves.push(["Soft starter", soft, C.amber]);
+    if (kind==="vfd"||kind==="compare") curves.push(["VFD", vfdc, C.green]);
+    const x0=110,y0=860,w=790,h=700; let s = line([[x0,y0-h],[x0,y0],[x0+w,y0]], {stroke:C.line, sw:4});
+    s += txt(x0-20, y0-h-20, "Current (× full load)", {anchor:"start", size:28, fill:C.mist}) + txt(x0+w, y0+50, "time →", {anchor:"end", size:28, fill:C.mist});
+    for (let k=1;k<=7;k++) s += `<line x1="${x0}" y1="${y0-k*h/8}" x2="${x0+w}" y2="${y0-k*h/8}" stroke="rgba(142,166,196,.12)" stroke-width="2"/>` + txt(x0-16, y0-k*h/8+10, k+"×", {anchor:"end", size:24, fill:C.mist});
+    curves.forEach(([name, f, col], ci) => { const p = E(lt, 0.3+ci*0.5, 0.3+ci*0.5 + Math.max(1.2, d*0.45)); const pts = [];
+      for (let i=0;i<=100*p;i++){ const u=i/100; pts.push([x0+u*w, y0 - f(u)*h/8]); }
+      if (pts.length > 1) s += line(pts, {stroke:col, sw:7});
+      s += `<g opacity="${E(lt,0.3+ci*0.5,0.8+ci*0.5)}"><rect x="${x0+w-330}" y="${y0-h+24+ci*50}" width="34" height="14" rx="7" fill="${col}"/>${txt(x0+w-282, y0-h+38+ci*50, name, {anchor:"start", size:30})}</g>`; });
+    return s;
+  },
+  ups(v, lt, d){
+    const mode = String(v.mode || "normal").toLowerCase(), batt = mode.includes("batt"), byp = mode.includes("bypass"); let s = "";
+    const B = { util:[40,180,"Utility"], rect:[250,180,"Rectifier"], inv:[530,180,"Inverter"], load:[760,180,"Load"], batt:[390,520,"Battery"] };
+    for (const [k,[x,y,label]] of Object.entries(B)) { const dead = k==="util" && batt; s += box(x, y, 170, 150, {fill:C.panel, stroke: dead ? C.red : C.line, sw: dead ? 5 : 3}) + txt(x+85, y+88, label, {size:30, fill: dead ? C.red : C.white}); }
+    if (batt) s += `<path d="M70 210 L180 300 M180 210 L70 300" stroke="${C.red}" stroke-width="10" stroke-linecap="round" opacity="${0.5+0.5*Math.sin(lt*8)}"/>`;
+    s += `<rect x="440" y="560" width="70" height="70" rx="6" fill="none" stroke="${C.green}" stroke-width="5"/><rect x="${450}" y="${570 + (batt ? 50*E(lt,0.5,d) : 0)}" width="50" height="${50 - (batt ? 50*E(lt,0.5,d) : 0)}" fill="${C.green}"/>`;
+    const p1=[[210,255],[250,255]], p2=[[420,255],[530,255]], p3=[[700,255],[760,255]], pc=[[475,330],[475,520]], pb=[[475,520],[475,330]];
+    s += line(p1) + line(p2) + line(p3) + line(pc);
+    if (byp) { const by = [[125,180],[125,110],[845,110],[845,180]]; s += line(by, {stroke:C.amber}) + flow(by, lt) + txt(480, 90, "Bypass", {size:30, fill:C.amber}); }
+    else if (batt) { s += flow(pb, lt, {color:C.green}) + flow([[475,255],[530,255]], lt, {color:C.green}) + flow(p3, lt, {color:C.green}); }
+    else { s += flow(p1, lt) + flow(p2, lt) + flow(p3, lt) + flow(pc, lt, {color:C.green, speed:90}); }
+    s += txt(480, 800, batt ? "Power cut: the battery takes over instantly" : byp ? "Bypass: load fed straight from the mains" : "Normal: mains powers the load and charges the battery", {size:34, fill:C.amber, op:E(lt,0.8,1.3)});
+    return s;
+  },
+  ladder(v, lt, d){
+    const rungs = (v.rungs && v.rungs.length ? v.rungs : [{contacts:[{name:"Start",type:"NO"},{name:"Stop",type:"NC"}],coil:"Motor"}]).slice(0,4);
+    const on = new Set((v.energize || []).map(String)); let s = line([[70,90],[70,880]], {sw:8}) + line([[890,90],[890,880]], {sw:8});
+    rungs.forEach((r, i) => { const y = 170 + i*200, p = E(lt, 0.2+i*0.4, 0.7+i*0.4); let x = 70; const cs = (r.contacts||[]).slice(0,3); const step = 560/Math.max(1,cs.length);
+      let live = lt > 1.2 + i*0.4; let seg = `<g opacity="${p}">`;
+      cs.forEach((c, j) => { const cx = 140 + j*step + step/2, closed = (c.type === "NC") !== on.has(String(c.name)); const ok = live && closed;
+        seg += line([[x,y],[cx-28,y]], {stroke: live ? C.green : C.line, sw:6}) + `<line x1="${cx-28}" y1="${y-40}" x2="${cx-28}" y2="${y+40}" stroke="${ok?C.green:C.white}" stroke-width="7"/><line x1="${cx+28}" y1="${y-40}" x2="${cx+28}" y2="${y+40}" stroke="${ok?C.green:C.white}" stroke-width="7"/>` +
+          (c.type === "NC" ? `<line x1="${cx-36}" y1="${y+40}" x2="${cx+36}" y2="${y-40}" stroke="${ok?C.green:C.white}" stroke-width="5"/>` : "") + txt(cx, y-58, c.name, {size:28});
+        live = ok; x = cx+28; });
+      const cx = 790; seg += line([[x,y],[cx-40,y]], {stroke: live ? C.green : C.line, sw:6}) + `<path d="M${cx-24} ${y-42} q-26 42 0 84 M${cx+24} ${y-42} q26 42 0 84" fill="none" stroke="${live?C.green:C.white}" stroke-width="7"/>` + txt(cx, y-58, r.coil || "Coil", {size:28, fill: live ? C.green : C.white}) + line([[cx+40,y],[890,y]], {stroke: live ? C.green : C.line, sw:6});
+      if (live) seg += flow([[70,y],[890,y]], lt, {color:C.green, r:6, gap:38});
+      s += seg + `</g>`; });
+    return s;
+  },
+  number(v, lt, d){
+    const val = +v.value || 0, p = E(lt, 0.2, Math.min(d*0.6, 1.8)), shown = val * p, dec = Math.abs(val) < 10 && val % 1 ? 1 : 0;
+    return `<g transform="translate(180 60)">${dial(600, p*0.999, 0).replace('<svg','<svg width="600" height="600"').replace(/<g transform="translate\([^)]*\) scale\([^)]*\)"><path[^>]*\/><\/g>/, "")}</g>` +
+      txt(480, 420, shown.toFixed(dec) + (String(v.unit||"").trim().startsWith("%") ? "%" : ""), {size:140, font:"Plate", w:400, fill:C.amber}) +
+      (String(v.unit||"").replace(/^\s*%\s*/, "").length <= 4 ? txt(480, 480, String(v.unit||"").replace(/^\s*%\s*/, ""), {size:48, fill:C.white})
+        : wrapText(String(v.unit).replace(/^\s*%\s*/, ""), 480, 720, 820, 50, {fill:C.white, op:E(lt,0.4,0.8)})) +
+      wrapText(v.label || "", 480, String(v.unit||"").replace(/^\s*%\s*/, "").length <= 4 ? 760 : 800, 820, 40, {op:E(lt,0.6,1.1), fill:C.mist});
+  },
+  waveform(v, lt, d){
+    const kind = ["sine","square","pwm"].includes(v.kind) ? v.kind : "sine";
+    return box(40, 140, 880, 520, {fill:C.navy, stroke:C.panel2}) + `<line x1="70" y1="400" x2="890" y2="400" stroke="rgba(142,166,196,.25)" stroke-width="2"/>` +
+      wave(70, 400, 820, 380, kind, lt, {cycles: kind==="pwm" ? 1.5 : 2.5, sw:7}) + wrapText(v.label || ({sine:"AC sine wave", square:"Digital on/off signal", pwm:"PWM: pulses that build a sine"})[kind], 480, 760, 820, 40, {op:E(lt,0.4,0.9)});
+  }
+};
+DRAW.default = DRAW.bullets;
+
+function wrapText(s, x, y, maxw, size, {anchor="middle", font="Fira", w=700, fill=C.white, op=1}={}){
+  const words = String(s || "").split(/\s+/); const per = Math.max(6, Math.floor(maxw / (size * (font==="Plate" ? 0.66 : 0.52)))); const lines = []; let cur = "";
+  for (const wd of words){ if ((cur + " " + wd).trim().length > per && cur){ lines.push(cur); cur = wd; } else cur = (cur + " " + wd).trim(); }
+  if (cur) lines.push(cur);
+  return lines.slice(0, 4).map((l, i) => txt(x, y + i*size*1.18, l, {size, anchor, font, w, fill, op})).join("");
+}
+
+/* ---------- frame ---------- */
+function setup(spec){
+  S = spec; document.getElementById("topic").textContent = spec.topic || "Basics";
+  document.getElementById("mini").innerHTML = dial(100);
+  return true;
+}
+function render(t){
+  const v = document.getElementById("v"), ov = document.getElementById("ov");
+  document.getElementById("grid").style.transform = `translate(${-(t*12)%60}px, ${-(t*6)%60}px)`;
+  document.getElementById("pb").style.width = (clamp(t / S.total) * 100).toFixed(2) + "%";
+  // intro
+  if (t < S.intro){ ov.style.display = "flex"; ov.style.opacity = 1 - E(t, S.intro-0.3, S.intro);
+    ov.innerHTML = `<div class="d" style="transform:scale(${0.6+0.4*E(t,0,0.6)}) rotate(${-90+90*E(t,0,0.8)}deg)">${dial(400, E(t,0.1,1.0)*0.78)}</div><h2 style="opacity:${E(t,0.3,0.8)}">${esc(S.title)}</h2><p style="opacity:${E(t,0.5,1)}">TechZineer Learn</p>`;
+    return; }
+  if (t >= S.total - S.outro){ const lt = t - (S.total - S.outro); ov.style.display = "flex"; ov.style.opacity = E(lt, 0, 0.3);
+    ov.innerHTML = `<div class="d" style="transform:scale(${0.7+0.3*E(lt,0,0.5)})">${dial(400, 0.78 + 0.22*E(lt,0,1.2), lt*20)}</div><h2>Follow for more<br>60-second lessons</h2><div class="pill">techzineer.com</div>`;
+    return; }
+  ov.style.display = "none";
+  let i = S.scenes.findIndex(sc => t >= sc.start && t < sc.start + sc.dur); if (i < 0) i = S.scenes.length - 1;
+  const sc = S.scenes[i], lt = t - sc.start, d = sc.dur, vis = sc.visual || {};
+  const draw = DRAW[vis.type] || DRAW.default;
+  // transition: stage slides in + amber light sweep; heading fades up
+  const tin = E(lt, 0, 0.42), dir = i % 2 ? -1 : 1;
+  const stage = document.getElementById("stage");
+  stage.style.transform = `translateX(${dir*(1-tin)*260}px) scale(${(0.94 + 0.06*tin) * (1 + 0.035*clamp(lt/d))})`;
+  stage.style.opacity = tin;
+  document.getElementById("sweep").style.left = (lt < 0.6 ? lerp(-300, 1180, lt/0.6) : -400) + "px";
+  const h = document.getElementById("h"); h.textContent = sc.title || ""; h.style.opacity = E(lt, 0.05, 0.4); h.style.transform = `translateY(${(1-E(lt,0.05,0.4))*30}px)`;
+  stage.innerHTML = `<svg viewBox="0 0 960 960" width="960" height="960"><defs><filter id="glow"><feGaussianBlur stdDeviation="8"/></filter></defs>${draw(vis, lt, d)}</svg>`;
+  // captions: show a window of ~7 words around the current one
+  const words = sc.words || []; let k = words.findIndex(w => t < w.e); if (k < 0) k = words.length - 1;
+  const startW = Math.floor(k / 7) * 7, chunk = words.slice(startW, startW + 7);
+  document.getElementById("c").innerHTML = chunk.map((w, j) => { const idx = startW + j; const cls = t >= w.s && t < w.e ? "on" : idx < k ? "done" : "next"; return `<span class="${cls}">${esc(w.w)}</span>`; }).join(" ");
+}
+window.setup = setup; window.render = render;
+</script></body></html>

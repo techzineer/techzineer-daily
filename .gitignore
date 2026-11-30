@@ -10,3 +10,6 @@ dist/
 .media/
 public/learn/
 .dev.vars
+.studio/
+.studio-*.json
+__pycache__/

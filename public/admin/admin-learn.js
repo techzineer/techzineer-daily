@@ -56,7 +56,7 @@ async function uploadLesson(file, meta) {
   const ext = LEARN_TYPES[file.type] || (/\.(mp4|mov|m4v|webm)$/i.exec(file.name) || [])[1]?.toLowerCase();
   const id = `${learnSlug(meta.title)}-${Date.now().toString(36).slice(-5)}`;
   const branch = `upload-${id}`, path = `incoming/${id}.${ext}`;
-  const status = t => { $("lStatus").textContent = t; };
+  const status = meta.onStatus || (t => { $("lStatus").textContent = t; });
   status("Reading the video…");
   const content = await fileToB64(file);
   status(`Uploading ${fmtMB(file.size)}… keep this page open (this can take a minute or two).`);

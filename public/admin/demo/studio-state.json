@@ -1,0 +1,146 @@
+{
+  "items": {
+    "pnp-vs-npn-demo1": {
+      "status": "script_ready",
+      "script": {
+        "title": "PNP vs NPN sensors",
+        "about": "The difference between sourcing and sinking 3-wire sensors, and how to wire each to a PLC.",
+        "topic": "Sensors",
+        "scenes": [
+          {
+            "title": "PNP or NPN?",
+            "say": "Three-wire DC sensors come in two types, PNP and NPN, and picking the wrong one means your PLC never sees the signal.",
+            "visual": {
+              "type": "title",
+              "headline": "PNP vs NPN sensors",
+              "kicker": "In 45 seconds"
+            }
+          },
+          {
+            "title": "PNP sources",
+            "say": "A PNP sensor switches positive twenty-four volts to the PLC input when it detects a target. That is called sourcing.",
+            "visual": {
+              "type": "sensor",
+              "kind": "PNP"
+            }
+          },
+          {
+            "title": "NPN sinks",
+            "say": "An NPN sensor does the opposite. It connects the input to zero volts, so current sinks through the sensor.",
+            "visual": {
+              "type": "sensor",
+              "kind": "NPN"
+            }
+          },
+          {
+            "title": "Match the card",
+            "say": "Match the sensor to the input card: PNP sensors need sinking inputs, and NPN sensors need sourcing inputs.",
+            "visual": {
+              "type": "compare",
+              "left": {
+                "title": "PNP",
+                "points": [
+                  "Switches +24 V",
+                  "Use sinking inputs"
+                ]
+              },
+              "right": {
+                "title": "NPN",
+                "points": [
+                  "Switches 0 V",
+                  "Use sourcing inputs"
+                ]
+              }
+            }
+          },
+          {
+            "title": "Quick recap",
+            "say": "So check the sensor type, check the input card, and the light on the sensor should match the input LED.",
+            "visual": {
+              "type": "bullets",
+              "items": [
+                "PNP switches +24 V",
+                "NPN switches 0 V",
+                "Match the input card",
+                "Check both LEDs"
+              ]
+            }
+          }
+        ]
+      },
+      "scriptAt": "2026-11-30T15:01:00Z"
+    },
+    "what-is-a-vfd-demo2": {
+      "status": "ready",
+      "script": {
+        "title": "What does a VFD do?",
+        "topic": "Drives & Motors",
+        "scenes": [
+          {
+            "title": "What is a VFD?",
+            "say": "A variable frequency drive controls how fast an AC motor spins, by changing the frequency of the power it gets.",
+            "visual": {
+              "type": "title",
+              "headline": "What does a VFD do?",
+              "kicker": "In 60 seconds"
+            }
+          },
+          {
+            "title": "Inside the drive",
+            "say": "Inside, a rectifier turns AC into DC, a capacitor bank smooths it, and an inverter rebuilds a new AC output.",
+            "visual": {
+              "type": "vfd",
+              "hz": 45,
+              "highlight": "inverter"
+            }
+          },
+          {
+            "title": "PWM output",
+            "say": "The inverter switches fast pulses on and off. Their changing width builds a smooth sine wave for the motor.",
+            "visual": {
+              "type": "waveform",
+              "kind": "pwm"
+            }
+          },
+          {
+            "title": "Gentle starts",
+            "say": "Compared with starting direct on line, a VFD keeps starting current low, so there is less stress on the motor and the supply.",
+            "visual": {
+              "type": "motor_start",
+              "kind": "compare"
+            }
+          },
+          {
+            "title": "Big energy savings",
+            "say": "On fans and pumps, running at eighty percent speed can cut energy use by about half.",
+            "visual": {
+              "type": "number",
+              "value": 50,
+              "unit": "% less energy",
+              "label": "Fan at 80% speed (affinity laws)"
+            }
+          },
+          {
+            "title": "Why use one",
+            "say": "So a VFD gives you speed control, soft starts, energy savings and built in motor protection.",
+            "visual": {
+              "type": "bullets",
+              "items": [
+                "Precise speed control",
+                "Soft, low-current starts",
+                "Energy savings on fans and pumps",
+                "Built-in motor protection"
+              ]
+            }
+          }
+        ],
+        "about": "How a variable frequency drive controls motor speed and saves energy."
+      },
+      "video": "studio/what-is-a-vfd-demo2.mp4",
+      "poster": "studio/what-is-a-vfd-demo2.jpg",
+      "dur": 53,
+      "size": 10835123,
+      "renderedFor": "2026-11-30T14:10:00Z"
+    }
+  }
+}

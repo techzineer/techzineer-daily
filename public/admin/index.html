@@ -44,6 +44,7 @@
   <button data-view="events">Events <span class="n" id="nEvents"></span></button>
   <button data-view="sources">Sources <span class="n" id="nSources"></span></button>
   <button data-view="learn">Learn <span class="n muted" id="nLearn"></span></button>
+  <button data-view="studio">Video studio</button>
   <button data-view="channels">Channels</button>
   <button data-view="controls">Robots &amp; app</button>
   <button data-view="stories">App stories <span class="n muted" id="nStories"></span></button>
@@ -125,6 +126,18 @@
   </section>
 
   <!-- LEARN -->
+  <!-- VIDEO STUDIO -->
+  <section class="view" id="view-studio" hidden>
+    <form class="panel pad stform" id="studioForm" autocomplete="off">
+      <h2 class="sec first">New lesson video</h2>
+      <p class="help">Type an automation topic. The robot writes a short script for you to check, then makes a 30–60 second vertical video with animated diagrams, voiceover and captions.</p>
+      <div class="strow"><input name="topic" maxlength="300" required placeholder="e.g. PNP vs NPN sensors, What does a soft starter do?">
+        <select name="seconds" aria-label="Length"><option value="30">30 s</option><option value="45" selected>45 s</option><option value="60">60 s</option></select>
+        <button class="btn primary">Write script</button></div>
+    </form>
+    <div id="studioList" class="stlist"></div>
+  </section>
+
   <section class="view" id="view-learn" hidden>
     <p class="help">Your explainer videos. Upload one here and the robot makes a website copy, a thumbnail and a vertical copy for YouTube Shorts, then publishes it to <b>techzineer.com/learn</b> and the app's <b>Learn</b> tab. A Shorts and LinkedIn draft waits in <b>Approvals</b> for you.</p>
     <h2 class="sec first">Upload a lesson</h2>
@@ -317,5 +330,6 @@
 <script src="admin-sources.js" defer></script>
 <script src="admin-learn.js" defer></script>
 <script src="admin-news.js" defer></script>
+<script src="admin-studio.js" defer></script>
 </body>
 </html>

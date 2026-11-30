@@ -529,3 +529,27 @@ html[data-theme="dark"] .evnote{color:#f2c45a}
 }
 .lipanel{margin-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
 .lipanel h2{width:100%;margin-bottom:0}.lipanel .help{flex:1;min-width:220px;margin:0}
+
+/* ---------- Video studio ---------- */
+.stform{margin-bottom:14px}
+.strow{display:flex;gap:8px;flex-wrap:wrap}.strow input{flex:1;min-width:220px;font:inherit;font-size:16px;padding:11px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--white)}
+.strow select{font:inherit;padding:10px;border-radius:10px;border:1.5px solid var(--border);background:var(--white)}
+.stlist{display:grid;gap:10px}
+.stcard{padding:0;overflow:hidden;border-left:5px solid var(--border)}
+.stcard.ok{border-left-color:var(--green)}.stcard.busy{border-left-color:var(--caution)}.stcard.err{border-left-color:var(--red)}.stcard.done{border-left-color:var(--steel)}
+.sthead{display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:pointer}
+.sthead b{display:block;font-size:16px}.sthead small{color:var(--steel);font-size:13px}
+.sthead>div{flex:1;min-width:0}
+.stthumb{width:44px;height:44px;border-radius:10px;background:#0e1a2b;color:#ffb020;display:grid;place-items:center;font-size:18px;flex:none}
+.stthumb.dim{color:#9fb3cc}.stchev{color:var(--steel)}
+.stbody{padding:0 14px 14px}
+.stvideo{margin:4px 0 10px}.stvideo video{width:100%;max-width:340px;aspect-ratio:9/16;border-radius:12px;background:#000;display:block}
+.stacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn.danger{color:var(--red);border-color:var(--red)}
+.stl{display:block;font-weight:600;font-size:13.5px;margin:8px 0}.stl input{display:block;width:100%;margin-top:4px}
+.stscenes{padding-left:22px;margin:10px 0;display:grid;gap:12px}
+.stscenes li{padding-left:4px}
+.stvis{font-size:12px;font-weight:700;color:var(--steel);margin-bottom:4px}
+.stscenes input,.stscenes textarea,.stl input{font:inherit;font-size:15px;padding:9px 10px;border-radius:9px;border:1.5px solid var(--border);background:var(--white);width:100%;box-sizing:border-box;margin-bottom:6px}
+.stscenes textarea{resize:vertical;line-height:1.4}
+.stbody .btn.ghost.danger{background:transparent;color:var(--red);border:1.5px solid var(--red)}

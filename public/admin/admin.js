@@ -140,7 +140,7 @@ async function load() {
       trials = tr.json; health = hs.json;
       const [la, lm] = await Promise.all([readFile("data/learn.json", { items: [] }), readFile("data/learn-media.json", { items: {} })]);
       learnAdmin = la.json; learnMedia = lm.json;
-      await loadNewsPending();
+      await loadNewsPending(); await loadStudio();
       notice("");
     } else {
       $("connText").textContent = "Demo mode"; $("connLamp").className = "lamp";
@@ -151,7 +151,7 @@ async function load() {
       events = await getJSON(`${APP()}/events.json`, { items: [] });
       [trials, health] = await Promise.all([getJSON("demo/source-trials.json", { trials: {} }), getJSON("demo/sources-status.json", { sources: {} })]);
       [learnAdmin, learnMedia] = await Promise.all([getJSON("demo/learn.json", { items: [] }), getJSON("demo/learn-media.json", { items: {} })]);
-      await loadNewsPending();
+      await loadNewsPending(); await loadStudio();
       const demoPending = await getJSON("demo/events-pending.json", { items: [] });
       events.items = [...(events.items || []), ...(demoPending.items || []).filter(x => !(events.items || []).some(y => y.id === x.id))];
       notice("<b>Demo mode</b> with sample posts. Changes show here but aren't saved. Tap <b>Demo mode</b> at the top to connect your GitHub project.", "");
@@ -173,7 +173,7 @@ function renderNavCounts() {
   const ne = (events.items || []).filter(x => x.status === "pending").length; $("nEvents").textContent = ne || ""; $("nStories").textContent = news.items.length || ""; $("nSources").textContent = trialsReady() || ""; $("nLearn").textContent = (learnAdmin.items || []).filter(it => learnState(it) === "processing").length || "";
 }
 function renderView() {
-  ({ news: () => renderNews(), learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
+  ({ studio: () => renderStudio(), news: () => renderNews(), learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
 }
 function go(v) {
   view = v;

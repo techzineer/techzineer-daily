@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:36:01.467Z",
+  "updatedAt": "2026-11-30T11:28:48.024Z",
   "items": [
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -483,7 +483,13 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "video": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t.mp4",
+      "poster": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t.jpg",
+      "thumb": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t-thumb.jpg",
+      "videoDur": 36.3,
+      "vvideo": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t-vertical.mp4",
+      "vposter": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t-vertical.jpg"
     },
     {
       "id": "rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
@@ -503,7 +509,13 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "video": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin.mp4",
+      "poster": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin.jpg",
+      "thumb": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin-thumb.jpg",
+      "videoDur": 35.5,
+      "vvideo": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin-vertical.mp4",
+      "vposter": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin-vertical.jpg"
     },
     {
       "id": "ai-data-center-growth-faces-power-supply-and-public-support-challenges",
@@ -518,7 +530,13 @@
       "src": "https://economy.ac/",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "video": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges.mp4",
+      "poster": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges.jpg",
+      "thumb": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges-thumb.jpg",
+      "videoDur": 36.3,
+      "vvideo": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges-vertical.mp4",
+      "vposter": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges-vertical.jpg"
     },
     {
       "id": "israel-increases-data-centre-development-to-support-ai-goals",
@@ -534,7 +552,13 @@
       "src": "Oz Arab Media",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zR3FaQi1RYm4zcVR0YXhWb2t1N0NhcU1HSUhoN0tIYmJnXzJVUXZjTWl1ZmNCdXFaT3l1aDNuazBUUjZ3cmh3NDFpdlFvNERySGZWME9PUHFGbnctN3NqQzVnck1aeGJ1enhwQUYteDNYN1FEZUVFTmFB?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "video": "videos/israel-increases-data-centre-development-to-support-ai-goals.mp4",
+      "poster": "videos/israel-increases-data-centre-development-to-support-ai-goals.jpg",
+      "thumb": "videos/israel-increases-data-centre-development-to-support-ai-goals-thumb.jpg",
+      "videoDur": 37.5,
+      "vvideo": "videos/israel-increases-data-centre-development-to-support-ai-goals-vertical.mp4",
+      "vposter": "videos/israel-increases-data-centre-development-to-support-ai-goals-vertical.jpg"
     },
     {
       "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",

@@ -76,6 +76,12 @@ Your private dashboard lives at `https://techzineer.com/admin/` (search engines 
 2. Repository access: only your app's repository. Permissions: **Contents: Read and write** and **Actions: Read and write**. Set an expiry, e.g. 90 days.
 3. Open the dashboard, tap **Connect**, enter `your-name/your-repo` and paste the token. It's stored only in that browser; tap Connect → Disconnect to wipe it.
 
+**Two-step login (password + authenticator app)**
+- techzineer.com/admin is guarded by a tiny Cloudflare Worker (`src/worker.js`, free plan). Only /admin runs through it; every other page is plain static files.
+- One-time setup: open **techzineer.com/admin/__setup**, choose a password (12+ characters), scan the QR code with Google or Microsoft Authenticator, and add the three values it shows as **Secrets** in Cloudflare (Workers & Pages → techzineer → Settings → Variables and Secrets): `ADMIN_PASSWORD_HASH`, `ADMIN_TOTP_SECRET`, `ADMIN_SESSION_KEY`. Until then /admin stays closed.
+- Devices stay signed in for 7 days. 5 wrong tries lock that network out for 15 minutes.
+- Lost your phone or forgot the password: sign in to Cloudflare, delete the three ADMIN_ secrets, and run the setup page again. Changing only `ADMIN_SESSION_KEY` signs every device out.
+
 **Approve news before it goes live (on by default)**
 - New stories wait under **News to approve**. Tap ✓ Approve or ✕ Skip (tap a headline or summary to fix it), then **Publish**. Approved stories go live in about 5–10 minutes; skipped ones never come back; undecided ones expire after 3 days.
 - Switch it off under **Robots & app → Review stories before they go live** to publish automatically again.

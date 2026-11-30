@@ -9,3 +9,4 @@ cfdist/
 dist/
 .media/
 public/learn/
+.dev.vars

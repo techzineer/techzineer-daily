@@ -3,8 +3,12 @@
 {
   "name": "techzineer",
   "compatibility_date": "2026-11-01",
+  // Small gatekeeper: runs ONLY for /admin (two-step login). Every other page is plain static files.
+  "main": "src/worker.js",
   "assets": {
     "directory": "./cfdist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/admin", "/admin/*"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "none"
   },

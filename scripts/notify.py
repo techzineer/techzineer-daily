@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""Morning email: "N new stories are waiting for your approval", with a link to the Control room.
+"""Morning alert: "N new stories are waiting for your approval", with a link to the Control room.
 
-Sends at most one email a day, on the first robot run between 5 and 10 a.m. Toronto time, and only when
-stories are waiting. Free: it uses your own Gmail through an "app password".
+Sends at most once a day, on the first robot run between 5 and 10 a.m. Toronto time, and only when
+stories are waiting. Free. Two ways, use either or both:
 
-GitHub secrets it needs (if either is missing it does nothing):
+Phone notification (ntfy app, no account):
+  NTFY_TOPIC           your secret channel name (long and random, e.g. tz-xxxxxxxxxxxxxxxxxxxxxx);
+                       subscribe to the same name in the ntfy app
+  NTFY_SERVER          optional, default https://ntfy.sh
+Email (your own Gmail through an "app password"):
   GMAIL_ADDRESS        the Gmail account that sends the email, e.g. techzineer@gmail.com
   GMAIL_APP_PASSWORD   a 16-letter app password from that Google account (not your normal password)
-Optional:
-  NOTIFY_TO            where to send it (default: the same Gmail address)
-  NOTIFY_FORCE=1       send now whatever the time (for testing)
+  NOTIFY_TO            optional, where to send it (default: the same Gmail address)
+Testing:
+  NOTIFY_FORCE=1       send now whatever the time; NOTIFY_TEST=1 also sends when nothing is waiting
 """
-import html, json, os, smtplib, ssl, sys
+import html, json, os, re, smtplib, ssl, sys, urllib.request
 from datetime import datetime, timezone
 from email.message import EmailMessage
 from pathlib import Path
@@ -32,32 +36,29 @@ def load(p, d):
         return d
 
 
-def main():
-    sender = os.environ.get("GMAIL_ADDRESS", "").strip()
-    pw = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
-    to = os.environ.get("NOTIFY_TO", "").strip() or sender
-    if not sender or not pw:
-        print("[notify] no email set up (GMAIL_ADDRESS / GMAIL_APP_PASSWORD secrets): skipping")
-        return
-    if load(CONFIG, {}).get("robot", {}).get("review") is False:
-        print("[notify] review is switched off: no approval emails")
-        return
+def send_ntfy(topic, n, waiting):
+    server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+    if not re.fullmatch(r"[A-Za-z0-9_-]{8,64}", topic) or not server.startswith("https://"):
+        print("[notify] NTFY_TOPIC must be 8-64 letters, numbers, - or _ (and the server https)")
+        return False
+    heads = "\n".join(f"• {s.get('title', '')[:110]}" for s in waiting[:5]) + (f"\n…and {n - 5} more" if n > 5 else "")
+    payload = {"topic": topic, "title": f"{n} new stor{'y' if n == 1 else 'ies'} waiting for approval" if n else "TechZineer test alert",
+               "message": heads or "Notifications are working. You'll get one each morning when stories are waiting.",
+               "click": ADMIN, "tags": ["newspaper"], "priority": 4,
+               "actions": [{"action": "view", "label": "Review and approve", "url": ADMIN, "clear": True}]}
+    req = urllib.request.Request(server + "/", data=json.dumps(payload).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "User-Agent": "TechZineerBot/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            ok = 200 <= r.status < 300
+    except Exception as e:
+        print(f"[notify] phone notification failed: {e}")
+        return False
+    print("[notify] phone notification sent" if ok else "[notify] phone notification refused")
+    return ok
 
-    waiting = [s for s in load(PENDING, {}).get("items", []) if s.get("status", "waiting") == "waiting"]
-    now = datetime.now(TZ)
-    state = load(STATE, {})
-    force = os.environ.get("NOTIFY_FORCE") == "1"
-    if not waiting:
-        print("[notify] nothing waiting")
-        return
-    if not force and not (5 <= now.hour < 10):
-        print(f"[notify] {len(waiting)} waiting; the email goes out with the morning run (now {now:%H:%M} Toronto)")
-        return
-    if not force and state.get("lastDay") == now.date().isoformat():
-        print("[notify] already emailed today")
-        return
 
-    n = len(waiting)
+def send_email(sender, pw, to, n, waiting):
     subject = f"TechZineer: {n} new stor{'y' if n == 1 else 'ies'} waiting for your approval"
     lines = [f"- {s.get('title', '')[:140]}  ({s.get('src', '')})" for s in waiting[:15]]
     text = (f"Good morning,\n\n{n} new stor{'y is' if n == 1 else 'ies are'} waiting. Nothing goes on techzineer.com until you approve.\n\n"
@@ -71,7 +72,6 @@ def main():
 <ul style="padding-left:18px">{items}</ul>{'<p>…and more</p>' if n > 15 else ''}
 <p><a href="{html.escape(ADMIN)}" style="display:inline-block;background:#f6c324;color:#14181c;padding:12px 20px;border-radius:8px;font-weight:bold;text-decoration:none">Review and approve</a></p>
 <p style="color:#667;font-size:13px">Stories you don't decide on keep waiting for up to 3 days. Sent by your TechZineer robot.</p></div>"""
-
     msg = EmailMessage()
     msg["Subject"], msg["From"], msg["To"] = subject, f"TechZineer robot <{sender}>", to
     msg.set_content(text)
@@ -82,12 +82,49 @@ def main():
             s.send_message(msg)
     except smtplib.SMTPAuthenticationError:
         print("[notify] Gmail refused the login: check the GMAIL_APP_PASSWORD secret (it must be an app password)")
-        return
+        return False
     except Exception as e:
         print(f"[notify] email failed: {e}")
+        return False
+    print(f"[notify] emailed {to}")
+    return True
+
+
+def main():
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    sender = os.environ.get("GMAIL_ADDRESS", "").strip()
+    pw = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
+    to = os.environ.get("NOTIFY_TO", "").strip() or sender
+    if not topic and not (sender and pw):
+        print("[notify] no alerts set up (NTFY_TOPIC, or GMAIL_ADDRESS + GMAIL_APP_PASSWORD secrets): skipping")
         return
-    STATE.write_text(json.dumps({"lastDay": now.date().isoformat(), "lastSent": datetime.now(timezone.utc).isoformat(timespec="seconds"), "count": n}, indent=2) + "\n")
-    print(f"[notify] emailed {to}: {n} stories waiting")
+    test = os.environ.get("NOTIFY_TEST") == "1"
+    force = test or os.environ.get("NOTIFY_FORCE") == "1"
+    if not test and load(CONFIG, {}).get("robot", {}).get("review") is False:
+        print("[notify] review is switched off: no approval alerts")
+        return
+
+    waiting = [s for s in load(PENDING, {}).get("items", []) if s.get("status", "waiting") == "waiting"]
+    now = datetime.now(TZ)
+    state = load(STATE, {})
+    if not waiting and not test:
+        print("[notify] nothing waiting")
+        return
+    if not force and not (5 <= now.hour < 10):
+        print(f"[notify] {len(waiting)} waiting; the alert goes out with the morning run (now {now:%H:%M} Toronto)")
+        return
+    if not force and state.get("lastDay") == now.date().isoformat():
+        print("[notify] already sent today")
+        return
+
+    n = len(waiting)
+    sent = False
+    if topic:
+        sent = send_ntfy(topic, n, waiting) or sent
+    if sender and pw and (n or test):
+        sent = send_email(sender, pw, to, n, waiting) or sent
+    if sent and not test:
+        STATE.write_text(json.dumps({"lastDay": now.date().isoformat(), "lastSent": datetime.now(timezone.utc).isoformat(timespec="seconds"), "count": n}, indent=2) + "\n")
 
 
 if __name__ == "__main__":

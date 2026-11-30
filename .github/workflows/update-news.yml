@@ -2,11 +2,15 @@ name: Update news + videos
 
 on:
   schedule:
-    - cron: "17 4,10,16,22 * * *"   # every 6 hours; the 10:17 UTC run (5:17 a.m. Toronto, 6:17 in summer) sends the morning email
+    - cron: "17 4,10,16,22 * * *"   # every 6 hours; the 10:17 UTC run (5:17 a.m. Toronto, 6:17 in summer) sends the morning alert
   workflow_dispatch:         # "Run workflow" button; the admin dashboard also uses it to republish
     inputs:
       publish_only:
         description: "Only republish (after admin changes): skip fetching news and making videos"
+        type: boolean
+        default: false
+      test_alert:
+        description: "Send a test phone notification / email now"
         type: boolean
         default: false
 
@@ -119,9 +123,11 @@ jobs:
           ./scripts/cf-prepare.sh public cfdist
           npx --yes wrangler@4 deploy --message "Auto update $(date -u +'%Y-%m-%d %H:%M')"
 
-      - name: Morning email when stories are waiting for approval
-        if: ${{ !inputs.publish_only }}
+      - name: Morning alert (phone and/or email) when stories are waiting for approval
+        if: ${{ !inputs.publish_only || inputs.test_alert }}
         env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NOTIFY_TEST: ${{ inputs.test_alert && '1' || '' }}
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python3 scripts/notify.py

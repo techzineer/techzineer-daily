@@ -16,8 +16,9 @@
       "image": null,
       "addedAt": "2026-11-30T03:53:20.487Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     },
     {
       "id": "new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa",
@@ -35,8 +36,9 @@
       "image": null,
       "addedAt": "2026-11-30T03:53:37.491Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     },
     {
       "id": "pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje",
@@ -54,8 +56,9 @@
       "image": null,
       "addedAt": "2026-11-30T03:53:52.072Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     },
     {
       "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
@@ -73,8 +76,9 @@
       "image": null,
       "addedAt": "2026-11-30T03:59:39.596Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     },
     {
       "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",
@@ -91,8 +95,9 @@
       "image": null,
       "addedAt": "2026-11-30T04:09:02.284Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     },
     {
       "id": "telangana-requests-massive-rdss-funding-and-energy-storage-assistance",
@@ -110,8 +115,9 @@
       "image": null,
       "addedAt": "2026-11-30T04:09:17.556Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     },
     {
       "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
@@ -129,8 +135,9 @@
       "image": null,
       "addedAt": "2026-11-30T04:09:31.058Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-11-30T03:52:29.500Z"
+      "status": "approved",
+      "foundAt": "2026-11-30T03:52:29.500Z",
+      "decidedAt": "2026-11-30T05:03:08.290Z"
     }
   ],
   "decided": [

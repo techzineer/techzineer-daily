@@ -2,7 +2,7 @@ name: Update news + videos
 
 on:
   schedule:
-    - cron: "17 4,10,16,22 * * *"   # every 6 hours; the 10:17 UTC run (5:17 a.m. Toronto, 6:17 in summer) sends the morning alert
+    - cron: "7 3,9,15,21 * * *"   # every 6 hours; the 09:07 UTC run (4:07 a.m. Toronto, 5:07 in summer) sets up the 5:30 a.m. alert
   workflow_dispatch:         # "Run workflow" button; the admin dashboard also uses it to republish
     inputs:
       publish_only:

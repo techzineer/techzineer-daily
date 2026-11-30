@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Morning alert: "N new stories are waiting for your approval", with a link to the Control room.
 
-Sends at most once a day, on the first robot run between 5 and 10 a.m. Toronto time, and only when
-stories are waiting. Free. Two ways, use either or both:
+Sends once a day after the early-morning robot run (about 4 a.m. Toronto). The phone alert is timed to
+arrive at 5:30 a.m. (or straight away if the run finishes later). When nothing is waiting, the phone still
+gets a quiet "No new stories this morning" so silence never leaves you guessing. Free. Two ways:
 
 Phone notification (ntfy app, no account):
   NTFY_TOPIC           your secret channel name (long and random, e.g. tz-xxxxxxxxxxxxxxxxxxxxxx);
@@ -36,16 +37,28 @@ def load(p, d):
         return d
 
 
-def send_ntfy(topic, n, waiting):
+def deliver_at(now):
+    """5:30 a.m. Toronto today if that's still ahead, else now (None)."""
+    target = now.replace(hour=5, minute=30, second=0, microsecond=0)
+    return str(int(target.timestamp())) if now < target else None
+
+
+def send_ntfy(topic, n, waiting, delay=None):
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
     if not re.fullmatch(r"[A-Za-z0-9_-]{8,64}", topic) or not server.startswith("https://"):
         print("[notify] NTFY_TOPIC must be 8-64 letters, numbers, - or _ (and the server https)")
         return False
     heads = "\n".join(f"• {s.get('title', '')[:110]}" for s in waiting[:5]) + (f"\n…and {n - 5} more" if n > 5 else "")
-    payload = {"topic": topic, "title": f"{n} new stor{'y' if n == 1 else 'ies'} waiting for approval" if n else "TechZineer test alert",
-               "message": heads or "Notifications are working. You'll get one each morning when stories are waiting.",
-               "click": ADMIN, "tags": ["newspaper"], "priority": 4,
-               "actions": [{"action": "view", "label": "Review and approve", "url": ADMIN, "clear": True}]}
+    if n:
+        payload = {"topic": topic, "title": f"{n} new stor{'y' if n == 1 else 'ies'} waiting for approval", "message": heads,
+                   "click": ADMIN, "tags": ["newspaper"], "priority": 4,
+                   "actions": [{"action": "view", "label": "Review and approve", "url": ADMIN, "clear": True}]}
+    else:
+        payload = {"topic": topic, "title": "No new stories this morning",
+                   "message": "The robot checked the news and nothing new passed the filter. It checks again every 6 hours.",
+                   "tags": ["zzz"], "priority": 2}
+    if delay:
+        payload["delay"] = delay
     req = urllib.request.Request(server + "/", data=json.dumps(payload).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "User-Agent": "TechZineerBot/1.0"})
     try:
@@ -107,11 +120,8 @@ def main():
     waiting = [s for s in load(PENDING, {}).get("items", []) if s.get("status", "waiting") == "waiting"]
     now = datetime.now(TZ)
     state = load(STATE, {})
-    if not waiting and not test:
-        print("[notify] nothing waiting")
-        return
-    if not force and not (5 <= now.hour < 10):
-        print(f"[notify] {len(waiting)} waiting; the alert goes out with the morning run (now {now:%H:%M} Toronto)")
+    if not force and not (3 <= now.hour < 11):
+        print(f"[notify] {len(waiting)} waiting; the alert goes out with the early-morning run (now {now:%H:%M} Toronto)")
         return
     if not force and state.get("lastDay") == now.date().isoformat():
         print("[notify] already sent today")
@@ -119,8 +129,11 @@ def main():
 
     n = len(waiting)
     sent = False
+    delay = None if force else deliver_at(now)
     if topic:
-        sent = send_ntfy(topic, n, waiting) or sent
+        sent = send_ntfy(topic, n, waiting, delay) or sent
+        if sent and delay:
+            print("[notify] phone alert scheduled for 5:30 a.m. Toronto")
     if sender and pw and (n or test):
         sent = send_email(sender, pw, to, n, waiting) or sent
     if sent and not test:

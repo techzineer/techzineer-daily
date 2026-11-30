@@ -8,7 +8,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { askAI, aiAvailable, aiName } from "./ai.mjs";
+import { askAI, askJSON, aiAvailable, aiName } from "./ai.mjs";
 import Parser from "rss-parser";
 import { tintFor } from "./brands.mjs";
 
@@ -125,6 +125,45 @@ async function readFeeds() {
   return items.sort((a, b) => (a.type === b.type ? 0 : a.type === "publisher" ? -1 : 1) || new Date(b.date) - new Date(a.date));
 }
 
+// Cheap second pass: ONE AI request rates up to 60 headlines at once, so full summaries (the expensive
+// part) are written only for the most useful few. Low-rated headlines are remembered for 7 days.
+async function screenHeadlines(fresh, room, pend, nowIso) {
+  const pool = [];
+  for (const it of fresh) {
+    const junk = junkTitle(it.title);
+    if (junk) { log(`  - skipped (${junk}): ${it.title.slice(0, 70)}`); pend.screened.push({ title: it.title, url: it.link, at: nowIso }); continue; }
+    pool.push(it);
+    if (pool.length >= 60) break;
+  }
+  if (!pool.length) return [];
+  const list = pool.map((it, i) => `${i}. ${it.title.slice(0, 140)} (${it.src || ""})`).join("\n");
+  const prompt = `You pick news for TechZineer Daily, read by automation and controls engineers, electricians, system integrators, maintenance teams and technical sales people.
+Rate each headline 0-10 for how useful it is to them:
+9-10 new automation/electrical products (PLCs, drives, motors, robots, sensors, switchgear, UPS, protection, control software) or major news from automation/electrical companies (Schneider, Siemens, Rockwell, ABB, Eaton, Mitsubishi, Omron, Beckhoff, Hubbell, Legrand and similar)
+7-8 concrete projects in the trade (plants, factory automation, substations, grid, battery storage, EV charging, data-centre power), electrical codes/standards/safety, OT cybersecurity, trades training, funding for automation or electrical work
+0-6 everything else (general business, politics, labour, stocks, market reports, opinion, vehicles, unrelated IT)
+Be strict. Reply with JSON only, listing ONLY headlines rated 7 or more, best first: {"keep":[[index,score],...]}
+
+Headlines:
+${list}`;
+  let keep = [];
+  try {
+    const j = await askJSON(prompt, { maxTokens: 400, temperature: 0 });
+    keep = (Array.isArray(j.keep) ? j.keep : []).map(k => Array.isArray(k) ? k : [k, 7])
+      .filter(([i, sc]) => Number.isInteger(+i) && pool[+i] && +sc >= MIN_SCORE);
+  } catch (e) {
+    log(`  ! headline check failed: ${e.message.slice(0, 160)}`);
+    if (/used up|refused/.test(e.message)) return [];
+    return pool.slice(0, room + 3);              // fall back to the old way for this run
+  }
+  const kept = new Set(keep.map(([i]) => +i));
+  pool.forEach((it, i) => { if (!kept.has(i)) pend.screened.push({ title: it.title, url: it.link, at: nowIso }); });
+  pend.screened = pend.screened.slice(-800);
+  log(`headline check: ${pool.length} rated in one request, ${kept.size} worth a full summary`);
+  keep.slice(0, 8).forEach(([i, sc]) => log(`  ✓ ${sc}/10 ${pool[+i].title.slice(0, 80)}`));
+  return keep.map(([i]) => pool[+i]).slice(0, room + 3);   // a few spares in case a page has too little text
+}
+
 // Free first pass: obvious non-news is dropped before any AI is used
 const JUNK = [
   [/\bmarket\b.{0,40}\b(20[3-9]\d|forecast|size|share|outlook|cagr|report)\b/i, "market research report"],
@@ -208,6 +247,7 @@ async function main() {
   const review = cfg.robot?.review !== false;
   const pend = JSON.parse(await fs.readFile(PENDING_FILE, "utf8").catch(() => '{"items":[],"decided":[]}'));
   pend.items = Array.isArray(pend.items) ? pend.items : []; pend.decided = Array.isArray(pend.decided) ? pend.decided : [];
+  pend.screened = Array.isArray(pend.screened) ? pend.screened.filter(x => Date.now() - Date.parse(x.at || 0) < 7 * 864e5) : [];
   const nowIso = new Date().toISOString(), approvedNow = [];
   const remember = (st, how) => pend.decided.unshift({ id: st.id, title: st.title, url: st.url, src: st.src, how, at: nowIso });
   pend.items = pend.items.filter(st => {
@@ -224,7 +264,7 @@ async function main() {
   });
   pend.decided = pend.decided.slice(0, 400);
   if (approvedNow.length) log(`${approvedNow.length} stories you approved are going live`);
-  const known = [...existing, ...approvedNow, ...pend.items, ...pend.decided];
+  const known = [...existing, ...approvedNow, ...pend.items, ...pend.decided, ...pend.screened];
 
   const candidates = await readFeeds();
   log(`${candidates.length} candidate items from feeds`);
@@ -245,10 +285,9 @@ async function main() {
   else if (!room) log(`${pend.items.length} stories already waiting for your approval: not adding more until you decide`);
   else log(`summaries by ${aiName()}${review ? " (new stories wait for your approval)" : ""}`);
   let aiFails = 0;
-  for (const item of (aiAvailable() && room ? fresh : [])) {
+  const shortlist = aiAvailable() && room ? await screenHeadlines(fresh, room, pend, nowIso) : [];
+  for (const item of shortlist) {
     if (added.length >= room) break;
-    const junk = junkTitle(item.title);
-    if (junk) { log(`  - skipped (${junk}): ${item.title.slice(0, 70)}`); continue; }
     try {
       const meta = await pageMeta(item.link);
       const s = await summarize(item, meta.description);

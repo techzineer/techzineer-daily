@@ -30,9 +30,11 @@ export default {
     if (!path.startsWith("/admin")) return env.ASSETS.fetch(request);
     if (OPEN.some(re => re.test(path))) return env.ASSETS.fetch(request);
 
-    const ready = env.ADMIN_PASSWORD_HASH && env.ADMIN_TOTP_SECRET && env.ADMIN_SESSION_KEY;
-    if (path === "/admin/__setup") return ready ? page(alreadySetUp(), 200) : setup(request);
-    if (!ready) return page(notSetUp(), 503);
+    const NAMES = ["ADMIN_PASSWORD_HASH", "ADMIN_TOTP_SECRET", "ADMIN_SESSION_KEY"];
+    const status = NAMES.map(n => [n, typeof env[n] === "string" && env[n].trim().length > 0]);
+    const ready = status.every(([, ok]) => ok);
+    if (path === "/admin/__setup") return ready ? page(alreadySetUp(), 200) : setup(request, status);
+    if (!ready) return page(notSetUp(status), 503);
 
     if (path === "/admin/__logout") return new Response(null, { status: 303, headers: { Location: "/admin/__login", "Set-Cookie": `${COOKIE}=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax`, ...SEC_HEADERS } });
     if (path === "/admin/__login") return login(request, env, url);
@@ -156,8 +158,8 @@ async function checkTotp(code, secret) {
 }
 
 /* ---------- one-time setup (only while the secrets are missing) ---------- */
-async function setup(request) {
-  if (request.method !== "POST") return page(setupForm(""), 200);
+async function setup(request, status) {
+  if (request.method !== "POST") return page(secretStatus(status) + setupForm(""), 200);
   const url = new URL(request.url);
   if (!sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
   const f = await request.formData();
@@ -206,7 +208,8 @@ ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
 <label for="code">Code from your authenticator app</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required placeholder="123456">
 <button>Sign in</button></form>
 <p class="muted" style="margin-top:14px">Stays signed in on this device for ${SESSION_DAYS} days.</p>`;
-const notSetUp = () => `<h1>Not set up yet</h1><p>The Control room is locked until two-step login is set up.</p><p><a href="/admin/__setup">Open the one-time setup</a></p>`;
+const secretStatus = status => status.some(([, ok]) => ok) || true ? `<div style="background:#fff;border:1px solid #c9cfc8;border-radius:10px;padding:10px 12px;margin:0 0 16px;font-size:14px"><b>What Cloudflare can see right now</b>${status.map(([n, ok]) => `<div>${ok ? "✅" : "❌"} <code>${n}</code> ${ok ? "found" : "missing"}</div>`).join("")}<small>Names only; values are never shown. If you already added these, they're in the wrong place: they must be under Workers &amp; Pages → techzineer → Settings → <b>Variables and Secrets</b> (not Build variables), type Secret.</small></div>` : "";
+const notSetUp = status => `<h1>Not set up yet</h1>${secretStatus(status)}<p>The Control room stays locked until all three are found.</p><p><a href="/admin/__setup">Open the one-time setup</a> (only if you haven't added the secrets yet)</p>`;
 const alreadySetUp = () => `<h1>Already set up</h1><p>Two-step login is on. <a href="/admin/">Go to the Control room</a>.</p><p class="muted">To start over (for example after losing your phone), delete the three ADMIN_ secrets in Cloudflare, then open this page again.</p>`;
 const setupForm = err => `
 <h1>Set up two-step login</h1><p class="muted">Choose the password for your Control room. Use at least 12 characters; a short sentence is easy to remember and hard to guess. Don't reuse your Gmail or GitHub password.</p>

@@ -101,7 +101,7 @@ async function main() {
 
   for (const it of items) {                              // 1. scripts
     const st = state.items[it.id] || {};
-    const needs = !st.script || (it.rewrite && it.rewrite !== st.rewroteFor);
+    const needs = (!st.script && !(it.script && it.script.scenes)) || (it.rewrite && it.rewrite !== st.rewroteFor);
     if (!needs || (st.status === "script_failed" && st.failedFor === (it.rewrite || "first") )) continue;
     try {
       log(`writing script: ${it.topic}`);

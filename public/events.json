@@ -1,6 +1,6 @@
 {
  "_help": "Trade shows and events shown in the app and on the website. Managed in the Control room (Events). 'auto' events were found by the news robot and wait for approval (status pending). Dates change: always link to the organizer's site.",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": "sps-2026",
@@ -15,6 +15,23 @@
    "about": "Europe's big electrical automation show: controls, drives, sensors, industrial AI.",
    "source": "curated",
    "status": "live"
+  },
+  {
+   "id": "machina-summit-2026-2026",
+   "name": "MACHINA Summit 2026",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "city": "",
+   "region": "",
+   "country": "",
+   "venue": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZmtaTXpnbEcwZ0N4bjAxXy1DYVkzRWphY0paSUYwRkNaNTZvR1cxdkZON0d4cVhPMGdBbjNaWDdhbVFhZ3RQLUVkZkNWRFZGVnh0UkFXT2N1Ym9xalNLVzB3?oc=5",
+   "about": "A summit focused on data centre technology and infrastructure.",
+   "note": "Found in the news: find the organizer's site before approving",
+   "source": "auto",
+   "status": "pending",
+   "foundIn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZmtaTXpnbEcwZ0N4bjAxXy1DYVkzRWphY0paSUYwRkNaNTZvR1cxdkZON0d4cVhPMGdBbjNaWDdhbVFhZ3RQLUVkZkNWRFZGVnh0UkFXT2N1Ym9xalNLVzB3?oc=5",
+   "foundAt": "2026-11-30T00:22:03.875Z"
   },
   {
    "id": "a3-business-forum-2027",

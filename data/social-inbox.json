@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "p-hpq-receives-conditional-order-for-500-endura-minimax-power-units",
+      "storyId": "hpq-receives-conditional-order-for-500-endura-minimax-power-units",
+      "title": "HPQ Receives Conditional Order for 500 ENDURA+ MiniMax Power Units",
+      "cat": "Electrical & Power",
+      "co": "HPQ",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/hpq-receives-conditional-order-for-500-endura-minimax-power-units/",
+      "created": "2026-11-30T00:32:19.530Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "HPQ has secured a conditional purchase reservation for 500 units of its ENDURA+ MiniMax system. These portable power solutions feature 1.95 kWh of capacity and utilize HPQ ENDURA+ Gen4 battery cells.\n\nDesigned for off-grid applications, these units provide extended power capabilities for remote electrical installations where traditional grid connections are unavailable.\n\nFull story: https://techzineer.com/news/hpq-receives-conditional-order-for-500-endura-minimax-power-units/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Big news for off-grid power! 🔋\n\nHPQ receives a conditional order for 500 ENDURA+ MiniMax units. These 1.95 kWh systems are built for remote electrical installations.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "HPQ just landed a conditional order for 500 ENDURA+ MiniMax power units. These portable 1.95 kWh systems are designed to support energy needs for off-grid and remote electrical installations.\n\nRead it in 60 seconds: https://techzineer.com/news/hpq-receives-conditional-order-for-500-endura-minimax-power-units/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "HPQ secures order for 500 ENDURA+ MiniMax portable power units for off-grid use. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "HPQ Receives Order for 500 ENDURA+ MiniMax Power Units #Shorts\n\nHPQ has obtained a conditional reservation for 500 ENDURA+ MiniMax units. These 1.95 kWh portable systems support remote off-grid applications. Full story: https://techzineer.com/news/hpq-receives-conditional-order-for-500-endura-minimax-power-units/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr",
+      "storyId": "kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr",
+      "title": "Kawasaki and Beckhoff Partner on Open Control Technologies for Industrial Robots",
+      "cat": "Robotics",
+      "co": "Beckhoff",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr/",
+      "created": "2026-11-30T00:32:25.676Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Kawasaki and Beckhoff have signed a memorandum of understanding during the SPS 2026 event to develop open control technologies for industrial robotics.\n\nThis collaboration focuses on advancing robotic system management through integrated, open-standard control solutions within industrial automation environments.\n\nThese open control standards are designed to improve integration flexibility for robotic systems in automated manufacturing.\n\nFull story: https://techzineer.com/news/kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New partnership alert! 🤖\n\nKawasaki and Beckhoff are developing open control technologies for industrial robots to improve integration flexibility.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Kawasaki and Beckhoff are teaming up to develop open control technologies for industrial robotics. This partnership aims to improve integration flexibility for robotic systems in automated manufacturing.\n\nRead it in 60 seconds: https://techzineer.com/news/kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Kawasaki and Beckhoff partner to develop open control technologies for industrial robots. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Kawasaki and Beckhoff Partner on Open Robot Control #Shorts\n\nKawasaki and Beckhoff signed an agreement at SPS 2026 to develop open control technologies for industrial robotics. Learn how this improves integration flexibility: https://techzineer.com/news/kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026",
       "storyId": "rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026",
       "title": "Rockwell Automation Reports 7% Core Sales Growth in Fourth Quarter 2026",
@@ -155,11 +229,11 @@
       "cat": "Electrical & Power",
       "co": "Siemens",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-thumb.jpg",
+      "poster": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne.jpg",
+      "video": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne.mp4",
+      "vvideo": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.mp4",
+      "vposter": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.jpg",
       "link": "https://techzineer.com/news/siemens-launches-its-first-global-university-based-power-academy-at-ne/",
       "created": "2026-11-29T23:58:53.200Z",
       "platforms": {
@@ -192,11 +266,11 @@
       "cat": "Electrical & Power",
       "co": "Industry",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-thumb.jpg",
+      "poster": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec.jpg",
+      "video": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec.mp4",
+      "vvideo": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.mp4",
+      "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg",
       "link": "https://techzineer.com/news/data-centers-can-support-communities-via-power-generation-and-heat-rec/",
       "created": "2026-11-29T23:59:03.032Z",
       "platforms": {
@@ -451,11 +525,11 @@
       "cat": "Robotics",
       "co": "GXO",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-thumb.jpg",
+      "poster": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027.jpg",
+      "video": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027.mp4",
+      "vvideo": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-vertical.mp4",
+      "vposter": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-vertical.jpg",
       "link": "https://techzineer.com/news/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027/",
       "created": "2026-11-29T23:21:44.704Z",
       "platforms": {
@@ -562,11 +636,11 @@
       "cat": "Business",
       "co": "Atlas Engineered Pro",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products-thumb.jpg",
+      "poster": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products.jpg",
+      "video": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products.mp4",
+      "vvideo": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products-vertical.mp4",
+      "vposter": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products-vertical.jpg",
       "link": "https://techzineer.com/news/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products/",
       "created": "2026-11-29T23:22:20.699Z",
       "platforms": {

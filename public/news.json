@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:47:35.616Z",
+  "updatedAt": "2026-11-30T00:21:58.391Z",
   "items": [
     {
       "id": "rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026",
@@ -109,7 +109,13 @@
       "tint": [
         "#00a0a0",
         "#003c40"
-      ]
+      ],
+      "video": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne.mp4",
+      "poster": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne.jpg",
+      "thumb": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-thumb.jpg",
+      "videoDur": 33.9,
+      "vvideo": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.mp4",
+      "vposter": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.jpg"
     },
     {
       "id": "data-centers-can-support-communities-via-power-generation-and-heat-rec",
@@ -124,7 +130,13 @@
       "src": "coyotegulch.blog",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRVlTbGVxRFRjSUZ2VVR3ZFVsaTBaNElGYnd0MGJIelZiQi1ROC1WbzFiNng3R3F1bVl3STF6Wnp4dThYcm5RdXRmSS1IUFNKODlYQXZLcEM2c0dwWWxXR3FOZEo4UWZya09MVHFXcWZfQnFzeVFGSzB3ak8ySWY3OUpSdGxmR3dkM3hwZVhUdldXUjc4TXE2cGU0eVFYbEtfOVhNNnl6LWZIMlJkcVZESmhlTHNsZmNINmlWNXZWWnhxdXZSM09pRW5nS3lCTEt1SHBtRDNqTVJjUkpCWWZRaVBONFBLaWFXeldlQ0NkbC1uWk5FajM1TklBMVU?oc=5",
       "image": null,
-      "addedAt": "2026-11-29T23:47:35.615Z"
+      "addedAt": "2026-11-29T23:47:35.615Z",
+      "video": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec.mp4",
+      "poster": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec.jpg",
+      "thumb": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-thumb.jpg",
+      "videoDur": 38.1,
+      "vvideo": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.mp4",
+      "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg"
     },
     {
       "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
@@ -182,7 +194,13 @@
       "src": "The Robot Report",
       "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
       "image": "https://www.automatedwarehouseonline.com/wp-content/uploads/2026/11/GXO-robots-featured-1024x665.jpg",
-      "addedAt": "2026-11-29T23:07:51.400Z"
+      "addedAt": "2026-11-29T23:07:51.400Z",
+      "video": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027.mp4",
+      "poster": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027.jpg",
+      "thumb": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-thumb.jpg",
+      "videoDur": 37.0,
+      "vvideo": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-vertical.mp4",
+      "vposter": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-vertical.jpg"
     },
     {
       "id": "ontario-provides-over-3-6m-to-modernize-atlas-engineered-products",
@@ -198,7 +216,13 @@
       "src": "Canadian Manufacturing",
       "url": "https://www.canadianmanufacturing.com/manufacturing/ont-government-investing-more-than-3-6m-in-atlas-engineered-products-323129/",
       "image": "https://www.canadianmanufacturing.com/wp-content/uploads/2021/08/GettyImages-1162340507.jpeg",
-      "addedAt": "2026-11-29T23:08:03.972Z"
+      "addedAt": "2026-11-29T23:08:03.972Z",
+      "video": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products.mp4",
+      "poster": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products.jpg",
+      "thumb": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products-thumb.jpg",
+      "videoDur": 39.1,
+      "vvideo": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products-vertical.mp4",
+      "vposter": "videos/ontario-provides-over-3-6m-to-modernize-atlas-engineered-products-vertical.jpg"
     },
     {
       "id": "industry-leaders-call-for-domestic-data-centre-construction-to-meet-ai",

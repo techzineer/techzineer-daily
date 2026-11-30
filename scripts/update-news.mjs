@@ -213,9 +213,12 @@ async function main() {
   pend.items = pend.items.filter(st => {
     if (st.status === "approved" || (!review && st.status !== "rejected")) {          // approved (or review switched off): publish it
       const { status, foundAt, decidedAt, score, ...story } = st;
-      story.addedAt = nowIso; approvedNow.push(sanitize(story)); remember(st, "approved"); return false;
+      story.addedAt = nowIso;
+      if (!existing.some(e => e.id === story.id || e.url === story.url)) approvedNow.push(sanitize(story));   // never publish the same story twice
+      if (!pend.decided.some(d => d.id === st.id)) remember(st, "approved");
+      return false;
     }
-    if (st.status === "rejected") { remember(st, "rejected"); return false; }
+    if (st.status === "rejected") { if (!pend.decided.some(d => d.id === st.id)) remember(st, "rejected"); return false; }
     if (Date.now() - Date.parse(st.foundAt || 0) > PENDING_DAYS * 864e5) { remember(st, "expired"); return false; }
     return true;
   });

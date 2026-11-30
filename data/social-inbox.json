@@ -1,6 +1,302 @@
 {
   "posts": [
     {
+      "id": "p-naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
+      "storyId": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
+      "title": "Naver Cloud Adopts Direct Liquid Cooling and Targets 1GW AI Factory Capacity",
+      "cat": "Electrical & Power",
+      "co": "Naver",
+      "region": "global",
+      "thumb": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-thumb.jpg",
+      "poster": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca.jpg",
+      "video": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca.mp4",
+      "vvideo": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.mp4",
+      "vposter": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.jpg",
+      "link": "https://techzineer.com/news/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca/",
+      "created": "2026-11-30T02:24:25.110Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Naver Cloud is transitioning to direct liquid cooling technologies to prepare for Nvidia's Vera Rubin hardware. This strategic shift focuses on managing the high-density thermal requirements of next-generation computing infrastructure.\n\nThe company has set a goal to reach 1GW of capacity for its AI factories by the year 2030. This massive power scaling requires specialized electrical and cooling infrastructure.\n\nFull story: https://techzineer.com/news/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Scaling to 1GW of AI capacity! 🚀\nNaver Cloud is adopting direct liquid cooling for Nvidia's Vera Rubin hardware.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Naver Cloud is moving toward direct liquid cooling to handle the thermal demands of Nvidia's Vera Rubin hardware. They are aiming for 1GW of AI factory capacity by 2030. \n\nRead it in 60 seconds: https://techzineer.com/news/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Naver Cloud targets 1GW AI capacity using direct liquid cooling for Nvidia hardware. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Naver Cloud Targets 1GW AI Capacity with Liquid Cooling #Shorts\n\nNaver Cloud is adopting direct liquid cooling to prepare for Nvidia's Vera Rubin hardware. The company aims for 1GW of AI factory capacity by 2030. Full story: https://techzineer.com/news/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
+      "storyId": "developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
+      "title": "Developers Propose Converting Downtown Skyscrapers Into AI Data Centers",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "global",
+      "thumb": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-thumb.jpg",
+      "poster": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center.jpg",
+      "video": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center.mp4",
+      "vvideo": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.mp4",
+      "vposter": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.jpg",
+      "link": "https://techzineer.com/news/developers-propose-converting-downtown-skyscrapers-into-ai-data-center/",
+      "created": "2026-11-30T02:24:29.937Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Developers are proposing the conversion of downtown skyscrapers into 11- to 13-story AI data centers to meet growing infrastructure demand. These urban projects will require significant structural floor retrofits and face challenges regarding existing electrical grid capacity.\n\nThis trend indicates a massive upcoming demand for heavy electrical retrofits and grid capacity upgrades across urban centers.\n\nFull story: https://techzineer.com/news/developers-propose-converting-downtown-skyscrapers-into-ai-data-center/ #IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Skyscrapers are going AI! 🏙️\nDevelopers propose converting urban towers into data centers. This requires major structural and electrical upgrades.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Could downtown skyscrapers become the next hub for AI? New proposals suggest converting urban towers into data centers, which will require massive electrical and structural upgrades. \n\nRead it in 60 seconds: https://techzineer.com/news/developers-propose-converting-downtown-skyscrapers-into-ai-data-center/ #Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Skyscrapers are being converted into AI data centers, requiring massive electrical grid upgrades. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Converting Skyscrapers into AI Data Centers #Shorts\n\nDevelopers are proposing 11- to 13-story urban towers to house AI infrastructure. This shift will drive massive demand for electrical retrofits and grid upgrades. https://techzineer.com/news/developers-propose-converting-downtown-skyscrapers-into-ai-data-center/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-states-targeting-massive-energy-storage-growth-for-continuous-power-av",
+      "storyId": "states-targeting-massive-energy-storage-growth-for-continuous-power-av",
+      "title": "States targeting massive energy storage growth for continuous power availability",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-thumb.jpg",
+      "poster": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av.jpg",
+      "video": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av.mp4",
+      "vvideo": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.mp4",
+      "vposter": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.jpg",
+      "link": "https://techzineer.com/news/states-targeting-massive-energy-storage-growth-for-continuous-power-av/",
+      "created": "2026-11-30T02:24:36.755Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Regional authorities are planning a fifteen-fold increase in energy storage capacity to ensure a constant, round-the-clock power supply. This initiative focuses on scaling storage infrastructure to stabilize the grid and meet ongoing electricity demands.\n\nThe expansion of large-scale battery storage creates significant opportunities for electrical contractors and grid infrastructure specialists.\n\nFull story: https://techzineer.com/news/states-targeting-massive-energy-storage-growth-for-continuous-power-av/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Massive energy storage growth is coming! 🔋\n\nStates are targeting a fifteen-fold increase in capacity to stabilize the grid. This expansion creates new opportunities for infrastructure specialists.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "States are planning a massive fifteen-fold increase in energy storage capacity to ensure continuous power availability. This growth in battery storage presents major opportunities for electrical contractors and grid specialists. \n\nRead it in 60 seconds: https://techzineer.com/news/states-targeting-massive-energy-storage-growth-for-continuous-power-av/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "States are targeting a 15x increase in energy storage to stabilize the grid and ensure constant power. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "States targeting massive energy storage growth #Shorts\n\nRegional authorities plan a fifteen-fold increase in energy storage capacity to ensure constant power. This creates new opportunities for electrical contractors and grid specialists. https://techzineer.com/news/states-targeting-massive-energy-storage-growth-for-continuous-power-av/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
+      "storyId": "new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
+      "title": "New Cybersecurity Guidelines Released for Organizations Operating in Hong Kong",
+      "cat": "Cybersecurity",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-thumb.jpg",
+      "poster": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h.jpg",
+      "video": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h.mp4",
+      "vvideo": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.mp4",
+      "vposter": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.jpg",
+      "link": "https://techzineer.com/news/new-cybersecurity-guidelines-released-for-organizations-operating-in-h/",
+      "created": "2026-11-30T02:24:44.630Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Hong Kong Computer Emergency Response Team Coordination Centre has issued new enterprise cybersecurity guidelines titled Defend the Entire Digital Ecosystem. The document provides framework instructions for organizations in the region to protect their digital infrastructure.\n\nThese guidelines aim to strengthen the security posture of local digital ecosystems against potential threats. Cybersecurity frameworks are critical for protecting connected industrial control systems and operational technology.\n\nFull story: https://techzineer.com/news/new-cybersecurity-guidelines-released-for-organizations-operating-in-h/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New cybersecurity guidelines for Hong Kong 🛡️\nFramework instructions released to protect digital infrastructure and ecosystems.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "The Hong Kong Computer Emergency Response Team Coordination Centre has released new cybersecurity guidelines to protect digital infrastructure. These frameworks are vital for securing connected industrial control systems and operational technology.\n\nRead it in 60 seconds: https://techzineer.com/news/new-cybersecurity-guidelines-released-for-organizations-operating-in-h/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Hong Kong releases new cybersecurity guidelines to protect digital ecosystems and industrial infrastructure. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "New Cybersecurity Guidelines Released for Hong Kong #Shorts\n\nThe Hong Kong Computer Emergency Response Team Coordination Centre has issued new guidelines to protect digital infrastructure. These frameworks help secure connected industrial control systems. https://techzineer.com/news/new-cybersecurity-guidelines-released-for-organizations-operating-in-h/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
+      "storyId": "samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
+      "title": "Samsung Plans Debut of First Humanoid Robot at CES 2027",
+      "cat": "Robotics",
+      "co": "Samsung",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027/",
+      "created": "2026-11-30T02:24:52.343Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Samsung has announced plans to debut its first humanoid robot at CES 2027. This follows a recent demonstration provided to the company's board of directors.\n\nThe move marks the tech giant's official entry into the humanoid robotics sector. This development represents a significant milestone for Samsung's future hardware and technological roadmap.\n\nHumanoid robotics represent a significant new frontier for industrial automation and advanced motion control technology.\n\nFull story: https://techzineer.com/news/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Samsung is entering the humanoid race! 🤖\n\nThe company plans to debut its first humanoid robot at CES 2027.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Samsung is officially entering the humanoid robotics sector with plans to debut its first robot at CES 2027. This marks a major new frontier for industrial automation and motion control technology.\n\nRead it in 60 seconds: https://techzineer.com/news/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Samsung is debuting its first humanoid robot at CES 2027! #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Samsung to Debut First Humanoid Robot at CES 2027 #Shorts\n\nSamsung is officially entering the humanoid robotics sector. This upcoming unveiling marks a significant milestone for industrial automation and motion control technology. Read more here: https://techzineer.com/news/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-nigeria-launches-3mw-solar-facility-at-abia-state-university",
+      "storyId": "nigeria-launches-3mw-solar-facility-at-abia-state-university",
+      "title": "Nigeria launches 3MW solar facility at Abia State university",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/nigeria-launches-3mw-solar-facility-at-abia-state-university/",
+      "created": "2026-11-30T02:25:00.840Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Nigerian Federal Government has officially commissioned a 3MW solar power plant at Abia State University. This renewable energy installation is designed to provide consistent electricity to support the institution's academic and technical operations.\n\nThe project focuses on ensuring an uninterrupted power supply to facilitate ongoing research activities through solar technology. This deployment highlights the integration of large-scale solar infrastructure for institutional power stability.\n\nFull story: https://techzineer.com/news/nigeria-launches-3mw-solar-facility-at-abia-state-university/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New 3MW solar facility launched! ☀️\nProviding consistent power for research and technical operations at Abia State University.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Nigeria has officially commissioned a new 3MW solar power plant at Abia State University. This project aims to provide consistent, uninterrupted electricity to support the university's research and technical operations.\n\nRead it in 60 seconds: https://techzineer.com/news/nigeria-launches-3mw-solar-facility-at-abia-state-university/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Nigeria launches 3MW solar facility at Abia State University to power research and technical operations. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Nigeria Launches 3MW Solar Facility at Abia State University #Shorts\n\nThe Federal Government has commissioned a 3MW solar plant to provide consistent electricity for research and technical operations at Abia State University. Learn more here: https://techzineer.com/news/nigeria-launches-3mw-solar-facility-at-abia-state-university/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
+      "storyId": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
+      "title": "Batoka Gorge Hydroelectric Project Aimed at Driving Industrial Expansion",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi/",
+      "created": "2026-11-30T02:25:07.386Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Batoka Gorge Hydroelectric Project is being implemented as a long-term strategy to foster industrial development. This large-scale initiative is designed to provide the power infrastructure necessary to support growing industrial sectors.\n\nBy securing energy resources, the project aims to facilitate sustained economic and industrial growth within the region. This development creates significant opportunities for power infrastructure, grid integration, and electrical engineering work.\n\nFull story: https://techzineer.com/news/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "Powering the future of industry ⚡\n\nThe Batoka Gorge Hydroelectric Project is set to drive industrial expansion through massive power infrastructure development.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "The Batoka Gorge Hydroelectric Project is being launched to support growing industrial sectors and regional economic growth. This large-scale project offers major opportunities for grid integration and electrical engineering work.\n\nRead it in 60 seconds: https://techzineer.com/news/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "The Batoka Gorge Hydroelectric Project is set to drive industrial expansion and power infrastructure growth. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Batoka Gorge Hydroelectric Project to Drive Industrial Expansion #Shorts\n\nThis large-scale hydroelectric initiative is designed to provide the power infrastructure needed for sustained industrial growth. Learn more about the opportunities for grid integration here: https://techzineer.com/news/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-construction-begins-on-1-2gw-ai-data-center-in-donghae",
+      "storyId": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
+      "title": "Construction Begins on 1.2GW AI Data Center in Donghae",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/construction-begins-on-1-2gw-ai-data-center-in-donghae/",
+      "created": "2026-11-30T02:25:15.947Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Construction has officially commenced on a massive 1.2GW artificial intelligence data center in Donghae. This large-scale infrastructure project is designed to meet the growing demands of AI technology through high-capacity computing resources.\n\nProjects of this scale require significant electrical infrastructure, power distribution, and specialized cooling systems to support the massive power capacity.\n\nFull story: https://techzineer.com/news/construction-begins-on-1-2gw-ai-data-center-in-donghae/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "1.2GW of AI power is coming! ⚡\nConstruction has begun on a massive new data center in Donghae to support high-capacity computing.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Construction is officially underway for a massive 1.2GW AI data center in Donghae. This project will require significant electrical infrastructure and specialized cooling systems to support its high-capacity computing needs.\n\nRead it in 60 seconds: https://techzineer.com/news/construction-begins-on-1-2gw-ai-data-center-in-donghae/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Construction begins on a massive 1.2GW AI data center in Donghae. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Construction Begins on 1.2GW AI Data Center in Donghae #Shorts\n\nGroundbreaking has started for a massive 1.2GW AI data center in Donghae. This project focuses on high-capacity computing and requires massive electrical and cooling infrastructure. https://techzineer.com/news/construction-begins-on-1-2gw-ai-data-center-in-donghae/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-hpq-receives-conditional-order-for-500-endura-minimax-power-units",
       "storyId": "hpq-receives-conditional-order-for-500-endura-minimax-power-units",
       "title": "HPQ Receives Conditional Order for 500 ENDURA+ MiniMax Power Units",

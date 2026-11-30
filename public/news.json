@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-11-30T00:21:58.391Z",
+  "updatedAt": "2026-11-30T02:15:43.568Z",
   "items": [
+    {
+      "id": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
+      "cat": "Electrical & Power",
+      "co": "Naver",
+      "date": "2026-11-29T23:35:00.000Z",
+      "label": null,
+      "region": "global",
+      "country": "KR",
+      "title": "Naver Cloud Adopts Direct Liquid Cooling and Targets 1GW AI Factory Capacity",
+      "body": "Naver Cloud is transitioning to direct liquid cooling technologies in preparation for Nvidia's Vera Rubin hardware. The company has established a goal to reach 1GW of capacity for its AI factories by the year 2030. This strategic shift focuses on managing high-density thermal requirements for upcoming next-generation computing infrastructure.",
+      "why": "Data center thermal management and massive power scaling require specialized electrical and cooling infrastructure.",
+      "src": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsa0k0RFEzQldFYkZMdjUzNjhXVkdNeDJvUS03VU5UeWlJRmgtRzB0OE9uX1U5aGFvejUwQ0ZOcjZGUF9zbUNyLWZCc2o1aWd2b2hwQkRKd05odnllX2c5dlVBZnRjbVRZVEFzaHEwVXFBYzBHTkE?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "video": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca.mp4",
+      "poster": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca.jpg",
+      "thumb": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-thumb.jpg",
+      "videoDur": 36.4,
+      "vvideo": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.mp4",
+      "vposter": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.jpg"
+    },
     {
       "id": "rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026",
       "cat": "Business",
@@ -139,6 +161,169 @@
       "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg"
     },
     {
+      "id": "developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-29T12:50:00.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Developers Propose Converting Downtown Skyscrapers Into AI Data Centers",
+      "body": "New proposals suggest building 11- to 13-story urban towers to house AI data centers. These projects involve significant structural floor retrofits and pose challenges to existing electrical grid capacity. Developers are looking toward downtown skyscrapers to accommodate the growing demand for artificial intelligence infrastructure despite these technical and power distribution hurdles.",
+      "why": "This indicates massive upcoming demand for heavy electrical retrofits and grid capacity upgrades.",
+      "src": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxORU5VTW4tUS1od3hhRmhoYmZTRjJaS0p2QnhJWWgwZWtHenVZYklGRGpKazBTN1ZQV0hoVGpOY21XcDlDWFVfd0FEdTNQSWVlMVVMS3d5cXNNNlVyYW1vRkloWGM4bnpzYTctS3ktOTF6Ym5SMzEtQnhta18ya0VDOTR0d3Z4djNjNnpUN29Eb1o4cVVKd2pHN0lNc09IM0FLSVdsdVRlMDNuV2psamlHZW9paEMzeUZBLU1WcUJ6UmwwTVZXYS1tMkFzTUpnQ0RSRktFX3BNYnJhMlltcGxZWjJtLUFlYUVNM2h1RE8xZzhqVjVTZ2RJNmo0d0ZPenp1RU84cnNmdWl0ZWt0N3BoQ0Jtbm1adlYxSF9xNmFlVVdlOTRSM2VPR011NG5KQ18tLTNGVl85NA?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "video": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center.mp4",
+      "poster": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center.jpg",
+      "thumb": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-thumb.jpg",
+      "videoDur": 37.6,
+      "vvideo": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.mp4",
+      "vposter": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.jpg"
+    },
+    {
+      "id": "states-targeting-massive-energy-storage-growth-for-continuous-power-av",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-29T12:17:35.000Z",
+      "label": null,
+      "region": "na",
+      "title": "States targeting massive energy storage growth for continuous power availability",
+      "body": "Regional authorities are planning a fifteen-fold increase in energy storage capacity. This initiative aims to ensure a constant, round-the-clock power supply. The expansion focuses on scaling storage infrastructure to stabilize the grid and meet ongoing electricity demands through enhanced storage capabilities.",
+      "why": "Large-scale battery storage expansion creates significant opportunities for electrical contractors and grid infrastructure specialists.",
+      "src": "The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYjNyOGFsZXFjZTJuX1c3dmtyNl9ISGVucE1ldTMyVHl6Z3hBbWxVbTFZNTRjcTIwN3p4Slg2TldFaUtHT0pWM2xvTXV2dEE1MGNwbVd6RFVRd0VDM1d0YkdqV1pjZkx1YW1NMkNLNEllUWRXV1Z6R01uRXJ5ejlrNEtndHFvRkJ3ZUZWTloyVlVtbUo3Ul81TmxURUo0VXRhcGxBX0cyOGg0TEt5N2d6QkV4MXo4eHZ1blFNQ1M0aVFvUnVST3hn0gHLAUFVX3lxTE9YNTIxbXNLRllVN1ppVlB0anIwTmF2eWJGeGt6SHVsLWpyOXJvLW9KWVFQcktjSGR3TjlHVDNXb1FoQkhnZENmbEo2OEU4bmxBb3RycFFoUTdxd05NY3lvYzdXUjBUU1NCS2p1dFh2b0pQTmZnQkFUVVlPdlQxMW1FZnV6bUNWYzltSVdTOGJFVElocTNFNnY1NTNNQXd5dkE5RkY1NEZLZXBqZjdmSExwUlNLNVVJTGlLX25fMUlmdmdIZ0NaVjkwb0hr?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "video": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av.mp4",
+      "poster": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av.jpg",
+      "thumb": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-thumb.jpg",
+      "videoDur": 35.1,
+      "vvideo": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.mp4",
+      "vposter": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.jpg"
+    },
+    {
+      "id": "new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
+      "cat": "Cybersecurity",
+      "co": "Industry",
+      "date": "2026-11-29T12:13:13.000Z",
+      "label": null,
+      "region": "na",
+      "country": "HK",
+      "title": "New Cybersecurity Guidelines Released for Organizations Operating in Hong Kong",
+      "body": "The Hong Kong Computer Emergency Response Team Coordination Centre has issued a new enterprise cybersecurity guideline. Titled Defend the Entire Digital Ecosystem, the document provides framework instructions for organizations within the region to protect their digital infrastructure. The publication aims to strengthen the overall security posture of local digital ecosystems against potential threats.",
+      "why": "Cybersecurity guidelines are critical for protecting connected industrial control systems and operational technology.",
+      "src": "Hong Kong Computer Emergency Response Team Coordination Cent",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFh6c3VzbUlrQ3B2eF8wSTk1MGNIT0lDX0hQN2E4YWtDT1pLWS1XYmRQaTJDMG9pRDhZamJGSzBXNVM0cWxkWjlDTFl3M1d5UWN4YkpjTnJwVWNpcUp0SWtlbWdJeGFETEwySGVvclh0NDVCejhScVlodUJhUGZVWDZlaHdKRUU4MDhORmVaX0w1WF9tOFRMeXZiVkgydlA3ZVItVE5GSjUtNnI3UTVyeTVVTG9ob3RKdXA5dzJSSzdFM3M3Z3RyLWdrU0VDSWRTS2hQMnVVbTIzR2M?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "video": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h.mp4",
+      "poster": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h.jpg",
+      "thumb": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-thumb.jpg",
+      "videoDur": 39.2,
+      "vvideo": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.mp4",
+      "vposter": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.jpg"
+    },
+    {
+      "id": "samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
+      "cat": "Robotics",
+      "co": "Samsung",
+      "date": "2026-11-29T11:56:06.000Z",
+      "label": null,
+      "region": "global",
+      "country": "KR",
+      "title": "Samsung Plans Debut of First Humanoid Robot at CES 2027",
+      "body": "Samsung intends to showcase its inaugural humanoid robot during the CES 2027 event. This upcoming unveiling follows a recent demonstration provided to the company's board of directors. The announcement signals the tech giant's official entry into the humanoid robotics sector, marking a significant milestone for the manufacturer's future hardware development and technological roadmap.",
+      "why": "Humanoid robotics represent a significant new frontier for industrial automation and advanced motion control technology.",
+      "src": "https://ascendants.in/",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlpGQldFd05fWkhoRnU5QTl1c004aVRRNXl0U3c3NHJUc3l1NXhpTUpRWjRvSEdHUlNQVmRIZUlxVjYzUVd0QmQydnhKb21aVGMzLUdmYmFoZWV3Q2w2eFc4YWhlVjhTMzNTbVo5SXBBc0NyRU1pQ0xGZ3JIdmp6ajhiT2ZYSGFYbHMwUWo2Szc3QWlfRERjd2dIVHMycXhFSXVmQg?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z"
+    },
+    {
+      "id": "nigeria-launches-3mw-solar-facility-at-abia-state-university",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-29T10:37:34.000Z",
+      "label": null,
+      "region": "na",
+      "country": "NG",
+      "title": "Nigeria launches 3MW solar facility at Abia State university",
+      "body": "The Federal Government has officially commissioned a 3MW solar power plant located at a university in Abia. This renewable energy installation aims to provide consistent electricity to support ongoing research activities. The project focuses on ensuring uninterrupted power supply for the institution's academic and technical operations through solar technology.",
+      "why": "Highlights large-scale solar infrastructure deployment and renewable energy integration for institutional power stability.",
+      "src": "The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmlrcXJGS3pyYm95bDJsWFRlQ0N3ZjZ6VVlGVXFXTkh1VlRzNC1VY0RrRGIwQ2V4dHV1UkxmTWJaT3ZOVllsMlFBMi1qb2F5Y0xQQmtEVkd2NklsWFdRaGpyRktBSVBWb1FxMzAyWVl3WU50SGdJWnF0V2tWVWxOUUZSZ3NycnI3WVFudEVqOG1hN0tDNDlIYWoyNEFiUXo0elZKTW94NmJMQQ?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z"
+    },
+    {
+      "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-29T04:56:01.000Z",
+      "label": null,
+      "region": "na",
+      "country": "ZW",
+      "title": "Batoka Gorge Hydroelectric Project Aimed at Driving Industrial Expansion",
+      "body": "The Batoka Gorge Hydro Electric Project is being implemented as a long-term strategy to foster industrial development. This large-scale hydroelectric initiative is designed to provide the necessary power infrastructure to support growing industrial sectors. The project focuses on securing energy resources to facilitate sustained economic and industrial growth within the region.",
+      "why": "Large-scale hydroelectric projects create significant opportunities for power infrastructure, grid integration, and electrical engineering work.",
+      "src": "Herald.co.zw",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUZCb292cFhRR2QwQ2VucUtzUzZaQUhWZTlBb282LWh5Zk1xZV9xLWljcDFmRGZFOVpYbGJZUmJrak9sRm5tTUlzWllyWTR2LXRGQ0FiNGRNd1VscVV6Wk5zc21fQ1FqenZZaFFwRmlVRUdURzFPTEpGREw4SExveGpueHh0b05OYk1NMjczOHAxSWdtam1GT3ZDRy1MbkMyS1p6Z0U2UmlOUFVhUUlWLQ?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z"
+    },
+    {
+      "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-29T03:23:00.000Z",
+      "label": null,
+      "region": "na",
+      "country": "KR",
+      "title": "Construction Begins on 1.2GW AI Data Center in Donghae",
+      "body": "Groundbreaking has officially commenced for a massive artificial intelligence data center located in Donghae. The facility is designed to support a significant power capacity of 1.2GW. This large-scale infrastructure project marks the start of development for high-capacity computing resources in the region, focusing on the growing demands of AI technology.",
+      "why": "Large-scale data center builds require massive electrical infrastructure, power distribution, and specialized cooling systems.",
+      "src": "DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdjNOOTd6VFFLUFFSVUZQdU5Hb1pjRGY0ODNUSndtakdiYjIzQTRlUTQ4SFBjZ3gzQUxndlBZcVpVNDVsU1VoQUp6enRaNlRaNnpMaw?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z"
+    },
+    {
+      "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
+      "cat": "Electrical & Power",
+      "co": "W\u00e4rtsil\u00e4",
+      "date": "2026-11-29T02:42:57.000Z",
+      "label": null,
+      "region": "global",
+      "title": "W\u00e4rtsil\u00e4 gas engines may reduce data center power plant water consumption significantly",
+      "body": "W\u00e4rtsil\u00e4 reports that utilizing gas engines could decrease water usage in data center power plants by 99.97 percent. This technology aims to address resource consumption within the energy infrastructure supporting large-scale computing facilities. The development focuses on improving the efficiency of water management for power generation in the data center sector.",
+      "why": "Data center power infrastructure is a growing sector for electrical contractors and power engineers.",
+      "src": "XenoSpectrum",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMjBHWkUwUlNzOTZYMlZrV1dPSVlxcFhCMXRQUjBkbnBxU1lZNUZ2LWhNOFUyX28tbTFZLS02MkhtTzY1MTZqTEswTUpwOGphTWFZQ3dSSS1hS2RTM1NmVmJMTVFzZHlxM1JZ?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z"
+    },
+    {
+      "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
+      "cat": "Business",
+      "co": "Rockwell",
+      "date": "2026-11-28T23:13:17.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Ogeechee Technical College Collaborates With Rockwell Automation for Training Programs",
+      "body": "Ogeechee Technical College has established a new partnership with Rockwell Automation to provide specialized training. This collaboration focuses on developing skills through educational initiatives. The program aims to enhance technical expertise in the field by leveraging resources from the automation industry leader to support workforce development and practical learning opportunities.",
+      "why": "New training partnerships improve the availability of skilled technicians for automation and control systems.",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY3NxdzRudmdCUEFncHdqc3VhdVA1OXRYUHdqRDN0SGJ4ei1EcmdYTWpDSFVsUEV2OE9DeWhReWJXbHNtY1JOQmsxYnJmWURvT2lGbWluTXk2T2Q0eG9RZzJpT1laaXhEUXZURXVSb3cwLXJ0RWc3ZFNjUWd5SXRzQ1RPclZVQVNaUmNoZURNSko1dDJfU0FWS2hUc1M?oc=5",
+      "image": null,
+      "addedAt": "2026-11-30T02:03:21.716Z",
+      "tint": [
+        "#b0213a",
+        "#3b0812"
+      ]
+    },
+    {
       "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
       "cat": "Business",
       "co": "Industry",
@@ -198,7 +383,7 @@
       "video": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027.mp4",
       "poster": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027.jpg",
       "thumb": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-thumb.jpg",
-      "videoDur": 37.0,
+      "videoDur": 37,
       "vvideo": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-vertical.mp4",
       "vposter": "videos/gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027-vertical.jpg"
     },
@@ -448,17 +633,11 @@
       "url": "https://press.siemens.com/global/en/node/7500",
       "image": null,
       "addedAt": "2026-11-21T19:00:00Z",
-      "video": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e.mp4",
-      "poster": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e.jpg",
-      "videoDur": 37.6,
-      "thumb": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e-thumb.jpg",
       "region": "global",
       "tint": [
         "#00a0a0",
         "#003c40"
-      ],
-      "vvideo": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e-vertical.mp4",
-      "vposter": "videos/siemens-adds-motion-control-to-simatic-ax-its-it-style-plc-e-vertical.jpg"
+      ]
     },
     {
       "id": "rockwell-opens-automation-fair-2026-in-boston-with-15-000-at",
@@ -473,17 +652,11 @@
       "url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/rockwell-automation-brings-the-future-into-focus-at-automation-f.html",
       "image": null,
       "addedAt": "2026-11-21T19:00:00Z",
-      "video": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at.mp4",
-      "poster": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at.jpg",
-      "videoDur": 41.7,
-      "thumb": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at-thumb.jpg",
       "region": "na",
       "tint": [
         "#b0213a",
         "#3b0812"
       ],
-      "vvideo": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at-vertical.mp4",
-      "vposter": "videos/rockwell-opens-automation-fair-2026-in-boston-with-15-000-at-vertical.jpg",
       "country": "US"
     },
     {
@@ -499,17 +672,11 @@
       "url": "https://en.interfax.com.ua/news/press-release/1238792.html",
       "image": null,
       "addedAt": "2026-11-21T19:00:00Z",
-      "video": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech.mp4",
-      "poster": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech.jpg",
-      "videoDur": 44,
-      "thumb": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech-thumb.jpg",
       "region": "global",
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ],
-      "vvideo": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech-vertical.mp4",
-      "vposter": "videos/schneider-electric-and-arup-team-up-on-ai-driven-energy-tech-vertical.jpg"
+      ]
     },
     {
       "id": "new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a",
@@ -524,17 +691,11 @@
       "url": "https://www.rockwellautomation.com/en-au/events/automation-fair/expo/new-products-solutions.html",
       "image": null,
       "addedAt": "2026-11-21T19:00:00Z",
-      "video": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a.mp4",
-      "poster": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a.jpg",
-      "videoDur": 47.8,
-      "thumb": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a-thumb.jpg",
       "region": "global",
       "tint": [
         "#b0213a",
         "#3b0812"
-      ],
-      "vvideo": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a-vertical.mp4",
-      "vposter": "videos/new-hardware-on-show-compactlogix-5390-armor-powerflex-330-a-vertical.jpg"
+      ]
     }
   ]
 }

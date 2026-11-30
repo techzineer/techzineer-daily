@@ -1,6 +1,228 @@
 {
   "posts": [
     {
+      "id": "p-new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow",
+      "storyId": "new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow",
+      "title": "New Large-Scale Battery Energy Storage Project Proposed in Winslow Township",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-thumb.jpg",
+      "poster": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow.jpg",
+      "video": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow.mp4",
+      "vvideo": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.mp4",
+      "vposter": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.jpg",
+      "link": "https://techzineer.com/news/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow/",
+      "created": "2026-11-30T03:49:52.881Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "A new proposal has been submitted for a significant battery energy storage facility located in Winslow Township near the 42 Freeway. The project aims to implement large-scale storage capabilities within the region.\n\nThis development represents a new infrastructure opportunity for the local energy sector and upcoming electrical grid integration efforts. Such projects create significant opportunities for electrical contractors and power systems engineers.\n\nFull story: https://techzineer.com/news/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New energy storage project proposed! 🔋\n\nA large-scale battery facility is coming to Winslow Township. This development offers new opportunities for the local energy sector.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "A new large-scale battery energy storage project has been proposed in Winslow Township near the 42 Freeway. This development represents a major infrastructure opportunity for electrical contractors and power systems engineers.\n\nRead it in 60 seconds: https://techzineer.com/news/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "New large-scale battery energy storage project proposed in Winslow Township. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "New Large-Scale Battery Storage Project Proposed #Shorts\n\nA significant battery energy storage facility is proposed for Winslow Township. This project creates new opportunities for electrical contractors and power systems engineers. https://techzineer.com/news/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
+      "storyId": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
+      "title": "Wärtsilä gas engines may reduce data center power plant water consumption significantly",
+      "cat": "Electrical & Power",
+      "co": "Wärtsilä",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti/",
+      "created": "2026-11-30T03:50:05.184Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Wartsila reports that utilizing gas engines could decrease water usage in data center power plants by 99.97 percent. This technology aims to address resource consumption within the energy infrastructure supporting large-scale computing facilities.\n\nThe development focuses on improving the efficiency of water management for power generation in the data center sector. This is a significant development for the growing data center power infrastructure sector.\n\nFull story: https://techzineer.com/news/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "99.97% less water usage? 💧\n\nWartsila gas engines could significantly reduce water consumption in data center power plants.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Wartsila reports that using gas engines could decrease water usage in data center power plants by 99.97 percent. This technology focuses on improving water management efficiency for the growing data center power infrastructure sector.\n\nRead it in 60 seconds: https://techzineer.com/news/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Wartsila gas engines could cut data center power plant water usage by 99.97%. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Wartsila Gas Engines May Slash Data Center Water Use #Shorts\n\nWartsila reports that gas engines could decrease water usage in data center power plants by 99.97 percent. Learn how this improves water management efficiency: https://techzineer.com/news/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
+      "storyId": "south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
+      "title": "South Africa Progresses on $2.5 Billion Green Hydrogen Jet Fuel Initiative",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat/",
+      "created": "2026-11-30T03:50:16.764Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "South Africa is advancing a $2.5 billion green hydrogen initiative focused on producing sustainable jet fuel. This large-scale project represents a major step forward for the country's renewable energy infrastructure.\n\nFor the industrial sector, these massive hydrogen plants will require significant electrical infrastructure, power systems, and industrial control automation to operate effectively.\n\nFull story: https://techzineer.com/news/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "A $2.5 billion green hydrogen boost 🚀\nSouth Africa is scaling up sustainable jet fuel production through new hydrogen technology.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "South Africa is moving forward with a massive $2.5 billion green hydrogen project to produce sustainable jet fuel. This development will drive a major need for advanced electrical infrastructure and industrial control automation.\n\nRead it in 60 seconds: https://techzineer.com/news/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "South Africa's $2.5B green hydrogen project is scaling up sustainable jet fuel production. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "South Africa's $2.5B Green Hydrogen Jet Fuel Project #Shorts\n\nA major green hydrogen initiative is advancing in South Africa to produce sustainable jet fuel. This $2.5 billion project will require significant industrial control automation. Read more: https://techzineer.com/news/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
+      "storyId": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
+      "title": "Ogeechee Technical College Collaborates With Rockwell Automation for Training Programs",
+      "cat": "Business",
+      "co": "Rockwell",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t/",
+      "created": "2026-11-30T03:50:23.132Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Ogeechee Technical College has established a new partnership with Rockwell Automation to provide specialized training programs. This collaboration focuses on developing technical expertise through educational initiatives.\n\nBy leveraging resources from industry leader Rockwell Automation, the program aims to support workforce development and practical learning opportunities. These new training partnerships improve the availability of skilled technicians for automation and control systems.\n\nFull story: https://techzineer.com/news/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New training partnership alert! ⚙️\n\nOgeechee Technical College and Rockwell Automation are collaborating to enhance technical skills and workforce development.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Ogeechee Technical College is partnering with Rockwell Automation to offer specialized training programs. This collaboration aims to boost technical expertise and increase the availability of skilled technicians in the field.\n\nRead it in 60 seconds: https://techzineer.com/news/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Ogeechee Technical College and Rockwell Automation partner for new technical training programs. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Ogeechee Technical College and Rockwell Automation Partner #Shorts\n\nThis new collaboration focuses on developing technical expertise through specialized training programs. Learn how this partnership supports workforce development: https://techzineer.com/news/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
+      "storyId": "rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
+      "title": "Rockwell Academy of Advanced Manufacturing Launches at Georgia Training Center",
+      "cat": "Business",
+      "co": "Rockwell",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin/",
+      "created": "2026-11-30T03:50:43.775Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Rockwell Academy of Advanced Manufacturing is set to begin operations at the Georgia Training Center for Industrial Operations. Hosted at the OTC facility, this new initiative focuses on advanced manufacturing education.\n\nThe program aims to provide specialized technical training for professionals working within the industrial operations sector.\n\nFull story: https://techzineer.com/news/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "New training alert! ⚙️\n\nThe Rockwell Academy of Advanced Manufacturing is launching at the Georgia Training Center.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "Rockwell Academy of Advanced Manufacturing is launching at the Georgia Training Center for Industrial Operations. This new program offers specialized technical training for professionals in the advanced manufacturing sector.\n\nRead it in 60 seconds: https://techzineer.com/news/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "Rockwell Academy of Advanced Manufacturing is launching at the Georgia Training Center to provide specialized technical training. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Rockwell Academy of Advanced Manufacturing Launches in Georgia #Shorts\n\nThe Rockwell Academy of Advanced Manufacturing is beginning operations at the Georgia Training Center. This initiative provides specialized training for industrial operations professionals. https://techzineer.com/news/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ai-data-center-growth-faces-power-supply-and-public-support-challenges",
+      "storyId": "ai-data-center-growth-faces-power-supply-and-public-support-challenges",
+      "title": "AI Data Center Growth Faces Power Supply and Public Support Challenges",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ai-data-center-growth-faces-power-supply-and-public-support-challenges/",
+      "created": "2026-11-30T03:50:51.341Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Investment in AI data centers is currently outpacing both available power supply and levels of public support. This imbalance is forcing the industry to shift from initial optimism toward assessing practical feasibility.\n\nThe mismatch between capital expenditure and infrastructure capacity remains a critical hurdle for future large-scale deployments. These power constraints are creating significant demand for grid upgrades and electrical infrastructure projects.\n\nFull story: https://techzineer.com/news/ai-data-center-growth-faces-power-supply-and-public-support-challenges/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": true,
+          "caption": "AI data center growth hits a wall ⚡️\nInvestment is exceeding power supply and public support. Infrastructure capacity remains a critical hurdle.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": true,
+          "caption": "AI data center investment is currently outstripping the available power supply and public support. This mismatch is creating a massive demand for grid upgrades and electrical infrastructure projects. \n\nRead it in 60 seconds: https://techzineer.com/news/ai-data-center-growth-faces-power-supply-and-public-support-challenges/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": true,
+          "caption": "AI data center growth faces power and public support hurdles. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "AI Data Center Growth Faces Power Challenges #Shorts\n\nInvestment in AI data centers is exceeding available power supply and public support. This mismatch is driving demand for grid upgrades and infrastructure projects. https://techzineer.com/news/ai-data-center-growth-faces-power-supply-and-public-support-challenges/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
       "storyId": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
       "title": "Naver Cloud Adopts Direct Liquid Cooling and Targets 1GW AI Factory Capacity",

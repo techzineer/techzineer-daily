@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow",
+   "title": "New Large-Scale Battery Energy Storage Project Proposed in Winslow Township",
+   "body": "A proposal has been submitted for a significant battery energy storage facility located in Winslow Township near the 42 Freeway. The project aims to implement large-scale storage capabilities within the region. This development represents a new infrastructure opportunity for the local energy sector and upcoming electrical grid integration efforts.",
+   "why": "Battery storage projects create significant opportunities for electrical contractors and power systems engineers.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "42 Freeway",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDZlMm1lRklIVzFsdjZqS3BIT2VranBEcEJwTUR0UjN6Q1RsakMxQ3J5TkJLNTBmcnVENmxPRU5xc1dmOS1jMTloRzl4VnVLaktHSDBkcEQ4U3FRLV9PUGpqT0g5TEwzMlhTVW5jcW9CbHJDVGlSUmlFVHJlOVFDWmRQVGpLLWV3dWg3UmVxWVBfMWFkTXNnWWFLOA?oc=5",
+   "date": "2026-11-30T00:42:49.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "US"
+  },
+  {
    "id": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
    "title": "Naver Cloud Adopts Direct Liquid Cooling and Targets 1GW AI Factory Capacity",
    "body": "Naver Cloud is transitioning to direct liquid cooling technologies in preparation for Nvidia's Vera Rubin hardware. The company has established a goal to reach 1GW of capacity for its AI factories by the year 2030. This strategic shift focuses on managing high-density thermal requirements for upcoming next-generation computing infrastructure.",
@@ -213,6 +227,20 @@
    "region": "global"
   },
   {
+   "id": "south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
+   "title": "South Africa Progresses on $2.5 Billion Green Hydrogen Jet Fuel Initiative",
+   "body": "A major green hydrogen project in South Africa is moving forward with a total investment of $2.5 billion. The initiative focuses on producing sustainable jet fuel through hydrogen technology. This large-scale development represents a significant advancement in the country's renewable energy infrastructure and the production of alternative aviation fuels.",
+   "why": "Large-scale hydrogen plants require significant electrical infrastructure, power systems, and industrial control automation.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "Engineering News-Record",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejMtZEV5ZHBLODl3dDNLLThFS093SmdPalRBblIxUTZIUDdKRkVDZHdpNG5QM05oS1NDbVpLZFFYMlRPS2s1RTlWc0ljLTBqNDlyakhndXBYQUU1ajlBTEthbUg4TEw5cUtnYm5DT0w3emdMZ3VmQzhwV25URGN0S05tRWtVSHhwNnRIcjlvblFUN0hGMTloczhqeEdxQ2xDUjc0ZkZpNnJVTTA?oc=5",
+   "date": "2026-11-29T01:33:59.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "ZA"
+  },
+  {
    "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
    "title": "Ogeechee Technical College Collaborates With Rockwell Automation for Training Programs",
    "body": "Ogeechee Technical College has established a new partnership with Rockwell Automation to provide specialized training. This collaboration focuses on developing skills through educational initiatives. The program aims to enhance technical expertise in the field by leveraging resources from the automation industry leader to support workforce development and practical learning opportunities.",
@@ -229,6 +257,127 @@
     "#b0213a",
     "#3b0812"
    ]
+  },
+  {
+   "id": "rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
+   "title": "Rockwell Academy of Advanced Manufacturing Launches at Georgia Training Center",
+   "body": "The Rockwell Academy of Advanced Manufacturing is set to begin operations at the Georgia Training Center for Industrial Operations. This new initiative, hosted at OTC's facility, focuses on advanced manufacturing education. The program aims to provide specialized training within the industrial operations sector for those working in the field.",
+   "why": "Provides specialized technical training opportunities for industrial operations and advanced manufacturing professionals.",
+   "cat": "Business",
+   "co": "Rockwell",
+   "src": "Grice Connect",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWHRGaHNYS1doRlVDOTM4V3pOMFZkcklDTUh6cHNXWm5ZakRGbE5neWctLUZ5U0tPN1lXM3l6QkxFd2FUX0FGSGR2ZzViVlozWTU3V3FnSzVZVTZ3LUpWSHhGTERIR1Q2amJUbWR4LWpuQWZXaDlGVjFFNDV2ZzJVTENUUHBBeHFyeHJiUmI4Sm9XdlFUUDF0NFgzOUNVRlRSR0lfdHhJOEQwSkJKaWJrQno2aXUtXzkxZHdDMmZxaGZqLWx1QWJfOXBPempBSVhPbmZtSjB3UEM2Z21fRjUyTWEzSWRmMmRtdFFwaWxtRdIB9AFBVV95cUxObTlMM2JWUVBiTXE1eHl1aC12TXo1Znl1M3pZSS1md0tWaTBnY0dUMDVlbnpISGo3ZVFkZm5aM3U3a015STNNOUs0a19lYkh0TW54eExfaVlpMHh4dm5IZU1XZm1KNWJSb2tsY2xSRjNBcTluTmZpZVFpN0hNS3h6ZGtONWFkQUVnWm1DYmhmVzlsMHJQdFZMcjVyNkpKaFdWZENnQnVaWUpTODhxOEJGYU9mcVFFYVpMZHF0a3dxN0NxblFJcnlzcGdSeTc1U0d1QktDY3VzRU9PSzBQSjlLajlJUTZzcC1pZXlHM2tuNmtyRVFv?oc=5",
+   "date": "2026-11-28T22:29:00.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "id": "ai-data-center-growth-faces-power-supply-and-public-support-challenges",
+   "title": "AI Data Center Growth Faces Power Supply and Public Support Challenges",
+   "body": "Investment in AI data centers is currently exceeding the available power supply and levels of public support. This imbalance is causing the industry to shift its primary focus from initial optimism toward assessing practical feasibility. The mismatch between capital expenditure and infrastructure capacity remains a critical hurdle for future large-scale deployments.",
+   "why": "Data center power constraints create significant demand for grid upgrades and electrical infrastructure projects.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "https://economy.ac/",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
+   "date": "2026-11-28T20:53:23.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "global"
+  },
+  {
+   "id": "israel-increases-data-centre-development-to-support-ai-goals",
+   "title": "Israel Increases Data Centre Development to Support AI Goals",
+   "body": "Israel is speeding up the construction and expansion of data centres to meet its artificial intelligence objectives. This initiative focuses on enhancing digital infrastructure to support growing AI demands within the country. The move highlights a strategic push to bolster technological capabilities through increased investment in large-scale computing facilities and related infrastructure.",
+   "why": "Data centre expansion drives demand for specialized electrical infrastructure, power distribution, and cooling systems.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "Oz Arab Media",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zR3FaQi1RYm4zcVR0YXhWb2t1N0NhcU1HSUhoN0tIYmJnXzJVUXZjTWl1ZmNCdXFaT3l1aDNuazBUUjZ3cmh3NDFpdlFvNERySGZWME9PUHFGbnctN3NqQzVnck1aeGJ1enhwQUYteDNYN1FEZUVFTmFB?oc=5",
+   "date": "2026-11-28T20:35:34.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "IL"
+  },
+  {
+   "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",
+   "title": "EIA Proposes New Power Consumption Tracking Requirements for Data Centers",
+   "body": "The Energy Information Administration is seeking input regarding a plan to monitor electricity usage across all data centers. This initiative aims to quantify total power consumption within the sector. Interested parties have until January 26 to submit their comments on the proposed data collection methods and requirements.",
+   "why": "Data center power monitoring impacts electrical infrastructure planning and utility management.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "Energy News Beat",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDc2MS1CcTNFenYtMW5PNl8yNlZMSjdTQkMwaWtHaFZzUWxCT2tTLW1LUUhvMk8zQXRMS3JsaFBGdmd6bGdCdHI4aHpOaHNNcUNmLWdTZEYxeHpBcFktYXRfUVRvSFlJZTUtak1xbE1VeU04UjhHNlY2T1p3ckwyb04wTm5pVjRiUUcwZzA4bFFFcGI5bkJPWUhMc0o4NGtUc0FNeGN2ZTc2Si1xYzVjVDJlUzBJWnRMcFlEcDg2aU5WR3J2QkE?oc=5",
+   "date": "2026-11-28T20:30:41.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "US"
+  },
+  {
+   "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
+   "title": "Schneider Electric Issues $10 Billion Bond and Launches Open Automation Platform",
+   "body": "Schneider Electric has priced a $10 billion bond sale intended to finance its acquisition of PTC. Alongside this financial move, the company introduced a new open automation platform. These developments signal significant shifts in the company's capital structure and its technological approach to industrial control systems and software integration.",
+   "why": "Major financial moves and new platform launches from a key industry leader impact software and control ecosystems.",
+   "cat": "AI & Software",
+   "co": "Schneider",
+   "src": "ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeGJrREZUVzZmWG5NTWYxeGJkUG5qMTNsblRHYmZ2LXp1UHA4by1DLWk3NTllWVJjM0ZINmtKNjNTTWVYQnRYN3EtZ0F2cmlqck9hX0tlVkRfMmxDQThLNGViWTRKV00zdUZ2bUprb05wTzFkRnhmNWlRbU1FRlp4eF9wVnFSYkRyc0dRY1hMQWMzclhuSUJZdVhRbTVaU3JwSFZHaVJ6WmcxZ19kemh3WnpGTTJVSm1IbW9QVHNZTGlQbEdfZDU2VFVvc1FSYWJfcllSX0VMVUswUE44UUR5cHFTbXBpa0F0VGNJVld3eTJ0ZV9PZ2ZMNnd3MXA?oc=5",
+   "date": "2026-11-28T15:53:53.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
+   "id": "pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum",
+   "title": "PM Carney Targets Data Centers, Mining, and LNG at Canada Investment Summit",
+   "body": "During the Canada Investment Summit, Prime Minister Carney aims to attract international investors. The government's strategy focuses on securing deals within the data center, mining, and liquefied natural gas sectors. These targeted industries represent significant opportunities for infrastructure development and industrial growth across the country through upcoming investment initiatives.",
+   "why": "Data centers, mines, and LNG facilities require massive electrical infrastructure and automation systems.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWZRZVl2RjRGT1RFNzBQVlVPbFpacFFud1MtWEl6N21MT3NwUG1xUTRzZDFDeV9tT1JnZ2NsLUpadG9WRnlkN1dkSUdNeVdWZW1CMnBfc2FLSl8zU1c5ZGlxNUlfbHV6TS1QN1BCN2dlOWxGMWx5Zk1aTnE1UnBOZDBWWWk2UTd4LUoxam1YUXo5M1U?oc=5",
+   "date": "2026-11-28T14:59:19.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "CA"
+  },
+  {
+   "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
+   "title": "Schneider Electric introduces StarCharge Fast 720 charging solution for electric vehicle fleets",
+   "body": "Schneider Electric has announced the launch of the StarCharge Fast 720. This new product is specifically designed to support the requirements of electric vehicle fleets. The unveiling marks a new addition to the company's portfolio aimed at addressing the growing infrastructure needs of commercial electric transportation sectors.",
+   "why": "New EV charging hardware represents significant installation and infrastructure work for electrical contractors.",
+   "cat": "Electrical & Power",
+   "co": "Schneider",
+   "src": "Foro3D",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1lhVTltRlNtdGE0NlpUdUNocGNFLXF0anRhLUkxZ0ExNUszc0pMZXVNMFVsQnNjLVVSOGNleEtVdnQzZFQwU3pDenphZFhJWXFKMTFkQlpiby03X1ZicDlLZjNFNTdoUVgyS09FSnplVy16djhrZUt5WWRCT1lmN3lxR1ZlYnVCODBtc2VHZThKZGpPYUhPREcxUlNUZy1FV1ZzNXJyNk9DUnY0OFZyc1RB?oc=5",
+   "date": "2026-11-28T13:07:11.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
+   "id": "vienna-announces-new-strategic-plan-for-regional-data-center-developme",
+   "title": "Vienna Announces New Strategic Plan for Regional Data Center Development",
+   "body": "The federal state of Vienna in Austria has officially released its latest strategy regarding data center operations. This new framework outlines the government's approach to managing data center growth within the region. The publication aims to provide a structured direction for the sector's future development in the Austrian capital.",
+   "why": "Data center expansion drives significant demand for specialized electrical infrastructure and power management systems.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSW1uU0pvOW1uSW80ZVluSWxPLVlvZ3BuZUhPRVRCd1JYWEp3THA4dHk5Z3B3MGNzbWRLTGtqYlZVRmMwYmFRTk5BZGM0STVsYWxwMWRqZml2T3plb3NvbFZ2OHM5eTFjczJxYQ?oc=5",
+   "date": "2026-11-28T12:04:59.000Z",
+   "addedAt": "2026-11-30T03:26:22.973Z",
+   "region": "na",
+   "country": "AT"
   },
   {
    "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",

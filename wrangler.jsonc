@@ -12,6 +12,8 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "none"
   },
+  // Private store for the Control room login (created automatically on first publish)
+  "kv_namespaces": [{ "binding": "STORE" }],
   "routes": [
     { "pattern": "techzineer.com", "custom_domain": true },
     { "pattern": "www.techzineer.com", "custom_domain": true }

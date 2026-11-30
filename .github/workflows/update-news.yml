@@ -126,6 +126,7 @@ jobs:
         run: |
           ./scripts/cf-prepare.sh public cfdist
           npx --yes wrangler@4 deploy --message "Auto update $(date -u +'%Y-%m-%d %H:%M')"
+          grep -o '"binding": *"STORE"[^}]*' wrangler.jsonc || true   # shows the login store's ID (not a secret)
 
       - name: Morning alert (phone and/or email) when stories are waiting for approval
         if: ${{ !inputs.publish_only || inputs.test_alert }}

@@ -1,12 +1,10 @@
 // TechZineer gatekeeper: two-step login (password + authenticator app code) in front of /admin.
 // Everything else on techzineer.com is served straight from static files and never reaches this code.
 //
-// Secrets (Cloudflare dashboard > Workers > techzineer > Settings > Variables and Secrets, type "Secret"):
-//   ADMIN_PASSWORD_HASH   made by the setup page (never the password itself)
-//   ADMIN_TOTP_SECRET     the authenticator app's secret, made by the setup page
-//   ADMIN_SESSION_KEY     random key that signs the login cookie (change it to log out every device)
-// Until all three exist, /admin is closed and /admin/__setup shows the one-time setup page.
-// Lost your phone? Sign in to Cloudflare, open /admin/__setup, and replace ADMIN_TOTP_SECRET (and the others).
+// First visit to /admin: choose a password, scan the QR code, type the 6-digit code. That's all; the
+// settings are kept in a private Cloudflare KV store ("STORE", key "auth"), never in the public code.
+// Start over (lost phone / forgot password): Cloudflare dashboard > Storage & databases > Workers KV >
+// the techzineer store > delete the key "auth", then open /admin again.
 
 import qrcode from "qrcode-generator";
 
@@ -30,16 +28,14 @@ export default {
     if (!path.startsWith("/admin")) return env.ASSETS.fetch(request);
     if (OPEN.some(re => re.test(path))) return env.ASSETS.fetch(request);
 
-    const NAMES = ["ADMIN_PASSWORD_HASH", "ADMIN_TOTP_SECRET", "ADMIN_SESSION_KEY"];
-    const status = NAMES.map(n => [n, typeof env[n] === "string" && env[n].trim().length > 0]);
-    const ready = status.every(([, ok]) => ok);
-    if (path === "/admin/__setup") return ready ? page(alreadySetUp(), 200) : setup(request, status);
-    if (!ready) return page(notSetUp(status), 503);
-
+    if (!env.STORE) return page(`<h1>Almost ready</h1><p>The login store is being created. Try again in a few minutes.</p>`, 503);
+    const auth = await getAuth(env);
+    if (!auth) return setup(request, env, url);
     if (path === "/admin/__logout") return new Response(null, { status: 303, headers: { Location: "/admin/__login", "Set-Cookie": `${COOKIE}=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax`, ...SEC_HEADERS } });
-    if (path === "/admin/__login") return login(request, env, url);
+    if (path === "/admin/__login") return login(request, env, url, auth);
+    if (path === "/admin/__setup") return Response.redirect(url.origin + "/admin/", 303);
 
-    if (await validSession(request, env)) {
+    if (await validSession(request, auth)) {
       const res = await env.ASSETS.fetch(request);
       const out = new Response(res.body, res);
       out.headers.set("Cache-Control", "no-store");
@@ -54,7 +50,11 @@ export default {
 };
 
 /* ---------- login ---------- */
-async function login(request, env, url) {
+async function getAuth(env) {
+  try { const a = await env.STORE.get("auth", "json"); return a && a.hash && a.secret && a.key ? a : null; } catch { return null; }
+}
+
+async function login(request, env, url, auth) {
   const next = safeNext(url.searchParams.get("next"));
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   if (request.method === "GET") return page(loginForm(next, ""), 200);
@@ -67,8 +67,8 @@ async function login(request, env, url) {
   const form = await request.formData();
   const pw = String(form.get("password") || "").slice(0, 200);
   const code = String(form.get("code") || "").replace(/\s+/g, "");
-  const pwOk = await checkPassword(pw, env.ADMIN_PASSWORD_HASH);
-  const codeOk = /^\d{6}$/.test(code) && await checkTotp(code, env.ADMIN_TOTP_SECRET);
+  const pwOk = await checkPassword(pw, auth.hash);
+  const codeOk = /^\d{6}$/.test(code) && await checkTotp(code, auth.secret);
   if (!pwOk || !codeOk) {
     await setFails(ip, fails + 1);
     await new Promise(r => setTimeout(r, 800));
@@ -76,19 +76,22 @@ async function login(request, env, url) {
     return page(loginForm(next, left > 0 ? `Password or code is wrong. ${left} tr${left === 1 ? "y" : "ies"} left.` : `Too many wrong tries. Wait ${LOCK_MIN} minutes and try again.`), 401);
   }
   await setFails(ip, 0);
+  return signedIn(next, auth);
+}
+async function signedIn(next, auth) {
   const exp = Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400;
-  const token = `${exp}.${await hmac(env.ADMIN_SESSION_KEY, "session:" + exp)}`;
+  const token = `${exp}.${await hmac(auth.key, "session:" + exp)}`;
   return new Response(null, { status: 303, headers: {
     Location: next, ...SEC_HEADERS,
     "Set-Cookie": `${COOKIE}=${token}; Path=/admin; Max-Age=${SESSION_DAYS * 86400}; HttpOnly; Secure; SameSite=Lax`
   } });
 }
 
-async function validSession(request, env) {
+async function validSession(request, auth) {
   const m = (request.headers.get("Cookie") || "").match(new RegExp(`(?:^|;\\s*)${COOKIE}=(\\d{10})\\.([a-f0-9]{64})`));
   if (!m) return false;
   if (+m[1] < Date.now() / 1000) return false;
-  return safeEqual(m[2], await hmac(env.ADMIN_SESSION_KEY, "session:" + m[1]));
+  return safeEqual(m[2], await hmac(auth.key, "session:" + m[1]));
 }
 
 const safeNext = n => (typeof n === "string" && /^\/admin(\/[A-Za-z0-9._\-\/]*)?(\?[A-Za-z0-9=&._\-]*)?$/.test(n) && !n.startsWith("/admin/__")) ? n : "/admin/";
@@ -157,21 +160,48 @@ async function checkTotp(code, secret) {
   return false;
 }
 
-/* ---------- one-time setup (only while the secrets are missing) ---------- */
-async function setup(request, status) {
-  if (request.method !== "POST") return page(secretStatus(status) + setupForm(""), 200);
-  const url = new URL(request.url);
-  if (!sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
+/* ---------- first-time setup: password, then QR code, then confirm with a 6-digit code ---------- */
+async function setup(request, env, url) {
+  if (request.method === "GET") return page(setupForm(""), 200);
+  if (request.method !== "POST" || !sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (await getFails(ip) >= MAX_FAILS) return page(setupForm(`Too many wrong codes. Wait ${LOCK_MIN} minutes and start again.`), 429);
   const f = await request.formData();
-  const pw = String(f.get("password") || ""), pw2 = String(f.get("password2") || "");
+
+  if (f.get("step") === "confirm") {                     // step 2: check the code from the app, then save
+    const nonce = ((request.headers.get("Cookie") || "").match(/(?:^|;\s*)tz_setup=([a-f0-9]{32})/) || [])[1];
+    const pending = nonce ? await env.STORE.get("pending:" + nonce, "json") : null;
+    if (!pending) return page(setupForm("That setup expired (10 minutes). Please start again."), 400);
+    const code = String(f.get("code") || "").replace(/\s+/g, "");
+    if (!/^\d{6}$/.test(code) || !(await checkTotp(code, pending.secret))) {
+      await setFails(ip, (await getFails(ip)) + 1);
+      return page(qrStep(pending.secret, "That code didn't match. Check the TechZineer entry in your app and type the code shown now."), 400);
+    }
+    if (await getAuth(env)) return Response.redirect(url.origin + "/admin/__login", 303);   // someone finished first
+    const auth = { hash: pending.hash, secret: pending.secret, key: hex(crypto.getRandomValues(new Uint8Array(32))), createdAt: new Date().toISOString() };
+    await env.STORE.put("auth", JSON.stringify(auth));
+    await env.STORE.delete("pending:" + nonce);
+    await setFails(ip, 0);
+    const res = await signedIn("/admin/", auth);
+    res.headers.append("Set-Cookie", "tz_setup=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax");
+    return res;
+  }
+
+  const pw = String(f.get("password") || ""), pw2 = String(f.get("password2") || "");   // step 1: password
   if (pw.length < 12) return page(setupForm("Use at least 12 characters (a short sentence works well)."), 400);
   if (pw !== pw2) return page(setupForm("The two passwords don't match."), 400);
   const secret = b32encode(crypto.getRandomValues(new Uint8Array(20)));
-  const hash = await hashPassword(pw);
-  const sessionKey = hex(crypto.getRandomValues(new Uint8Array(32)));
+  const nonce = hex(crypto.getRandomValues(new Uint8Array(16)));
+  await env.STORE.put("pending:" + nonce, JSON.stringify({ hash: await hashPassword(pw), secret }), { expirationTtl: 600 });
+  const res = page(qrStep(secret, ""), 200);
+  res.headers.append("Set-Cookie", `tz_setup=${nonce}; Path=/admin; Max-Age=600; HttpOnly; Secure; SameSite=Lax`);
+  return res;
+}
+
+function qrStep(secret, err) {
   const uri = `otpauth://totp/TechZineer:Control%20room?secret=${secret}&issuer=TechZineer&algorithm=SHA1&digits=6&period=30`;
   const qr = qrcode(0, "M"); qr.addData(uri); qr.make();
-  return page(setupResult(qr.createSvgTag({ cellSize: 5, margin: 3, scalable: true }), secret, hash, sessionKey), 200);
+  return qrPage(qr.createSvgTag({ cellSize: 5, margin: 3, scalable: true }), secret, err);
 }
 
 /* ---------- pages ---------- */
@@ -208,27 +238,20 @@ ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
 <label for="code">Code from your authenticator app</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required placeholder="123456">
 <button>Sign in</button></form>
 <p class="muted" style="margin-top:14px">Stays signed in on this device for ${SESSION_DAYS} days.</p>`;
-const secretStatus = status => status.some(([, ok]) => ok) || true ? `<div style="background:#fff;border:1px solid #c9cfc8;border-radius:10px;padding:10px 12px;margin:0 0 16px;font-size:14px"><b>What Cloudflare can see right now</b>${status.map(([n, ok]) => `<div>${ok ? "✅" : "❌"} <code>${n}</code> ${ok ? "found" : "missing"}</div>`).join("")}<small>Names only; values are never shown. If you already added these, they're in the wrong place: they must be under Workers &amp; Pages → techzineer → Settings → <b>Variables and Secrets</b> (not Build variables), type Secret.</small></div>` : "";
-const notSetUp = status => `<h1>Not set up yet</h1>${secretStatus(status)}<p>The Control room stays locked until all three are found.</p><p><a href="/admin/__setup">Open the one-time setup</a> (only if you haven't added the secrets yet)</p>`;
-const alreadySetUp = () => `<h1>Already set up</h1><p>Two-step login is on. <a href="/admin/">Go to the Control room</a>.</p><p class="muted">To start over (for example after losing your phone), delete the three ADMIN_ secrets in Cloudflare, then open this page again.</p>`;
 const setupForm = err => `
-<h1>Set up two-step login</h1><p class="muted">Choose the password for your Control room. Use at least 12 characters; a short sentence is easy to remember and hard to guess. Don't reuse your Gmail or GitHub password.</p>
+<h1>Set up your login</h1><p class="muted"><b>Step 1 of 2.</b> Choose a password for the Control room: at least 12 characters (a short sentence is easy to remember). Don't reuse your Gmail or GitHub password.</p>
 ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
-<form method="post" action="/admin/__setup">
+<form method="post" action="/admin/">
 <label for="pw">New password</label><input id="pw" name="password" type="password" autocomplete="new-password" minlength="12" required autofocus>
 <label for="pw2">Type it again</label><input id="pw2" name="password2" type="password" autocomplete="new-password" minlength="12" required>
-<button>Next</button></form>
-<p class="muted" style="margin-top:14px">Nothing is saved until you add the values from the next page to Cloudflare.</p>`;
-const setupResult = (svg, secret, hash, key) => `
-<h1>Almost done</h1>
-<p><b>Keep this page open</b> until the last step. It's shown only once; refreshing makes new values.</p>
-<ol>
-<li><b>Scan this with your authenticator app</b> (Google Authenticator or Microsoft Authenticator: tap +, then scan a QR code).
-<div class="qr">${svg}</div><small>Can't scan? Enter this key by hand, time-based:</small><span class="val">${esc(secret.replace(/(.{4})/g, "$1 ").trim())}</span></li>
-<li><b>Add three secrets in Cloudflare.</b> Go to dash.cloudflare.com → Workers &amp; Pages → <b>techzineer</b> → Settings → Variables and Secrets → <b>+ Add</b>. For each one, choose type <b>Secret</b>, paste the name and value, then <b>Deploy</b>.
-<label>Name: <code>ADMIN_PASSWORD_HASH</code></label><span class="val">${esc(hash)}</span>
-<label>Name: <code>ADMIN_TOTP_SECRET</code></label><span class="val">${esc(secret)}</span>
-<label>Name: <code>ADMIN_SESSION_KEY</code></label><span class="val">${esc(key)}</span></li>
-<li>Open <a href="/admin/">techzineer.com/admin</a> and sign in with your password and the 6-digit code.</li>
-</ol>
-<p class="muted">Paste these values only into Cloudflare, never into a chat. The password hash can't be turned back into your password.</p>`;
+<button>Next</button></form>`;
+const qrPage = (svg, secret, err) => `
+<h1>Scan with your authenticator app</h1>
+<p class="muted"><b>Step 2 of 2.</b> In Google Authenticator tap <b>+</b>, then <b>Scan a QR code</b>, and scan this. Then type the 6-digit code it shows.</p>
+${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
+<div class="qr">${svg}</div>
+<details><summary class="muted">Can't scan? Enter a key instead</summary><span class="val">${esc(secret.replace(/(.{4})/g, "$1 ").trim())}</span></details>
+<form method="post" action="/admin/"><input type="hidden" name="step" value="confirm">
+<label for="code">6-digit code from the app</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required autofocus placeholder="123456">
+<button>Finish</button></form>
+<p class="muted" style="margin-top:14px">You'll sign in with your password and this app's code from now on.</p>`;

@@ -23,12 +23,18 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
 
+      - name: LinkedIn key you connected in the Control room
+        env:
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/li-key.mjs
+
       - name: Post to connected platforms
         env:
           SITE_URL: ${{ secrets.SITE_URL }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}     # Facebook Page + its linked Instagram
-          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
-        run: node scripts/social.mjs post
+        run: node scripts/social.mjs post   # LINKEDIN_TOKEN / LINKEDIN_AUTHOR come from the step above
 
       - name: Collect views, likes and comments
         env:

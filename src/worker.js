@@ -36,6 +36,7 @@ export default {
     if (path === "/admin/__setup") return Response.redirect(url.origin + "/admin/", 303);
 
     if (await validSession(request, auth)) {
+      if (path.startsWith("/admin/__linkedin")) return linkedin(request, env, url);
       const res = await env.ASSETS.fetch(request);
       const out = new Response(res.body, res);
       out.headers.set("Cache-Control", "no-store");
@@ -204,6 +205,78 @@ function qrStep(secret, err) {
   return qrPage(qr.createSvgTag({ cellSize: 5, margin: 3, scalable: true }), secret, err);
 }
 
+/* ---------- LinkedIn connection (only reachable when signed in) ----------
+   You paste your LinkedIn app's Client ID and Secret once; "Connect" opens LinkedIn's own approval page.
+   LinkedIn sends back a posting-only key, kept in the private KV store ("linkedin"). The news robot reads
+   it from there with the Cloudflare key it already has. Your LinkedIn password never comes here. */
+const LI_SCOPES = "openid profile w_member_social";
+const LI_HOST = "techzineer.com";
+const liRedirect = url => (url.hostname === "127.0.0.1" || url.hostname === "localhost" ? url.origin : "https://" + LI_HOST) + "/admin/__linkedin/callback";
+async function linkedin(request, env, url) {
+  if (url.hostname !== LI_HOST && url.hostname.endsWith(LI_HOST) && request.method === "GET")   // www → plain address (LinkedIn needs one exact address)
+    return Response.redirect("https://" + LI_HOST + url.pathname + url.search, 302);
+  const sub = url.pathname.replace("/admin/__linkedin", "") || "/";
+  const app = await env.STORE.get("linkedin_app", "json");
+  const conn = await env.STORE.get("linkedin", "json");
+  const back = (msg) => Response.redirect(url.origin + "/admin/__linkedin" + (msg ? "?m=" + encodeURIComponent(msg) : ""), 303);
+
+  if (sub === "/status") {
+    const days = conn ? Math.floor((conn.expiresAt - Date.now()) / 864e5) : null;
+    return new Response(JSON.stringify({ app: !!app, connected: !!conn && days >= 0, name: conn?.name || "", daysLeft: days, connectedAt: conn?.connectedAt || "" }),
+      { headers: { "Content-Type": "application/json", ...SEC_HEADERS } });
+  }
+  if (request.method === "POST") {
+    if (!sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
+    const f = await request.formData();
+    if (sub === "/app") {
+      const id = String(f.get("client_id") || "").trim(), secret = String(f.get("client_secret") || "").trim();
+      if (!/^[A-Za-z0-9]{8,40}$/.test(id) || !/^[A-Za-z0-9._=\-]{8,200}$/.test(secret)) return back("That Client ID or Secret doesn't look right. Copy them again from the Auth tab.");
+      await env.STORE.put("linkedin_app", JSON.stringify({ id, secret, savedAt: new Date().toISOString() }));
+      return back("App saved. Now tap Connect LinkedIn.");
+    }
+    if (sub === "/disconnect") { await env.STORE.delete("linkedin"); return back("Disconnected. The robot won't post to LinkedIn until you connect again."); }
+    if (sub === "/forget-app") { await env.STORE.delete("linkedin_app"); await env.STORE.delete("linkedin"); return back("App details removed."); }
+    return new Response("Not found", { status: 404, headers: SEC_HEADERS });
+  }
+  if (sub === "/connect") {
+    if (!app) return back("Save your LinkedIn app details first.");
+    const state = hex(crypto.getRandomValues(new Uint8Array(16)));
+    const go = "https://www.linkedin.com/oauth/v2/authorization?" + new URLSearchParams({ response_type: "code", client_id: app.id, redirect_uri: liRedirect(url), state, scope: LI_SCOPES });
+    return new Response(null, { status: 303, headers: { Location: go, ...SEC_HEADERS, "Set-Cookie": `tz_li_state=${state}; Path=/admin/__linkedin; Max-Age=600; HttpOnly; Secure; SameSite=Lax` } });
+  }
+  if (sub === "/callback") {
+    const want = ((request.headers.get("Cookie") || "").match(/(?:^|;\s*)tz_li_state=([a-f0-9]{32})/) || [])[1];
+    if (url.searchParams.get("error")) return back("LinkedIn said: " + (url.searchParams.get("error_description") || url.searchParams.get("error")).slice(0, 160));
+    if (!want || url.searchParams.get("state") !== want || !app) return back("That connection attempt expired. Tap Connect LinkedIn again.");
+    const tok = await fetch("https://www.linkedin.com/oauth/v2/accessToken", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ grant_type: "authorization_code", code: url.searchParams.get("code") || "", redirect_uri: liRedirect(url), client_id: app.id, client_secret: app.secret }) });
+    const t = await tok.json().catch(() => ({}));
+    if (!tok.ok || !t.access_token) return back("LinkedIn didn't give a key: " + String(t.error_description || t.error || tok.status).slice(0, 160));
+    const me = await fetch("https://api.linkedin.com/v2/userinfo", { headers: { Authorization: "Bearer " + t.access_token } }).then(r => r.json()).catch(() => ({}));
+    if (!me.sub) return back("Connected, but LinkedIn didn't say which account. Make sure the app has 'Sign In with LinkedIn using OpenID Connect'.");
+    await env.STORE.put("linkedin", JSON.stringify({ token: t.access_token, expiresAt: Date.now() + (t.expires_in || 5184000) * 1000, author: "urn:li:person:" + me.sub, name: me.name || "", connectedAt: new Date().toISOString() }));
+    const res = back(`Connected as ${me.name || "your LinkedIn account"}. The robot will post your approved LinkedIn posts at their times.`);
+    return new Response(res.body, { status: 303, headers: { Location: res.headers.get("Location"), ...SEC_HEADERS, "Set-Cookie": "tz_li_state=; Path=/admin/__linkedin; Max-Age=0; HttpOnly; Secure; SameSite=Lax" } });
+  }
+  return page(liPage(url, app, conn, url.searchParams.get("m") || ""), 200);
+}
+function liPage(url, app, conn, msg) {
+  const days = conn ? Math.floor((conn.expiresAt - Date.now()) / 864e5) : null;
+  const state = conn && days >= 0 ? `<p class="ok">✅ Connected as <b>${esc(conn.name || "LinkedIn")}</b>. Renew in <b>${days} days</b> (LinkedIn keys last 60 days).</p>`
+    : conn ? `<p class="err">The LinkedIn key has expired. Tap Connect LinkedIn to renew it.</p>` : app ? `<p class="muted">App saved. Not connected yet.</p>` : "";
+  return `<h1>LinkedIn</h1>${msg ? `<p class="${/saved|Connected|Disconnected|removed/.test(msg) ? "ok" : "err"}" role="status">${esc(msg)}</p>` : ""}${state}
+${app ? `<a class="btn" href="/admin/__linkedin/connect">${conn ? "Renew / reconnect LinkedIn" : "Connect LinkedIn"}</a>
+<p class="muted" style="margin-top:10px">Opens LinkedIn's own page. Sign in as the TechZineer account and tap <b>Allow</b>. Your password stays with LinkedIn.</p>` : ""}
+<details ${app ? "" : "open"} style="margin-top:18px"><summary><b>${app ? "Change LinkedIn app details" : "Step 1: your LinkedIn app details"}</b></summary>
+<p class="muted">From developer.linkedin.com → My apps → your app → <b>Auth</b> tab. In the same tab, under <b>Authorized redirect URLs</b>, add:<br><span class="val">${esc(liRedirect(url))}</span></p>
+<form method="post" action="/admin/__linkedin/app">
+<label for="cid">Client ID</label><input id="cid" name="client_id" autocomplete="off" required>
+<label for="cs">Primary Client Secret</label><input id="cs" name="client_secret" type="password" autocomplete="off" required>
+<button>Save app details</button></form></details>
+${conn ? `<form method="post" action="/admin/__linkedin/disconnect" style="margin-top:14px"><button class="ghost">Disconnect LinkedIn</button></form>` : ""}
+<p style="margin-top:18px"><a href="/admin/">← Back to the Control room</a></p>`;
+}
+
 /* ---------- pages ---------- */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function page(body, status) {
@@ -221,6 +294,10 @@ input{width:100%;font:inherit;font-size:17px;padding:12px;border:1.5px solid #c9
 input:focus{outline:3px solid #f6c324;border-color:#b98f00}
 input.code{letter-spacing:.35em;font-size:24px;text-align:center;font-variant-numeric:tabular-nums}
 button{margin-top:18px;width:100%;font:inherit;font-weight:700;font-size:17px;padding:13px;border:0;border-radius:10px;background:#f6c324;color:#14181c;cursor:pointer}
+.ok{background:#e6f6ec;border:1px solid #2e8b57;color:#1d5e3a;padding:10px 12px;border-radius:10px;font-size:14.5px;margin:0 0 10px}
+a.btn{display:block;text-align:center;margin-top:8px;font-weight:700;font-size:17px;padding:13px;border-radius:10px;background:#f6c324;color:#14181c;text-decoration:none}
+button.ghost{background:transparent;border:1.5px solid #c8372d;color:#c8372d}
+summary{cursor:pointer;margin:6px 0}
 .err{background:#fbe9e7;border:1px solid #c8372d;color:#8e2219;padding:10px 12px;border-radius:10px;font-size:14.5px;margin:0 0 6px}
 .qr{background:#fff;border-radius:12px;padding:8px;width:230px;margin:6px auto 10px}.qr svg{display:block;width:100%;height:auto}
 code,.val{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}

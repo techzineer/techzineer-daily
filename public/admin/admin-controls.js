@@ -4,7 +4,20 @@
 
 const REGION_NAMES = { na: "North America", in: "India", asia: "Asia" };
 
+async function renderLinkedIn() {
+  const st = $("liState"), btn = $("liBtn"); if (!st) return;
+  try {
+    const r = await fetch("/admin/__linkedin/status", { credentials: "same-origin", cache: "no-store" });
+    if (!r.ok || !(r.headers.get("content-type") || "").includes("json")) throw new Error("preview");
+    const j = await r.json();
+    if (j.connected) { st.innerHTML = `✅ Connected as <b>${esc(j.name || "LinkedIn")}</b>. Approved LinkedIn posts go out automatically. ${j.daysLeft <= 7 ? `<b>Renew within ${j.daysLeft} days.</b>` : `Renew in ${j.daysLeft} days.`}`; btn.textContent = j.daysLeft <= 7 ? "Renew LinkedIn now" : "Manage LinkedIn"; }
+    else if (j.daysLeft !== null && j.daysLeft < 0) { st.innerHTML = "⚠️ The LinkedIn key expired. LinkedIn posts wait until you renew."; btn.textContent = "Renew LinkedIn"; }
+    else { st.innerHTML = j.app ? "App details saved. One tap left: connect your account." : "Not connected. Approved LinkedIn posts wait for you to post them by hand."; btn.textContent = "Connect LinkedIn"; }
+  } catch { st.textContent = "Available on techzineer.com/admin after you sign in."; }
+}
+
 function renderControls() {
+  renderLinkedIn();
   const r = config.robot || (config.robot = { videosPerRun: 4, vertical: true });
   $("vpr").value = r.videosPerRun ?? 4; $("vprVal").textContent = r.videosPerRun ?? 4;
   $("vertToggle").setAttribute("aria-checked", String(r.vertical !== false));

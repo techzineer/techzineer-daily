@@ -225,7 +225,12 @@
       "tint": [
         "#2e7d32",
         "#0c220e"
-      ]
+      ],
+      "video": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity.mp4",
+      "poster": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity.jpg",
+      "thumb": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-thumb.jpg",
+      "videoDur": 37.2,
+      "videoTint": "#2e7d32"
     },
     {
       "id": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
@@ -244,7 +249,12 @@
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "video": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-.mp4",
+      "poster": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-.jpg",
+      "thumb": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--thumb.jpg",
+      "videoDur": 35.0,
+      "videoTint": "#0054a6"
     },
     {
       "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
@@ -263,7 +273,12 @@
       "tint": [
         "#e30613",
         "#3d0205"
-      ]
+      ],
+      "video": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition.mp4",
+      "poster": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition.jpg",
+      "thumb": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-thumb.jpg",
+      "videoDur": 36.5,
+      "videoTint": "#e30613"
     },
     {
       "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
@@ -282,7 +297,12 @@
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "video": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg.mp4",
+      "poster": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg.jpg",
+      "thumb": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-thumb.jpg",
+      "videoDur": 38.5,
+      "videoTint": "#ff2a2a"
     },
     {
       "id": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
@@ -301,7 +321,12 @@
       "tint": [
         "#2a289d",
         "#0b0a2a"
-      ]
+      ],
+      "video": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor.mp4",
+      "poster": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor.jpg",
+      "thumb": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor-thumb.jpg",
+      "videoDur": 35.7,
+      "videoTint": "#2a289d"
     },
     {
       "id": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
@@ -321,7 +346,12 @@
       "tint": [
         "#00a1e4",
         "#002b3e"
-      ]
+      ],
+      "video": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile.mp4",
+      "poster": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile.jpg",
+      "thumb": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile-thumb.jpg",
+      "videoDur": 37.7,
+      "videoTint": "#00a1e4"
     },
     {
       "id": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
@@ -341,7 +371,12 @@
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "video": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri.mp4",
+      "poster": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri.jpg",
+      "thumb": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri-thumb.jpg",
+      "videoDur": 32.6,
+      "videoTint": "#0054a6"
     },
     {
       "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
@@ -361,7 +396,12 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework.mp4",
+      "poster": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework.jpg",
+      "thumb": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework-thumb.jpg",
+      "videoDur": 39.8,
+      "videoTint": "#0057a6"
     },
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -751,7 +791,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlpGQldFd05fWkhoRnU5QTl1c004aVRRNXl0U3c3NHJUc3l1NXhpTUpRWjRvSEdHUlNQVmRIZUlxVjYzUVd0QmQydnhKb21aVGMzLUdmYmFoZWV3Q2w2eFc4YWhlVjhTMzNTbVo5SXBBc0NyRU1pQ0xGZ3JIdmp6ajhiT2ZYSGFYbHMwUWo2Szc3QWlfRERjd2dIVHMycXhFSXVmQg?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#f6c324",
+      "videoTint": "#1428a0",
       "tint": [
         "#1428a0",
         "#050a2b"
@@ -772,7 +812,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmlrcXJGS3pyYm95bDJsWFRlQ0N3ZjZ6VVlGVXFXTkh1VlRzNC1VY0RrRGIwQ2V4dHV1UkxmTWJaT3ZOVllsMlFBMi1qb2F5Y0xQQmtEVkd2NklsWFdRaGpyRktBSVBWb1FxMzAyWVl3WU50SGdJWnF0V2tWVWxOUUZSZ3NycnI3WVFudEVqOG1hN0tDNDlIYWoyNEFiUXo0elZKTW94NmJMQQ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#f6c324"
+      "videoTint": "#0057a6"
     },
     {
       "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -789,7 +829,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUZCb292cFhRR2QwQ2VucUtzUzZaQUhWZTlBb282LWh5Zk1xZV9xLWljcDFmRGZFOVpYbGJZUmJrak9sRm5tTUlzWllyWTR2LXRGQ0FiNGRNd1VscVV6Wk5zc21fQ1FqenZZaFFwRmlVRUdURzFPTEpGREw4SExveGpueHh0b05OYk1NMjczOHAxSWdtam1GT3ZDRy1MbkMyS1p6Z0U2UmlOUFVhUUlWLQ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#f6c324"
+      "videoTint": "#0057a6"
     },
     {
       "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -806,7 +846,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdjNOOTd6VFFLUFFSVUZQdU5Hb1pjRGY0ODNUSndtakdiYjIzQTRlUTQ4SFBjZ3gzQUxndlBZcVpVNDVsU1VoQUp6enRaNlRaNnpMaw?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#f6c324"
+      "videoTint": "#0057a6"
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
@@ -822,7 +862,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMjBHWkUwUlNzOTZYMlZrV1dPSVlxcFhCMXRQUjBkbnBxU1lZNUZ2LWhNOFUyX28tbTFZLS02MkhtTzY1MTZqTEswTUpwOGphTWFZQ3dSSS1hS2RTM1NmVmJMTVFzZHlxM1JZ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#f6c324",
+      "videoTint": "#ff7300",
       "tint": [
         "#ff7300",
         "#441f00"
@@ -846,7 +886,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
@@ -866,7 +907,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
@@ -886,7 +928,8 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "videoTint": "#b0213a"
     },
     {
       "id": "rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
@@ -906,7 +949,8 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "videoTint": "#b0213a"
     },
     {
       "id": "ai-data-center-growth-faces-power-supply-and-public-support-challenges",
@@ -925,7 +969,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "israel-increases-data-centre-development-to-support-ai-goals",
@@ -945,7 +990,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",
@@ -965,7 +1011,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
@@ -984,7 +1031,8 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "videoTint": "#3dcd58"
     },
     {
       "id": "pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum",
@@ -1004,7 +1052,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
@@ -1023,7 +1072,8 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "videoTint": "#3dcd58"
     },
     {
       "id": "vienna-announces-new-strategic-plan-for-regional-data-center-developme",
@@ -1043,7 +1093,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",
@@ -1062,7 +1113,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "telangana-requests-massive-rdss-funding-and-energy-storage-assistance",
@@ -1082,7 +1134,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
@@ -1102,7 +1155,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
@@ -1122,7 +1176,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "developing-profitable-system-integration-strategies-across-the-automat",
@@ -1141,7 +1196,8 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "videoTint": "#0057a6"
     },
     {
       "id": "gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027",
@@ -1160,7 +1216,8 @@
       "tint": [
         "#ffcc00",
         "#453700"
-      ]
+      ],
+      "videoTint": "#ffcc00"
     },
     {
       "id": "ontario-provides-over-3-6m-to-modernize-atlas-engineered-products",

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-TechZineer Daily video maker: turns one story into a 1280x720 news report.
+TechZineer video maker: turns one story into a 1280x720 news report.
 An original animated AI anchor ("Ava") reads the story with a free,
 open-source voice (Kokoro), with lip movement matched to the audio,
 a headline panel, live captions and a news ticker.
@@ -76,9 +76,9 @@ def tts_clean(s):
     s = s.replace("'", "'")
     return re.sub(r"\s+", " ", s).strip()
 
-BRAND = "TechZineer Daily"
-INTRO_LINE = "Here's your TechZineer Daily brief."
-OUTRO_LINE = "Swipe for the next story on TechZineer Daily."
+BRAND = "TechZineer"
+INTRO_LINE = "Here's your TechZineer brief."
+OUTRO_LINE = "Swipe for the next story on TechZineer."
 OLD_INTRO, OLD_OUTRO = INTRO_LINE, OUTRO_LINE     # lines in the existing videos (used when re-recording them)
 
 def split_sentences(text):
@@ -472,8 +472,6 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
     d = ImageDraw.Draw(base)
     tile = mark_tile(44); base.alpha_composite(tile, (M, 30))
     d.text((M + 58, 33), "TechZineer", font=f_word, fill=SLATE)
-    wx = M + 58 + int(d.textlength("TechZineer", font=f_word)) + 10; f_daily = font("bold", 17); dw = int(d.textlength("Daily", font=f_daily)) + 18
-    d.rounded_rectangle([wx, 38, wx + dw, 66], radius=7, fill=CAUTION); d.text((wx + 9, 41), "Daily", font=f_daily, fill=SLATE)
     rw = int(d.textlength(date_text, font=f_read)) + 32
     base.alpha_composite(rounded((rw, 40), 9, BEZEL + (255,)), (W - M - rw, 32))
     d.text((W - M - rw + 16, 40), date_text, font=f_read, fill=(191, 236, 203))
@@ -531,12 +529,10 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
     def tz_logo():
         tl = mark_tile(54); fw = font("plate", 40); fn = font("bold", 20)
         tmp = ImageDraw.Draw(Image.new("RGB", (4, 4)))
-        w1 = int(tmp.textlength("TechZineer", font=fw)); nw = int(tmp.textlength("Daily", font=fn)) + 22
-        im = Image.new("RGBA", (54 + 14 + w1 + 12 + nw, 58), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        w1 = int(tmp.textlength("TechZineer", font=fw))
+        im = Image.new("RGBA", (54 + 14 + w1 + 4, 58), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         im.alpha_composite(tl, (0, 2))
         d.text((68, 2), "TechZineer", font=fw, fill=(247, 248, 245))
-        x = 68 + w1 + 12
-        d.rounded_rectangle([x, 14, x + nw, 46], radius=8, fill=CAUTION); d.text((x + 11, 17), "Daily", font=fn, fill=SLATE)
         return im
     logo = tz_logo()
     panel_static = studio.copy(); pd_ = ImageDraw.Draw(panel_static)
@@ -554,7 +550,7 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
     desk = Image.new("RGBA", (inner_w, desk_h), DOOR + (255,)); ddk = ImageDraw.Draw(desk)
     ddk.rectangle([0, 0, inner_w, 4], fill=CAUTION)
     desk.alpha_composite(lamp_img("#1e9e5a", True, 12), (22 - 12, 34 - 6 - 12))
-    ddk.text((48, 19), "TechZineer Daily", font=f_strap, fill=SLATE)
+    ddk.text((48, 19), "TechZineer", font=f_strap, fill=SLATE)
     ddk.text((inner_w - 22 - ddk.textlength("AI narrated", font=f_strap2), 22), "AI narrated", font=f_strap2, fill=STEEL)
     panel_static.alpha_composite(desk, (0, inner_h - desk_h))
     onair_off = pill("On air", font("semi", 15), dot=(120, 60, 60)); onair_on = pill("On air", font("semi", 15), dot=(255, 72, 64))
@@ -626,7 +622,7 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
             fr.alpha_composite(tl, (W // 2 - sz // 2, 205 + (150 - sz) // 2))
             a = int(255 * ease((t - 0.3) / 0.5))
             txt = Image.new("RGBA", (W, 160), (0, 0, 0, 0)); xd = ImageDraw.Draw(txt)
-            text_center(xd, W / 2, 0, "TechZineer Daily", f_intro, SLATE + (a,))
+            text_center(xd, W / 2, 0, "TechZineer", f_intro, SLATE + (a,))
             text_center(xd, W / 2, 104, "Industrial automation news", f_sub, STEEL + (a,))
             fr.alpha_composite(txt, (0, 392))
             fr = fr.convert("RGB")
@@ -673,7 +669,7 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
             end = intro_bg.copy(); ed = ImageDraw.Draw(end)
             end.alpha_composite(mark_tile(120), (W // 2 - 60, 190))
             text_center(ed, W / 2, 350, "Read the full story", font("bold", 52), SLATE)
-            text_center(ed, W / 2, 422, f"On TechZineer Daily, from {story.get('src', '')}", font("med", 24), STEEL)
+            text_center(ed, W / 2, 422, f"On TechZineer, from {story.get('src', '')}", font("med", 24), STEEL)
             fr = Image.blend(fr, end.convert("RGB"), ko)
         if i == poster_frame:
             fr.save(os.path.join(out_dir, f"{sid}.jpg"), quality=84)

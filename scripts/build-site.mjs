@@ -62,7 +62,7 @@ function head({ title, desc, url, image, type = "website", extra = "", depth = 0
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-<meta property="og:site_name" content="TechZineer Daily">
+<meta property="og:site_name" content="TechZineer">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -73,7 +73,7 @@ function head({ title, desc, url, image, type = "website", extra = "", depth = 0
 <meta name="theme-color" content="#11171b" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${up}icons/favicon.png">
 <link rel="apple-touch-icon" href="${up}icons/apple-touch-icon.png">
-<link rel="alternate" type="application/rss+xml" title="TechZineer Daily" href="${SITE}/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="TechZineer" href="${SITE}/rss.xml">
 <link rel="stylesheet" href="${up}site.css">
 ${extra}
 </head>
@@ -82,7 +82,7 @@ ${extra}
 <header class="hdr">
  <div class="hutil"><span class="hdate" id="hdate"></span><span class="htag">Industrial automation &amp; electrical news in 60 seconds</span><span class="hsp"></span><a class="hfollow" href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a></div>
  <div class="hbar">
-  <a class="mark" href="${up}./" aria-label="TechZineer Daily home"><i aria-hidden="true"></i>TechZineer<b>Daily</b></a>
+  <a class="mark" href="${up}./" aria-label="TechZineer home"><i aria-hidden="true"></i>TechZineer</a>
   <nav class="menu" aria-label="Main">
     <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a><a href="${up}learn/" data-nav="learn">Learning Hub</a><a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a>
   </nav>
@@ -115,7 +115,7 @@ function foot(depth = 0) {
   return `</main>
 <footer class="ftr">
   <div class="fcol">
-    <a class="mark" href="${up}./"><i aria-hidden="true"></i>TechZineer<b>Daily</b></a>
+    <a class="mark" href="${up}./"><i aria-hidden="true"></i>TechZineer</a>
     <p>Automation and electrical news in 60 seconds, for the people who spec, sell, build and fix it.</p>
   </div>
   <div class="fcol">
@@ -129,7 +129,7 @@ function foot(depth = 0) {
     <a href="${SITE}/rss.xml">RSS feed</a>
     <a href="${up}app.html">The app</a>
   </div>
-  <p class="copy">© ${new Date().getFullYear()} TechZineer Daily</p>
+  <p class="copy">© ${new Date().getFullYear()} TechZineer</p>
 </footer>
 <script src="${up}site.js" defer></script>
 </body>
@@ -188,7 +188,7 @@ function lessonCard(l, up = "") {
 }
 function learnPage(lessons) {
   const topics = [...new Set(lessons.map(l => l.topic))];
-  return head({ title: "Learning Hub: industrial automation lessons | TechZineer Daily", desc: "Short animated lessons on industrial automation and electrical products: what they are, how they work and where they're used.", url: `${SITE}/learn/`, image: lessons[0] ? `${SITE}/${lessons[0].poster}` : `${SITE}/icons/icon-512.png`, depth: 1 }) + `
+  return head({ title: "Learning Hub: industrial automation lessons | TechZineer", desc: "Short animated lessons on industrial automation and electrical products: what they are, how they work and where they're used.", url: `${SITE}/learn/`, image: lessons[0] ? `${SITE}/${lessons[0].poster}` : `${SITE}/icons/icon-512.png`, depth: 1 }) + `
 <section class="learnpage">
   <h1>Learning Hub</h1>
   <p class="lede">Short animated lessons on automation and electrical products: what they are, how they work and where they're used.</p>
@@ -200,7 +200,7 @@ function learnPage(lessons) {
 function lessonPage(l, more) {
   const url = `${SITE}/learn/${l.id}/`;
   const ld = { "@context": "https://schema.org", "@type": "VideoObject", name: l.title, description: l.about || l.title, thumbnailUrl: [`${SITE}/${l.poster}`],
-    uploadDate: l.date || new Date().toISOString().slice(0, 10), duration: isoDur(l.dur || 0), contentUrl: `${SITE}/${l.video}`, publisher: { "@type": "Organization", name: "TechZineer Daily" } };
+    uploadDate: l.date || new Date().toISOString().slice(0, 10), duration: isoDur(l.dur || 0), contentUrl: `${SITE}/${l.video}`, publisher: { "@type": "Organization", name: "TechZineer" } };
   return head({ title: `${l.title} | TechZineer Learn`, desc: l.about || l.title, url, image: `${SITE}/${l.poster}`, type: "video.other", depth: 2,
     extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` }) + `
 <article class="lesson${l.portrait ? " tall" : ""}">
@@ -218,7 +218,7 @@ function eventsPage(evs) {
   const add = (t, f) => { const g = up.filter(x => !used.has(x.id) && f(x)); g.forEach(x => used.add(x.id)); if (g.length) groups.push([t, g]); };
   add("Canada", x => x.country === "CA");
   add("United States & Mexico", x => x.country === "US" || x.country === "MX"); add("Around the world", () => true);
-  return head({ title: "Trade shows and events | TechZineer Daily", desc: "Upcoming industrial automation, manufacturing and electrical trade shows in North America and worldwide.", url: `${SITE}/events/`, image: `${SITE}/icons/icon-512.png`, depth: 1 }) + `
+  return head({ title: "Trade shows and events | TechZineer", desc: "Upcoming industrial automation, manufacturing and electrical trade shows in North America and worldwide.", url: `${SITE}/events/`, image: `${SITE}/icons/icon-512.png`, depth: 1 }) + `
 <section class="evpage">
   <h1>Trade shows &amp; events</h1>
   <p class="lede">Automation, manufacturing, electrical and energy shows worth knowing about, in North America and around the world.</p>
@@ -239,7 +239,7 @@ function homePage(items, news, cfg, evs) {
   const leadMedia = lead && own(lead.video)
     ? `<video controls playsinline preload="none" poster="${esc(own(lead.poster))}" src="${esc(own(lead.video))}"></video>`
     : lead ? art(lead, "big") : "";
-  return head({ title: "TechZineer Daily: automation and electrical news in 60 seconds", desc: "Short, plain-English news and video reports on PLCs, drives, electrical power, robotics and OT security. Every story links to its original source.", url: SITE + "/", image: lead && own(lead.poster) ? `${SITE}/${own(lead.poster)}` : `${SITE}/icons/icon-512.png` }) + `
+  return head({ title: "TechZineer: automation and electrical news in 60 seconds", desc: "Short, plain-English news and video reports on PLCs, drives, electrical power, robotics and OT security. Every story links to its original source.", url: SITE + "/", image: lead && own(lead.poster) ? `${SITE}/${own(lead.poster)}` : `${SITE}/icons/icon-512.png` }) + `
 ${banner}
 <section class="mast">
   <p class="date">${esc(fmt(updated, { weekday: "long", month: "long", day: "numeric", year: "numeric" }))}</p>
@@ -302,11 +302,11 @@ ${evs && upcoming(evs).length ? `<section class="evband" aria-labelledby="ev-h">
 function storyPage(st, related) {
   const video = own(st.video), poster = own(st.poster), src = httpsOnly(st.url), url = `${SITE}/news/${st.id}/`;
   const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: st.title, description: st.body, datePublished: st.date || st.addedAt, dateModified: st.addedAt || st.date,
-    image: poster ? [`${SITE}/${poster}`] : undefined, author: { "@type": "Organization", name: "TechZineer Daily" },
-    publisher: { "@type": "Organization", name: "TechZineer Daily", logo: { "@type": "ImageObject", url: `${SITE}/icons/icon-512.png` } },
+    image: poster ? [`${SITE}/${poster}`] : undefined, author: { "@type": "Organization", name: "TechZineer" },
+    publisher: { "@type": "Organization", name: "TechZineer", logo: { "@type": "ImageObject", url: `${SITE}/icons/icon-512.png` } },
     isBasedOn: src || undefined, mainEntityOfPage: url };
   const share = encodeURIComponent(url), stitle = encodeURIComponent(st.title);
-  return head({ title: `${st.title} | TechZineer Daily`, desc: st.body, url, image: poster ? `${SITE}/${poster}` : `${SITE}/icons/icon-512.png`, type: "article", depth: 2,
+  return head({ title: `${st.title} | TechZineer`, desc: st.body, url, image: poster ? `${SITE}/${poster}` : `${SITE}/icons/icon-512.png`, type: "article", depth: 2,
     extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` }) + `
 <article class="story" style="--a:${tintOf(st)[0]}">
   <p class="crumbs"><a href="../../">Home</a> / <a href="../../?topic=${esc(slug(st.cat))}#latest">${esc(st.cat)}</a></p>
@@ -318,7 +318,7 @@ function storyPage(st, related) {
       <p class="sum big">${esc(st.body)}</p>
       ${st.why ? `<details class="why"><summary>Why it matters</summary><p>${esc(st.why)}</p></details>` : ""}
       ${src ? `<a class="btn cta" href="${esc(src)}" target="_blank" rel="noopener">Read the full story on ${esc(st.src)} ${ICON_EXT}</a>` : ""}
-      <p class="attrib">Summary and video by TechZineer Daily. The original reporting belongs to ${esc(st.src)}. See something wrong? <a href="../../about/#takedown">Tell us</a>.</p>
+      <p class="attrib">Summary and video by TechZineer. The original reporting belongs to ${esc(st.src)}. See something wrong? <a href="../../about/#takedown">Tell us</a>.</p>
     </div>
     <aside class="share" aria-label="Share">
       <h2>Share</h2>
@@ -336,10 +336,10 @@ ${related.length ? `<section class="latest more"><div class="sh"><h2>More in ${e
 }
 
 function aboutPage() {
-  return head({ title: "About TechZineer Daily", desc: "How TechZineer Daily writes, credits and corrects the news.", url: `${SITE}/about/`, image: `${SITE}/icons/icon-512.png`, depth: 1 }) + `
+  return head({ title: "About TechZineer", desc: "How TechZineer writes, credits and corrects the news.", url: `${SITE}/about/`, image: `${SITE}/icons/icon-512.png`, depth: 1 }) + `
 <article class="prose">
-  <h1>About TechZineer Daily</h1>
-  <p>TechZineer Daily is short-form news for industrial automation and electrical: PLCs and controls, drives and motors, electrical and power equipment, robotics, OT security and the companies behind them. Each story is told in about 60 words and a video report under a minute, so technicians, electricians, integrators, engineers and sales teams can stay current in a few minutes a day.</p>
+  <h1>About TechZineer</h1>
+  <p>TechZineer is short-form news for industrial automation and electrical: PLCs and controls, drives and motors, electrical and power equipment, robotics, OT security and the companies behind them. Each story is told in about 60 words and a video report under a minute, so technicians, electricians, integrators, engineers and sales teams can stay current in a few minutes a day.</p>
   <h2>How stories are made</h2>
   <ul>
     <li>We find stories in public news feeds and company announcements.</li>
@@ -348,7 +348,7 @@ function aboutPage() {
     <li>Video reports are made by TechZineer, read by an AI voice. They use company colours, never company logos.</li>
   </ul>
   <h2>Independence</h2>
-  <p>Company and product names and trademarks belong to their owners. TechZineer Daily is independent and is not affiliated with, sponsored by or endorsed by the companies we cover, unless a story clearly says so.</p>
+  <p>Company and product names and trademarks belong to their owners. TechZineer is independent and is not affiliated with, sponsored by or endorsed by the companies we cover, unless a story clearly says so.</p>
   <h2 id="takedown">Corrections and removal requests</h2>
   <p>If a summary is wrong, or you own content and want a story removed, email <a href="mailto:${CONTACT}">${CONTACT}</a> with the story's link and what should change. We aim to act within two business days. Removed stories disappear from the website, the app and our social channels.</p>
   <h2>AI disclosure</h2>
@@ -356,7 +356,7 @@ function aboutPage() {
 </article>` + foot(1);
 }
 function privacyPage() {
-  return head({ title: "Privacy | TechZineer Daily", desc: "What TechZineer Daily collects (very little).", url: `${SITE}/privacy/`, image: `${SITE}/icons/icon-512.png`, depth: 1 }) + `
+  return head({ title: "Privacy | TechZineer", desc: "What TechZineer collects (very little).", url: `${SITE}/privacy/`, image: `${SITE}/icons/icon-512.png`, depth: 1 }) + `
 <article class="prose">
   <h1>Privacy</h1>
   <p>No account and no tracking cookies. The website and app count page and video views with GoatCounter, which doesn't use cookies or collect personal information, and respect your browser's Do Not Track setting.</p>
@@ -370,7 +370,7 @@ const xml = s => esc(s);
 function rss(items) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>TechZineer Daily</title><link>${SITE}/</link><description>Automation and electrical news in 60 seconds</description><language>en-ca</language>
+<title>TechZineer</title><link>${SITE}/</link><description>Automation and electrical news in 60 seconds</description><language>en-ca</language>
 <atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml"/>
 ${items.slice(0, 40).map(s => `<item><title>${xml(s.title)}</title><link>${SITE}/news/${s.id}/</link><guid isPermaLink="true">${SITE}/news/${s.id}/</guid>${s.date ? `<pubDate>${new Date(s.date).toUTCString()}</pubDate>` : ""}<category>${xml(s.cat)}</category><description>${xml(s.body + (s.src ? ` (Source: ${s.src})` : ""))}</description></item>`).join("\n")}
 </channel></rss>

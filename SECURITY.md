@@ -1,4 +1,4 @@
-# TechZineer Daily security
+# TechZineer security
 
 Last full check: November 29, 2026.
 

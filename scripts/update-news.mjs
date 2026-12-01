@@ -1,4 +1,4 @@
-// TechZineer Daily news updater
+// TechZineer news updater
 // Reads RSS feeds, has Claude write ~60-word summaries in its own words, finds an image,
 // and saves everything to public/news.json. Runs every 6 hours on GitHub Actions.
 //
@@ -137,7 +137,7 @@ async function screenHeadlines(fresh, room, pend, nowIso) {
   }
   if (!pool.length) return [];
   const list = pool.map((it, i) => `${i}. ${it.title.slice(0, 140)} (${it.src || ""})`).join("\n");
-  const prompt = `You pick news for TechZineer Daily, read by automation and controls engineers, electricians, system integrators, maintenance teams and technical sales people.
+  const prompt = `You pick news for TechZineer, read by automation and controls engineers, electricians, system integrators, maintenance teams and technical sales people.
 Rate each headline 0-10 for how useful it is to them:
 9-10 new automation/electrical products (PLCs, drives, motors, robots, sensors, switchgear, UPS, protection, control software) or major news from automation/electrical companies (Schneider, Siemens, Rockwell, ABB, Eaton, Mitsubishi, Omron, Beckhoff, Hubbell, Legrand and similar)
 7-8 concrete projects in the trade (plants, factory automation, substations, grid, battery storage, EV charging, data-centre power), electrical codes/standards/safety, OT cybersecurity, trades training, funding for automation or electrical work
@@ -176,7 +176,7 @@ const JUNK = [
 function junkTitle(t) { for (const [re, why] of JUNK) if (re.test(t || "")) return why; return ""; }
 
 async function summarize(item, extraDesc) {
-  const prompt = `You write for TechZineer Daily, a short-news app for industrial automation and electrical professionals (technicians, electricians, electrical contractors, integrators, distributors, engineers).
+  const prompt = `You write for TechZineer, a short-news app for industrial automation and electrical professionals (technicians, electricians, electrical contractors, integrators, distributors, engineers).
 
 Story information (this is ALL you know; do not add facts from memory):
 HEADLINE: ${item.title}

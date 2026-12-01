@@ -49,12 +49,9 @@ def overlay(title, cat, path):
     f_b = font("ArchivoBlack-Regular.ttf", 54)
     d.text((160, H - 296), "TechZineer", font=f_b, fill=DOOR)
     bw = d.textlength("TechZineer", font=f_b)
-    f_p = font("FiraSans-Bold.ttf", 34)
-    d.rounded_rectangle([170 + bw, H - 286, 170 + bw + 112, H - 236], radius=10, fill=CAUTION + (255,))
-    d.text((186 + bw, H - 282), "Daily", font=f_p, fill=INK)
     f_s = font("FiraSans-Regular.ttf", 36)
     d.text((64, H - 190), "Industrial automation news in 60 seconds.", font=f_s, fill=(200, 206, 200))
-    d.text((64, H - 140), "Full story in the TechZineer Daily app.", font=f_s, fill=(200, 206, 200))
+    d.text((64, H - 140), "Full story in the TechZineer app.", font=f_s, fill=(200, 206, 200))
     im.save(path)
 
 def make(src, dst, title, cat):

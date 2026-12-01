@@ -1,6 +1,6 @@
 {
   "appId": "com.techzineer.daily",
-  "appName": "TechZineer Daily",
+  "appName": "TechZineer",
   "webDir": "www",
   "ios": {
     "contentInset": "never",

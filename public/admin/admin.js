@@ -1,5 +1,5 @@
 "use strict";
-/* TechZineer Daily control room.
+/* TechZineer control room.
    Approve and schedule social posts, post by hand where a platform needs it, manage the app's stories,
    block rules and takedown log. Saves to your GitHub repository; robots do the posting and publishing.
    Without a connection it runs in demo mode with sample data (nothing is saved). */
@@ -265,7 +265,7 @@ function previewHtml(p, k, caption) {
       <div class="ov"><b>@techzineerdaily</b><p>${esc(caption)}</p></div><span class="pf">${PL[k].name}</span>
     </div></div>`;
   let host = ""; try { host = new URL(p.link).hostname; } catch (e) {}
-  return `<div class="cardframe"><div class="who"><span class="tile"></span><div><b>TechZineer Daily</b><small>${PL[k].name} · now</small></div></div>
+  return `<div class="cardframe"><div class="who"><span class="tile"></span><div><b>TechZineer</b><small>${PL[k].name} · now</small></div></div>
     <p class="cap">${esc(caption)}</p>
     <div class="linkcard">${poster ? `<img src="${poster}" alt="">` : ""}<div><b>${esc(p.title)}</b><small>${esc(host)}</small></div></div></div>`;
 }

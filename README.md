@@ -1,4 +1,4 @@
-# TechZineer Daily v3: industrial automation news. Read it or watch it.
+# TechZineer v3: industrial automation news. Read it or watch it.
 
 An installable news app in the style of Inshorts. Every story is a 60-word card, **and** a ~45-second landscape video report read by **Ava**, an original animated AI presenter.
 
@@ -123,7 +123,7 @@ Every time the news robot runs, it writes a draft post for each new story: a cap
 6. In GitHub, go to repository → Settings → Secrets and variables → Actions → New secret: **`META_PAGE_TOKEN`** = that Page token.
 
 **Connect LinkedIn (one key, about 10 minutes, free)**
-1. Go to **linkedin.com/developers** → **Create app**. LinkedIn asks for a Company Page; a free "TechZineer Daily" page works.
+1. Go to **linkedin.com/developers** → **Create app**. LinkedIn asks for a Company Page; a free "TechZineer" page works.
 2. Under **Products**, add **Share on LinkedIn** and **Sign In with LinkedIn using OpenID Connect**.
 3. Under **Auth → OAuth 2.0 tools**, create a token with the scopes `openid`, `profile` and `w_member_social`.
 4. Add it as the GitHub secret **`LINKEDIN_TOKEN`**. It posts to your personal profile.
@@ -227,7 +227,7 @@ You need: your Dell laptop, your iPhone 12, a USB cable, and your free Apple ID.
 3. **Install Sideloadly** from **sideloadly.io** (free).
 4. Plug in your iPhone, tap **Trust** on the phone. In Sideloadly, drag in `TechZineerDaily.ipa`, type your Apple ID, click **Start** and enter the code Apple sends you.
 5. On the iPhone: **Settings → General → VPN & Device Management →** tap your Apple ID → **Trust**. Then turn on **Settings → Privacy & Security → Developer Mode** if asked and restart.
-6. Open TechZineer Daily from your home screen.
+6. Open TechZineer from your home screen.
 
 Limits of the free route: the app stops opening after **7 days**. Plug in and press Start in Sideloadly again (your bookmarks are kept). You can have up to 3 such apps at once. For other testers (TestFlight) and the App Store you'll need Apple's $99 USD/year developer program.
 

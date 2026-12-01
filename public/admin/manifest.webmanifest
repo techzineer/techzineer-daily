@@ -1,7 +1,7 @@
 {
   "name": "TechZineer Control Room",
   "short_name": "TZ Control",
-  "description": "Approve news and social posts for TechZineer Daily",
+  "description": "Approve news and social posts for TechZineer",
   "start_url": "./#news",
   "scope": "./",
   "display": "standalone",

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// TechZineer Daily social robot.
+// TechZineer social robot.
 //
 //   node scripts/social.mjs prep   new stories -> drafts awaiting your approval (data/social-inbox.json)
 //   node scripts/social.mjs post   approved posts whose time has come -> published; results go to
@@ -70,7 +70,7 @@ function templateCaptions(st, s) {
   const hook = st.why || st.body.split(/(?<=\.)\s/)[0];               // short second line: the impact, or the first sentence
   return {
     linkedin: `${st.title}\n\n${st.body}${why}\n\nFull story: ${link}\n\n${t.linkedin.tags}`,
-    instagram: `${st.title} ⚡\n\n${hook}\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n${t.instagram.tags}`,
+    instagram: `${st.title} ⚡\n\n${hook}\n\nFull 60-second story: link in bio (TechZineer).\n\n${t.instagram.tags}`,
     facebook: `${st.title}\n\n${hook}\n\nRead it in 60 seconds: ${link}\n\n${t.facebook.tags}`,
     tiktok: `${st.title} ⚡ ${st.why || ""}`.trim() + `\n\n${t.tiktok.tags}`,
     youtube: `${st.title.slice(0, 90)} #Shorts\n\n${st.body}${why}\n\nFull story: ${link}\n\n${t.youtube.tags}`
@@ -78,7 +78,7 @@ function templateCaptions(st, s) {
 }
 async function aiCaptions(st, s) {
   if (!aiAvailable()) return null;
-  const prompt = `You write social posts for TechZineer Daily, an industrial automation news app for engineers, technicians and sales people in North America.
+  const prompt = `You write social posts for TechZineer, an industrial automation news app for engineers, technicians and sales people in North America.
 Story headline: ${st.title}
 Summary: ${st.body}
 ${st.why ? `Why it matters: ${st.why}\n` : ""}Link: ${storyLink(st)}

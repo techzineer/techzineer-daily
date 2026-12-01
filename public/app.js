@@ -523,7 +523,7 @@ function playListen(i){
   jumpTo(i); updPlayer();
   if("mediaSession" in navigator){
     try{
-      navigator.mediaSession.metadata=new MediaMetadata({title:n.title, artist:"TechZineer Daily", album:n.cat,
+      navigator.mediaSession.metadata=new MediaMetadata({title:n.title, artist:"TechZineer", album:n.cat,
         artwork: ownMedia(n.thumb)?[{src:n.thumb, sizes:"640x360", type:"image/jpeg"}]:[{src:"icons/icon-512.png",sizes:"512x512",type:"image/png"}]});
       navigator.mediaSession.setActionHandler("play",()=>L.audio.play());
       navigator.mediaSession.setActionHandler("pause",()=>L.audio.pause());
@@ -557,8 +557,6 @@ async function makeShareImage(n){
   rr(x,64,60,64,64,16); x.fillStyle="#f6c324"; x.fill();
   x.fillStyle="#1e262c"; x.beginPath(); x.moveTo(100,72); x.lineTo(80,98); x.lineTo(94,98); x.lineTo(91,114); x.lineTo(111,88); x.lineTo(97,88); x.closePath(); x.fill();
   x.font="34px Plate"; x.fillStyle="#1e262c"; x.fillText("TechZineer",148,106);
-  const tw=x.measureText("TechZineer").width; rr(x,148+tw+14,74,92,40,10); x.fillStyle="#f6c324"; x.fill();
-  x.font="700 24px Fira"; x.fillStyle="#1e262c"; x.fillText("Daily",148+tw+30,102);
   // card
   rr(x,48,160,W-96,H-260,36); x.fillStyle="#f7f8f5"; x.shadowColor="rgba(30,38,44,.25)"; x.shadowBlur=40; x.shadowOffsetY=16; x.fill(); x.shadowColor="transparent";
   const th=await loadImg(ownMedia(n.thumb)||ownMedia(n.poster)||"icons/icon-512.png");
@@ -583,7 +581,7 @@ async function makeShareImage(n){
   return c;
 }
 async function shareStory(n){
-  const text=`${n.title}${n.why?`\n\nWhy it matters: ${n.why}`:""}\n\nvia TechZineer Daily\n${n.url}`;
+  const text=`${n.title}${n.why?`\n\nWhy it matters: ${n.why}`:""}\n\nvia TechZineer\n${n.url}`;
   toast("Making your share image…");
   let canvas=null; try{ canvas=await makeShareImage(n); }catch(e){}
   if(canvas){

@@ -84,7 +84,7 @@ ${extra}
  <div class="hbar">
   <a class="mark" href="${up}./" aria-label="TechZineer Daily home"><i aria-hidden="true"></i>TechZineer<b>Daily</b></a>
   <nav class="menu" aria-label="Main">
-    <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a>${LESSONS.length ? `<a href="${up}learn/" data-nav="learn">Learn</a>` : ""}<a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a>
+    <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a><a href="${up}learn/" data-nav="learn">Learning Hub</a><a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a>
   </nav>
   <div class="globewrap">
     <button class="globe" id="globeBtn" aria-label="Choose your region" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span id="globeTag">All</span></button>
@@ -104,9 +104,9 @@ ${extra}
   <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
  </div>
  <nav class="mmenu" id="mmenu" aria-label="Main" hidden>
-  <a href="${up}./#latest">Latest</a><a href="${up}./#watch">Watch</a>${LESSONS.length ? `<a href="${up}learn/">Learn</a>` : ""}<a href="${up}events/">Events</a><a href="${up}about/">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
+  <a href="${up}./#latest">Latest</a><a href="${up}./#watch">Watch</a><a href="${up}learn/">Learning Hub</a><a href="${up}events/">Events</a><a href="${up}about/">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
  </nav>
- ${TOPICS.length ? `<nav class="tstrip" aria-label="Topics"><a href="${up}./#latest" class="on" data-topic="">All topics</a>${TOPICS.map(c => `<a href="${up}./?topic=${esc(slug(c))}#latest" data-topic="${esc(slug(c))}">${esc(c)}</a>`).join("")}</nav>` : ""}
+ ${TOPICS.length ? `<nav class="tstrip" aria-label="Topics"><a href="${up}./#latest" data-topic="">All topics</a>${TOPICS.map(c => `<a href="${up}./?topic=${esc(slug(c))}#latest" data-topic="${esc(slug(c))}">${esc(c)}</a>`).join("")}</nav>` : ""}
 </header>
 <main id="main">`;
 }
@@ -188,10 +188,11 @@ function lessonCard(l, up = "") {
 }
 function learnPage(lessons) {
   const topics = [...new Set(lessons.map(l => l.topic))];
-  return head({ title: "Learn industrial automation | TechZineer Daily", desc: "Short animated lessons on industrial automation and electrical products: what they are, how they work and where they're used.", url: `${SITE}/learn/`, image: lessons[0] ? `${SITE}/${lessons[0].poster}` : `${SITE}/icons/icon-512.png`, depth: 1 }) + `
+  return head({ title: "Learning Hub: industrial automation lessons | TechZineer Daily", desc: "Short animated lessons on industrial automation and electrical products: what they are, how they work and where they're used.", url: `${SITE}/learn/`, image: lessons[0] ? `${SITE}/${lessons[0].poster}` : `${SITE}/icons/icon-512.png`, depth: 1 }) + `
 <section class="learnpage">
-  <h1>Learn</h1>
+  <h1>Learning Hub</h1>
   <p class="lede">Short animated lessons on automation and electrical products: what they are, how they work and where they're used.</p>
+  ${lessons.length ? "" : `<div class="lempty"><b>The first lessons are on their way.</b><span>Short videos on VFDs, PLCs, sensors and more will appear here soon. Meanwhile, catch up on today's news.</span><a class="getapp" href="../#latest">Read the latest news</a></div>`}
   ${topics.length > 1 ? `<div class="chips" role="group" aria-label="Topic"><button class="on" data-f="ltopic" data-v="">All topics</button>${topics.map(t => `<button data-f="ltopic" data-v="${esc(slug(t))}">${esc(t)}</button>`).join("")}</div>` : ""}
   <div class="lgrid">${lessons.map(l => `<div class="lwrap" data-ltopic="${esc(slug(l.topic))}">${lessonCard(l, "../")}</div>`).join("")}</div>
 </section>` + foot(1);
@@ -285,7 +286,6 @@ ${evs && upcoming(evs).length ? `<section class="evband" aria-labelledby="ev-h">
 <section class="latest" id="latest" aria-labelledby="latest-h">
   <div class="sh"><h2 id="latest-h">Latest</h2>
     <div class="filters">
-      <div class="chips" role="group" aria-label="Topic"><button class="on" data-f="cat" data-v="">All topics</button>${cats.map(c => `<button data-f="cat" data-v="${esc(slug(c))}">${esc(c)}</button>`).join("")}</div>
     </div>
   </div>
   <div class="grid">${items.slice(0, 60).map(s => card(s)).join("")}</div>
@@ -377,7 +377,7 @@ ${items.slice(0, 40).map(s => `<item><title>${xml(s.title)}</title><link>${SITE}
 `;
 }
 function sitemap(items) {
-  const urls = [[`${SITE}/`, new Date().toISOString()], [`${SITE}/events/`], ...(LESSONS.length ? [[`${SITE}/learn/`], ...LESSONS.map(l => [`${SITE}/learn/${l.id}/`, l.date])] : []), [`${SITE}/about/`], [`${SITE}/privacy/`], ...items.map(s => [`${SITE}/news/${s.id}/`, s.addedAt || s.date])];
+  const urls = [[`${SITE}/`, new Date().toISOString()], [`${SITE}/events/`], [`${SITE}/learn/`], ...LESSONS.map(l => [`${SITE}/learn/${l.id}/`, l.date]), [`${SITE}/about/`], [`${SITE}/privacy/`], ...items.map(s => [`${SITE}/news/${s.id}/`, s.addedAt || s.date])];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([u, m]) => `<url><loc>${xml(u)}</loc>${m ? `<lastmod>${xml(String(m).slice(0, 10))}</lastmod>` : ""}</url>`).join("\n")}
@@ -421,8 +421,8 @@ async function main() {
   const LDIR = path.join(PUB, "learn");
   if (existsSync(LDIR)) for (const d of await fs.readdir(LDIR, { withFileTypes: true })) if (d.isDirectory()) await fs.rm(path.join(LDIR, d.name), { recursive: true, force: true });
   await fs.rm(path.join(LDIR, "index.html"), { force: true });
+  await fs.mkdir(LDIR, { recursive: true }); await fs.writeFile(path.join(LDIR, "index.html"), learnPage(LESSONS));   // always there, even before the first lesson
   if (LESSONS.length) {
-    await fs.mkdir(LDIR, { recursive: true }); await fs.writeFile(path.join(LDIR, "index.html"), learnPage(LESSONS));
     for (const l of LESSONS) {
       const more = LESSONS.filter(x => x.id !== l.id && x.topic === l.topic).concat(LESSONS.filter(x => x.id !== l.id && x.topic !== l.topic)).slice(0, 3);
       await fs.mkdir(path.join(LDIR, l.id), { recursive: true }); await fs.writeFile(path.join(LDIR, l.id, "index.html"), lessonPage(l, more));

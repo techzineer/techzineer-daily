@@ -58,12 +58,13 @@
     const bb = e.target.closest("#burgerBtn"), mm = document.getElementById("mmenu");
     if (bb && mm) { mm.hidden = !mm.hidden; bb.setAttribute("aria-expanded", String(!mm.hidden)); return; }
     const tp = e.target.closest(".tstrip [data-topic]");
-    if (tp && document.querySelector('[data-f="cat"]')) {          // on the home page: filter in place instead of reloading
+    if (tp && document.querySelector("[data-cat]")) {          // on the home page: filter in place instead of reloading
       e.preventDefault(); state.cat = tp.dataset.topic; apply();
       document.getElementById("latest")?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   });
-  const markTopics = () => document.querySelectorAll(".tstrip [data-topic]").forEach(a => a.classList.toggle("on", a.dataset.topic === (state.cat || "")));
+  const onHome = !!document.querySelector("[data-cat]");   // topics filter the news, so only highlight one on the home page
+  const markTopics = () => document.querySelectorAll(".tstrip [data-topic]").forEach(a => a.classList.toggle("on", onHome && a.dataset.topic === (state.cat || "")));
   try { const t = new URLSearchParams(location.search).get("topic"); if (t && /^[a-z0-9-]{1,40}$/.test(t)) state.cat = t; } catch (e) {}
   apply(); markTopics();
   document.addEventListener("click", () => setTimeout(markTopics, 0));

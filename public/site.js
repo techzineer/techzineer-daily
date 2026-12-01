@@ -50,8 +50,23 @@
     const c = e.target.closest("[data-copy]");
     if (c) { navigator.clipboard.writeText(c.dataset.copy).then(() => { c.textContent = "Link copied"; setTimeout(() => c.textContent = "Copy link", 1800); }, () => {}); }
   });
+  // header: today's date, the page you're on, the phone menu, topics
+  try { document.getElementById("hdate").textContent = new Date().toLocaleDateString("en-CA", { weekday: "short", month: "short", day: "numeric" }); } catch (e) {}
+  { const p = location.pathname, key = /\/learn\//.test(p) ? "learn" : /\/events\//.test(p) ? "events" : /\/about\//.test(p) ? "about" : /^\/(index\.html)?$/.test(p) ? (location.hash === "#watch" ? "watch" : "latest") : "";
+    document.querySelectorAll(".menu [data-nav]").forEach(a => { if (a.dataset.nav === key) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); }
+  document.addEventListener("click", e => {
+    const bb = e.target.closest("#burgerBtn"), mm = document.getElementById("mmenu");
+    if (bb && mm) { mm.hidden = !mm.hidden; bb.setAttribute("aria-expanded", String(!mm.hidden)); return; }
+    const tp = e.target.closest(".tstrip [data-topic]");
+    if (tp && document.querySelector('[data-f="cat"]')) {          // on the home page: filter in place instead of reloading
+      e.preventDefault(); state.cat = tp.dataset.topic; apply();
+      document.getElementById("latest")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+  const markTopics = () => document.querySelectorAll(".tstrip [data-topic]").forEach(a => a.classList.toggle("on", a.dataset.topic === (state.cat || "")));
   try { const t = new URLSearchParams(location.search).get("topic"); if (t && /^[a-z0-9-]{1,40}$/.test(t)) state.cat = t; } catch (e) {}
-  apply();
+  apply(); markTopics();
+  document.addEventListener("click", () => setTimeout(markTopics, 0));
 
   // cookie-free view counting, only if set up in the Control room
   fetch((document.querySelector('link[rel="stylesheet"]').getAttribute("href") || "").replace("site.css", "config.json"), { cache: "no-cache" })

@@ -30,7 +30,9 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const httpsOnly = u => { try { const x = new URL(u); return x.protocol === "https:" ? x.href : ""; } catch { return ""; } };
 const own = rel => (typeof rel === "string" && /^videos\/[a-z0-9-]+\.(mp4|jpg)$/.test(rel) && existsSync(path.join(PUB, rel))) ? rel : "";
 const ownL = rel => (typeof rel === "string" && /^learn\/[a-z0-9-]+\.(mp4|jpg)$/.test(rel) && existsSync(path.join(PUB, rel))) ? rel : "";
-let LESSONS = [];        // published lessons (public/learn.json); the Learn menu link shows only when there are some
+let LESSONS = [];
+let TOPICS = [];          // story topics for the strip under the menu
+// published lessons (public/learn.json); the Learn menu link shows only when there are some
 const hex = /^#[0-9a-f]{6}$/i;
 const tintOf = s => Array.isArray(s.tint) && hex.test(s.tint[0]) && hex.test(s.tint[1]) ? s.tint : DEFAULT_TINT;
 const fmt = (iso, o) => { try { return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, ...o }).format(new Date(iso)); } catch { return ""; } };
@@ -78,9 +80,11 @@ ${extra}
 <body>
 <a class="skip" href="#main">Skip to the news</a>
 <header class="hdr">
+ <div class="hutil"><span class="hdate" id="hdate"></span><span class="htag">Industrial automation &amp; electrical news in 60 seconds</span><span class="hsp"></span><a class="hfollow" href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a></div>
+ <div class="hbar">
   <a class="mark" href="${up}./" aria-label="TechZineer Daily home"><i aria-hidden="true"></i>TechZineer<b>Daily</b></a>
   <nav class="menu" aria-label="Main">
-    <a href="${up}./#latest">Latest</a><a href="${up}./#watch">Watch</a>${LESSONS.length ? `<a href="${up}learn/">Learn</a>` : ""}<a href="${up}events/">Events</a><a href="${up}about/">About</a>
+    <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a>${LESSONS.length ? `<a href="${up}learn/" data-nav="learn">Learn</a>` : ""}<a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a>
   </nav>
   <div class="globewrap">
     <button class="globe" id="globeBtn" aria-label="Choose your region" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span id="globeTag">All</span></button>
@@ -96,7 +100,13 @@ ${extra}
       <button role="menuitemradio" data-loc="ASIA">🌏 Rest of Asia</button>
     </div>
   </div>
-  <a class="getapp" href="${up}app.html" aria-label="Open the app"><span class="long">Open the app</span><span class="short">App</span></a>
+  <a class="getapp" href="${up}app.html" aria-label="Open the app"><span class="long">Open the app</span><span class="short">Get app</span></a>
+  <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+ <nav class="mmenu" id="mmenu" aria-label="Main" hidden>
+  <a href="${up}./#latest">Latest</a><a href="${up}./#watch">Watch</a>${LESSONS.length ? `<a href="${up}learn/">Learn</a>` : ""}<a href="${up}events/">Events</a><a href="${up}about/">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
+ </nav>
+ ${TOPICS.length ? `<nav class="tstrip" aria-label="Topics"><a href="${up}./#latest" class="on" data-topic="">All topics</a>${TOPICS.map(c => `<a href="${up}./?topic=${esc(slug(c))}#latest" data-topic="${esc(slug(c))}">${esc(c)}</a>`).join("")}</nav>` : ""}
 </header>
 <main id="main">`;
 }
@@ -393,6 +403,7 @@ async function main() {
   // the app's order first (newest first, as the news robot ranks them), then older archived stories by date
   let items = [...news.items.filter(ok), ...[...byId.values()].filter(s => ok(s) && !live.has(s.id)).sort((a, b) => sortKey(b).localeCompare(sortKey(a)))];
   items = items.slice(0, 1000);
+  { const n = {}; for (const st of items.slice(0, 300)) if (st.cat) n[st.cat] = (n[st.cat] || 0) + 1; TOPICS = Object.keys(n).sort((x, y) => n[y] - n[x]).slice(0, 10); }
   await fs.mkdir(path.dirname(ARCHIVE), { recursive: true });
   await fs.writeFile(ARCHIVE, JSON.stringify({ items: items.map(s => Object.fromEntries(KEEP.filter(k => s[k] != null).map(k => [k, s[k]]))) }, null, 1) + "\n");
 

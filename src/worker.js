@@ -36,6 +36,7 @@ export default {
     const auth = await getAuth(env);
     if (!auth) return setup(request, env, url);
     if (path === "/admin/__logout") return new Response(null, { status: 303, headers: { Location: "/admin/__login", "Set-Cookie": `${COOKIE}=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax`, ...SEC_HEADERS } });
+    if (path === "/admin/__ntfy-check") return ntfyCheck(env);   // TEMPORARY: can the login page reach ntfy? (no secrets shown)
     if (path === "/admin/__login") return login(request, env, url, auth);
     if (path === "/admin/__security") return (await validSession(request, auth)) ? security(request, env, url, auth) : new Response(null, { status: 303, headers: { Location: "/admin/__login?next=%2Fadmin%2F", ...SEC_HEADERS } });
     if (path === "/admin/__setup") return Response.redirect(url.origin + "/admin/", 303);
@@ -88,6 +89,18 @@ async function login(request, env, url, auth) {
   await setFails(ip, 0);
   return signedIn(next, auth);
 }
+/* TEMPORARY check: sends one test notification (at most one per 5 minutes) and reports ntfy's answer */
+async function ntfyCheck(env) {
+  const head = { "Content-Type": "text/plain; charset=utf-8", ...SEC_HEADERS };
+  if (!env.NTFY_TOPIC) return new Response("topic: missing", { headers: head });
+  const last = await env.STORE.get("ntfy_check"); if (last && Date.now() - +last < 300000) return new Response("checked recently, try in 5 minutes", { headers: head });
+  await env.STORE.put("ntfy_check", String(Date.now()), { expirationTtl: 600 });
+  try {
+    const r = await fetch("https://ntfy.sh/" + encodeURIComponent(env.NTFY_TOPIC), { method: "POST", headers: { Title: "TechZineer test: sign-in codes", Priority: "3", Tags: "test_tube" }, body: "Test from your website's login page. If you see this, phone codes can reach you." });
+    return new Response(`topic: set (${env.NTFY_TOPIC.length} chars)\nntfy answered: ${r.status} ${(await r.text()).slice(0, 200).replace(env.NTFY_TOPIC, "[topic]")}`, { headers: head });
+  } catch (e) { return new Response("ntfy error: " + String(e.message || e).slice(0, 200), { headers: head }); }
+}
+
 /* ---------- one-time code sent to your phone (ntfy) or email ---------- */
 const maskEmail = e => { const [u, d] = String(e).split("@"); return u && d ? `${u[0]}${"•".repeat(Math.max(2, Math.min(6, u.length - 1)))}@${d}` : ""; };
 async function sendCode(request, env, next, auth, pw, via, ip, fails, ways) {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:51:49.333Z",
+  "updatedAt": "2026-12-01T11:25:09.074Z",
   "items": [
     {
       "id": "new-profinet-interface-available-for-psenscan-systems",
@@ -443,7 +443,9 @@
       "poster": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor.jpg",
       "thumb": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor-thumb.jpg",
       "videoDur": 35.7,
-      "videoTint": "#2a289d"
+      "videoTint": "#2a289d",
+      "vvideo": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor-vertical.mp4",
+      "vposter": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor-vertical.jpg"
     },
     {
       "id": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
@@ -468,7 +470,9 @@
       "poster": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile.jpg",
       "thumb": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile-thumb.jpg",
       "videoDur": 37.7,
-      "videoTint": "#00a1e4"
+      "videoTint": "#00a1e4",
+      "vvideo": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile-vertical.mp4",
+      "vposter": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile-vertical.jpg"
     },
     {
       "id": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
@@ -493,7 +497,9 @@
       "poster": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri.jpg",
       "thumb": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri-thumb.jpg",
       "videoDur": 32.6,
-      "videoTint": "#0054a6"
+      "videoTint": "#0054a6",
+      "vvideo": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri-vertical.mp4",
+      "vposter": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri-vertical.jpg"
     },
     {
       "id": "schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init",
@@ -517,7 +523,9 @@
       "poster": "videos/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init.jpg",
       "thumb": "videos/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init-thumb.jpg",
       "videoDur": 36.2,
-      "videoTint": "#3dcd58"
+      "videoTint": "#3dcd58",
+      "vvideo": "videos/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init-vertical.mp4",
+      "vposter": "videos/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init-vertical.jpg"
     },
     {
       "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
@@ -542,7 +550,9 @@
       "poster": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework.jpg",
       "thumb": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework-thumb.jpg",
       "videoDur": 39.8,
-      "videoTint": "#0057a6"
+      "videoTint": "#0057a6",
+      "vvideo": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework-vertical.mp4",
+      "vposter": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework-vertical.jpg"
     },
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",

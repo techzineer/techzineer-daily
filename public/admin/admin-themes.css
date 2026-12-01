@@ -44,3 +44,14 @@ html[data-skin="2"]:not([data-theme="dark"]){--encl:#eaf2ff;--door:#f5f9ff;--whi
   --sk-hdr:linear-gradient(90deg,#1f5fc9,#2f7cf6);--sk-hdrink:#fff;--sk-hdrmuted:#d6e4ff;--sk-hdrbtn:rgba(255,255,255,.18);--sk-btn:#0b1f45;--sk-btnink:#fff;--sk-well:#f1f6ff;--sk-glow:rgba(47,124,246,.35)}
 
 html[data-skin] .nav{z-index:30}
+/* pop-ups: solid card on a dimmed, blurred page, so nothing shows through */
+html[data-skin="2"][data-theme="dark"]{--sk-solid:#0f2350;--sk-solidink:#ffffff}
+html[data-skin="2"]:not([data-theme="dark"]){--sk-solid:#ffffff;--sk-solidink:#0b1f45}
+html[data-skin] .modal{background:rgba(2,8,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+html[data-skin] .modal .sheet,html[data-skin] .modal .panel{background:var(--sk-solid);color:var(--sk-solidink);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+html[data-skin] .modal input:not([type=checkbox]):not([type=radio]),html[data-skin] .modal select,html[data-skin] .modal textarea{background:var(--sk-well);color:var(--ink)}
+html[data-skin] .morepanel{background:var(--sk-solid)}
+html[data-skin] .toast{background:var(--sk-solid);color:var(--sk-solidink);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+html[data-skin] .nbtns{background:var(--sk-solid)}
+/* buttons you can't press yet: clearly inactive, still readable */
+html[data-skin] .btn:disabled,html[data-skin] .btn.primary:disabled{opacity:1;background:var(--soft);background-image:none;color:var(--steel);box-shadow:none;border:1px solid var(--line);cursor:default}

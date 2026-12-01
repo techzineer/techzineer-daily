@@ -293,7 +293,10 @@ async function main() {
       const s = await summarize(item, meta.description);
       aiFails = 0;
       const score = Number(s.score);
-      if (!(score >= MIN_SCORE) || !s.enough || !s.body) { log(`  - skipped (score ${isNaN(score) ? "?" : score}): ${item.title.slice(0, 70)}`); continue; }
+      // "enough" is the AI's own caution flag; this model sets it very often, so a solid summary (25+ words) is accepted anyway
+      const words = String(s.body || "").split(/\s+/).filter(Boolean).length;
+      const why = !(score >= MIN_SCORE) ? `score ${isNaN(score) ? "?" : score}` : !s.body ? "no summary" : (!s.enough && words < 25) ? "too little text" : "";
+      if (why) { log(`  - skipped (${why}): ${item.title.slice(0, 70)}`); continue; }
       const story = {
         id: slug(s.title || item.title),
         cat: CATS.includes(s.cat) ? s.cat : "Business",

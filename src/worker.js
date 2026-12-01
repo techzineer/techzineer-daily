@@ -1,4 +1,5 @@
-// TechZineer gatekeeper: two-step login (password + authenticator app code) in front of /admin.
+// TechZineer gatekeeper: two-step login in front of /admin: your password, then a 6-digit code from your
+// authenticator app, OR a one-time code sent to your phone (TechZineer alerts via ntfy) or to your email.
 // Everything else on techzineer.com is served straight from static files and never reaches this code.
 //
 // First visit to /admin: choose a password, scan the QR code, type the 6-digit code. That's all; the
@@ -7,11 +8,14 @@
 // the techzineer store > delete the key "auth", then open /admin again.
 
 import qrcode from "qrcode-generator";
+import { EmailMessage } from "cloudflare:email";
 
 const COOKIE = "tz_admin";
 const SESSION_DAYS = 7;
 const PBKDF2_ITER = 100000;              // Workers' maximum for PBKDF2
 const MAX_FAILS = 5, LOCK_MIN = 15;      // 5 wrong tries => 15 minutes locked (per network address)
+const OTP_MIN = 10, OTP_TRIES = 5;      // a sent code works for 10 minutes and 5 tries
+const SEND_GAP_S = 60, SEND_MAX_HOUR = 6; // at most one code a minute, 6 an hour
 const OPEN = [/^\/admin\/manifest\.webmanifest$/, /^\/admin\/icon-\d+\.png$/];   // so "Add to Home Screen" works
 
 const SEC_HEADERS = {
@@ -33,6 +37,7 @@ export default {
     if (!auth) return setup(request, env, url);
     if (path === "/admin/__logout") return new Response(null, { status: 303, headers: { Location: "/admin/__login", "Set-Cookie": `${COOKIE}=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax`, ...SEC_HEADERS } });
     if (path === "/admin/__login") return login(request, env, url, auth);
+    if (path === "/admin/__security") return (await validSession(request, auth)) ? security(request, env, url, auth) : new Response(null, { status: 303, headers: { Location: "/admin/__login?next=%2Fadmin%2F", ...SEC_HEADERS } });
     if (path === "/admin/__setup") return Response.redirect(url.origin + "/admin/", 303);
 
     if (await validSession(request, auth)) {
@@ -58,15 +63,19 @@ async function getAuth(env) {
 async function login(request, env, url, auth) {
   const next = safeNext(url.searchParams.get("next"));
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-  if (request.method === "GET") return page(loginForm(next, ""), 200);
+  const ways = { phone: !!env.NTFY_TOPIC, email: !!(env.EMAIL && auth.email) };
+  if (request.method === "GET") return page(loginForm(next, "", ways), 200);
   if (request.method !== "POST") return new Response("Method not allowed", { status: 405, headers: SEC_HEADERS });
   if (!sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
 
   const fails = await getFails(ip);
-  if (fails >= MAX_FAILS) return page(loginForm(next, `Too many wrong tries. Wait ${LOCK_MIN} minutes and try again.`), 429);
+  if (fails >= MAX_FAILS) return page(loginForm(next, `Too many wrong tries. Wait ${LOCK_MIN} minutes and try again.`, ways), 429);
 
   const form = await request.formData();
+  const via = String(form.get("via") || "");
+  if (form.get("step") === "otp") return checkSentCode(request, env, next, auth, form, ip, fails);
   const pw = String(form.get("password") || "").slice(0, 200);
+  if (via === "phone" || via === "email") return sendCode(request, env, next, auth, pw, via, ip, fails, ways);
   const code = String(form.get("code") || "").replace(/\s+/g, "");
   const pwOk = await checkPassword(pw, auth.hash);
   const codeOk = /^\d{6}$/.test(code) && await checkTotp(code, auth.secret);
@@ -74,11 +83,84 @@ async function login(request, env, url, auth) {
     await setFails(ip, fails + 1);
     await new Promise(r => setTimeout(r, 800));
     const left = MAX_FAILS - fails - 1;
-    return page(loginForm(next, left > 0 ? `Password or code is wrong. ${left} tr${left === 1 ? "y" : "ies"} left.` : `Too many wrong tries. Wait ${LOCK_MIN} minutes and try again.`), 401);
+    return page(loginForm(next, left > 0 ? `Password or code is wrong. ${left} tr${left === 1 ? "y" : "ies"} left.` : `Too many wrong tries. Wait ${LOCK_MIN} minutes and try again.`, ways), 401);
   }
   await setFails(ip, 0);
   return signedIn(next, auth);
 }
+/* ---------- one-time code sent to your phone (ntfy) or email ---------- */
+const maskEmail = e => { const [u, d] = String(e).split("@"); return u && d ? `${u[0]}${"•".repeat(Math.max(2, Math.min(6, u.length - 1)))}@${d}` : ""; };
+async function sendCode(request, env, next, auth, pw, via, ip, fails, ways) {
+  const wrong = async msg => { await setFails(ip, fails + 1); await new Promise(r => setTimeout(r, 800)); return page(loginForm(next, msg, ways), 401); };
+  if (!(await checkPassword(pw, auth.hash))) { const left = MAX_FAILS - fails - 1; return wrong(left > 0 ? `Password is wrong. ${left} tr${left === 1 ? "y" : "ies"} left.` : `Too many wrong tries. Wait ${LOCK_MIN} minutes and try again.`); }
+  if (!ways[via]) return page(loginForm(next, via === "email" ? "Email codes aren't set up yet. Use the phone code or the authenticator app." : "Phone codes aren't set up yet.", ways), 400);
+  // rate limit
+  const now = Math.floor(Date.now() / 1000);
+  let rate = []; try { rate = (await env.STORE.get("otp_rate", "json")) || []; } catch {}
+  rate = rate.filter(t => now - t < 3600);
+  if (rate.length && now - rate[rate.length - 1] < SEND_GAP_S) return page(loginForm(next, "A code was just sent. Wait a minute before asking for another.", ways), 429);
+  if (rate.length >= SEND_MAX_HOUR) return page(loginForm(next, "Too many codes this hour. Use the authenticator app or try again later.", ways), 429);
+  // make the code
+  const n = new Uint32Array(1); crypto.getRandomValues(n); const code = String(n[0] % 1000000).padStart(6, "0");
+  const idb = new Uint8Array(16); crypto.getRandomValues(idb); const id = [...idb].map(b => b.toString(16).padStart(2, "0")).join("");
+  const text = `Your TechZineer Control room code is ${code}\n\nIt works for ${OTP_MIN} minutes. If you didn't just try to sign in, someone may know your password: change it, and don't share this code.`;
+  try {
+    if (via === "phone") {
+      const r = await fetch((env.NTFY_URL_FOR_TESTS || "https://ntfy.sh/") + encodeURIComponent(env.NTFY_TOPIC), { method: "POST", headers: { Title: "TechZineer sign-in code: " + code, Priority: "5", Tags: "key" }, body: text });
+      if (!r.ok) throw new Error("ntfy " + r.status);
+    } else {
+      const from = "login@techzineer.com", to = auth.email;
+      const raw = [`From: TechZineer Control room <${from}>`, `To: <${to}>`, `Subject: Your sign-in code: ${code}`, `Date: ${new Date().toUTCString()}`,
+        `Message-ID: <${id}@techzineer.com>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=utf-8", "Content-Transfer-Encoding: 8bit", "", text.replace(/\n/g, "\r\n")].join("\r\n");
+      await env.EMAIL.send(new EmailMessage(from, to, raw));
+    }
+  } catch (e) { return page(loginForm(next, `Couldn't send the code (${String(e.message || e).slice(0, 80)}). Use the other way or the authenticator app.`, ways), 502); }
+  rate.push(now); await env.STORE.put("otp_rate", JSON.stringify(rate), { expirationTtl: 3600 });
+  await env.STORE.put("otp:" + id, JSON.stringify({ h: await hmac(auth.key, `otp:${id}:${code}`), exp: now + OTP_MIN * 60, tries: 0 }), { expirationTtl: OTP_MIN * 60 });
+  await setFails(ip, 0);
+  return new Response(otpPage(next, via === "phone" ? "your phone (TechZineer alert)" : maskEmail(auth.email), ""), { status: 200, headers: {
+    "Content-Type": "text/html; charset=utf-8", ...SEC_HEADERS, "Set-Cookie": `tz_otp=${id}; Path=/admin/__login; Max-Age=${OTP_MIN * 60}; HttpOnly; Secure; SameSite=Strict` } });
+}
+async function checkSentCode(request, env, next, auth, form, ip, fails) {
+  const id = ((request.headers.get("Cookie") || "").match(/(?:^|;\s*)tz_otp=([a-f0-9]{32})/) || [])[1];
+  const code = String(form.get("code") || "").replace(/\s+/g, "");
+  const ways = { phone: !!env.NTFY_TOPIC, email: !!(env.EMAIL && auth.email) };
+  const rec = id ? await env.STORE.get("otp:" + id, "json") : null;
+  if (!rec || rec.exp < Date.now() / 1000) return page(loginForm(next, "That code has expired. Sign in again to get a new one.", ways), 401);
+  if (rec.tries >= OTP_TRIES) { await env.STORE.delete("otp:" + id); return page(loginForm(next, "Too many wrong codes. Sign in again to get a new one.", ways), 429); }
+  if (/^\d{6}$/.test(code) && safeEqual(rec.h, await hmac(auth.key, `otp:${id}:${code}`))) {
+    await env.STORE.delete("otp:" + id); await setFails(ip, 0);
+    const res = await signedIn(next, auth); const out = new Response(null, res);
+    out.headers.append("Set-Cookie", "tz_otp=; Path=/admin/__login; Max-Age=0; HttpOnly; Secure; SameSite=Strict");
+    return out;
+  }
+  rec.tries++; await env.STORE.put("otp:" + id, JSON.stringify(rec), { expirationTtl: Math.max(60, Math.round(rec.exp - Date.now() / 1000)) });
+  await setFails(ip, fails + 1); await new Promise(r => setTimeout(r, 800));
+  return page(otpPage(next, "", `That code isn't right. ${OTP_TRIES - rec.tries} tr${OTP_TRIES - rec.tries === 1 ? "y" : "ies"} left.`), 401);
+}
+
+/* ---------- sign-in settings (signed in only): the email that receives codes ---------- */
+async function security(request, env, url, auth) {
+  let msg = "", err = "";
+  if (request.method === "POST") {
+    if (!sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
+    const form = await request.formData(), act = String(form.get("act") || "");
+    if (act === "save") {
+      const e = String(form.get("email") || "").trim().toLowerCase().slice(0, 120);
+      if (e && !/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/.test(e)) err = "That doesn't look like an email address.";
+      else { const a = { ...auth }; if (e) a.email = e; else delete a.email; await env.STORE.put("auth", JSON.stringify(a)); auth = a; msg = e ? "Saved. Send yourself a test code to check it arrives." : "Email codes switched off."; }
+    } else if (act === "test") {
+      if (!env.EMAIL) err = "Email sending isn't switched on yet: do the Cloudflare steps below first.";
+      else if (!auth.email) err = "Save your email address first.";
+      else try {
+        const from = "login@techzineer.com", raw = [`From: TechZineer Control room <${from}>`, `To: <${auth.email}>`, "Subject: Test: sign-in codes work", `Date: ${new Date().toUTCString()}`, `Message-ID: <t${Date.now()}@techzineer.com>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=utf-8", "", "This is a test from your TechZineer Control room. Email sign-in codes will arrive like this."].join("\r\n");
+        await env.EMAIL.send(new EmailMessage(from, auth.email, raw)); msg = `Test sent to ${maskEmail(auth.email)}. Check your inbox (and spam).`;
+      } catch (e) { err = `Couldn't send: ${String(e.message || e).slice(0, 120)}. Check the address is verified in Cloudflare (step 3 below).`; }
+    }
+  }
+  return page(securityPage(auth, env, msg, err), err ? 400 : 200);
+}
+
 async function signedIn(next, auth) {
   const exp = Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400;
   const token = `${exp}.${await hmac(auth.key, "session:" + exp)}`;
@@ -298,6 +380,9 @@ button{margin-top:18px;width:100%;font:inherit;font-weight:700;font-size:17px;pa
 a.btn{display:block;text-align:center;margin-top:8px;font-weight:700;font-size:17px;padding:13px;border-radius:10px;background:#f6c324;color:#14181c;text-decoration:none}
 button.ghost{background:transparent;border:1.5px solid #c8372d;color:#c8372d}
 summary{cursor:pointer;margin:6px 0}
+button.alt{background:transparent;border:1.5px solid #9aa6ad;color:inherit;margin-top:10px}
+.or{display:flex;align-items:center;gap:10px;margin:18px 0 0;color:#5b666e;font-size:13.5px}.or::before,.or::after{content:"";flex:1;height:1px;background:#c9cfc8}
+.h2{font-size:16px;margin:18px 0 4px}a{color:inherit}
 .err{background:#fbe9e7;border:1px solid #c8372d;color:#8e2219;padding:10px 12px;border-radius:10px;font-size:14.5px;margin:0 0 6px}
 .qr{background:#fff;border-radius:12px;padding:8px;width:230px;margin:6px auto 10px}.qr svg{display:block;width:100%;height:auto}
 code,.val{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
@@ -307,14 +392,39 @@ ol{padding-left:20px}li{margin-bottom:10px}
 </style></head><body><main class="card ${body.includes('class="qr"') ? "wide" : ""}"><div class="brand"><span class="tile">⚡</span>TechZineer Control room</div>${body}</main></body></html>`,
     { status, headers: { "Content-Type": "text/html; charset=utf-8", ...SEC_HEADERS } });
 }
-const loginForm = (next, err) => `
-<h1>Sign in</h1><p class="muted">Two steps: your password and the 6-digit code from your authenticator app.</p>
+const loginForm = (next, err, ways = {}) => `
+<h1>Sign in</h1><p class="muted">Your password, then a 6-digit code from your authenticator app${ways.phone || ways.email ? `, or a code we send you` : ""}.</p>
 ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
 <form method="post" action="/admin/__login?next=${encodeURIComponent(next)}" autocomplete="on">
 <label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
-<label for="code">Code from your authenticator app</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required placeholder="123456">
-<button>Sign in</button></form>
+<label for="code">Code from your authenticator app</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" placeholder="123456">
+<button name="via" value="app">Sign in</button>
+${ways.phone || ways.email ? `<div class="or"><span>No authenticator app with you?</span></div>
+${ways.email ? `<button class="alt" name="via" value="email">Email me a code</button>` : ""}
+${ways.phone ? `<button class="alt" name="via" value="phone">Send a code to my phone</button>` : ""}
+<p class="muted" style="margin-top:8px">Type your password above first.</p>` : ""}
+</form>
 <p class="muted" style="margin-top:14px">Stays signed in on this device for ${SESSION_DAYS} days.</p>`;
+const otpPage = (next, where, err) => `
+<h1>Enter your code</h1>${where ? `<p class="muted">We sent a 6-digit code to <b>${esc(where)}</b>. It works for ${OTP_MIN} minutes.</p>` : ""}
+${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
+<form method="post" action="/admin/__login?next=${encodeURIComponent(next)}"><input type="hidden" name="step" value="otp">
+<label for="code">6-digit code</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required autofocus placeholder="123456">
+<button>Sign in</button></form>
+<p class="muted" style="margin-top:14px">Didn't get it? <a href="/admin/__login?next=${encodeURIComponent(next)}">Go back</a> and try again in a minute.</p>`;
+const securityPage = (auth, env, msg, err) => `
+<h1>Sign-in settings</h1><p class="muted">Ways to get your code when your authenticator app isn't with you.</p>
+${msg ? `<p class="ok" role="status">${esc(msg)}</p>` : ""}${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
+<h2 class="h2">Code on your phone</h2><p>${env.NTFY_TOPIC ? "✅ On: uses your TechZineer phone alerts (ntfy app)." : "Off: the phone alert topic isn't connected yet."}</p>
+<h2 class="h2">Code by email</h2>
+<form method="post" action="/admin/__security"><input type="hidden" name="act" value="save">
+<label for="em">Email that gets your codes <small>leave empty to switch off</small></label><input id="em" name="email" type="email" value="${esc(auth.email || "")}" placeholder="you@gmail.com" autocomplete="email">
+<button>Save email</button></form>
+<form method="post" action="/admin/__security"><input type="hidden" name="act" value="test"><button class="alt">Send me a test email</button></form>
+<p>${env.EMAIL ? "✅ Email sending is switched on." : "⚠️ Email sending isn't switched on yet. Do these once in Cloudflare (free, works on your phone), then tell Claude so it can connect it:"}</p>
+${env.EMAIL ? "" : `<ol class="muted"><li>Cloudflare dashboard → <b>techzineer.com</b> → <b>Email</b> → <b>Email Routing</b> → <b>Get started / Enable</b>. Accept the DNS records it adds.</li>
+<li>In Email Routing → <b>Destination addresses</b> → <b>Add</b> your email above.</li><li>Open the email Cloudflare sends you and tap <b>Verify</b>.</li></ol>`}
+<a class="btn" href="/admin/">Back to the Control room</a>`;
 const setupForm = err => `
 <h1>Set up your login</h1><p class="muted"><b>Step 1 of 2.</b> Choose a password for the Control room: at least 12 characters (a short sentence is easy to remember). Don't reuse your Gmail or GitHub password.</p>
 ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}

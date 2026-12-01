@@ -131,9 +131,12 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}      # token limited to "Edit Cloudflare Workers"
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           ./scripts/cf-prepare.sh public cfdist
           npx --yes wrangler@4 deploy --message "Auto update $(date -u +'%Y-%m-%d %H:%M')"
+          # sign-in codes on your phone: give the login page your (secret) TechZineer alert topic (kept private by Cloudflare)
+          if [ -n "$NTFY_TOPIC" ]; then printf '%s' "$NTFY_TOPIC" | npx --yes wrangler@4 secret put NTFY_TOPIC >/dev/null && echo "Phone sign-in codes: connected"; fi
           grep -o '"binding": *"STORE"[^}]*' wrangler.jsonc || true   # shows the login store's ID (not a secret)
 
       - name: Morning alert (phone and/or email) when stories are waiting for approval

@@ -129,7 +129,7 @@ function normalise() {
 async function load() {
   try {
     if (conn) {
-      $("connText").textContent = "Website"; $("connectBtn").title = "Connected to " + conn.repo; $("connLamp").className = "lamp on";
+      $("connText").textContent = "Website"; $("connectBtn").title = "Open techzineer.com"; $("connectBtn").classList.add("live"); $("connLamp").className = "lamp on";
       const ev = await readFile("public/events.json", { items: [] }); events = ev.json;
       const [n, b, s, i, st, c, f, sx] = await Promise.all([
         readFile("public/news.json"), readFile("public/blocklist.json", {}), readFile("data/social.json", {}),
@@ -143,7 +143,7 @@ async function load() {
       await loadNewsPending(); await loadStudio();
       notice("");
     } else {
-      $("connText").textContent = "Demo mode"; $("connLamp").className = "lamp";
+      $("connText").textContent = "Demo mode"; $("connectBtn").title = "Connect the website"; $("connectBtn").classList.remove("live"); $("connLamp").className = "lamp";
       [news, block, social, inbox, status, config, feeds, stats] = await Promise.all([
         getJSON(`${APP()}/news.json`, { items: [] }), getJSON(`${APP()}/blocklist.json`, {}), getJSON("demo/social.json", {}),
         getJSON("demo/social-inbox.json", { posts: [] }), getJSON("demo/social-status.json", {}),
@@ -252,7 +252,7 @@ function renderOverview() {
   $("health").innerHTML = `
     <dt><i class="lamp ${news.updatedAt && Date.now() - Date.parse(news.updatedAt) < 8 * 3600e3 ? "on" : "amber"}"></i>News robot</dt><dd>Updated ${esc(ago(news.updatedAt))} · runs every 6 h</dd>
     <dt><i class="lamp ${!status.lastRun ? "" : (status.errors || []).some(e => Date.now() - Date.parse(e.at) < 864e5) ? "red" : "on"}"></i>Posting robot</dt><dd>${status.lastRun ? `Ran ${esc(ago(status.lastRun))}${lastRun ? `, posted ${lastRun.posted}` : ""}` : "Hasn't run yet"} · runs hourly</dd>
-    <dt><i class="lamp ${conn ? "on" : ""}"></i>Dashboard</dt><dd>${conn ? "Connected to GitHub" : "Demo mode"}</dd>`;
+    <dt><i class="lamp ${conn ? "on" : ""}"></i>Dashboard</dt><dd>${conn ? "Connected to the website" : "Demo mode"}</dd>`;
 }
 
 /* ---------- approvals ---------- */
@@ -476,6 +476,7 @@ document.addEventListener("click", e => {
     if (!p.hidden) { p.style.top = (r.bottom + 6) + "px"; p.style.left = Math.max(8, Math.min(r.left, innerWidth - p.offsetWidth - 8)) + "px"; }
     return;
   }
+  if (at("#openConnect")) return openConnect();
   if (!at("#moreWrap")) closeMore();
   if ((el = at(".nav [data-view]"))) return go(el.dataset.view);
   if ((el = at("[data-go]"))) return go(el.dataset.go);
@@ -591,7 +592,13 @@ document.addEventListener("drop", e => {
 });
 
 /* ---------- connect ---------- */
+// "Website" button: opens the live website once connected; before that it opens the connection box
 $("connectBtn").addEventListener("click", () => {
+  if (conn) { window.open(conn.site || "https://techzineer.com", "_blank", "noopener"); return; }
+  openConnect();
+});
+function openConnect() {
+  closeMore();
   $("cnRepo").value = conn?.repo || ""; $("cnBranch").value = conn?.branch || "main"; $("cnSite").value = conn?.site || ""; $("cnToken").value = ""; $("cnToken").required = !conn;
   $("cnTitle").textContent = conn ? "✓ Website connected" : "Connect the website";
   $("cnHelp").innerHTML = conn ? "Your Control room is connected and saving works. <b>Nothing to do here</b>: tap Done. Only paste a new access key if the old one expires." : "Changes are saved to your app's GitHub repository. The key stays on this device only.";
@@ -599,7 +606,7 @@ $("connectBtn").addEventListener("click", () => {
   $("cnSave").textContent = conn ? "Update key" : "Connect"; $("cnCancel").textContent = conn ? "Done" : "Cancel";
   $("cnSave").classList.toggle("primary", !conn); $("cnSave").classList.toggle("ghost", !!conn); $("cnCancel").classList.toggle("primary", !!conn); $("cnCancel").classList.toggle("ghost", !conn);
   $("connectModal").classList.add("show");
-});
+}
 $("connectForm").addEventListener("submit", e => {
   e.preventDefault();
   const repo = $("cnRepo").value.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/$/, "");

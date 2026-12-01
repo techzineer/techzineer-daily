@@ -1,8 +1,8 @@
 {
- "_help": "Company colours used behind video reports, app cards and website cards: the company's main brand colour. Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. A company not listed here uses the 'unknown' blue. Stories with no company use the TechZineer 'default' colours.",
+ "_help": "Company colours used behind video reports, app cards and website cards: the colour of the company's logo (its main colour if it has several). Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. Companies not listed here get their logo colour looked up automatically by the robot (saved in data/brand-colors.json); if that lookup fails they use 'unknown'. Stories with no company use 'default' (TechZineer blue).",
  "default": [
-  "#f6c324",
-  "#1e262c"
+  "#0057a6",
+  "#00172c"
  ],
  "brands": [
   {

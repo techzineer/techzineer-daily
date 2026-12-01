@@ -1,5 +1,5 @@
 // TechZineer Daily service worker: app shell works offline, news.json always tries the network first.
-const CACHE = "techzineer-v17";
+const CACHE = "techzineer-v18";
 const SHELL = ["app.html", "app.css", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/favicon.png",
   "icons/mark.svg",
   "fonts/fira-400.woff2", "fonts/fira-500.woff2", "fonts/fira-600.woff2", "fonts/fira-700.woff2", "fonts/archivo-black.woff2"];

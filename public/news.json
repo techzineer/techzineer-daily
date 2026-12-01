@@ -139,7 +139,11 @@
       "src": "MRO Magazine",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzFVZlBxcEhudFBFb0lzcHVtazQtMW9MUGJPRVZiYWFBTTVJbXZiMEJ3R2pvM2tiVThkYUEyOFJkd2JuT3M4T0RHSlJBd19tZ1UxR1pET0ZaQmZwR09SZG8tZXlXNjNvbER6Y3Noamt1aE5idXBJbFRpN1FVbEJoRGduVmpaM3Q0U2YxSjVvYUVwMl9oMm9HeC00R3VLejA2OUpvWm9TQms4dGxRb041a0N1eVR5NXR5dUN3?oc=5",
       "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z"
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
@@ -232,7 +236,11 @@
       "src": "Manufacturing AUTOMATION",
       "url": "https://www.automationmag.com/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook/",
       "image": "https://www.automationmag.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.23.02-AM.png",
-      "addedAt": "2026-12-01T02:54:48.735Z"
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -255,7 +263,11 @@
       "videoDur": 35.9,
       "vvideo": "videos/tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf-vertical.mp4",
       "vposter": "videos/tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa",
@@ -278,7 +290,11 @@
       "videoDur": 37.1,
       "vvideo": "videos/new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa-vertical.mp4",
       "vposter": "videos/new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje",
@@ -328,7 +344,11 @@
       "videoDur": 35.3,
       "vvideo": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.mp4",
       "vposter": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
@@ -404,7 +424,11 @@
       "videoDur": 37.5,
       "vvideo": "videos/new-150-megawatt-combustion-turbine-facility-approved-for-holyrood-vertical.mp4",
       "vposter": "videos/new-150-megawatt-combustion-turbine-facility-approved-for-holyrood-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "spacex-links-colossus-2-to-tva-grid-via-500-kv-connection",
@@ -453,7 +477,11 @@
       "videoDur": 37.5,
       "vvideo": "videos/cyberattack-targets-freezer-controls-and-locks-out-technical-personnel-vertical.mp4",
       "vposter": "videos/cyberattack-targets-freezer-controls-and-locks-out-technical-personnel-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "siemens-launches-its-first-global-university-based-power-academy-at-ne",
@@ -502,7 +530,11 @@
       "videoDur": 38.1,
       "vvideo": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.mp4",
       "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
@@ -524,7 +556,11 @@
       "videoDur": 38.3,
       "vvideo": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.mp4",
       "vposter": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "states-targeting-massive-energy-storage-growth-for-continuous-power-av",
@@ -546,7 +582,11 @@
       "videoDur": 35.8,
       "vvideo": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.mp4",
       "vposter": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
@@ -569,7 +609,11 @@
       "videoDur": 38.6,
       "vvideo": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.mp4",
       "vposter": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
@@ -619,7 +663,11 @@
       "videoDur": 37,
       "vvideo": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.mp4",
       "vposter": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -642,7 +690,11 @@
       "videoDur": 39,
       "vvideo": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.mp4",
       "vposter": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -665,7 +717,11 @@
       "videoDur": 38.5,
       "vvideo": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.mp4",
       "vposter": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.jpg",
-      "videoTint": "#f6c324"
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
@@ -707,7 +763,11 @@
       "src": "Engineering News-Record",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejMtZEV5ZHBLODl3dDNLLThFS093SmdPalRBblIxUTZIUDdKRkVDZHdpNG5QM05oS1NDbVpLZFFYMlRPS2s1RTlWc0ljLTBqNDlyakhndXBYQUU1ajlBTEthbUg4TEw5cUtnYm5DT0w3emdMZ3VmQzhwV25URGN0S05tRWtVSHhwNnRIcjlvblFUN0hGMTloczhqeEdxQ2xDUjc0ZkZpNnJVTTA?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
@@ -723,7 +783,11 @@
       "src": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM191RzRRSjZTN2R1X2Z3cTkzTW50U1VOUXd3VmYtS0N6Z2lsWHhTUzl4ZjEwR0UyRmk3SUF0WDJlcEtYZm1oMGFxM0V3cmlXbzFqV2hadnJjcWxQUWVNTGM4OVB1VkRyMThoZzIzR2x0SzdoSFRLc25mRVlIQkN6VjNvY0VjWlFQQ2tubF9JcXk5b214MGhRc2NLUHY?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z"
+      "addedAt": "2026-11-30T05:04:48.053Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
@@ -778,7 +842,11 @@
       "src": "https://economy.ac/",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "israel-increases-data-centre-development-to-support-ai-goals",
@@ -794,7 +862,11 @@
       "src": "Oz Arab Media",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zR3FaQi1RYm4zcVR0YXhWb2t1N0NhcU1HSUhoN0tIYmJnXzJVUXZjTWl1ZmNCdXFaT3l1aDNuazBUUjZ3cmh3NDFpdlFvNERySGZWME9PUHFGbnctN3NqQzVnck1aeGJ1enhwQUYteDNYN1FEZUVFTmFB?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",
@@ -810,7 +882,11 @@
       "src": "Energy News Beat",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDc2MS1CcTNFenYtMW5PNl8yNlZMSjdTQkMwaWtHaFZzUWxCT2tTLW1LUUhvMk8zQXRMS3JsaFBGdmd6bGdCdHI4aHpOaHNNcUNmLWdTZEYxeHpBcFktYXRfUVRvSFlJZTUtak1xbE1VeU04UjhHNlY2T1p3ckwyb04wTm5pVjRiUUcwZzA4bFFFcGI5bkJPWUhMc0o4NGtUc0FNeGN2ZTc2Si1xYzVjVDJlUzBJWnRMcFlEcDg2aU5WR3J2QkE?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
@@ -845,7 +921,11 @@
       "src": "EnergyNow",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWZRZVl2RjRGT1RFNzBQVlVPbFpacFFud1MtWEl6N21MT3NwUG1xUTRzZDFDeV9tT1JnZ2NsLUpadG9WRnlkN1dkSUdNeVdWZW1CMnBfc2FLSl8zU1c5ZGlxNUlfbHV6TS1QN1BCN2dlOWxGMWx5Zk1aTnE1UnBOZDBWWWk2UTd4LUoxam1YUXo5M1U?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
@@ -880,7 +960,11 @@
       "src": "Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSW1uU0pvOW1uSW80ZVluSWxPLVlvZ3BuZUhPRVRCd1JYWEp3THA4dHk5Z3B3MGNzbWRLTGtqYlZVRmMwYmFRTk5BZGM0STVsYWxwMWRqZml2T3plb3NvbFZ2OHM5eTFjczJxYQ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z"
+      "addedAt": "2026-11-30T03:52:29.500Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",
@@ -895,7 +979,11 @@
       "src": "https://economy.ac/",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBITEVzY1dHdTMwYWNRaW9iY2FRcHlBZEloYVVabTBINzlWaURTVi02WWpWQXJXSjZ2Zk5YemZVZFBhdUtLRnJLMzF0ZFZVNEd5VFh5aFdmNA?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z"
+      "addedAt": "2026-11-30T05:04:48.053Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "telangana-requests-massive-rdss-funding-and-energy-storage-assistance",
@@ -911,7 +999,11 @@
       "src": "Munsif News 24x7",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DYzZZa2dTRy13RVFNWmRXVWx3eXVRbjN5T0hqYWpmYUVjaG5xNXhaYTBHMHA5YVp4alplRVpBbHlGUFlfTjk5bTQ5VHR4NU9iYTdndkw4NXRNMElmSWFlX2N5cjlIMlRRcEVubWwzeF9jZEZ3b0E?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z"
+      "addedAt": "2026-11-30T05:04:48.053Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
@@ -927,7 +1019,11 @@
       "src": "Daily Times",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdHliYzJZT2kxc2JuU1R0SnRHYXlWTjdCVHQ2NkRvSXVvMlJNWUxOZUowOHNHMTV0cklJc1AyUG9Xb2IzT3p2N0hESlFJM3ZPRUhweDM1Y3o1QmZaaGJ2QjhCRzVEMXRnQW13NWg1dWI3eVU1aFAzcHpVVFR3NDJuaG5BVl9hb3YySW00c2ZRQTVybmtUeGVyVjNsOEx5OTU0cFNOMUF5SkIxSjdFZEtqQ25RTzFJS2pfb01SQnRfUTFuUUVqanRjcDVmOU1tM0RYZklJdG43VU5IR2c?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z"
+      "addedAt": "2026-11-30T05:04:48.053Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
@@ -943,7 +1039,11 @@
       "src": "Canadian Manufacturing",
       "url": "https://www.canadianmanufacturing.com/manufacturing/federal-government-announces-over-29-2m-for-24-projects-across-manitoba-323137/",
       "image": "https://www.canadianmanufacturing.com/wp-content/uploads/2026/11/Prairies-Economic-Development-Canada-Federal-government-supports.jpg",
-      "addedAt": "2026-11-29T23:06:44.588Z"
+      "addedAt": "2026-11-29T23:06:44.588Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "developing-profitable-system-integration-strategies-across-the-automat",
@@ -958,7 +1058,11 @@
       "src": "Plant Engineering",
       "url": "https://www.plantengineering.com/building-a-system-integration-strategy-that-pays-for-itself/",
       "image": "https://www.plantengineering.com/wp-content/uploads/2026/11/GSIR2611_WEB_F_Grantek-FIG-building-system-integration-strategy.jpg",
-      "addedAt": "2026-11-29T23:06:54.420Z"
+      "addedAt": "2026-11-29T23:06:54.420Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027",
@@ -1013,7 +1117,11 @@
       "src": "Canadian Manufacturing",
       "url": "https://www.canadianmanufacturing.com/financing/tech-leaders-urge-canada-to-build-data-centres-here-or-risk-renting-abroad-323112/",
       "image": null,
-      "addedAt": "2026-11-29T23:43:50.462Z"
+      "addedAt": "2026-11-29T23:43:50.462Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "algoma-steel-and-tenaris-partner-with-skills-ontario-for-female-trades",
@@ -1029,7 +1137,11 @@
       "src": "Canadian Manufacturing",
       "url": "https://www.canadianmanufacturing.com/manufacturing/skills-ontario-announces-collaboration-with-algoma-steel-and-tenaris-on-skilled-trades-program-for-women-323105/",
       "image": "https://www.canadianmanufacturing.com/wp-content/uploads/2026/11/DSC_3905.jpg.jpeg",
-      "addedAt": "2026-11-29T23:43:55.992Z"
+      "addedAt": "2026-11-29T23:43:55.992Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "hpq-receives-conditional-order-for-500-endura-minimax-power-units",

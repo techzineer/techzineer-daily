@@ -169,7 +169,7 @@ function chips(){
 }
 /* company colour on the name tag, with white or black text, whichever reads better */
 function plateStyle(n){
-  const hex=/^#[0-9a-f]{6}$/i, bg=Array.isArray(n.tint)&&hex.test(n.tint[0])?n.tint[0]:"#f6c324";
+  const hex=/^#[0-9a-f]{6}$/i, bg=Array.isArray(n.tint)&&hex.test(n.tint[0])?n.tint[0]:"#0057a6";
   const [r,g,b]=[1,3,5].map(i=>parseInt(bg.slice(i,i+2),16)/255).map(c=>c<=.03928?c/12.92:((c+.055)/1.055)**2.4);
   const L=.2126*r+.7152*g+.0722*b, fg=(L+.05)/.05 > 1.05/(L+.05) ? "#111" : "#fff";   // pick the higher-contrast text colour
   return `--pb:${bg};--pf:${fg}`;

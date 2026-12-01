@@ -269,11 +269,14 @@ def shadow(size, radius, blur=18, alpha=70, offset=10):
 
 _BRANDS = None
 def brand_tint(co):
-    """Company's main brand colours (light, dark) from brands.json; the standard blue for unlisted companies; TechZineer colours with no company."""
+    """Company logo colours (light, dark): brands.json, then looked-up colours in data/brand-colors.json; TechZineer blue otherwise."""
     global _BRANDS
     here = os.path.dirname(os.path.abspath(__file__))
     if _BRANDS is None:
         with open(os.path.join(here, "brands.json"), encoding="utf-8") as f: _BRANDS = json.load(f)
+        try:
+            with open(os.path.join(here, "..", "data", "brand-colors.json"), encoding="utf-8") as f: _BRANDS["learned"] = json.load(f).get("brands", {})
+        except Exception: _BRANDS["learned"] = {}
     import unicodedata
     def norm(s):
         s = "".join(ch for ch in unicodedata.normalize("NFD", str(s or "").lower()) if not unicodedata.combining(ch))
@@ -282,6 +285,8 @@ def brand_tint(co):
     if c and c != "industry":
         for b in _BRANDS["brands"]:
             if any(norm(n) == c for n in b["names"]): return tuple(b["c"])
+        for n, t in _BRANDS["learned"].items():
+            if norm(n) == c and t: return tuple(t)
         for b in _BRANDS["brands"]:
             if any(c.startswith(norm(n) + " ") for n in b["names"]): return tuple(b["c"])
         return tuple(_BRANDS["unknown"])      # a company with no colour of its own
@@ -500,7 +505,7 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
     dd.text((48, 201), story["cat"], font=f_cat, fill=lamp_rgb)
     co = story.get("co") or ""
     if co and co != "Industry":
-        pl = plate_img(co, f_plate, tint[0] if brand_tint(co) != tuple(_BRANDS["default"]) else None); door.alpha_composite(pl, (PW - 24 - pl.size[0], 198))
+        pl = plate_img(co, f_plate, tint[0]); door.alpha_composite(pl, (PW - 24 - pl.size[0], 198))
     hl = wrap(dd, story["title"], f_head, PW - 52)[:4]
     hy = 248 + (3 - min(len(hl), 3)) * 0
     for i, line in enumerate(hl): dd.text((26, hy + i * 43), line, font=f_head, fill=SLATE)

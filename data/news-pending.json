@@ -16,8 +16,9 @@
       "image": "https://www.automationmag.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.23.02-AM.png",
       "addedAt": "2026-12-01T00:25:43.293Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:23:28.011Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:23:28.011Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
@@ -34,8 +35,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:38:57.109Z",
       "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
@@ -52,8 +54,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:05.728Z",
       "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
@@ -70,8 +73,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:10.154Z",
       "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "rockwell-automation-announces-acquisition-of-agilox",
@@ -88,8 +92,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:17.941Z",
       "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
@@ -106,8 +111,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:22.980Z",
       "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "tesla-introduces-powercore-solution-designed-for-data-center-energy-ne",
@@ -125,8 +131,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:26.966Z",
       "score": 8,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
@@ -143,8 +150,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:32.728Z",
       "score": 8,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
@@ -161,8 +169,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:39.614Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta",
@@ -180,8 +189,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:43.595Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     },
     {
       "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
@@ -199,8 +209,9 @@
       "image": null,
       "addedAt": "2026-12-01T00:39:47.422Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-01T00:38:34.922Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T00:38:34.922Z",
+      "decidedAt": "2026-12-01T02:52:59.465Z"
     }
   ],
   "decided": [

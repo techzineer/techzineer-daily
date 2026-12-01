@@ -64,7 +64,7 @@ async function login(request, env, url, auth) {
   const next = safeNext(url.searchParams.get("next"));
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   const ways = { phone: !!env.NTFY_TOPIC, email: !!(env.EMAIL && auth.email) };
-  if (request.method === "GET") return page(loginForm(next, "", ways), 200);
+  if (request.method === "GET") return url.searchParams.get("forgot") ? page(forgotPage(next, "", ways), 200) : page(loginForm(next, "", ways), 200);
   if (request.method !== "POST") return new Response("Method not allowed", { status: 405, headers: SEC_HEADERS });
   if (!sameOrigin(request, url)) return new Response("Bad origin", { status: 403, headers: SEC_HEADERS });
 
@@ -74,6 +74,8 @@ async function login(request, env, url, auth) {
   const form = await request.formData();
   const via = String(form.get("via") || "");
   if (form.get("step") === "otp") return checkSentCode(request, env, next, auth, form, ip, fails);
+  if (form.get("step") === "forgot") return sendReset(request, env, next, auth, String(form.get("via") || ""), ways);
+  if (form.get("step") === "reset") return doReset(request, env, next, auth, form, ip, fails, ways);
   const pw = String(form.get("password") || "").slice(0, 200);
   if (via === "phone" || via === "email") return sendCode(request, env, next, auth, pw, via, ip, fails, ways);
   const code = String(form.get("code") || "").replace(/\s+/g, "");
@@ -118,8 +120,9 @@ async function sendCode(request, env, next, auth, pw, via, ip, fails, ways) {
   rate.push(now); await env.STORE.put("otp_rate", JSON.stringify(rate), { expirationTtl: 3600 });
   await env.STORE.put("otp:" + id, JSON.stringify({ h: await hmac(auth.key, `otp:${id}:${code}`), exp: now + OTP_MIN * 60, tries: 0 }), { expirationTtl: OTP_MIN * 60 });
   await setFails(ip, 0);
-  return new Response(otpPage(next, via === "phone" ? "your phone (TechZineer alert)" : maskEmail(auth.email), ""), { status: 200, headers: {
-    "Content-Type": "text/html; charset=utf-8", ...SEC_HEADERS, "Set-Cookie": `tz_otp=${id}; Path=/admin/__login; Max-Age=${OTP_MIN * 60}; HttpOnly; Secure; SameSite=Strict` } });
+  const res = page(otpPage(next, via === "phone" ? "your phone (ntfy app)" : maskEmail(auth.email), ""), 200);
+  res.headers.append("Set-Cookie", `tz_otp=${id}; Path=/admin/__login; Max-Age=${OTP_MIN * 60}; HttpOnly; Secure; SameSite=Strict`);
+  return res;
 }
 async function checkSentCode(request, env, next, auth, form, ip, fails) {
   const id = ((request.headers.get("Cookie") || "").match(/(?:^|;\s*)tz_otp=([a-f0-9]{32})/) || [])[1];
@@ -137,6 +140,60 @@ async function checkSentCode(request, env, next, auth, form, ip, fails) {
   rec.tries++; await env.STORE.put("otp:" + id, JSON.stringify(rec), { expirationTtl: Math.max(60, Math.round(rec.exp - Date.now() / 1000)) });
   await setFails(ip, fails + 1); await new Promise(r => setTimeout(r, 800));
   return page(otpPage(next, "", `That code isn't right. ${OTP_TRIES - rec.tries} tr${OTP_TRIES - rec.tries === 1 ? "y" : "ies"} left.`), 401);
+}
+
+/* ---------- forgot password: a reset code to your phone (or email), then a new password ---------- */
+async function deliver(env, auth, via, title, text, id) {
+  if (via === "phone") {
+    const r = await fetch((env.NTFY_URL_FOR_TESTS || "https://ntfy.sh/") + encodeURIComponent(env.NTFY_TOPIC), { method: "POST", headers: { Title: title, Priority: "5", Tags: "key" }, body: text });
+    if (!r.ok) throw new Error("ntfy " + r.status);
+  } else {
+    const from = "login@techzineer.com", to = auth.email;
+    const raw = [`From: TechZineer Control room <${from}>`, `To: <${to}>`, `Subject: ${title}`, `Date: ${new Date().toUTCString()}`, `Message-ID: <${id}@techzineer.com>`,
+      "MIME-Version: 1.0", "Content-Type: text/plain; charset=utf-8", "Content-Transfer-Encoding: 8bit", "", text.replace(/\n/g, "\r\n")].join("\r\n");
+    await env.EMAIL.send(new EmailMessage(from, to, raw));
+  }
+}
+async function rateOk(env) {
+  const now = Math.floor(Date.now() / 1000);
+  let rate = []; try { rate = (await env.STORE.get("otp_rate", "json")) || []; } catch {}
+  rate = rate.filter(t => now - t < 3600);
+  if (rate.length && now - rate[rate.length - 1] < SEND_GAP_S) return [false, "A code was just sent. Wait a minute before asking for another."];
+  if (rate.length >= SEND_MAX_HOUR) return [false, "Too many codes this hour. Try again later."];
+  rate.push(now); await env.STORE.put("otp_rate", JSON.stringify(rate), { expirationTtl: 3600 });
+  return [true, ""];
+}
+async function sendReset(request, env, next, auth, via, ways) {
+  if (!ways[via]) return page(forgotPage(next, "That way of getting a code isn't set up.", ways), 400);
+  const [ok, why] = await rateOk(env); if (!ok) return page(forgotPage(next, why, ways), 429);
+  const n = new Uint32Array(1); crypto.getRandomValues(n); const code = String(n[0] % 1000000).padStart(6, "0");
+  const id = hex(crypto.getRandomValues(new Uint8Array(16)));
+  try { await deliver(env, auth, via, "TechZineer password reset code: " + code, `Your TechZineer Control room password reset code is ${code}\n\nIt works for ${OTP_MIN} minutes. If you didn't ask to reset your password, ignore this: nothing changes without the code.`, id); }
+  catch (e) { return page(forgotPage(next, `Couldn't send the code (${String(e.message || e).slice(0, 80)}).`, ways), 502); }
+  await env.STORE.put("reset:" + id, JSON.stringify({ h: await hmac(auth.key, `reset:${id}:${code}`), exp: Math.floor(Date.now() / 1000) + OTP_MIN * 60, tries: 0 }), { expirationTtl: OTP_MIN * 60 });
+  const res = page(resetPage(next, via === "phone" ? "your phone (ntfy app)" : maskEmail(auth.email), ""), 200);
+  res.headers.append("Set-Cookie", `tz_reset=${id}; Path=/admin/__login; Max-Age=${OTP_MIN * 60}; HttpOnly; Secure; SameSite=Strict`);
+  return res;
+}
+async function doReset(request, env, next, auth, form, ip, fails, ways) {
+  const id = ((request.headers.get("Cookie") || "").match(/(?:^|;\s*)tz_reset=([a-f0-9]{32})/) || [])[1];
+  const rec = id ? await env.STORE.get("reset:" + id, "json") : null;
+  if (!rec || rec.exp < Date.now() / 1000) return page(forgotPage(next, "That reset code has expired. Ask for a new one.", ways), 401);
+  if (rec.tries >= OTP_TRIES) { await env.STORE.delete("reset:" + id); return page(forgotPage(next, "Too many wrong codes. Ask for a new one.", ways), 429); }
+  const code = String(form.get("code") || "").replace(/\s+/g, ""), pw = String(form.get("password") || ""), pw2 = String(form.get("password2") || "");
+  if (!(/^\d{6}$/.test(code) && safeEqual(rec.h, await hmac(auth.key, `reset:${id}:${code}`)))) {
+    rec.tries++; await env.STORE.put("reset:" + id, JSON.stringify(rec), { expirationTtl: Math.max(60, Math.round(rec.exp - Date.now() / 1000)) });
+    await setFails(ip, fails + 1); await new Promise(r => setTimeout(r, 800));
+    return page(resetPage(next, "", `That code isn't right. ${OTP_TRIES - rec.tries} tr${OTP_TRIES - rec.tries === 1 ? "y" : "ies"} left.`), 401);
+  }
+  if (pw.length < 12) return page(resetPage(next, "", "Use at least 12 characters (a short sentence works well). Your code still works."), 400);
+  if (pw !== pw2) return page(resetPage(next, "", "The two passwords don't match. Your code still works."), 400);
+  const a = { ...auth, hash: await hashPassword(pw), key: hex(crypto.getRandomValues(new Uint8Array(32))), passwordChangedAt: new Date().toISOString() };   // new key = every other device signed out
+  await env.STORE.put("auth", JSON.stringify(a)); await env.STORE.delete("reset:" + id); await setFails(ip, 0);
+  try { if (env.NTFY_TOPIC) await deliver(env, a, "phone", "TechZineer: password changed", "Your Control room password was just changed, and every other device was signed out. If this wasn't you, reset it again right away.", id); } catch {}
+  const res = await signedIn(next, a); const out = new Response(null, res);
+  out.headers.append("Set-Cookie", "tz_reset=; Path=/admin/__login; Max-Age=0; HttpOnly; Secure; SameSite=Strict");
+  return out;
 }
 
 /* ---------- sign-in settings (signed in only): the email that receives codes ---------- */
@@ -404,6 +461,7 @@ ${ways.email ? `<button class="alt" name="via" value="email">Email me a code</bu
 ${ways.phone ? `<button class="alt" name="via" value="phone">Send a code to my phone</button>` : ""}
 <p class="muted" style="margin-top:8px">Type your password above first.</p>` : ""}
 </form>
+${ways.phone || ways.email ? `<p style="margin-top:14px"><a href="/admin/__login?forgot=1&next=${encodeURIComponent(next)}">Forgot password?</a></p>` : ""}
 <p class="muted" style="margin-top:14px">Stays signed in on this device for ${SESSION_DAYS} days.</p>`;
 const otpPage = (next, where, err) => `
 <h1>Enter your code</h1>${where ? `<p class="muted">We sent a 6-digit code to <b>${esc(where)}</b>. It works for ${OTP_MIN} minutes.</p>` : ""}
@@ -412,6 +470,24 @@ ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
 <label for="code">6-digit code</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required autofocus placeholder="123456">
 <button>Sign in</button></form>
 <p class="muted" style="margin-top:14px">Didn't get it? <a href="/admin/__login?next=${encodeURIComponent(next)}">Go back</a> and try again in a minute.</p>`;
+const forgotPage = (next, err, ways = {}) => `
+<h1>Forgot your password?</h1><p class="muted">We'll send a reset code. Then you choose a new password.</p>
+${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
+<form method="post" action="/admin/__login?next=${encodeURIComponent(next)}"><input type="hidden" name="step" value="forgot">
+${ways.phone ? `<button name="via" value="phone">Send a reset code to my phone</button>` : ""}
+${ways.email ? `<button class="alt" name="via" value="email">Email me a reset code</button>` : ""}
+${!ways.phone && !ways.email ? `<p class="err">No way to send a reset code is set up yet.</p>` : ""}
+</form>
+<p style="margin-top:14px"><a href="/admin/__login?next=${encodeURIComponent(next)}">← Back to sign in</a></p>`;
+const resetPage = (next, where, err) => `
+<h1>Choose a new password</h1>${where ? `<p class="muted">We sent a 6-digit reset code to <b>${esc(where)}</b>. It works for ${OTP_MIN} minutes.</p>` : ""}
+${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
+<form method="post" action="/admin/__login?next=${encodeURIComponent(next)}"><input type="hidden" name="step" value="reset">
+<label for="code">Reset code</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required autofocus placeholder="123456">
+<label for="pw">New password <small>at least 12 characters</small></label><input id="pw" name="password" type="password" autocomplete="new-password" minlength="12" required>
+<label for="pw2">Type it again</label><input id="pw2" name="password2" type="password" autocomplete="new-password" minlength="12" required>
+<button>Save and sign in</button></form>
+<p class="muted" style="margin-top:14px">Your authenticator app keeps working as before. Every other device will be signed out.</p>`;
 const securityPage = (auth, env, msg, err) => `
 <h1>Sign-in settings</h1><p class="muted">Ways to get your code when your authenticator app isn't with you.</p>
 ${msg ? `<p class="ok" role="status">${esc(msg)}</p>` : ""}${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}

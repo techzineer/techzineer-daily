@@ -140,7 +140,7 @@ async function load() {
       trials = tr.json; health = hs.json;
       const [la, lm] = await Promise.all([readFile("data/learn.json", { items: [] }), readFile("data/learn-media.json", { items: {} })]);
       learnAdmin = la.json; learnMedia = lm.json;
-      await loadNewsPending(); await loadStudio();
+      await loadNewsPending(); await loadStudio(); await loadAds();
       notice("");
     } else {
       $("connText").textContent = "Demo mode"; $("connectBtn").title = "Connect the website"; $("connectBtn").classList.remove("live"); $("connLamp").className = "lamp";
@@ -151,7 +151,7 @@ async function load() {
       events = await getJSON(`${APP()}/events.json`, { items: [] });
       [trials, health] = await Promise.all([getJSON("demo/source-trials.json", { trials: {} }), getJSON("demo/sources-status.json", { sources: {} })]);
       [learnAdmin, learnMedia] = await Promise.all([getJSON("demo/learn.json", { items: [] }), getJSON("demo/learn-media.json", { items: {} })]);
-      await loadNewsPending(); await loadStudio();
+      await loadNewsPending(); await loadStudio(); await loadAds();
       const demoPending = await getJSON("demo/events-pending.json", { items: [] });
       events.items = [...(events.items || []), ...(demoPending.items || []).filter(x => !(events.items || []).some(y => y.id === x.id))];
       notice("<b>Demo mode</b> with sample posts. Changes show here but aren't saved. Tap <b>Demo mode</b> at the top to connect the website.", "");
@@ -170,10 +170,10 @@ window.addEventListener("hashchange", () => { if (location.hash === "#news") go(
 function renderNavCounts() {
   const n = pending().length; $("nApprove").textContent = n || "";
   $("nNews").textContent = reviewOn() ? (waitingNews().length || "") : "";
-  const ne = (events.items || []).filter(x => x.status === "pending").length; $("nEvents").textContent = ne || ""; $("nStories").textContent = news.items.length || ""; $("nSources").textContent = trialsReady() || ""; $("nLearn").textContent = (learnAdmin.items || []).filter(it => learnState(it) === "processing").length || ""; moreBadge();
+  const ne = (events.items || []).filter(x => x.status === "pending").length; $("nEvents").textContent = ne || ""; $("nStories").textContent = news.items.length || ""; $("nSources").textContent = trialsReady() || ""; $("nLearn").textContent = (learnAdmin.items || []).filter(it => learnState(it) === "processing").length || ""; if (typeof adState === "function" && $("nAds")) $("nAds").textContent = adsCfg.ads.filter(a => adState(a)[0] === "Showing").length || ""; moreBadge();
 }
 function renderView() {
-  ({ studio: () => renderStudio(), news: () => renderNews(), learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
+  ({ studio: () => renderStudio(), news: () => renderNews(), learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), ads: () => renderAds(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
 }
 function go(v) {
   view = v;
@@ -643,13 +643,14 @@ $("publishBtn").addEventListener("click", async () => {
     if (dirty.has("config")) { const c = await readFile("public/config.json", {}); await writeFile("public/config.json", config, c.sha, "Admin: app and robot settings"); }
     if (dirty.has("events")) { const e = await readFile("public/events.json", { items: [] }); await writeFile("public/events.json", events, e.sha, "Admin: trade shows and events"); }
     if (dirty.has("feeds")) { const f = await readFile("scripts/feeds.json", { regions: {} }); await writeFile("scripts/feeds.json", feeds, f.sha, "Admin: editions and news sources"); }
+    if (dirty.has("ads")) await saveAds();
     if (dirty.has("learn")) { const l = await readFile("data/learn.json", { items: [] }); await writeFile("data/learn.json", learnAdmin, l.sha, "Admin: lesson details"); }
     if (dirty.has("social")) {
       const s = await readFile("data/social.json", {});
       await writeFile("data/social.json", social, s.sha, "Admin: social approvals and schedule");
     }
     const soon = approved().some(p => KEYS.some(k => p.platforms[k]?.on && !p.platforms[k].done && p.platforms[k].at && Date.parse(p.platforms[k].at) < Date.now() + 60 * 60000 && status.connected?.[k]));
-    const republish = dirty.has("news") || dirty.has("block") || dirty.has("config") || dirty.has("events") || dirty.has("learn");
+    const republish = dirty.has("news") || dirty.has("block") || dirty.has("config") || dirty.has("events") || dirty.has("learn") || dirty.has("ads");
     if (republish) await dispatch("update-news.yml", { publish_only: "true" });
     if (soon) await dispatch("social-post.yml");
     const msg = [republish ? "the app updates in about 2–3 minutes" : dirty.has("feeds") ? "news sources apply at the next news run" : "", soon ? "posts due now go out in a few minutes" : dirty.has("social") ? "the posting robot will follow your schedule" : ""].filter(Boolean).join(" and ");

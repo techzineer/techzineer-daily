@@ -568,3 +568,74 @@ html[data-theme="dark"] .evnote{color:#f2c45a}
 .morepanel button.on{box-shadow:inset 3px 0 0 var(--caution)}
 .conn.live::after{content:"";width:13px;height:13px;flex:none;background:currentColor;opacity:.8;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5'/%3E%3C/svg%3E") center/contain no-repeat}
 .morepanel{overflow-y:auto;overscroll-behavior:contain}
+/* ---------- Ads ---------- */
+.adsmain .line2{margin-bottom:12px}
+.adsfreq{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14.5px;color:var(--steel)}
+.adsfreq label{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:500;flex-wrap:nowrap}
+.adsfreq select{width:auto;min-width:62px;padding:6px 8px;flex:none}
+.adsnew{margin:14px 0 4px}
+.sec small{font-weight:500;color:var(--steel);font-size:13.5px;margin-left:6px}
+.adrow{display:flex;gap:16px;align-items:center;padding:12px;margin-bottom:10px}
+.adthumb{flex:none;width:86px;height:156px;overflow:hidden;pointer-events:none}
+.adthumb .adphone{transform:scale(.27);transform-origin:0 0;width:295px;margin:4px 4px;box-shadow:0 0 0 8px #1e262c}
+.adinfo{flex:1;min-width:0}.adinfo h3{font-size:16px;margin:0 0 6px}
+.adinfo .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--steel);margin:0}
+.adinfo .meta span{display:inline-flex;align-items:center;gap:6px}
+.adwarn{color:#b4741a;font-size:13.5px;font-weight:600;margin:6px 0 0}
+html[data-theme="dark"] .adwarn{color:#ffc94a}
+.adacts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+@media (max-width:640px){.adrow{flex-wrap:wrap}.adacts{width:100%;justify-content:flex-start}}
+.adback{margin-bottom:12px}
+.adedit{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}
+@media (max-width:860px){.adedit{grid-template-columns:1fr}.adprevwrap{position:static}.adprevwrap #adPrev{height:440px}.adprevwrap .adphone{transform:scale(.76);transform-origin:0 0}}
+.adform{display:flex;flex-direction:column;gap:14px}
+.adform label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14.5px}
+.adform label small{font-weight:500;color:var(--steel)}
+.adform textarea{resize:vertical}
+.adgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.adform input[type=color]{height:42px;padding:3px;width:100%}
+.adform fieldset{border:0;padding:0;margin:0}.adform legend{font-weight:700;font-size:14.5px;margin-bottom:8px}
+.adplace{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.adplace.two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:520px){.adplace{grid-template-columns:1fr}.adplace.two{grid-template-columns:1fr}}
+.adplace label{flex-direction:column;gap:3px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}
+.adplace label.on{border-color:var(--caution);box-shadow:inset 0 0 0 1px var(--caution)}
+.adplace label{position:relative}.adplace input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;left:0;top:0;margin:0}.adplace b{font-size:14.5px}
+.adregions{display:flex;flex-wrap:wrap;gap:8px 18px}.adregions legend{width:100%}
+.adregions label{flex-direction:row;align-items:center;gap:7px;font-weight:500}
+.adclear{display:flex;gap:8px;margin:-4px 0 0}
+.adwrite{border:1.5px dashed var(--line);border-radius:12px;padding:10px 12px}
+.adwrite summary{cursor:pointer;font-weight:700}
+.adwrite[open]{display:flex;flex-direction:column;gap:10px}
+.adprevwrap{position:sticky;top:12px}.adprevwrap .help{margin:0 0 8px}
+/* phone preview: mirrors the app */
+.adphone{width:295px;height:560px;border-radius:30px;padding:12px;background:#d5dad4;box-shadow:0 0 0 8px #1e262c,0 14px 34px rgba(0,0,0,.3);display:flex;flex-direction:column;gap:8px;font-family:Fira,system-ui,sans-serif;color:#1e262c;overflow:hidden;position:relative;margin:8px}
+.adphone .pv-card,.adphone .pv-story{flex:1;min-height:0;background:#f7f8f5;border-radius:18px;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.adphone .adpic{position:relative;aspect-ratio:16/10;margin:8px 8px 0;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,var(--adc),color-mix(in srgb,var(--adc) 55%,#4fb3d9))}
+.adphone .adpic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.adphone .adbig{position:absolute;inset:0;display:grid;place-items:center}.adphone .adbig .adlogo{width:64px;height:64px;border-radius:16px;font-size:28px}
+.adphone .adtag{position:absolute;z-index:2;left:9px;top:9px;background:rgba(255,255,255,.94);color:#1e262c;font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:6px}
+.adphone .adlogo{flex:none;width:22px;height:22px;border-radius:6px;background:var(--adc);color:#fff;display:inline-grid;place-items:center;font-style:normal;font-weight:800;font-size:11px;object-fit:contain}
+.adphone img.adlogo{background:#fff}
+.adphone .adb{flex:1;min-height:0;overflow:hidden;padding:10px 14px;display:flex;flex-direction:column;gap:6px}
+.adphone .adv{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#5d6970}
+.adphone h4{font-size:17px;line-height:1.25;margin:0;overflow-wrap:anywhere}.adphone .adb p{font-size:13px;line-height:1.45;margin:0;overflow-wrap:anywhere}
+.adphone .adfoot{display:flex;justify-content:space-between;align-items:center;padding:8px 10px 10px 14px;border-top:1px dashed #c9cfc8}
+.adphone .adfoot small{color:#5d6970;font-size:10.5px}
+.adphone .cta{background:var(--adc);color:#fff;font-weight:700;font-size:12.5px;padding:8px 12px;border-radius:10px;white-space:nowrap}
+.adphone .pv-imgonly{background:#000;display:grid;place-items:center}.adphone .pv-imgonly img{width:100%;height:100%;object-fit:contain}
+.adphone .pv-imgonly p,.adphone .pv-bimg p{color:#cfd6dc;font-size:12px;text-align:center;padding:10px}
+.adphone .pv-vid{aspect-ratio:16/9;margin:8px 8px 6px;border-radius:12px;background:linear-gradient(135deg,#1b4f8f,#0b2347)}
+.adphone .pv-l{height:9px;border-radius:5px;background:#dfe3dd;margin:6px 14px 0}.adphone .pv-l.w60{width:60%;height:12px;background:#c9cfc8}.adphone .pv-l.w80{width:80%}
+.adphone .pv-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding:8px 10px 10px 14px;border-top:1px dashed #c9cfc8;font-size:11px;color:#5d6970}
+.adphone .pv-foot b{background:#1e262c;color:#fff;padding:6px 10px;border-radius:9px}
+.adphone .spons{display:flex;align-items:center;gap:7px;margin-top:10px;padding:7px 10px 7px 14px;border-top:1px dashed #c9cfc8;font-size:11px;font-weight:600;color:#5d6970}
+.adphone .spons span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.adphone .spons b{color:#1e262c}.adphone .svisit{flex:none;color:#1b6aa5;font-weight:700}
+.adphone .pv-banner{flex:none;height:48px;border-radius:12px;background:linear-gradient(90deg,var(--adc),color-mix(in srgb,var(--adc) 70%,#4fb3d9));color:#fff;display:flex;align-items:center;gap:8px;padding:0 8px 0 10px;position:relative}
+.adphone .pv-banner .adlogo{width:28px;height:28px;background:#fff;color:var(--adc)}
+.adphone .pv-banner div{flex:1;min-width:0;line-height:1.15}.adphone .pv-banner b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adphone .pv-banner span{display:block;font-size:10px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adphone .pv-banner em{position:absolute;top:-7px;left:10px;font-style:normal;font-size:9px;font-weight:700;background:#1e262c;color:#fff;padding:1px 5px;border-radius:4px}
+.adphone .pv-banner .bcta{flex:none;background:#fff;color:var(--adc);font-weight:700;font-size:11px;padding:6px 9px;border-radius:8px}
+.adphone .pv-bimg{background:#000;padding:0;overflow:visible}.adphone .pv-bimg img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.adregions input,.adform input[type=checkbox]{-webkit-appearance:checkbox;appearance:auto;width:18px;height:18px;min-height:0;flex:none;padding:0;margin:0;accent-color:var(--caution)}
+.adregions label{white-space:nowrap}

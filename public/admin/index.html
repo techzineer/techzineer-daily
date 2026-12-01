@@ -50,6 +50,8 @@
       <button data-view="channels">Social channels</button>
       <button data-view="controls">Robots &amp; app</button>
       <button id="openConnect" type="button">Website connection</button>
+      <p>Earn</p>
+      <button data-view="ads">Ads <span class="n muted" id="nAds"></span></button>
       <p>Reports</p>
       <button data-view="analytics">Analytics</button>
       <button data-view="stories">App stories <span class="n muted" id="nStories"></span></button>
@@ -186,6 +188,8 @@
   </section>
 
   <!-- EVENTS -->
+  <section class="view" id="view-ads" hidden></section>
+
   <section class="view" id="view-events" hidden>
     <p class="help">Trade shows in the app's Events tab and on the website. The news robot finds new ones in the news and they wait here until you approve them. Past events disappear automatically.</p>
     <h2 class="sec">Waiting for approval</h2>
@@ -339,5 +343,6 @@
 <script src="admin-learn.js" defer></script>
 <script src="admin-news.js" defer></script>
 <script src="admin-studio.js" defer></script>
+<script src="admin-ads.js" defer></script>
 </body>
 </html>

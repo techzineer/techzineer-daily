@@ -127,6 +127,7 @@ function guessRegion(){
 let prefs=Object.assign({topics:[], size:"m", theme:"auto", region:guessRegion(), country:guessCountry()}, store.get("tz_prefs",{}));
 if(prefs.country===undefined) prefs.country=guessCountry();
 const prevVisit=store.get("tz_last_visit",0);
+let ADS={enabled:false,ads:[]};          // ads from the Control room; off unless ADS.enabled is true
 let lead=0;                              // 1 when the "Today's brief" card is the first slide
 const savePrefs=()=>store.set("tz_prefs",prefs);
 
@@ -178,12 +179,17 @@ function card(n,i){
   const on=saved.has(n.id);
   const thumb = ownMedia(n.thumb), poster = ownMedia(n.poster);
   const src = thumb || poster;                     // only our own images: never a publisher's photo
-  const img = src ? `<img class="photo${!thumb&&poster?' poster':''}" src="${esc(src)}" alt="" loading="${i<2?'eager':'lazy'}" referrerpolicy="no-referrer">` : "";
+  const img = "";   // design D: the card shows clean topic artwork; the video's own frames (with our logo) appear only when it plays
   const play = ownMedia(n.video) ? `<button class="play" data-play="${i}" aria-label="Play video report, ${fmtDur(n.videoDur)}"><span class="disc">${I_PLAY}</span></button><span class="dur">${fmtDur(n.videoDur)}</span>` : "";
   const date = esc(n.label||(n.date?fmtDate(n.date):""));
   return `<section class="slide ${catClass(n.cat)}" data-i="${i}"><article class="card">
     <div class="screen" data-hero="${i}"><div class="view">${art(n.cat,n.id,n.tint)}${img}</div>${play}
       ${n.id===breakingId()?'<span class="new breaking">Breaking</span>':isNew(n)?'<span class="new">New</span>':''}
+      <span class="brandtag" aria-hidden="true"><i></i>TechZineer</span>
+      <div class="cardacts">
+        <button class="ib ${on?'saved':''}" data-save="${esc(n.id)}" aria-label="${on?'Remove from saved':'Save'}">${on?I_SAVED:I_SAVE}</button>
+        <button class="ib" data-share="${i}" aria-label="Share">${I_SHARE}</button>
+      </div>
     </div>
     <div class="body">
       <div class="tagline"><span class="lamp" aria-hidden="true"></span><span class="catname">${esc(n.cat)}</span>${CC_LABEL[n.country]?`<span class="cc ${n.country===prefs.country?"home":""}">${CC_LABEL[n.country]}</span>`:""}${n.co&&n.co!=="Industry"?`<span class="plate tinted" style="${plateStyle(n)}">${esc(n.co)}</span>`:n.src?`<span class="plate tinted" style="${plateStyle(n)}">${esc(String(n.src).split(/[\/|·]/)[0].trim().slice(0,28))}</span>`:""}</div>
@@ -191,11 +197,10 @@ function card(n,i){
       <p>${withTerms(esc(n.body))}</p>
       ${n.why?`<details class="caution"><summary><span class="stripe" aria-hidden="true"></span><strong>Why it matters</strong></summary><div>${esc(n.why)}</div></details>`:""}
     </div>
+    ${sponsLine(i)}
     <div class="foot">
       <div class="meta"><b>${esc(n.src)}</b>${date}</div>
       <div class="acts">
-        <button class="ib ${on?'saved':''}" data-save="${esc(n.id)}" aria-label="${on?'Remove from saved':'Save'}">${on?I_SAVED:I_SAVE}</button>
-        <button class="ib" data-share="${i}" aria-label="Share">${I_SHARE}</button>
         <a class="more" href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener">Full story</a>
       </div>
     </div>
@@ -210,7 +215,9 @@ function render(){
   lead = (tab==="read" && mode==="read" && filter==="All") ? 1 : 0;
   if(lead){ const h=$("hint"); if(h) h.remove(); }   // the Today card already says "Swipe up to begin"
   const upd = updatedAt ? `Updated ${new Date(updatedAt).toLocaleString("en-CA",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}. ` : "";
-  feed.innerHTML=(lead?briefCard(items):"")+items.map(card).join("")+`<section class="slide end"><div class="card"><div>
+  const cardAds = (tab==="read" && mode==="read") ? adsFor("card") : [], every=Math.max(3,+ADS.cardEvery||7);
+  const storiesHtml = items.map((n,i)=>card(n,i) + (cardAds.length && (i+1)%every===0 && i<items.length-1 ? adSlide(cardAds[((i+1)/every-1)%cardAds.length], i) : "")).join("");
+  feed.innerHTML=(lead?briefCard(items):"")+storiesHtml+`<section class="slide end"><div class="card"><div>
     <div class="lamps" aria-hidden="true"><span class="cat-drv"></span><span class="cat-drv"></span><span class="cat-drv"></span></div>
     <h2>You're all caught up</h2>
     <p>${upd}New shorts land every few hours.</p>
@@ -218,9 +225,13 @@ function render(){
   feed.scrollTop=0; updateCounter(); markLive();
   feed.querySelectorAll(".body").forEach(fadeCheck);
 }
-const slideIdx=()=>Math.round(feed.scrollTop/feed.clientHeight)-lead;
+const slideAt=()=>feed.querySelectorAll(":scope > .slide")[Math.round(feed.scrollTop/feed.clientHeight)];
+const slideIdx=()=>{ const s=slideAt(); if(!s) return 0; if(s.dataset.i!==undefined) return +s.dataset.i;
+  if(s.classList.contains("adslide")) return +s.dataset.after;   // an ad card counts as the story before it
+  return s.classList.contains("brief") ? -1 : Math.round(feed.scrollTop/feed.clientHeight)-lead; };
 function updateCounter(){
   const n=list().length; if(!n) return; const k=slideIdx();
+  if(slideAt()?.classList.contains("adslide")){ counter.textContent="Ad"; return; }
   counter.textContent = k<0 ? "Today" : `${Math.min(n,k+1)} of ${n}`;
 }
 function briefCard(items){
@@ -281,6 +292,8 @@ async function load(){
     const data=await r.json();
     NEWS=data.items||[]; updatedAt=data.updatedAt||null;
     try{ const c=await fetch("config.json",{cache:"no-cache"}); if(c.ok) CONFIG=await c.json(); }catch(e){}
+    try{ const a=await fetch("ads.json",{cache:"no-cache"}); if(a.ok) ADS=await a.json(); }catch(e){}
+    showAdBanner();
     savedBadge(); setTab(mode); showBanner(); count("/"); loadLearn();
   }catch(e){
     feed.innerHTML=`<section class="slide msg"><div class="card"><div><h2>Couldn't load news</h2><p>Check your connection and try again.</p><button class="btn" id="retry">Retry</button></div></div></section>`;
@@ -340,6 +353,9 @@ function playAt(i, auto){
 // pause when scrolled away; in Watch mode autoplay the story in view
 let vt=null;
 function onSettle(){
+  const sl=slideAt();
+  if(sl?.classList.contains("adslide")){ stopVideo(); count("/ad/"+sl.dataset.ad+"/view"); return; }
+  if(sl?.querySelector(".spons")) count("/ad/"+sl.querySelector(".spons").dataset.ad+"/view");
   const idx=slideIdx();
   const n=list()[idx]; if(n) count("/story/"+n.id, n.title);
   if(current && current.i!==idx) stopVideo();
@@ -616,3 +632,46 @@ load().then(()=>{
 
 // "Why it matters": when opened, slide it into view inside the card
 document.addEventListener("toggle",e=>{const d=e.target; if(d.matches&&d.matches("details.caution")&&d.open) setTimeout(()=>d.scrollIntoView({block:"nearest",behavior:"smooth"}),30);},true);
+
+/* ---------- ads (managed in the Control room → Ads). Nothing shows unless the main Ads switch is on. ---------- */
+const AD_IMG=/^ads\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/;
+const AD_HEX=/^#[0-9a-f]{6}$/i;
+function adLive(a){
+  if(!a||!a.on) return false; const now=Date.now();
+  if(a.start && now<Date.parse(a.start)) return false;
+  if(a.end && now>=Date.parse(a.end)) return false;
+  if(Array.isArray(a.regions) && a.regions.length && !a.regions.includes(prefs.region)) return false;
+  if(a.design==="image" ? !AD_IMG.test(a.image||"") : !(a.headline||a.advertiser)) return false;
+  return !!safeUrl(a.link||"");
+}
+function adsFor(place){ return ADS&&ADS.enabled===true ? (ADS.ads||[]).filter(a=>a.placement===place&&adLive(a)) : []; }
+function adLink(a,cls,inner){ return `<a class="${cls}" href="${esc(safeUrl(a.link))}" target="_blank" rel="sponsored noopener noreferrer" data-adclick="${esc(a.id)}">${inner}</a>`; }
+function adLogo(a){ return AD_IMG.test(a.logo||"") ? `<img class="adlogo" src="${esc(a.logo)}" alt="">` : `<i class="adlogo">${esc((a.advertiser||"A").trim().charAt(0).toUpperCase())}</i>`; }
+function adSlide(a,after){
+  const c=AD_HEX.test(a.color||"")?a.color:"#0d3b66";
+  if(a.design==="image") return `<section class="slide adslide" data-ad="${esc(a.id)}" data-after="${after}"><article class="card adcard adimgonly" style="--adc:${c}">
+    ${adLink(a,"adfill",`<img src="${esc(a.image)}" alt="Ad from ${esc(a.advertiser||"a sponsor")}">`)}<span class="adtag">Sponsored</span></article></section>`;
+  const pic=AD_IMG.test(a.image||"")?`<img src="${esc(a.image)}" alt="">`:`<div class="adbig">${adLogo(a)}</div>`;
+  return `<section class="slide adslide" data-ad="${esc(a.id)}" data-after="${after}"><article class="card adcard" style="--adc:${c}">
+    <div class="adpic">${pic}<span class="adtag">Sponsored</span></div>
+    <div class="adb"><div class="adv">${adLogo(a)}${esc(a.advertiser||"")}</div><h2>${esc(a.headline||"")}</h2>${a.text?`<p>${esc(a.text)}</p>`:""}</div>
+    <div class="adfoot"><small>Ad · Swipe up for the next story</small>${adLink(a,"cta",esc(a.button||"Learn more"))}</div></article></section>`;
+}
+function sponsLine(i){
+  const ads=(tab==="read")?adsFor("line"):[]; if(!ads.length) return "";
+  const every=Math.max(2,+ADS.lineEvery||4); if((i+1)%every) return "";
+  const a=ads[((i+1)/every-1)%ads.length];
+  return `<div class="spons" data-ad="${esc(a.id)}">${adLogo(a)}<span>Sponsored by <b>${esc(a.advertiser||"")}</b></span>${adLink(a,"svisit",esc(a.button||"Visit"))}</div>`;
+}
+function showAdBanner(){
+  document.getElementById("adbanner")?.remove(); document.body.classList.remove("has-adbanner");
+  const ads=adsFor("banner"); if(!ads.length) return;
+  const a=ads[Math.floor(Math.random()*ads.length)];
+  const c=AD_HEX.test(a.color||"")?a.color:"#0d3b66";
+  const el=document.createElement("div"); el.id="adbanner"; el.className="adbanner"+(a.design==="image"?" adbimg":""); el.style.setProperty("--adc",c);
+  el.innerHTML = a.design==="image"
+    ? adLink(a,"adbfill",`<img src="${esc(a.image)}" alt="Ad from ${esc(a.advertiser||"a sponsor")}">`)+`<em>Ad</em>`
+    : `<em>Ad</em>${adLogo(a)}<div><b>${esc(a.advertiser||"")}</b><span>${esc(a.headline||"")}</span></div>${adLink(a,"bcta",esc(a.button||"Learn more"))}`;
+  document.body.appendChild(el); document.body.classList.add("has-adbanner"); count("/ad/"+a.id+"/view");
+}
+document.addEventListener("click",e=>{ const l=e.target.closest("[data-adclick]"); if(l) count("/ad/"+l.dataset.adclick+"/click"); },true);

@@ -1,0 +1,41 @@
+name: Write an ad draft
+# Started from the Control room (Ads → Write it for me). Reads the advertiser's website and saves a draft ad, switched off.
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Ad id", required: true }
+      url: { description: "Advertiser's website (https)", required: true }
+      notes: { description: "What to promote (optional)", required: false, default: "" }
+      placement: { description: "card, banner or line", required: false, default: "card" }
+permissions:
+  contents: write
+concurrency:
+  group: ad-writer
+  cancel-in-progress: false
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Draft the ad
+        env:
+          AD_ID: ${{ inputs.id }}
+          AD_URL: ${{ inputs.url }}
+          AD_NOTES: ${{ inputs.notes }}
+          AD_PLACEMENT: ${{ inputs.placement }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}     # free AI (Cloudflare Workers AI)
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/ad-writer.mjs
+      - name: Save the draft
+        run: |
+          git config user.name "techzineer-bot"
+          git config user.email "techzineer-bot@users.noreply.github.com"
+          git add public/ads.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Ad draft written by the robot"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1

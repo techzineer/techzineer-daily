@@ -383,3 +383,76 @@ html[data-theme="dark"] .evw{color:#f2c45a}
 .brief .card{justify-content:safe center;overflow-y:auto;overscroll-behavior:contain}
 /* shorter phones: tighten the Today card so its buttons fit without scrolling */
 @media (max-height:860px){.bwrap{padding:18px 20px;gap:4px}.bsub{margin-bottom:8px}.blist{gap:6px;margin-bottom:12px}.brow{padding:9px 12px;font-size:14.5px}.bdate{font-size:clamp(30px,9vw,40px)}}
+/* ---------- design D: brand tag + Save/Share on the video, clean top bar ---------- */
+.top .brand > .mark{display:none}                              /* no logo in the top bar: the card carries the brand */
+.top .brand .right{margin-left:auto}
+.screen .dur{top:12px;right:12px;bottom:auto}                  /* video length moves to the top-right corner */
+.brandtag{position:absolute;z-index:3;left:14px;bottom:14px;display:flex;align-items:center;gap:7px;padding:6px 11px 6px 7px;border-radius:12px;
+  background:rgba(10,18,30,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:15px/1 Plate,Fira,sans-serif;letter-spacing:.01em;pointer-events:none}
+.brandtag i{width:20px;height:20px;border-radius:6px;background:var(--caution) url(icons/mark.svg) center/12px no-repeat;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+.cardacts{position:absolute;z-index:3;right:14px;bottom:14px;display:flex;gap:2px;padding:3px 5px;border-radius:999px;
+  background:rgba(10,18,30,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.cardacts .ib{width:40px;height:40px;color:#fff}
+.cardacts .ib.saved{color:var(--caution)}
+.screen.live-video .brandtag,.screen.live-video .cardacts{display:none}
+@media (max-width:360px){.brandtag{font-size:13px;padding:5px 9px 5px 6px}.brandtag i{width:18px;height:18px}}
+/* ---------- ads (only appear when the Control room's Ads switch is on) ---------- */
+.adcard{position:relative}
+.adcard .adpic{position:relative;flex:0 0 auto;aspect-ratio:16/10;margin:10px 10px 0;border-radius:15px;overflow:hidden;background:linear-gradient(135deg,var(--adc),color-mix(in srgb,var(--adc) 55%,#4fb3d9))}
+.adcard .adpic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.adcard .adbig{position:absolute;inset:0;display:grid;place-items:center}
+.adcard .adbig .adlogo{width:88px;height:88px;border-radius:22px;font-size:40px}
+.adtag{position:absolute;z-index:2;left:12px;top:12px;background:rgba(255,255,255,.94);color:#1e262c;font-size:12.5px;font-weight:700;padding:4px 9px;border-radius:7px}
+.adlogo{flex:none;width:26px;height:26px;border-radius:7px;background:var(--adc,#0d3b66);color:#fff;display:inline-grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;object-fit:contain}
+img.adlogo{background:#fff}
+.adcard .adb{flex:1;min-height:0;overflow-y:auto;padding:14px 20px 10px;display:flex;flex-direction:column;gap:8px}
+.adcard .adv{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;color:var(--steel)}
+.adcard h2{font-size:22px;line-height:1.25;margin:0;overflow-wrap:anywhere}
+.adcard .adb p{font-size:16px;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.adcard .adfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px 12px 18px;border-top:1px dashed var(--line)}
+.adcard .adfoot small{color:var(--steel);font-size:12.5px}
+.adcard .cta{flex:none;background:var(--adc);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:12px;text-decoration:none;white-space:nowrap}
+.adimgonly .adfill{display:block;position:absolute;inset:0;background:#000}
+.adimgonly .adfill img{width:100%;height:100%;object-fit:contain}
+.spons{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 18px;border-top:1px dashed var(--line);font-size:13px;font-weight:600;color:var(--steel);min-width:0}
+.spons span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.spons b{color:var(--ink)}
+.spons .adlogo{width:22px;height:22px;font-size:11px}
+.svisit{flex:none;color:#1b6aa5;font-weight:700;text-decoration:none}
+html[data-theme="dark"] .svisit{color:#7cc4ff}
+body.has-adbanner .slide{padding-bottom:calc(var(--safe-b) + var(--tab-h) + 76px)}
+.adbanner{position:fixed;z-index:19;left:12px;right:12px;bottom:calc(var(--safe-b) + var(--tab-h) + 8px);max-width:520px;margin:0 auto;height:58px;border-radius:14px;
+  background:linear-gradient(90deg,var(--adc),color-mix(in srgb,var(--adc) 70%,#4fb3d9));color:#fff;display:flex;align-items:center;gap:10px;padding:0 10px 0 12px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.adbanner .adlogo{width:34px;height:34px;border-radius:9px;background:#fff;color:var(--adc);font-size:15px}
+.adbanner>div{flex:1;min-width:0;line-height:1.2}.adbanner b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adbanner span{display:block;font-size:12px;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adbanner em{position:absolute;top:-8px;left:12px;font-style:normal;font-size:10.5px;font-weight:700;background:#1e262c;color:#fff;padding:2px 6px;border-radius:5px}
+.adbanner .bcta{flex:none;background:#fff;color:var(--adc);font-weight:700;font-size:13px;padding:8px 12px;border-radius:10px;text-decoration:none}
+.adbanner.adbimg{padding:0;overflow:visible;background:#000}.adbfill{display:block;width:100%;height:100%;border-radius:14px;overflow:hidden}.adbfill img{width:100%;height:100%;object-fit:cover}
+body.theater .adbanner{display:none}
+/* very short screens (phone held sideways): smaller ad picture, no bottom banner */
+@media (max-height:500px){
+  .adcard .adpic{aspect-ratio:auto;height:26%;min-height:56px;flex:none}
+  .adcard .adbig .adlogo{width:40px;height:40px;border-radius:11px;font-size:19px}
+  .adcard .adv{display:none}
+  .adcard .adb{padding-top:8px}.adcard h2{font-size:18px}.adcard .adb p{font-size:14px}
+  .adbanner{display:none}
+  body.has-adbanner .slide{padding-bottom:calc(var(--safe-b) + var(--tab-h) + 10px)}
+}
+@media (max-height:360px){.adcard .adpic{display:none}.adcard .adfoot{padding:6px 10px}.adcard .adfoot small{display:none}.adcard .cta{padding:7px 12px;font-size:13.5px;margin-left:auto}.adcard .adb{padding:8px 14px 4px}.adcard h2{font-size:16px}.adcard .adb p{display:none}}
+.adcard .adpic{max-height:46%}
+/* ---------- phone held sideways (short screen): slim bars, story card side by side ---------- */
+@media (max-height:500px) and (orientation:landscape){
+  :root{--top-h:54px;--tab-h:46px}
+  .top{display:flex;align-items:center;gap:10px;padding-top:calc(var(--safe-t) + 6px);padding-bottom:6px}
+  .top .brand{order:2;flex:none;margin:0}
+  .top .chips{order:1;flex:1;min-width:0;padding:0}
+  .tabs{padding-top:3px;padding-bottom:calc(var(--safe-b) + 3px)}
+  .tab{flex-direction:row;justify-content:center;gap:6px;padding:7px 0}
+  .slide{padding-top:calc(var(--safe-t) + var(--top-h));padding-bottom:calc(var(--safe-b) + var(--tab-h) + 8px)}
+  .slide:not(.brief):not(.end):not(.msg):not(.adslide) .card{max-width:860px;display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto}
+  .slide:not(.brief):not(.end):not(.msg):not(.adslide) .card .screen{grid-column:1;grid-row:1 / span 3;align-self:center;margin:8px}
+  .slide:not(.brief):not(.end):not(.msg):not(.adslide) .card .body{grid-column:2;grid-row:1;padding-top:10px}
+  .slide:not(.brief):not(.end):not(.msg):not(.adslide) .card .spons{grid-column:2;grid-row:2}
+  .slide:not(.brief):not(.end):not(.msg):not(.adslide) .card .foot{grid-column:2;grid-row:3}
+  .adslide .card,.brief .card{max-width:860px}
+}

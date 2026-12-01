@@ -13,6 +13,10 @@ on:
         description: "Send a test phone notification / email now"
         type: boolean
         default: false
+      remake_videos:
+        description: "Remake videos whose company colour changed (up to 30), even when only republishing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -48,14 +52,14 @@ jobs:
         run: npm ci
 
       - name: Install tools
-        if: ${{ !inputs.publish_only }}
+        if: ${{ !inputs.publish_only || inputs.remake_videos }}
         run: |
           pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -r scripts/requirements.txt
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Cache the free AI voice models
-        if: ${{ !inputs.publish_only }}
+        if: ${{ !inputs.publish_only || inputs.remake_videos }}
         uses: actions/cache@v4
         with:
           path: |
@@ -64,7 +68,7 @@ jobs:
           key: voices-chatterbox-turbo-kokoro-v1
 
       - name: Download voice model (first run only)
-        if: ${{ !inputs.publish_only }}
+        if: ${{ !inputs.publish_only || inputs.remake_videos }}
         run: |
           mkdir -p tts
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do
@@ -96,6 +100,10 @@ jobs:
       - name: Render AI anchor videos for new stories
         if: ${{ !inputs.publish_only }}
         run: python3 scripts/make_video.py --news public/news.json --out public/videos --missing --max "$MAX_VIDEOS_PER_RUN" --update-json
+
+      - name: Remake videos whose company colour changed
+        if: ${{ inputs.remake_videos && inputs.publish_only }}
+        run: python3 scripts/make_video.py --news public/news.json --out public/videos --missing --max 30 --update-json
 
       - name: Make vertical versions for Reels, TikTok and Shorts
         if: ${{ !inputs.publish_only && env.MAKE_VERTICAL == 'true' }}

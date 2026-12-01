@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "requireApproval": true,
+    "tz": "America/Toronto",
+    "channels": {
+      "linkedin": {
+        "on": true,
+        "times": [
+          "08:30",
+          "12:15"
+        ],
+        "tags": "#IndustrialAutomation #Manufacturing #PLC"
+      },
+      "instagram": {
+        "on": false,
+        "times": [
+          "11:30",
+          "19:00"
+        ],
+        "tags": "#automation #engineering #robotics #manufacturing #techzineer"
+      },
+      "facebook": {
+        "on": false,
+        "times": [
+          "13:00"
+        ],
+        "tags": "#Automation #Manufacturing"
+      },
+      "tiktok": {
+        "on": false,
+        "times": [
+          "18:30"
+        ],
+        "tags": "#automation #engineering #technews #robotics"
+      },
+      "youtube": {
+        "on": true,
+        "times": [
+          "17:00"
+        ],
+        "tags": "#Shorts #Automation #Engineering"
+      }
+    }
+  },
+  "posts": []
+}

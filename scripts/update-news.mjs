@@ -10,7 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { askAI, askJSON, aiAvailable, aiName } from "./ai.mjs";
 import Parser from "rss-parser";
-import { tintFor } from "./brands.mjs";
+import { tintFor, learnBrandColors } from "./brands.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const NEWS_FILE = process.env.NEWS_FILE || path.join(ROOT, "public", "news.json");
@@ -336,6 +336,9 @@ async function main() {
   await fs.writeFile(PENDING_FILE, JSON.stringify(pend, null, 2) + "\n");
 
   let all = [...approvedNow, ...toPublish, ...existing].filter(st => !blocked(bl, st)).sort((a, b) => dateOf(b) - dateOf(a));
+  if (aiAvailable()) await learnBrandColors([...all, ...pend.items].map(st => st.co), askJSON);   // every brand gets its own main colour
+  for (const st of pend.items) { const t = tintFor(st.co); if (t) st.tint = t; else delete st.tint; }
+  await fs.writeFile(PENDING_FILE, JSON.stringify(pend, null, 2) + "\n");
   for (const st of all) { const t = tintFor(st.co) || tintFor(String(st.src || "").split(/[\/|·]/)[0].trim()); if (t) st.tint = t; else delete st.tint; }   // company colours for cards and videos
   all = all.filter((n, i) => i < KEEP_MIN || dateOf(n) >= cutoff).slice(0, KEEP_MAX);
 

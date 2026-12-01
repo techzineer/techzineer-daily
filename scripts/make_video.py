@@ -269,17 +269,26 @@ def shadow(size, radius, blur=18, alpha=70, offset=10):
 
 _BRANDS = None
 def brand_tint(co):
-    """Company colours (light, dark) from brands.json; TechZineer colours when the company isn't listed."""
+    """Company's main brand colours (light, dark): brands.json, then data/brand-colors.json; TechZineer colours when unknown."""
     global _BRANDS
+    here = os.path.dirname(os.path.abspath(__file__))
     if _BRANDS is None:
-        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "brands.json")) as f: _BRANDS = json.load(f)
-    norm = lambda s: " ".join("".join(ch if ch.isalnum() else " " for ch in str(s or "").lower()).split())
+        with open(os.path.join(here, "brands.json"), encoding="utf-8") as f: _BRANDS = json.load(f)
+        try:
+            with open(os.path.join(here, "..", "data", "brand-colors.json"), encoding="utf-8") as f: _BRANDS["learned"] = json.load(f).get("brands", {})
+        except Exception: _BRANDS["learned"] = {}
+    import unicodedata
+    def norm(s):
+        s = "".join(ch for ch in unicodedata.normalize("NFD", str(s or "").lower()) if not unicodedata.combining(ch))
+        return " ".join("".join(ch if ch.isalnum() else " " for ch in s).split())
     c = norm(co)
     if c and c != "industry":
         for b in _BRANDS["brands"]:
-            for n in b["names"]:
-                x = norm(n)
-                if c == x or c.startswith(x + " "): return tuple(b["c"])
+            if any(norm(n) == c for n in b["names"]): return tuple(b["c"])
+        for n, t in _BRANDS["learned"].items():
+            if norm(n) == c: return tuple(t)
+        for b in _BRANDS["brands"]:
+            if any(c.startswith(norm(n) + " ") for n in b["names"]): return tuple(b["c"])
     return tuple(_BRANDS["default"])
 
 def category_art(cat, w, h, seed, grad=None):
@@ -327,21 +336,29 @@ def enclosure_background():
 def text_center(d, cx, y, txt, fnt, fill):
     w = d.textlength(txt, font=fnt); d.text((cx - w / 2, y), txt, font=fnt, fill=fill)
 
-def plate_img(text, fnt):
-    """Engraved metal nameplate with two screws."""
+def plate_img(text, fnt, hexcol=None):
+    """Nameplate with two screws, in the company's main brand colour (slate when unknown)."""
     tmp = ImageDraw.Draw(Image.new("RGB", (4, 4)))
     tw = int(tmp.textlength(text, font=fnt)); w, h = tw + 44, 34
+    if hexcol:
+        base = hexrgb(hexcol); top = tuple(min(255, int(v * 1.08 + 6)) for v in base); bot = tuple(int(v * .86) for v in base)
+        lin = [(v / 255) / 12.92 if v / 255 <= .03928 else ((v / 255 + .055) / 1.055) ** 2.4 for v in base]
+        L = .2126 * lin[0] + .7152 * lin[1] + .0722 * lin[2]
+        ink, shade = ((17, 17, 17), (255, 255, 255, 90)) if (L + .05) / .05 > 1.05 / (L + .05) else ((255, 255, 255), (0, 0, 0, 150))
+    else:
+        top, bot, ink, shade = (58, 69, 76), (37, 46, 52), (232, 236, 233), (0, 0, 0, 160)
     im = Image.new("RGBA", (w, h + 2), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 1, w - 1, h], radius=5, fill=(255, 255, 255, 255))
     grad = Image.new("RGBA", (w, h), (0, 0, 0, 0)); gd = ImageDraw.Draw(grad)
     for y in range(h):
-        k = y / h; c = tuple(int(a + (b - a) * k) for a, b in zip((58, 69, 76), (37, 46, 52)))
+        k = y / h; c = tuple(int(a + (b - a) * k) for a, b in zip(top, bot))
         gd.line([(0, y), (w, y)], fill=c + (255,))
     m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=5, fill=255)
     im.paste(grad, (0, 0), m)
+    screw = tuple(int(v * .55 + 70) for v in bot)
     for sx in (8, w - 12):
-        d.ellipse([sx, h / 2 - 2, sx + 5, h / 2 + 3], fill=(139, 150, 156))
-    d.text((22, 5), text, font=fnt, fill=(0, 0, 0, 160)); d.text((22, 6), text, font=fnt, fill=(232, 236, 233))
+        d.ellipse([sx, h / 2 - 2, sx + 5, h / 2 + 3], fill=screw)
+    d.text((22, 5), text, font=fnt, fill=shade); d.text((22, 6), text, font=fnt, fill=ink)
     return im
 
 def lamp_img(hexcol, on=True, size=18):
@@ -487,7 +504,7 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
     dd.text((48, 201), story["cat"], font=f_cat, fill=lamp_rgb)
     co = story.get("co") or ""
     if co and co != "Industry":
-        pl = plate_img(co, f_plate); door.alpha_composite(pl, (PW - 24 - pl.size[0], 198))
+        pl = plate_img(co, f_plate, tint[0] if brand_tint(co) != tuple(_BRANDS["default"]) else None); door.alpha_composite(pl, (PW - 24 - pl.size[0], 198))
     hl = wrap(dd, story["title"], f_head, PW - 52)[:4]
     hy = 248 + (3 - min(len(hl), 3)) * 0
     for i, line in enumerate(hl): dd.text((26, hy + i * 43), line, font=f_head, fill=SLATE)
@@ -681,13 +698,14 @@ def main():
     items = data["items"]
     titles = [x["title"] for x in items]
     todo = [x for x in items if (a.all or a.missing or (a.id and x["id"] in a.id))]
-    if a.missing: todo = [x for x in todo if not x.get("video")]
+    if a.missing:   # no video yet, or its video was made before the company's brand colour was known/changed
+        todo = [x for x in todo if not x.get("video")] + [x for x in todo if x.get("video") and x.get("videoTint") and x["videoTint"] != brand_tint(x.get("co"))[0]]
     todo = todo[:a.max]
     rel = os.path.relpath(a.out, os.path.dirname(os.path.abspath(a.news)))
     for s in todo:
         src = os.path.join(a.reuse_audio, s["id"] + ".mp4") if a.reuse_audio else None
         d = render(s, titles, a.out, audio_src=src)
-        s["video"] = f"{rel}/{s['id']}.mp4"; s["poster"] = f"{rel}/{s['id']}.jpg"; s["thumb"] = f"{rel}/{s['id']}-thumb.jpg"; s["videoDur"] = d
+        s["video"] = f"{rel}/{s['id']}.mp4"; s["poster"] = f"{rel}/{s['id']}.jpg"; s["thumb"] = f"{rel}/{s['id']}-thumb.jpg"; s["videoDur"] = d; s["videoTint"] = brand_tint(s.get("co"))[0]
         print(f"video  {d:>5}s  {s['id']}", flush=True)
         import gc; gc.collect()
         if a.update_json:

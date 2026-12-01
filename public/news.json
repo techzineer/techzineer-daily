@@ -20,7 +20,12 @@
       "thumb": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-thumb.jpg",
       "videoDur": 37.5,
       "vvideo": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.mp4",
-      "vposter": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.jpg"
+      "vposter": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.jpg",
+      "videoTint": "#f6c324",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "rockwell-automation-announces-acquisition-of-agilox",
@@ -43,9 +48,10 @@
       "video": "videos/rockwell-automation-announces-acquisition-of-agilox.mp4",
       "poster": "videos/rockwell-automation-announces-acquisition-of-agilox.jpg",
       "thumb": "videos/rockwell-automation-announces-acquisition-of-agilox-thumb.jpg",
-      "videoDur": 36.0,
+      "videoDur": 36,
       "vvideo": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.mp4",
-      "vposter": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.jpg"
+      "vposter": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.jpg",
+      "videoTint": "#b0213a"
     },
     {
       "id": "tesla-introduces-powercore-solution-designed-for-data-center-energy-ne",
@@ -67,7 +73,12 @@
       "thumb": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-thumb.jpg",
       "videoDur": 36.2,
       "vvideo": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.mp4",
-      "vposter": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.jpg"
+      "vposter": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.jpg",
+      "videoTint": "#f6c324",
+      "tint": [
+        "#e31937",
+        "#3d060e"
+      ]
     },
     {
       "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
@@ -88,7 +99,12 @@
       "thumb": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-thumb.jpg",
       "videoDur": 33.9,
       "vvideo": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-vertical.mp4",
-      "vposter": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-vertical.jpg"
+      "vposter": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-vertical.jpg",
+      "videoTint": "#f6c324",
+      "tint": [
+        "#fe5b1a",
+        "#441807"
+      ]
     },
     {
       "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
@@ -184,7 +200,11 @@
       "src": "Wisevoter",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEdhWEpUdDRON2lKeTNrLWxRVWsxWm5Valh0VzM1MFFoWFp5ZlBXcTJmZFVXNHBHanNuQzlmZlpSTms3MDN1U0lvX0FHX3ZUXzk2X05wOHlrTkNMZ1BsM1MwVkU1N0lmQ2NhYUdiMjVCOE5DWlVPaHJSZkFGZ1pESXpnWi1yS1ZIU3VqVVY4Z2U3N2dLeUd3cTU1Z3dZUQ?oc=5",
       "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z"
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#2a289d",
+        "#0b0a2a"
+      ]
     },
     {
       "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
@@ -222,7 +242,8 @@
       "thumb": "videos/tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf-thumb.jpg",
       "videoDur": 35.9,
       "vvideo": "videos/tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf-vertical.mp4",
-      "vposter": "videos/tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf-vertical.jpg"
+      "vposter": "videos/tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa",
@@ -244,7 +265,8 @@
       "thumb": "videos/new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa-thumb.jpg",
       "videoDur": 37.1,
       "vvideo": "videos/new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa-vertical.mp4",
-      "vposter": "videos/new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa-vertical.jpg"
+      "vposter": "videos/new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje",
@@ -266,7 +288,8 @@
       "thumb": "videos/pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje-thumb.jpg",
       "videoDur": 36.3,
       "vvideo": "videos/pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje-vertical.mp4",
-      "vposter": "videos/pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje-vertical.jpg"
+      "vposter": "videos/pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow",
@@ -288,7 +311,8 @@
       "thumb": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-thumb.jpg",
       "videoDur": 35.3,
       "vvideo": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.mp4",
-      "vposter": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.jpg"
+      "vposter": "videos/new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
@@ -310,7 +334,8 @@
       "thumb": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-thumb.jpg",
       "videoDur": 36.8,
       "vvideo": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.mp4",
-      "vposter": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.jpg"
+      "vposter": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026",
@@ -335,7 +360,8 @@
       "thumb": "videos/rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026-thumb.jpg",
       "videoDur": 35.2,
       "vvideo": "videos/rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026-vertical.mp4",
-      "vposter": "videos/rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026-vertical.jpg"
+      "vposter": "videos/rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026-vertical.jpg",
+      "videoTint": "#b0213a"
     },
     {
       "id": "new-150-megawatt-combustion-turbine-facility-approved-for-holyrood",
@@ -357,7 +383,8 @@
       "thumb": "videos/new-150-megawatt-combustion-turbine-facility-approved-for-holyrood-thumb.jpg",
       "videoDur": 37.5,
       "vvideo": "videos/new-150-megawatt-combustion-turbine-facility-approved-for-holyrood-vertical.mp4",
-      "vposter": "videos/new-150-megawatt-combustion-turbine-facility-approved-for-holyrood-vertical.jpg"
+      "vposter": "videos/new-150-megawatt-combustion-turbine-facility-approved-for-holyrood-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "spacex-links-colossus-2-to-tva-grid-via-500-kv-connection",
@@ -379,7 +406,8 @@
       "thumb": "videos/spacex-links-colossus-2-to-tva-grid-via-500-kv-connection-thumb.jpg",
       "videoDur": 38.2,
       "vvideo": "videos/spacex-links-colossus-2-to-tva-grid-via-500-kv-connection-vertical.mp4",
-      "vposter": "videos/spacex-links-colossus-2-to-tva-grid-via-500-kv-connection-vertical.jpg"
+      "vposter": "videos/spacex-links-colossus-2-to-tva-grid-via-500-kv-connection-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "cyberattack-targets-freezer-controls-and-locks-out-technical-personnel",
@@ -389,7 +417,7 @@
       "label": null,
       "region": "global",
       "title": "Cyberattack Targets Freezer Controls and Locks Out Technical Personnel",
-      "body": "Hackers successfully compromised freezer control systems, raising temperatures to 100\u00b0C. Following the temperature manipulation, the attackers prevented technicians from accessing the system to rectify the issue. This incident highlights a critical security breach where unauthorized users gained control over industrial thermal settings and administrative access.",
+      "body": "Hackers successfully compromised freezer control systems, raising temperatures to 100°C. Following the temperature manipulation, the attackers prevented technicians from accessing the system to rectify the issue. This incident highlights a critical security breach where unauthorized users gained control over industrial thermal settings and administrative access.",
       "why": "Demonstrates how OT cybersecurity breaches can cause physical damage and prevent emergency manual overrides.",
       "src": "GBHackers News",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NM01HMU9DczF4aU5zV3RyVWNuSHdXTkFkQzZwMWowck1sbmxab3JLRUZwc1NDQ1J2eko5RGZreWoyTVNVeVR5QmxJSVVKSl9ZTDJuNEhiUFIxMDBobUstdnhTc1BEcjgyeXNR0gFwQVVfeXFMUFdmZ3N0SkRTczNKUXZGdlNxd1p3OC0za0l1WDhLLTlTczJwNkZyMkV6d1luM1U5S1kwbVBFYXB5TlpzM0ZrLUpDbHdIYW52bXd5eTNTeE1adTZ4TzFONGJQeTloS0lWN21rdlFOS0VLYQ?oc=5",
@@ -400,7 +428,8 @@
       "thumb": "videos/cyberattack-targets-freezer-controls-and-locks-out-technical-personnel-thumb.jpg",
       "videoDur": 37.5,
       "vvideo": "videos/cyberattack-targets-freezer-controls-and-locks-out-technical-personnel-vertical.mp4",
-      "vposter": "videos/cyberattack-targets-freezer-controls-and-locks-out-technical-personnel-vertical.jpg"
+      "vposter": "videos/cyberattack-targets-freezer-controls-and-locks-out-technical-personnel-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "siemens-launches-its-first-global-university-based-power-academy-at-ne",
@@ -426,7 +455,8 @@
       "thumb": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-thumb.jpg",
       "videoDur": 33.9,
       "vvideo": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.mp4",
-      "vposter": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.jpg"
+      "vposter": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.jpg",
+      "videoTint": "#00a0a0"
     },
     {
       "id": "data-centers-can-support-communities-via-power-generation-and-heat-rec",
@@ -447,7 +477,8 @@
       "thumb": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-thumb.jpg",
       "videoDur": 38.1,
       "vvideo": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.mp4",
-      "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg"
+      "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
@@ -468,7 +499,8 @@
       "thumb": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-thumb.jpg",
       "videoDur": 38.3,
       "vvideo": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.mp4",
-      "vposter": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.jpg"
+      "vposter": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "states-targeting-massive-energy-storage-growth-for-continuous-power-av",
@@ -489,7 +521,8 @@
       "thumb": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-thumb.jpg",
       "videoDur": 35.8,
       "vvideo": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.mp4",
-      "vposter": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.jpg"
+      "vposter": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
@@ -511,7 +544,8 @@
       "thumb": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-thumb.jpg",
       "videoDur": 38.6,
       "vvideo": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.mp4",
-      "vposter": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.jpg"
+      "vposter": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
@@ -533,7 +567,12 @@
       "thumb": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-thumb.jpg",
       "videoDur": 38.5,
       "vvideo": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-vertical.mp4",
-      "vposter": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-vertical.jpg"
+      "vposter": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-vertical.jpg",
+      "videoTint": "#f6c324",
+      "tint": [
+        "#1428a0",
+        "#050a2b"
+      ]
     },
     {
       "id": "nigeria-launches-3mw-solar-facility-at-abia-state-university",
@@ -555,7 +594,8 @@
       "thumb": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-thumb.jpg",
       "videoDur": 37,
       "vvideo": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.mp4",
-      "vposter": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.jpg"
+      "vposter": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -577,7 +617,8 @@
       "thumb": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-thumb.jpg",
       "videoDur": 39,
       "vvideo": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.mp4",
-      "vposter": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.jpg"
+      "vposter": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -599,17 +640,18 @@
       "thumb": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-thumb.jpg",
       "videoDur": 38.5,
       "vvideo": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.mp4",
-      "vposter": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.jpg"
+      "vposter": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.jpg",
+      "videoTint": "#f6c324"
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
       "cat": "Electrical & Power",
-      "co": "W\u00e4rtsil\u00e4",
+      "co": "Wärtsilä",
       "date": "2026-11-29T02:42:57.000Z",
       "label": null,
       "region": "global",
-      "title": "W\u00e4rtsil\u00e4 gas engines may reduce data center power plant water consumption significantly",
-      "body": "W\u00e4rtsil\u00e4 reports that utilizing gas engines could decrease water usage in data center power plants by 99.97 percent. This technology aims to address resource consumption within the energy infrastructure supporting large-scale computing facilities. The development focuses on improving the efficiency of water management for power generation in the data center sector.",
+      "title": "Wärtsilä gas engines may reduce data center power plant water consumption significantly",
+      "body": "Wärtsilä reports that utilizing gas engines could decrease water usage in data center power plants by 99.97 percent. This technology aims to address resource consumption within the energy infrastructure supporting large-scale computing facilities. The development focuses on improving the efficiency of water management for power generation in the data center sector.",
       "why": "Data center power infrastructure is a growing sector for electrical contractors and power engineers.",
       "src": "XenoSpectrum",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMjBHWkUwUlNzOTZYMlZrV1dPSVlxcFhCMXRQUjBkbnBxU1lZNUZ2LWhNOFUyX28tbTFZLS02MkhtTzY1MTZqTEswTUpwOGphTWFZQ3dSSS1hS2RTM1NmVmJMTVFzZHlxM1JZ?oc=5",
@@ -620,7 +662,12 @@
       "thumb": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-thumb.jpg",
       "videoDur": 36.7,
       "vvideo": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.mp4",
-      "vposter": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.jpg"
+      "vposter": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.jpg",
+      "videoTint": "#f6c324",
+      "tint": [
+        "#ff7300",
+        "#441f00"
+      ]
     },
     {
       "id": "south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
@@ -835,7 +882,7 @@
       "region": "in",
       "country": "IN",
       "title": "Telangana Requests Massive RDSS Funding and Energy Storage Assistance",
-      "body": "The state of Telangana is seeking approval for \u20b925,096 crore under the RDSS scheme. Additionally, the regional government is requesting central assistance to develop various energy storage projects. These initiatives aim to bolster the local power infrastructure and enhance grid stability through significant financial investment and new storage technologies.",
+      "body": "The state of Telangana is seeking approval for ₹25,096 crore under the RDSS scheme. Additionally, the regional government is requesting central assistance to develop various energy storage projects. These initiatives aim to bolster the local power infrastructure and enhance grid stability through significant financial investment and new storage technologies.",
       "why": "Large-scale grid upgrades and energy storage projects create significant opportunities for electrical contractors and infrastructure specialists.",
       "src": "Munsif News 24x7",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DYzZZa2dTRy13RVFNWmRXVWx3eXVRbjN5T0hqYWpmYUVjaG5xNXhaYTBHMHA5YVp4alplRVpBbHlGUFlfTjk5bTQ5VHR4NU9iYTdndkw4NXRNMElmSWFlX2N5cjlIMlRRcEVubWwzeF9jZEZ3b0E?oc=5",
@@ -966,7 +1013,11 @@
       "src": "Canadian Manufacturing",
       "url": "https://www.canadianmanufacturing.com/environment-and-safety/hpq-secures-conditional-purchase-reservation-for-500-additional-endura-minimax-power-systems-323099/",
       "image": "https://www.canadianmanufacturing.com/wp-content/uploads/2026/11/hpq-endura-starlink-mini-battery-specifications-eng.png",
-      "addedAt": "2026-11-29T23:44:00.904Z"
+      "addedAt": "2026-11-29T23:44:00.904Z",
+      "tint": [
+        "#0096d6",
+        "#002839"
+      ]
     },
     {
       "id": "kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr",
@@ -992,10 +1043,10 @@
       "cat": "Events",
       "co": "Industry",
       "date": null,
-      "label": "Upcoming \u00b7 Nov 24\u201326",
-      "title": "Coming up: SPS 2026 in Nuremberg, Nov 24\u201326",
-      "body": "SPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24\u201326 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.",
-      "why": "Next week's headlines \u2014 good time to prep content or customer talking points.",
+      "label": "Upcoming · Nov 24–26",
+      "title": "Coming up: SPS 2026 in Nuremberg, Nov 24–26",
+      "body": "SPS (Smart Production Solutions), Europe's major automation trade fair, runs November 24–26 in Nuremberg, Germany. Siemens will be in Hall 11 under the banner 'Let's automate automation,' and most major PLC, drive and sensor makers traditionally time product news around the show. Last year Siemens used SPS to launch TIA Portal V21, so watch for engineering-software announcements again.",
+      "why": "Next week's headlines — good time to prep content or customer talking points.",
       "src": "Siemens",
       "url": "https://www.siemens.com/global/en/company/fairs-events/fairs/sps-fair.html",
       "image": null,
@@ -1013,7 +1064,7 @@
       "date": null,
       "label": "Now available",
       "title": "Siemens' Eigen Engineering Agent now open to 600,000+ TIA Portal users",
-      "body": "Siemens' Eigen Engineering Agent is now generally available. Unlike AI that only suggests code, it plans, writes, configures and validates automation engineering tasks end-to-end inside TIA Portal, using the full project context. Engineers can describe a machine in plain language \u2014 its stations, devices and behaviour \u2014 and the agent generates a complete project following Siemens' best-practice framework.",
+      "body": "Siemens' Eigen Engineering Agent is now generally available. Unlike AI that only suggests code, it plans, writes, configures and validates automation engineering tasks end-to-end inside TIA Portal, using the full project context. Engineers can describe a machine in plain language — its stations, devices and behaviour — and the agent generates a complete project following Siemens' best-practice framework.",
       "why": "AI that writes PLC projects is here. Expect Schneider and Rockwell to answer fast.",
       "src": "Siemens",
       "url": "https://www.siemens.com/history/en/news/1181_rabe.htm",
@@ -1049,7 +1100,7 @@
       "label": "Nov 2026",
       "title": "New OT threat report: hackers directly targeted US water control systems",
       "body": "Trellix's November 2026 OT Threat Report, covering April to September, says the most serious development was government-confirmed activity directly against control systems in the US water and wastewater sector. It also documents a destructive IT/OT sabotage attack on a food-production plant in May that manipulated refrigeration. Compromised remote-access appliances remain a major risk at the IT/OT boundary.",
-      "why": "Remote access to drives and PLCs is a real attack path \u2014 a strong selling point for secure gateways.",
+      "why": "Remote access to drives and PLCs is a real attack path — a strong selling point for secure gateways.",
       "src": "Trellix",
       "url": "https://trellix.com/advanced-research-center/threat-reports/ot-threat-report-nov-2026/",
       "image": null,
@@ -1063,8 +1114,8 @@
       "co": "Schneider",
       "date": null,
       "label": "Oct 2026",
-      "title": "Schneider Q3 revenue jumps 17% to \u20ac11.5B; guidance raised again",
-      "body": "Schneider Electric posted third-quarter revenue of \u20ac11.5 billion, up about 17% organically, and reported a record order backlog. CEO Olivier Blum said industrial automation kept solid momentum, while data-centre demand grew at a triple-digit rate. The company lifted its 2026 adjusted EBITA organic growth target to 18\u201321%, up from 14\u201319%.",
+      "title": "Schneider Q3 revenue jumps 17% to €11.5B; guidance raised again",
+      "body": "Schneider Electric posted third-quarter revenue of €11.5 billion, up about 17% organically, and reported a record order backlog. CEO Olivier Blum said industrial automation kept solid momentum, while data-centre demand grew at a triple-digit rate. The company lifted its 2026 adjusted EBITA organic growth target to 18–21%, up from 14–19%.",
       "why": "Strong demand = watch lead times on UPS, switchgear and data-centre gear.",
       "src": "AWP / Alliance News",
       "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/schneider-ups-guidance-quarterly-revenue-jumps-17",
@@ -1083,8 +1134,8 @@
       "date": null,
       "label": "Recent",
       "title": "ABB Robotics and NVIDIA map out how 'physical AI' will change factories",
-      "body": "ABB Robotics and NVIDIA released a white paper on physical AI in manufacturing, building on their partnership to put NVIDIA Omniverse libraries inside ABB's RobotStudio. The goal is physically accurate simulation and synthetic data so robots trained virtually work on the real line \u2014 ABB claims up to 99% accuracy. The tools are rolling out to RobotStudio's 60,000+ users.",
-      "why": "'Physical AI' is 2026's robotics buzzword \u2014 great explainer-video topic.",
+      "body": "ABB Robotics and NVIDIA released a white paper on physical AI in manufacturing, building on their partnership to put NVIDIA Omniverse libraries inside ABB's RobotStudio. The goal is physically accurate simulation and synthetic data so robots trained virtually work on the real line — ABB claims up to 99% accuracy. The tools are rolling out to RobotStudio's 60,000+ users.",
+      "why": "'Physical AI' is 2026's robotics buzzword — great explainer-video topic.",
       "src": "ABB",
       "url": "https://www.abb.com/global/en/news/137409/abb-robotics-and-nvidia-white-paper-defines-transformative-impact-of-physical-ai-on-manufacturing",
       "image": null,
@@ -1121,8 +1172,8 @@
       "date": "2026-11-16",
       "label": null,
       "title": "Rockwell opens Automation Fair 2026 in Boston with 15,000 attendees",
-      "body": "Rockwell Automation kicked off Automation Fair 2026 in Boston, running November 16\u201319 with around 15,000 people expected. The theme is the 'Future of Industrial Operations' \u2014 plants that are smarter, more adaptable and more autonomous. Rockwell and its PartnerNetwork members are running live demos, technical sessions and an expo floor covering AI, software, cybersecurity and smart manufacturing.",
-      "why": "Biggest North American automation show of the year \u2014 expect new product launches to hit distributor catalogs soon.",
+      "body": "Rockwell Automation kicked off Automation Fair 2026 in Boston, running November 16–19 with around 15,000 people expected. The theme is the 'Future of Industrial Operations' — plants that are smarter, more adaptable and more autonomous. Rockwell and its PartnerNetwork members are running live demos, technical sessions and an expo floor covering AI, software, cybersecurity and smart manufacturing.",
+      "why": "Biggest North American automation show of the year — expect new product launches to hit distributor catalogs soon.",
       "src": "Rockwell Automation",
       "url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/rockwell-automation-brings-the-future-into-focus-at-automation-f.html",
       "image": null,

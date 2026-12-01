@@ -16,7 +16,11 @@
       "addedAt": "2026-12-01T02:55:10.885Z",
       "score": 9,
       "status": "waiting",
-      "foundAt": "2026-12-01T02:54:48.735Z"
+      "foundAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#3dcd58",
+        "#0b4f1f"
+      ]
     },
     {
       "id": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
@@ -34,7 +38,11 @@
       "addedAt": "2026-12-01T02:55:23.586Z",
       "score": 8,
       "status": "waiting",
-      "foundAt": "2026-12-01T02:54:48.735Z"
+      "foundAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#00a0a0",
+        "#003c40"
+      ]
     },
     {
       "id": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",

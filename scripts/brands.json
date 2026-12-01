@@ -1,32 +1,721 @@
 {
-  "_help": "Company colours used behind video reports, app cards and website cards. Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. Stories with no match use the TechZineer colours.",
-  "default": ["#f6c324", "#1e262c"],
-  "brands": [
-    {"names": ["Schneider", "Schneider Electric"], "c": ["#3dcd58", "#0b4f1f"]},
-    {"names": ["Siemens", "Siemens Digital Industries"], "c": ["#00a0a0", "#003c40"]},
-    {"names": ["Rockwell", "Rockwell Automation", "Allen-Bradley"], "c": ["#b0213a", "#3b0812"]},
-    {"names": ["ABB"], "c": ["#ff2a2a", "#4d0005"]},
-    {"names": ["Mitsubishi", "Mitsubishi Electric"], "c": ["#e60012", "#4a0006"]},
-    {"names": ["Emerson"], "c": ["#1f6fc0", "#001f3d"]},
-    {"names": ["Honeywell"], "c": ["#ee3124", "#4f0f0b"]},
-    {"names": ["Omron"], "c": ["#1a73c9", "#00264d"]},
-    {"names": ["Yokogawa"], "c": ["#1666b0", "#002244"]},
-    {"names": ["Eaton"], "c": ["#1a6fc4", "#002a52"]},
-    {"names": ["Danfoss"], "c": ["#e2000f", "#4d0005"]},
-    {"names": ["Beckhoff"], "c": ["#ef1c25", "#50080b"]},
-    {"names": ["Phoenix Contact"], "c": ["#00a3ad", "#003c40"]},
-    {"names": ["Bosch", "Bosch Rexroth", "Rexroth"], "c": ["#ea0016", "#4d0007"]},
-    {"names": ["Fanuc"], "c": ["#ffd100", "#5a4700"]},
-    {"names": ["Yaskawa"], "c": ["#1a74c4", "#002849"]},
-    {"names": ["KUKA"], "c": ["#ff6a13", "#5c2000"]},
-    {"names": ["Festo"], "c": ["#0091dc", "#003352"]},
-    {"names": ["SICK"], "c": ["#007fc3", "#002d47"]},
-    {"names": ["Hitachi"], "c": ["#e60027", "#4a000d"]},
-    {"names": ["Nvidia", "NVIDIA"], "c": ["#76b900", "#253a00"]},
-    {"names": ["Universal Robots", "Teradyne"], "c": ["#29a3d6", "#0a3a4f"]},
-    {"names": ["GE Vernova", "GE"], "c": ["#005e60", "#00292a"]},
-    {"names": ["Microsoft"], "c": ["#2b88d8", "#0a2a45"]},
-    {"names": ["AVEVA"], "c": ["#6c3fc4", "#24124a"]},
-    {"names": ["Hexagon"], "c": ["#1aa0e0", "#073b52"]}
-  ]
+ "_help": "Company colours used behind video reports, app cards and website cards: always the company's main (primary) brand colour. Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. Companies not listed here get their main colour looked up automatically by the robot and saved in data/brand-colors.json.",
+ "default": [
+  "#f6c324",
+  "#1e262c"
+ ],
+ "brands": [
+  {
+   "names": [
+    "Schneider",
+    "Schneider Electric"
+   ],
+   "c": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
+   "names": [
+    "Siemens",
+    "Siemens Digital Industries"
+   ],
+   "c": [
+    "#00a0a0",
+    "#003c40"
+   ]
+  },
+  {
+   "names": [
+    "Rockwell",
+    "Rockwell Automation",
+    "Allen-Bradley"
+   ],
+   "c": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "names": [
+    "ABB"
+   ],
+   "c": [
+    "#ff2a2a",
+    "#4d0005"
+   ]
+  },
+  {
+   "names": [
+    "Mitsubishi",
+    "Mitsubishi Electric"
+   ],
+   "c": [
+    "#e60012",
+    "#4a0006"
+   ]
+  },
+  {
+   "names": [
+    "Emerson"
+   ],
+   "c": [
+    "#1f6fc0",
+    "#001f3d"
+   ]
+  },
+  {
+   "names": [
+    "Honeywell"
+   ],
+   "c": [
+    "#ee3124",
+    "#4f0f0b"
+   ]
+  },
+  {
+   "names": [
+    "Omron"
+   ],
+   "c": [
+    "#1a73c9",
+    "#00264d"
+   ]
+  },
+  {
+   "names": [
+    "Yokogawa"
+   ],
+   "c": [
+    "#1666b0",
+    "#002244"
+   ]
+  },
+  {
+   "names": [
+    "Eaton"
+   ],
+   "c": [
+    "#1a6fc4",
+    "#002a52"
+   ]
+  },
+  {
+   "names": [
+    "Danfoss"
+   ],
+   "c": [
+    "#e2000f",
+    "#4d0005"
+   ]
+  },
+  {
+   "names": [
+    "Beckhoff"
+   ],
+   "c": [
+    "#ef1c25",
+    "#50080b"
+   ]
+  },
+  {
+   "names": [
+    "Phoenix Contact"
+   ],
+   "c": [
+    "#00a3ad",
+    "#003c40"
+   ]
+  },
+  {
+   "names": [
+    "Bosch",
+    "Bosch Rexroth",
+    "Rexroth"
+   ],
+   "c": [
+    "#ea0016",
+    "#4d0007"
+   ]
+  },
+  {
+   "names": [
+    "Fanuc"
+   ],
+   "c": [
+    "#ffd100",
+    "#5a4700"
+   ]
+  },
+  {
+   "names": [
+    "Yaskawa"
+   ],
+   "c": [
+    "#1a74c4",
+    "#002849"
+   ]
+  },
+  {
+   "names": [
+    "KUKA"
+   ],
+   "c": [
+    "#ff6a13",
+    "#5c2000"
+   ]
+  },
+  {
+   "names": [
+    "Festo"
+   ],
+   "c": [
+    "#0091dc",
+    "#003352"
+   ]
+  },
+  {
+   "names": [
+    "SICK"
+   ],
+   "c": [
+    "#007fc3",
+    "#002d47"
+   ]
+  },
+  {
+   "names": [
+    "Hitachi"
+   ],
+   "c": [
+    "#e60027",
+    "#4a000d"
+   ]
+  },
+  {
+   "names": [
+    "Nvidia",
+    "NVIDIA"
+   ],
+   "c": [
+    "#76b900",
+    "#253a00"
+   ]
+  },
+  {
+   "names": [
+    "Universal Robots",
+    "Teradyne"
+   ],
+   "c": [
+    "#29a3d6",
+    "#0a3a4f"
+   ]
+  },
+  {
+   "names": [
+    "GE Vernova",
+    "GE"
+   ],
+   "c": [
+    "#005e60",
+    "#00292a"
+   ]
+  },
+  {
+   "names": [
+    "Microsoft"
+   ],
+   "c": [
+    "#2b88d8",
+    "#0a2a45"
+   ]
+  },
+  {
+   "names": [
+    "AVEVA"
+   ],
+   "c": [
+    "#6c3fc4",
+    "#24124a"
+   ]
+  },
+  {
+   "names": [
+    "Hexagon"
+   ],
+   "c": [
+    "#1aa0e0",
+    "#073b52"
+   ]
+  },
+  {
+   "names": [
+    "Pepperl+Fuchs",
+    "Pepperl Fuchs",
+    "P+F"
+   ],
+   "c": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "names": [
+    "Siemens Energy"
+   ],
+   "c": [
+    "#641e8c",
+    "#1b0825"
+   ]
+  },
+  {
+   "names": [
+    "Tesla"
+   ],
+   "c": [
+    "#e31937",
+    "#3d060e"
+   ]
+  },
+  {
+   "names": [
+    "Vertiv"
+   ],
+   "c": [
+    "#fe5b1a",
+    "#441807"
+   ]
+  },
+  {
+   "names": [
+    "Samsung"
+   ],
+   "c": [
+    "#1428a0",
+    "#050a2b"
+   ]
+  },
+  {
+   "names": [
+    "Renesas"
+   ],
+   "c": [
+    "#2a289d",
+    "#0b0a2a"
+   ]
+  },
+  {
+   "names": [
+    "Wärtsilä",
+    "Wartsila"
+   ],
+   "c": [
+    "#ff7300",
+    "#441f00"
+   ]
+  },
+  {
+   "names": [
+    "Weidmüller",
+    "Weidmuller"
+   ],
+   "c": [
+    "#f39200",
+    "#412700"
+   ]
+  },
+  {
+   "names": [
+    "WAGO"
+   ],
+   "c": [
+    "#6ec800",
+    "#1d3600"
+   ]
+  },
+  {
+   "names": [
+    "Turck"
+   ],
+   "c": [
+    "#f9b000",
+    "#432f00"
+   ]
+  },
+  {
+   "names": [
+    "Banner Engineering",
+    "Banner"
+   ],
+   "c": [
+    "#ffcc00",
+    "#443700"
+   ]
+  },
+  {
+   "names": [
+    "Endress+Hauser",
+    "Endress Hauser"
+   ],
+   "c": [
+    "#0070b8",
+    "#001e31"
+   ]
+  },
+  {
+   "names": [
+    "SEW-Eurodrive",
+    "SEW Eurodrive",
+    "SEW"
+   ],
+   "c": [
+    "#d6001c",
+    "#390007"
+   ]
+  },
+  {
+   "names": [
+    "Rittal"
+   ],
+   "c": [
+    "#e2001a",
+    "#3d0007"
+   ]
+  },
+  {
+   "names": [
+    "Legrand"
+   ],
+   "c": [
+    "#e2001a",
+    "#3d0007"
+   ]
+  },
+  {
+   "names": [
+    "Littelfuse"
+   ],
+   "c": [
+    "#00a24f",
+    "#002b15"
+   ]
+  },
+  {
+   "names": [
+    "Fluke"
+   ],
+   "c": [
+    "#ffc20e",
+    "#443403"
+   ]
+  },
+  {
+   "names": [
+    "Moxa"
+   ],
+   "c": [
+    "#008787",
+    "#002424"
+   ]
+  },
+  {
+   "names": [
+    "Advantech"
+   ],
+   "c": [
+    "#003d7c",
+    "#001021"
+   ]
+  },
+  {
+   "names": [
+    "Cisco"
+   ],
+   "c": [
+    "#049fd9",
+    "#012a3a"
+   ]
+  },
+  {
+   "names": [
+    "Intel"
+   ],
+   "c": [
+    "#0071c5",
+    "#001e35"
+   ]
+  },
+  {
+   "names": [
+    "AMD"
+   ],
+   "c": [
+    "#ed1c24",
+    "#3f0709"
+   ]
+  },
+  {
+   "names": [
+    "Google",
+    "Alphabet"
+   ],
+   "c": [
+    "#4285f4",
+    "#112341"
+   ]
+  },
+  {
+   "names": [
+    "AWS",
+    "Amazon"
+   ],
+   "c": [
+    "#ff9900",
+    "#442900"
+   ]
+  },
+  {
+   "names": [
+    "IBM"
+   ],
+   "c": [
+    "#0f62fe",
+    "#041a44"
+   ]
+  },
+  {
+   "names": [
+    "Dell"
+   ],
+   "c": [
+    "#007db8",
+    "#002131"
+   ]
+  },
+  {
+   "names": [
+    "HPE",
+    "Hewlett Packard Enterprise"
+   ],
+   "c": [
+    "#01a982",
+    "#002d23"
+   ]
+  },
+  {
+   "names": [
+    "HP",
+    "HPQ"
+   ],
+   "c": [
+    "#0096d6",
+    "#002839"
+   ]
+  },
+  {
+   "names": [
+    "SAP"
+   ],
+   "c": [
+    "#0faaff",
+    "#042d44"
+   ]
+  },
+  {
+   "names": [
+    "Oracle"
+   ],
+   "c": [
+    "#c74634",
+    "#35120e"
+   ]
+  },
+  {
+   "names": [
+    "Toshiba"
+   ],
+   "c": [
+    "#e60012",
+    "#3e0004"
+   ]
+  },
+  {
+   "names": [
+    "Panasonic"
+   ],
+   "c": [
+    "#0041c0",
+    "#001133"
+   ]
+  },
+  {
+   "names": [
+    "Delta Electronics",
+    "Delta"
+   ],
+   "c": [
+    "#00a0e9",
+    "#002b3e"
+   ]
+  },
+  {
+   "names": [
+    "Hyundai"
+   ],
+   "c": [
+    "#002c5f",
+    "#000b19"
+   ]
+  },
+  {
+   "names": [
+    "LG",
+    "LG Electronics"
+   ],
+   "c": [
+    "#a50034",
+    "#2c000e"
+   ]
+  },
+  {
+   "names": [
+    "Carrier"
+   ],
+   "c": [
+    "#0033a0",
+    "#000d2b"
+   ]
+  },
+  {
+   "names": [
+    "Daikin"
+   ],
+   "c": [
+    "#0097e0",
+    "#00283c"
+   ]
+  },
+  {
+   "names": [
+    "Caterpillar"
+   ],
+   "c": [
+    "#ffcd11",
+    "#443704"
+   ]
+  },
+  {
+   "names": [
+    "Cummins"
+   ],
+   "c": [
+    "#da291c",
+    "#3a0b07"
+   ]
+  },
+  {
+   "names": [
+    "Volvo"
+   ],
+   "c": [
+    "#003057",
+    "#000c17"
+   ]
+  },
+  {
+   "names": [
+    "Dassault Systèmes",
+    "Dassault Systemes",
+    "Dassault"
+   ],
+   "c": [
+    "#005386",
+    "#001624"
+   ]
+  },
+  {
+   "names": [
+    "PTC"
+   ],
+   "c": [
+    "#5bb73b",
+    "#18310f"
+   ]
+  },
+  {
+   "names": [
+    "Ansys"
+   ],
+   "c": [
+    "#ffb71b",
+    "#443107"
+   ]
+  },
+  {
+   "names": [
+    "Inductive Automation",
+    "Ignition"
+   ],
+   "c": [
+    "#f37021",
+    "#411e08"
+   ]
+  },
+  {
+   "names": [
+    "Red Lion"
+   ],
+   "c": [
+    "#e31b23",
+    "#3d0709"
+   ]
+  },
+  {
+   "names": [
+    "Parker Hannifin",
+    "Parker"
+   ],
+   "c": [
+    "#ffb91d",
+    "#443107"
+   ]
+  },
+  {
+   "names": [
+    "SMC"
+   ],
+   "c": [
+    "#0055a2",
+    "#00162b"
+   ]
+  },
+  {
+   "names": [
+    "WEG"
+   ],
+   "c": [
+    "#00579d",
+    "#00172a"
+   ]
+  },
+  {
+   "names": [
+    "nVent"
+   ],
+   "c": [
+    "#c4262e",
+    "#340a0c"
+   ]
+  },
+  {
+   "names": [
+    "LAPP"
+   ],
+   "c": [
+    "#f39200",
+    "#412700"
+   ]
+  }
+ ]
 }

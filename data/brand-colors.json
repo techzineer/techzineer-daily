@@ -92,6 +92,22 @@
   "Peninsula Energy": [
    "#004a99",
    "#001429"
+  ],
+  "DTE Energy": [
+   "#005a8b",
+   "#001826"
+  ],
+  "Consumers Energy": [
+   "#005a8b",
+   "#001826"
+  ],
+  "EDF": [
+   "#0072bc",
+   "#001f33"
+  ],
+  "Electrify America": [
+   "#00ff00",
+   "#004500"
   ]
  }
 }

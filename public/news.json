@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:25:09.074Z",
+  "updatedAt": "2026-12-01T17:12:44.782Z",
   "items": [
     {
       "id": "new-profinet-interface-available-for-psenscan-systems",
@@ -71,7 +71,13 @@
         "#3dcd58",
         "#0b4f1f"
       ],
-      "videoTint": "#3dcd58"
+      "videoTint": "#3dcd58",
+      "video": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.mp4",
+      "poster": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.jpg",
+      "thumb": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--thumb.jpg",
+      "videoDur": 34.5,
+      "vvideo": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.mp4",
+      "vposter": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.jpg"
     },
     {
       "id": "rockwell-automation-announces-acquisition-of-agilox",

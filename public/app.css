@@ -357,3 +357,8 @@ html[data-theme="dark"] .evw{color:#f2c45a}
 .lnt{font-size:12.5px;font-weight:700;color:var(--steel,#5d6970);margin-top:8px}
 .ln h5{font-size:16.5px;line-height:1.3;margin-top:2px}
 .lna{font-size:14.5px;color:var(--steel,#5d6970);margin-top:4px;line-height:1.45}
+/* the card text only scrolls up and down; a long company/source label shortens with "…" instead of widening the card */
+.body{overflow-x:hidden;touch-action:pan-y}
+.tagline{overflow:hidden}
+.tagline .plate{min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
+.body h2,.body p{overflow-wrap:anywhere}

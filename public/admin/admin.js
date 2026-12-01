@@ -129,7 +129,7 @@ function normalise() {
 async function load() {
   try {
     if (conn) {
-      $("connText").textContent = conn.repo; $("connLamp").className = "lamp on";
+      $("connText").textContent = "Website"; $("connectBtn").title = "Connected to " + conn.repo; $("connLamp").className = "lamp on";
       const ev = await readFile("public/events.json", { items: [] }); events = ev.json;
       const [n, b, s, i, st, c, f, sx] = await Promise.all([
         readFile("public/news.json"), readFile("public/blocklist.json", {}), readFile("data/social.json", {}),
@@ -154,7 +154,7 @@ async function load() {
       await loadNewsPending(); await loadStudio();
       const demoPending = await getJSON("demo/events-pending.json", { items: [] });
       events.items = [...(events.items || []), ...(demoPending.items || []).filter(x => !(events.items || []).some(y => y.id === x.id))];
-      notice("<b>Demo mode</b> with sample posts. Changes show here but aren't saved. Tap <b>Demo mode</b> at the top to connect your GitHub project.", "");
+      notice("<b>Demo mode</b> with sample posts. Changes show here but aren't saved. Tap <b>Demo mode</b> at the top to connect the website.", "");
     }
   } catch (e) {
     notice(`Couldn't load: ${esc(e.message)}. Check the repository name, branch and access key.`, "err");
@@ -170,7 +170,7 @@ window.addEventListener("hashchange", () => { if (location.hash === "#news") go(
 function renderNavCounts() {
   const n = pending().length; $("nApprove").textContent = n || "";
   $("nNews").textContent = reviewOn() ? (waitingNews().length || "") : "";
-  const ne = (events.items || []).filter(x => x.status === "pending").length; $("nEvents").textContent = ne || ""; $("nStories").textContent = news.items.length || ""; $("nSources").textContent = trialsReady() || ""; $("nLearn").textContent = (learnAdmin.items || []).filter(it => learnState(it) === "processing").length || "";
+  const ne = (events.items || []).filter(x => x.status === "pending").length; $("nEvents").textContent = ne || ""; $("nStories").textContent = news.items.length || ""; $("nSources").textContent = trialsReady() || ""; $("nLearn").textContent = (learnAdmin.items || []).filter(it => learnState(it) === "processing").length || ""; moreBadge();
 }
 function renderView() {
   ({ studio: () => renderStudio(), news: () => renderNews(), learn: () => renderLearn(), sources: () => renderSources(), events: () => renderEvents(), overview: renderOverview, approvals: renderInbox, calendar: renderWeek, analytics: () => renderAnalytics(), controls: () => renderControls(), channels: renderChannels, stories: renderStories, rules: renderRules, log: renderLog })[view]();
@@ -179,6 +179,7 @@ function go(v) {
   view = v;
   document.querySelectorAll(".nav [data-view]").forEach(b => { b.classList.toggle("on", b.dataset.view === v); b.setAttribute("aria-selected", b.dataset.view === v); });
   document.querySelectorAll(".view").forEach(s => s.hidden = s.id !== "view-" + v);
+  $("moreBtn").classList.toggle("on", !!$("morePanel").querySelector(`[data-view="${v}"]`)); closeMore();
   renderView(); window.scrollTo({ top: 0 });
 }
 
@@ -195,7 +196,7 @@ function alarms() {
   const nl = learnFailedCount(); if (nl) list.push({ lvl: "red", text: `${nl} lesson video${nl > 1 ? "s" : ""} couldn't be processed`, go: "learn" });
   const ns = trialsReady(); if (ns) list.push({ lvl: "amber", text: `${ns} new source${ns > 1 ? "s" : ""} ready for your review`, go: "sources" });
   const nf = sourcesFailing(); if (nf) list.push({ lvl: "amber", text: `${nf} news source${nf > 1 ? "s" : ""} not working`, go: "sources" });
-  if (dirty.size) list.push({ lvl: "info", text: conn ? "Unsaved changes: lift the cover and press Publish" : "Demo mode: changes aren't saved", go: null });
+  if (dirty.size) list.push({ lvl: "info", text: conn ? "Unsaved changes: press Save at the top right" : "Demo mode: changes aren't saved", go: null });
   return list;
 }
 function renderAlarms() {
@@ -462,10 +463,20 @@ function openRemove(storyId, then) {
   $("removeModal").classList.add("show");
 }
 
+function closeMore() { $("morePanel").hidden = true; $("moreBtn").setAttribute("aria-expanded", "false"); }
+addEventListener("resize", () => closeMore()); addEventListener("scroll", () => closeMore(), { passive: true });
+function moreBadge() { $("moreDot").hidden = ![...$("morePanel").querySelectorAll(".n:not(.muted)")].some(n => n.textContent.trim()); }
+
 /* ---------- events ---------- */
 document.addEventListener("click", e => {
   const t = e.target, at = sel => t.closest(sel);
   let el;
+  if (at("#moreBtn")) {
+    const p = $("morePanel"), r = $("moreBtn").getBoundingClientRect(); p.hidden = !p.hidden; $("moreBtn").setAttribute("aria-expanded", String(!p.hidden));
+    if (!p.hidden) { p.style.top = (r.bottom + 6) + "px"; p.style.left = Math.max(8, Math.min(r.left, innerWidth - p.offsetWidth - 8)) + "px"; }
+    return;
+  }
+  if (!at("#moreWrap")) closeMore();
   if ((el = at(".nav [data-view]"))) return go(el.dataset.view);
   if ((el = at("[data-go]"))) return go(el.dataset.go);
   if (at("[data-close]")) { document.querySelectorAll(".modal.show").forEach(m => m.classList.remove("show")); return; }
@@ -594,21 +605,19 @@ $("connectForm").addEventListener("submit", e => {
 });
 $("disconnectBtn").addEventListener("click", () => { conn = null; store.del("tz_admin_conn"); $("connectModal").classList.remove("show"); load(); toast("Disconnected. The key was removed from this device."); });
 
-/* ---------- publish, behind a safety cover ---------- */
+/* ---------- save: one button, tap twice to confirm ---------- */
+let confirmSave = false;
 function updateGuard() {
-  const open = $("guard").classList.contains("open");
-  $("publishBtn").disabled = !open || !dirty.size;
-  $("dirtyCount").textContent = dirty.size ? `${dirty.size} change${dirty.size > 1 ? "s" : ""}` : "No changes";
+  const btn = $("publishBtn"), n = dirty.size;
+  btn.disabled = !n; btn.classList.toggle("ready", !!n && !confirmSave); btn.classList.toggle("confirm", confirmSave);
+  $("saveLabel").textContent = confirmSave ? "Tap again to save" : n ? `Save ${n} change${n > 1 ? "s" : ""}` : "All saved";
 }
-$("cover").addEventListener("click", () => {
-  if (!dirty.size) return toast("Nothing to publish yet");
-  if (!conn) return toast("Connect your GitHub project first (tap Demo mode)");
-  $("guard").classList.add("open"); updateGuard();
-  clearTimeout(updateGuard._t); updateGuard._t = setTimeout(() => { $("guard").classList.remove("open"); updateGuard(); }, 6000);
-});
+function disarmSave() { confirmSave = false; clearTimeout(updateGuard._t); updateGuard(); }
 $("publishBtn").addEventListener("click", async () => {
-  if (!conn || !dirty.size) return;
-  const btn = $("publishBtn"); btn.disabled = true; clearTimeout(updateGuard._t); $("dirtyCount").textContent = "Saving…";
+  if (!dirty.size) return;
+  if (!conn) return toast("Connect the website first (tap Demo mode)");
+  if (!confirmSave) { confirmSave = true; updateGuard(); clearTimeout(updateGuard._t); updateGuard._t = setTimeout(disarmSave, 5000); return; }
+  const btn = $("publishBtn"); confirmSave = false; clearTimeout(updateGuard._t); btn.disabled = true; btn.classList.remove("confirm", "ready"); $("saveLabel").textContent = "Saving…";
   try {
     if (dirty.has("news") || dirty.has("block")) {
       const latest = await readFile("public/news.json");
@@ -632,11 +641,11 @@ $("publishBtn").addEventListener("click", async () => {
     if (republish) await dispatch("update-news.yml", { publish_only: "true" });
     if (soon) await dispatch("social-post.yml");
     const msg = [republish ? "the app updates in about 2–3 minutes" : dirty.has("feeds") ? "news sources apply at the next news run" : "", soon ? "posts due now go out in a few minutes" : dirty.has("social") ? "the posting robot will follow your schedule" : ""].filter(Boolean).join(" and ");
-    dirty.clear(); notice(`Published: ${msg}.`, "ok"); renderAll();
+    dirty.clear(); notice(`Saved: ${msg}.`, "ok"); renderAll();
   } catch (e) {
-    notice(`Publishing failed: ${esc(e.message)}${e.status === 409 ? " The robot saved at the same moment. Press Publish again." : ""}`, "err");
+    notice(`Saving failed: ${esc(e.message)}${e.status === 409 ? " The robot saved at the same moment. Press Save again." : ""}`, "err");
   }
-  $("guard").classList.remove("open"); updateGuard();
+  updateGuard();
 });
 window.addEventListener("beforeunload", e => { if (dirty.size && conn) { e.preventDefault(); e.returnValue = ""; } });
 

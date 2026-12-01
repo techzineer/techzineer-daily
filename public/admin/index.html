@@ -23,16 +23,12 @@
   <div class="brand"><span class="tile" aria-hidden="true"></span><b>TechZineer</b><span class="pill">Daily</span><span class="room">Control room</span></div>
   <div class="top-right">
     <span class="clock" id="clock" aria-label="Local time"></span>
-    <button class="skinbtn" id="skinBtn" aria-label="Dashboard style" title="Try dashboard templates 1–8"><i></i>Style</button>
     <button class="theme" id="themeBtn" aria-label="Switch to dark theme" title="Light or dark theme">
       <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
       <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
     </button>
     <button class="conn" id="connectBtn"><i class="lamp" id="connLamp"></i><span id="connText">Demo mode</span></button>
-    <div class="guard" id="guard">
-      <button class="cover" id="cover" aria-label="Lift the cover to publish"><span>Publish</span></button>
-      <button class="push" id="publishBtn" disabled>Publish<small id="dirtyCount"></small></button>
-    </div>
+    <button class="savebtn" id="publishBtn" disabled title="Saves your Control room changes and updates the website and app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span id="saveLabel">All saved</span></button>
   </div>
 </header>
 
@@ -43,16 +39,24 @@
   <button class="on" data-view="overview">Overview</button>
   <button data-view="approvals">Social posts <span class="n" id="nApprove"></span></button>
   <button data-view="calendar">Calendar</button>
-  <button data-view="analytics">Analytics</button>
   <button data-view="events">Events <span class="n" id="nEvents"></span></button>
-  <button data-view="sources">Sources <span class="n" id="nSources"></span></button>
-  <button data-view="learn">Learn <span class="n muted" id="nLearn"></span></button>
   <button data-view="studio">Video studio</button>
-  <button data-view="channels">Channels</button>
-  <button data-view="controls">Robots &amp; app</button>
-  <button data-view="stories">App stories <span class="n muted" id="nStories"></span></button>
-  <button data-view="rules">Block rules</button>
-  <button data-view="log">Takedown log</button>
+  <button data-view="learn">Learn <span class="n muted" id="nLearn"></span></button>
+  <div class="more" id="moreWrap">
+    <button class="morebtn" id="moreBtn" aria-haspopup="true" aria-expanded="false">More<i class="moredot" id="moreDot" hidden></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <div class="morepanel" id="morePanel" hidden>
+      <p>Setup</p>
+      <button data-view="sources">News sources <span class="n" id="nSources"></span></button>
+      <button data-view="channels">Social channels</button>
+      <button data-view="controls">Robots &amp; app</button>
+      <p>Reports</p>
+      <button data-view="analytics">Analytics</button>
+      <button data-view="stories">App stories <span class="n muted" id="nStories"></span></button>
+      <p>Safety</p>
+      <button data-view="rules">Block rules</button>
+      <button data-view="log">Takedown log</button>
+    </div>
+  </div>
 </nav>
 
 <main>
@@ -307,7 +311,7 @@
 
 <div class="modal" id="connectModal" role="dialog" aria-modal="true" aria-labelledby="cnTitle">
   <form class="panel sheet" id="connectForm">
-    <h2 id="cnTitle">Connect to your GitHub project</h2>
+    <h2 id="cnTitle">Connect the website</h2>
     <p class="help">Changes are saved to your app's GitHub repository. The key stays on this device only.</p>
     <label>Repository<input id="cnRepo" placeholder="your-github-name/techzineer-daily" required autocomplete="off"></label>
     <label>Branch<input id="cnBranch" value="main" required></label>

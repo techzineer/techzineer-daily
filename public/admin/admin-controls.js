@@ -85,7 +85,7 @@ document.addEventListener("click", async e => {
   if ((el = at("[data-unpub]"))) { const [id, i] = el.dataset.unpub.split("|"); feeds.regions[id].publisher.splice(+i, 1); markDirty("feeds"); return renderControls(); }
   if ((el = at("[data-unq]"))) { const [id, i] = el.dataset.unq.split("|"); feeds.regions[id].google.splice(+i, 1); markDirty("feeds"); return renderControls(); }
   if ((el = at("[data-run]"))) {
-    if (!conn) return toast("Connect your GitHub project first (tap Demo mode)");
+    if (!conn) return toast("Connect the website first (tap Demo mode)");
     if (dirty.size) return toast("Publish your changes first, then run the robot");
     const kind = el.dataset.run; el.classList.add("running");
     try {

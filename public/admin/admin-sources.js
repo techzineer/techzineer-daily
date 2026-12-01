@@ -86,7 +86,7 @@ document.addEventListener("submit", e => {
   if (/(^|\.)linkedin\.com$/.test(host)) return toast("LinkedIn doesn't allow robots to read profiles. Add the company's own newsroom website instead.");
   if (knownHosts().has(host)) return toast(`${host} is already in your sources`);
   const rid = feeds.regions?.[f.region] ? f.region : Object.keys(feeds.regions || {})[0];
-  if (!rid) return toast("Connect your GitHub project first");
+  if (!rid) return toast("Connect the website first (tap Demo mode)");
   const rg = feeds.regions[rid]; rg.trial = rg.trial || [];
   const name = String(f.name || "").trim().slice(0, 40);
   rg.trial.push({ id: srcId(site), site, name, addedAt: new Date().toISOString() });

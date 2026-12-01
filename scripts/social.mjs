@@ -66,12 +66,14 @@ const mediaUrl = rel => SITE && rel && /^(videos|learn)\/[a-z0-9-]+\.(mp4|jpg)$/
 /* ---------- captions ---------- */
 function templateCaptions(st, s) {
   const link = storyLink(st), t = s.channels;
+  const why = st.why ? `\n\nWhy it matters: ${st.why}` : "";        // only stories with a real impact have one
+  const hook = st.why || st.body.split(/(?<=\.)\s/)[0];               // short second line: the impact, or the first sentence
   return {
-    linkedin: `${st.title}\n\n${st.body}\n\nWhy it matters: ${st.why}\n\nFull story: ${link}\n\n${t.linkedin.tags}`,
-    instagram: `${st.title} ⚡\n\n${st.why}\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n${t.instagram.tags}`,
-    facebook: `${st.title}\n\n${st.why}\n\nRead it in 60 seconds: ${link}\n\n${t.facebook.tags}`,
-    tiktok: `${st.title} ⚡ ${st.why}\n\n${t.tiktok.tags}`,
-    youtube: `${st.title.slice(0, 90)} #Shorts\n\n${st.body}\n\nWhy it matters: ${st.why}\n\nFull story: ${link}\n\n${t.youtube.tags}`
+    linkedin: `${st.title}\n\n${st.body}${why}\n\nFull story: ${link}\n\n${t.linkedin.tags}`,
+    instagram: `${st.title} ⚡\n\n${hook}\n\nFull 60-second story: link in bio (TechZineer Daily).\n\n${t.instagram.tags}`,
+    facebook: `${st.title}\n\n${hook}\n\nRead it in 60 seconds: ${link}\n\n${t.facebook.tags}`,
+    tiktok: `${st.title} ⚡ ${st.why || ""}`.trim() + `\n\n${t.tiktok.tags}`,
+    youtube: `${st.title.slice(0, 90)} #Shorts\n\n${st.body}${why}\n\nFull story: ${link}\n\n${t.youtube.tags}`
   };
 }
 async function aiCaptions(st, s) {
@@ -79,8 +81,7 @@ async function aiCaptions(st, s) {
   const prompt = `You write social posts for TechZineer Daily, an industrial automation news app for engineers, technicians and sales people in North America.
 Story headline: ${st.title}
 Summary: ${st.body}
-Why it matters: ${st.why}
-Link: ${storyLink(st)}
+${st.why ? `Why it matters: ${st.why}\n` : ""}Link: ${storyLink(st)}
 
 Write one post per platform, in plain text, no markdown, factual (only use facts given above):
 - linkedin: 3 short paragraphs, professional, end with "Full story: <link>" then these hashtags: ${s.channels.linkedin.tags}

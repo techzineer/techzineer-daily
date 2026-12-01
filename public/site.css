@@ -267,3 +267,10 @@ html,body{overflow-x:clip}
 @media (min-width:1101px){.mmenu{display:none!important}}
 .mmenu a[aria-current="page"]{background:#fff;color:#0b1622}
 @media (max-width:1300px){.tstrip{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);padding-right:56px}}
+/* "Why it matters" is folded: click to open */
+.why summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:#7a5d00}
+.why summary::-webkit-details-marker{display:none}
+.why summary::after{content:"";display:inline-block;flex:none;width:8px;height:8px;margin:0 0 4px 4px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform-origin:50% 50%;transform:rotate(45deg);transition:transform .2s}
+.why[open] summary::after{transform:rotate(-135deg);margin:4px 0 0 4px}
+.why p{margin-top:6px}
+@media (prefers-color-scheme:dark){.why summary{color:var(--caution)}}

@@ -189,7 +189,7 @@ function card(n,i){
       <div class="tagline"><span class="lamp" aria-hidden="true"></span><span class="catname">${esc(n.cat)}</span>${CC_LABEL[n.country]?`<span class="cc ${n.country===prefs.country?"home":""}">${CC_LABEL[n.country]}</span>`:""}${n.co&&n.co!=="Industry"?`<span class="plate tinted" style="${plateStyle(n)}">${esc(n.co)}</span>`:n.src?`<span class="plate tinted" style="${plateStyle(n)}">${esc(String(n.src).split(/[\/|·]/)[0].trim().slice(0,28))}</span>`:""}</div>
       <h2>${esc(n.title)}</h2>
       <p>${withTerms(esc(n.body))}</p>
-      ${n.why?`<div class="caution"><span class="stripe" aria-hidden="true"></span><div><strong>Why it matters</strong>${esc(n.why)}</div></div>`:""}
+      ${n.why?`<details class="caution"><summary><span class="stripe" aria-hidden="true"></span><strong>Why it matters</strong></summary><div>${esc(n.why)}</div></details>`:""}
     </div>
     <div class="foot">
       <div class="meta"><b>${esc(n.src)}</b>${date}</div>
@@ -582,7 +582,7 @@ async function makeShareImage(n){
   return c;
 }
 async function shareStory(n){
-  const text=`${n.title}\n\nWhy it matters: ${n.why||""}\n\nvia TechZineer Daily\n${n.url}`;
+  const text=`${n.title}${n.why?`\n\nWhy it matters: ${n.why}`:""}\n\nvia TechZineer Daily\n${n.url}`;
   toast("Making your share image…");
   let canvas=null; try{ canvas=await makeShareImage(n); }catch(e){}
   if(canvas){
@@ -614,3 +614,6 @@ load().then(()=>{
   }
   if(!prefs.welcomed) setTimeout(openWelcome,600);
 });
+
+// "Why it matters": when opened, slide it into view inside the card
+document.addEventListener("toggle",e=>{const d=e.target; if(d.matches&&d.matches("details.caution")&&d.open) setTimeout(()=>d.scrollIntoView({block:"nearest",behavior:"smooth"}),30);},true);

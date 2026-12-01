@@ -362,3 +362,18 @@ html[data-theme="dark"] .evw{color:#f2c45a}
 .tagline{overflow:hidden}
 .tagline .plate{min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
 .body h2,.body p{overflow-wrap:anywhere}
+/* "Why it matters" is folded: tap to open */
+.caution{display:block}
+.caution summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding-right:12px;min-height:40px}
+.caution summary::-webkit-details-marker{display:none}
+.caution summary .stripe{align-self:stretch;flex:0 0 9px}
+.caution summary strong{margin:0;flex:1;font-size:13.5px}
+.caution summary::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px);opacity:.7;transition:transform .2s}
+.caution[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.caution > div{padding:0 12px 10px 21px}
+@media (prefers-reduced-motion:reduce){.caution summary::after{transition:none}}
+.caution{position:relative;padding-left:9px;scroll-margin-bottom:28px}
+.caution::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:repeating-linear-gradient(-45deg,#2b2712 0 4px,var(--caution) 4px 8px)}
+.caution summary .stripe{display:none}
+.caution summary{padding-left:12px}
+.caution > div{padding:0 12px 11px 12px}

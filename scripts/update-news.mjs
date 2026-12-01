@@ -191,7 +191,7 @@ Return ONLY a JSON object, no other text:
   "enough": true/false,     // false if the text above is too thin to write an accurate summary
   "title": "clear headline, max 14 words, your own wording",
   "body": "55-65 word summary in your own words. Plain, factual, no hype. Only facts stated above.",
-  "why": "one short line (max 20 words) on why this matters to automation and electrical people",
+  "why": null, or ONLY when this story has a concrete, important impact for automation and electrical people (a price increase, a product discontinued or recalled, a new code, standard or regulation, a supply shortage, a major project that will need equipment, an acquisition that changes who sells what): one short line, max 20 words, naming that specific impact. Most stories should get null. Never write a generic line like "drives demand for electrical infrastructure" or "highlights the importance of automation",
   "cat": one of ${JSON.stringify(CATS)},
   "co": "main company name, short (e.g. Schneider, Siemens, Rockwell, ABB), or 'Industry'",
   "global": true/false,     // true if the news matters to readers worldwide (e.g. a global product launch or company results), false if it is mainly local to one country or region

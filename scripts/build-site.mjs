@@ -253,7 +253,7 @@ ${lead ? `<section class="brief" aria-labelledby="brief-h">
       <p class="tag">${isBreaking ? `<span class="brk">Breaking</span>` : `<span class="cat">${esc(lead.cat)}</span>`}${plate(lead)}</p>
       <h1 id="brief-h"><a href="news/${esc(lead.id)}/">${esc(lead.title)}</a></h1>
       <p class="sum">${esc(lead.body)}</p>
-      ${lead.why ? `<p class="why"><b>Why it matters</b>${esc(lead.why)}</p>` : ""}
+      ${lead.why ? `<details class="why"><summary>Why it matters</summary><p>${esc(lead.why)}</p></details>` : ""}
       <p class="meta"><time datetime="${esc(lead.date || lead.addedAt || "")}">${esc(when(lead))}</time>${httpsOnly(lead.url) ? `<a class="src" href="${esc(httpsOnly(lead.url))}" target="_blank" rel="noopener">Read on ${esc(lead.src)} ${ICON_EXT}</a>` : ""}</p>
     </div>
   </div>
@@ -316,7 +316,7 @@ function storyPage(st, related) {
   <div class="cols">
     <div class="body">
       <p class="sum big">${esc(st.body)}</p>
-      ${st.why ? `<p class="why"><b>Why it matters</b>${esc(st.why)}</p>` : ""}
+      ${st.why ? `<details class="why"><summary>Why it matters</summary><p>${esc(st.why)}</p></details>` : ""}
       ${src ? `<a class="btn cta" href="${esc(src)}" target="_blank" rel="noopener">Read the full story on ${esc(st.src)} ${ICON_EXT}</a>` : ""}
       <p class="attrib">Summary and video by TechZineer Daily. The original reporting belongs to ${esc(st.src)}. See something wrong? <a href="../../about/#takedown">Tell us</a>.</p>
     </div>

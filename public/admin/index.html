@@ -312,7 +312,7 @@
 <div class="modal" id="connectModal" role="dialog" aria-modal="true" aria-labelledby="cnTitle">
   <form class="panel sheet" id="connectForm">
     <h2 id="cnTitle">Connect the website</h2>
-    <p class="help">Changes are saved to your app's GitHub repository. The key stays on this device only.</p>
+    <p class="help" id="cnHelp">Changes are saved to your app's GitHub repository. The key stays on this device only.</p>
     <label>Repository<input id="cnRepo" placeholder="your-github-name/techzineer-daily" required autocomplete="off"></label>
     <label>Branch<input id="cnBranch" value="main" required></label>
     <label>App address <small>only if the Control room has its own address</small><input id="cnSite" placeholder="https://techzineer.com" autocomplete="off"></label>
@@ -325,7 +325,7 @@
         <li>Set an expiry (e.g. 90 days), generate, and paste it here.</li>
       </ol>
     </details>
-    <div class="row"><button type="button" class="btn ghost" id="disconnectBtn">Disconnect</button><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn primary">Connect</button></div>
+    <div class="row"><button type="button" class="btn ghost" id="disconnectBtn">Disconnect</button><button type="button" class="btn ghost" data-close id="cnCancel">Cancel</button><button class="btn primary" id="cnSave">Connect</button></div>
   </form>
 </div>
 

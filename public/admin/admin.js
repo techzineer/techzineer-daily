@@ -593,6 +593,11 @@ document.addEventListener("drop", e => {
 /* ---------- connect ---------- */
 $("connectBtn").addEventListener("click", () => {
   $("cnRepo").value = conn?.repo || ""; $("cnBranch").value = conn?.branch || "main"; $("cnSite").value = conn?.site || ""; $("cnToken").value = ""; $("cnToken").required = !conn;
+  $("cnTitle").textContent = conn ? "✓ Website connected" : "Connect the website";
+  $("cnHelp").innerHTML = conn ? "Your Control room is connected and saving works. <b>Nothing to do here</b>: tap Done. Only paste a new access key if the old one expires." : "Changes are saved to your app's GitHub repository. The key stays on this device only.";
+  $("cnToken").placeholder = conn ? "Saved on this device (hidden for safety)" : "github_pat_…";
+  $("cnSave").textContent = conn ? "Update key" : "Connect"; $("cnCancel").textContent = conn ? "Done" : "Cancel";
+  $("cnSave").classList.toggle("primary", !conn); $("cnSave").classList.toggle("ghost", !!conn); $("cnCancel").classList.toggle("primary", !!conn); $("cnCancel").classList.toggle("ghost", !conn);
   $("connectModal").classList.add("show");
 });
 $("connectForm").addEventListener("submit", e => {

@@ -11,7 +11,11 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjdyMmUwaFBpMEZPd2dmNkdQNDdQajBnTFV4eDQyTkhuTmFFc05MM1JpdUNsSkhQX2dOSTBfdHZxbmRrbnlFbUlqd25qckVTaU0zSWhOeGJCYlYyVlhCOXRHNUdzQ3FZVGNXRWhlSk4xTlBMU0pza3BILXY3c0tEbVo5SV93WGRUMDVYQ29HUlNhX0ZiNWJrUkZzdjVQcmpxS251MVdmS3FrUWFPdVNaQ0ZZX0Zyekg5RktkQWxDaktuaEtrdllSbzk2bndmVEcyREpBemV3UXZ1T00?oc=5",
    "date": "2026-11-30T23:52:39.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "rockwell-automation-announces-acquisition-of-agilox",
@@ -42,7 +46,11 @@
    "date": "2026-11-30T22:30:36.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
    "region": "global",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#e31937",
+    "#3d060e"
+   ]
   },
   {
    "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
@@ -55,7 +63,11 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzA4UmJxUk12TENLWW9XeU4tLS1yTGN5aEFsbFppQktES0pxUWRKbXYtTThtVldUSUhoSHNDUTZFemVTZU9jV056bFJGNVluUldvdVRFNjZ2T0w5LTVCQ1BhV2FWaGY0cWNKN09qYm4wNkZZNVVzRFZ2WHRvMS0yR1BUT210dVVnNEpsS2JvUzdiMGN5Z1loZTIxRVJoSmVudjgyOW56dVZQekg3ZFJYSS1Iako0WExic1pOOU1R?oc=5",
    "date": "2026-11-30T21:33:49.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#fe5b1a",
+    "#441807"
+   ]
   },
   {
    "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
@@ -139,7 +151,11 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEdhWEpUdDRON2lKeTNrLWxRVWsxWm5Valh0VzM1MFFoWFp5ZlBXcTJmZFVXNHBHanNuQzlmZlpSTms3MDN1U0lvX0FHX3ZUXzk2X05wOHlrTkNMZ1BsM1MwVkU1N0lmQ2NhYUdiMjVCOE5DWlVPaHJSZkFGZ1pESXpnWi1yS1ZIU3VqVVY4Z2U3N2dLeUd3cTU1Z3dZUQ?oc=5",
    "date": "2026-11-30T17:55:01.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#2a289d",
+    "#0b0a2a"
+   ]
   },
   {
    "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
@@ -366,7 +382,11 @@
    "date": "2026-11-29T11:56:06.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
    "region": "global",
-   "country": "KR"
+   "country": "KR",
+   "tint": [
+    "#1428a0",
+    "#050a2b"
+   ]
   },
   {
    "id": "nigeria-launches-3mw-solar-facility-at-abia-state-university",
@@ -421,7 +441,11 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMjBHWkUwUlNzOTZYMlZrV1dPSVlxcFhCMXRQUjBkbnBxU1lZNUZ2LWhNOFUyX28tbTFZLS02MkhtTzY1MTZqTEswTUpwOGphTWFZQ3dSSS1hS2RTM1NmVmJMTVFzZHlxM1JZ?oc=5",
    "date": "2026-11-29T02:42:57.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#ff7300",
+    "#441f00"
+   ]
   },
   {
    "id": "south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat",
@@ -725,7 +749,11 @@
    "date": "2026-11-26T15:35:04.000Z",
    "addedAt": "2026-11-29T23:44:00.904Z",
    "region": "global",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0096d6",
+    "#002839"
+   ]
   },
   {
    "id": "kawasaki-and-beckhoff-partner-on-open-control-technologies-for-industr",

@@ -15,12 +15,13 @@
       "image": null,
       "addedAt": "2026-12-01T04:34:52.552Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T04:34:29.326Z",
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-01T05:03:42.286Z"
     },
     {
       "id": "new-profinet-interface-available-for-psenscan-systems",
@@ -37,8 +38,9 @@
       "image": null,
       "addedAt": "2026-12-01T04:35:30.121Z",
       "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-01T04:34:29.326Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T04:34:29.326Z",
+      "decidedAt": "2026-12-01T05:03:42.286Z"
     },
     {
       "id": "innomotics-introduces-new-motor-integrated-line-at-sps-2026",
@@ -55,12 +57,13 @@
       "image": null,
       "addedAt": "2026-12-01T04:35:34.371Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T04:34:29.326Z",
       "tint": [
         "#ffcc00",
         "#453700"
-      ]
+      ],
+      "decidedAt": "2026-12-01T05:03:42.286Z"
     },
     {
       "id": "schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init",
@@ -77,12 +80,13 @@
       "image": null,
       "addedAt": "2026-12-01T04:35:44.872Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T04:34:29.326Z",
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "decidedAt": "2026-12-01T05:03:42.286Z"
     },
     {
       "id": "new-150-mw-battery-storage-facility-starts-service-in-utah",
@@ -100,8 +104,9 @@
       "image": null,
       "addedAt": "2026-12-01T04:36:09.057Z",
       "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-01T04:34:29.326Z"
+      "status": "approved",
+      "foundAt": "2026-12-01T04:34:29.326Z",
+      "decidedAt": "2026-12-01T05:03:42.286Z"
     }
   ],
   "decided": [

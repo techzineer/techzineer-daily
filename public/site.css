@@ -274,3 +274,5 @@ html,body{overflow-x:clip}
 .why[open] summary::after{transform:rotate(-135deg);margin:4px 0 0 4px}
 .why p{margin-top:6px}
 @media (prefers-color-scheme:dark){.why summary{color:var(--caution)}}
+/* phone held sideways: keep the sticky header short */
+@media (max-height:500px) and (orientation:landscape){.hutil{display:none}.hbar{padding:8px 18px}.tstrip{padding:6px 18px 7px}.hdr .mark{font-size:18px}}

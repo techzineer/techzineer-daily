@@ -377,3 +377,9 @@ html[data-theme="dark"] .evw{color:#f2c45a}
 .caution summary .stripe{display:none}
 .caution summary{padding-left:12px}
 .caution > div{padding:0 12px 11px 12px}
+/* first-visit swipe tip sits at the top, clear of the card's buttons */
+.hint{bottom:auto;top:calc(var(--safe-t) + var(--top-h) + 10px)}
+/* Today card: never cut off at the top on short screens (phone held sideways); scrolls if it doesn't fit */
+.brief .card{justify-content:safe center;overflow-y:auto;overscroll-behavior:contain}
+/* shorter phones: tighten the Today card so its buttons fit without scrolling */
+@media (max-height:860px){.bwrap{padding:18px 20px;gap:4px}.bsub{margin-bottom:8px}.blist{gap:6px;margin-bottom:12px}.brow{padding:9px 12px;font-size:14.5px}.bdate{font-size:clamp(30px,9vw,40px)}}

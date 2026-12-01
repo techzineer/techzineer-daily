@@ -473,7 +473,7 @@ document.addEventListener("click", e => {
   let el;
   if (at("#moreBtn")) {
     const p = $("morePanel"), r = $("moreBtn").getBoundingClientRect(); p.hidden = !p.hidden; $("moreBtn").setAttribute("aria-expanded", String(!p.hidden));
-    if (!p.hidden) { p.style.top = (r.bottom + 6) + "px"; p.style.left = Math.max(8, Math.min(r.left, innerWidth - p.offsetWidth - 8)) + "px"; }
+    if (!p.hidden) { p.style.top = (r.bottom + 6) + "px"; p.style.maxHeight = Math.max(160, innerHeight - r.bottom - 14) + "px"; p.style.left = Math.max(8, Math.min(r.left, innerWidth - p.offsetWidth - 8)) + "px"; }
     return;
   }
   if (at("#openConnect")) return openConnect();

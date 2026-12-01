@@ -208,6 +208,7 @@ function render(){
     counter.textContent=""; return;
   }
   lead = (tab==="read" && mode==="read" && filter==="All") ? 1 : 0;
+  if(lead){ const h=$("hint"); if(h) h.remove(); }   // the Today card already says "Swipe up to begin"
   const upd = updatedAt ? `Updated ${new Date(updatedAt).toLocaleString("en-CA",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}. ` : "";
   feed.innerHTML=(lead?briefCard(items):"")+items.map(card).join("")+`<section class="slide end"><div class="card"><div>
     <div class="lamps" aria-hidden="true"><span class="cat-drv"></span><span class="cat-drv"></span><span class="cat-drv"></span></div>

@@ -53,7 +53,7 @@
   // header: today's date, the page you're on, the phone menu, topics
   try { document.getElementById("hdate").textContent = new Date().toLocaleDateString("en-CA", { weekday: "short", month: "short", day: "numeric" }); } catch (e) {}
   { const p = location.pathname, key = /\/learn\//.test(p) ? "learn" : /\/events\//.test(p) ? "events" : /\/about\//.test(p) ? "about" : /^\/(index\.html)?$/.test(p) ? (location.hash === "#watch" ? "watch" : "latest") : "";
-    document.querySelectorAll(".menu [data-nav]").forEach(a => { if (a.dataset.nav === key) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); }
+    document.querySelectorAll(".menu [data-nav], .mmenu [data-nav]").forEach(a => { if (a.dataset.nav === key) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); }
   document.addEventListener("click", e => {
     const bb = e.target.closest("#burgerBtn"), mm = document.getElementById("mmenu");
     if (bb && mm) { mm.hidden = !mm.hidden; bb.setAttribute("aria-expanded", String(!mm.hidden)); return; }

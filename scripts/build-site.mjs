@@ -104,7 +104,7 @@ ${extra}
   <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
  </div>
  <nav class="mmenu" id="mmenu" aria-label="Main" hidden>
-  <a href="${up}./#latest">Latest</a><a href="${up}./#watch">Watch</a><a href="${up}learn/">Learning Hub</a><a href="${up}events/">Events</a><a href="${up}about/">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
+  <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a><a href="${up}learn/" data-nav="learn">Learning Hub</a><a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
  </nav>
  ${TOPICS.length ? `<nav class="tstrip" aria-label="Topics"><a href="${up}./#latest" data-topic="">All topics</a>${TOPICS.map(c => `<a href="${up}./?topic=${esc(slug(c))}#latest" data-topic="${esc(slug(c))}">${esc(c)}</a>`).join("")}</nav>` : ""}
 </header>
@@ -403,7 +403,7 @@ async function main() {
   // the app's order first (newest first, as the news robot ranks them), then older archived stories by date
   let items = [...news.items.filter(ok), ...[...byId.values()].filter(s => ok(s) && !live.has(s.id)).sort((a, b) => sortKey(b).localeCompare(sortKey(a)))];
   items = items.slice(0, 1000);
-  { const n = {}; for (const st of items.slice(0, 300)) if (st.cat) n[st.cat] = (n[st.cat] || 0) + 1; TOPICS = Object.keys(n).sort((x, y) => n[y] - n[x]).slice(0, 10); }
+  { const n = {}; for (const st of items.slice(0, 300)) if (st.cat) n[st.cat] = (n[st.cat] || 0) + 1; TOPICS = Object.keys(n).filter(c => !/^events?$/i.test(c)).sort((x, y) => n[y] - n[x]).slice(0, 10); }   // "Events" left out: it has its own page in the menu
   await fs.mkdir(path.dirname(ARCHIVE), { recursive: true });
   await fs.writeFile(ARCHIVE, JSON.stringify({ items: items.map(s => Object.fromEntries(KEEP.filter(k => s[k] != null).map(k => [k, s[k]]))) }, null, 1) + "\n");
 

@@ -108,8 +108,7 @@ async function sendCode(request, env, next, auth, pw, via, ip, fails, ways) {
   const text = `Your TechZineer Control room code is ${code}\n\nIt works for ${OTP_MIN} minutes. If you didn't just try to sign in, someone may know your password: change it, and don't share this code.`;
   try {
     if (via === "phone") {
-      const r = await fetch((env.NTFY_URL_FOR_TESTS || "https://ntfy.sh/") + encodeURIComponent(env.NTFY_TOPIC), { method: "POST", headers: { Title: "TechZineer sign-in code: " + code, Priority: "5", Tags: "key" }, body: text });
-      if (!r.ok) throw new Error("ntfy " + r.status);
+      await ntfyPost(env, "TechZineer sign-in code: " + code, text);
     } else {
       const from = "login@techzineer.com", to = auth.email;
       const raw = [`From: TechZineer Control room <${from}>`, `To: <${to}>`, `Subject: Your sign-in code: ${code}`, `Date: ${new Date().toUTCString()}`,
@@ -142,11 +141,21 @@ async function checkSentCode(request, env, next, auth, form, ip, fails) {
   return page(otpPage(next, "", `That code isn't right. ${OTP_TRIES - rec.tries} tr${OTP_TRIES - rec.tries === 1 ? "y" : "ies"} left.`), 401);
 }
 
+/* ntfy limits each internet address; Cloudflare's addresses are shared, so retry a few times when it says "too many" */
+async function ntfyPost(env, title, text) {
+  let last = 0;
+  for (const wait of [0, 2500, 5500]) {
+    if (wait) await new Promise(r => setTimeout(r, wait));
+    const r = await fetch((env.NTFY_URL_FOR_TESTS || "https://ntfy.sh/") + encodeURIComponent(env.NTFY_TOPIC), { method: "POST", headers: { Title: title, Priority: "5", Tags: "key" }, body: text });
+    if (r.ok) return; last = r.status; if (r.status !== 429 && r.status < 500) break;
+  }
+  throw new Error(last === 429 ? "the phone alert service is busy right now" : "ntfy " + last);
+}
+
 /* ---------- forgot password: a reset code to your phone (or email), then a new password ---------- */
 async function deliver(env, auth, via, title, text, id) {
   if (via === "phone") {
-    const r = await fetch((env.NTFY_URL_FOR_TESTS || "https://ntfy.sh/") + encodeURIComponent(env.NTFY_TOPIC), { method: "POST", headers: { Title: title, Priority: "5", Tags: "key" }, body: text });
-    if (!r.ok) throw new Error("ntfy " + r.status);
+    await ntfyPost(env, title, text);
   } else {
     const from = "login@techzineer.com", to = auth.email;
     const raw = [`From: TechZineer Control room <${from}>`, `To: <${to}>`, `Subject: ${title}`, `Date: ${new Date().toUTCString()}`, `Message-ID: <${id}@techzineer.com>`,

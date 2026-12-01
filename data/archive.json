@@ -268,7 +268,11 @@
    "date": "2026-11-30T15:36:58.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
@@ -282,7 +286,11 @@
    "date": "2026-11-30T03:20:53.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
    "region": "in",
-   "country": "IN"
+   "country": "IN",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "new-vietnam-china-joint-venture-begins-automobile-and-high-tech-manufa",
@@ -296,7 +304,11 @@
    "date": "2026-11-30T02:41:00.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
    "region": "na",
-   "country": "VN"
+   "country": "VN",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje",
@@ -328,7 +340,11 @@
    "date": "2026-11-30T00:42:49.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
    "region": "na",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca",
@@ -377,7 +393,11 @@
    "date": "2026-11-29T20:08:42.000Z",
    "addedAt": "2026-11-29T23:45:26.285Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "spacex-links-colossus-2-to-tva-grid-via-500-kv-connection",
@@ -408,7 +428,11 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NM01HMU9DczF4aU5zV3RyVWNuSHdXTkFkQzZwMWowck1sbmxab3JLRUZwc1NDQ1J2eko5RGZreWoyTVNVeVR5QmxJSVVKSl9ZTDJuNEhiUFIxMDBobUstdnhTc1BEcjgyeXNR0gFwQVVfeXFMUFdmZ3N0SkRTczNKUXZGdlNxd1p3OC0za0l1WDhLLTlTczJwNkZyMkV6d1luM1U5S1kwbVBFYXB5TlpzM0ZrLUpDbHdIYW52bXd5eTNTeE1adTZ4TzFONGJQeTloS0lWN21rdlFOS0VLYQ?oc=5",
    "date": "2026-11-29T14:34:40.000Z",
    "addedAt": "2026-11-29T23:46:48.092Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "siemens-launches-its-first-global-university-based-power-academy-at-ne",
@@ -439,7 +463,11 @@
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRVlTbGVxRFRjSUZ2VVR3ZFVsaTBaNElGYnd0MGJIelZiQi1ROC1WbzFiNng3R3F1bVl3STF6Wnp4dThYcm5RdXRmSS1IUFNKODlYQXZLcEM2c0dwWWxXR3FOZEo4UWZya09MVHFXcWZfQnFzeVFGSzB3ak8ySWY3OUpSdGxmR3dkM3hwZVhUdldXUjc4TXE2cGU0eVFYbEtfOVhNNnl6LWZIMlJkcVZESmhlTHNsZmNINmlWNXZWWnhxdXZSM09pRW5nS3lCTEt1SHBtRDNqTVJjUkpCWWZRaVBONFBLaWFXeldlQ0NkbC1uWk5FajM1TklBMVU?oc=5",
    "date": "2026-11-29T13:22:37.000Z",
    "addedAt": "2026-11-29T23:47:35.615Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "developers-propose-converting-downtown-skyscrapers-into-ai-data-center",
@@ -452,7 +480,11 @@
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxORU5VTW4tUS1od3hhRmhoYmZTRjJaS0p2QnhJWWgwZWtHenVZYklGRGpKazBTN1ZQV0hoVGpOY21XcDlDWFVfd0FEdTNQSWVlMVVMS3d5cXNNNlVyYW1vRkloWGM4bnpzYTctS3ktOTF6Ym5SMzEtQnhta18ya0VDOTR0d3Z4djNjNnpUN29Eb1o4cVVKd2pHN0lNc09IM0FLSVdsdVRlMDNuV2psamlHZW9paEMzeUZBLU1WcUJ6UmwwTVZXYS1tMkFzTUpnQ0RSRktFX3BNYnJhMlltcGxZWjJtLUFlYUVNM2h1RE8xZzhqVjVTZ2RJNmo0d0ZPenp1RU84cnNmdWl0ZWt0N3BoQ0Jtbm1adlYxSF9xNmFlVVdlOTRSM2VPR011NG5KQ18tLTNGVl85NA?oc=5",
    "date": "2026-11-29T12:50:00.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "states-targeting-massive-energy-storage-growth-for-continuous-power-av",
@@ -465,7 +497,11 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYjNyOGFsZXFjZTJuX1c3dmtyNl9ISGVucE1ldTMyVHl6Z3hBbWxVbTFZNTRjcTIwN3p4Slg2TldFaUtHT0pWM2xvTXV2dEE1MGNwbVd6RFVRd0VDM1d0YkdqV1pjZkx1YW1NMkNLNEllUWRXV1Z6R01uRXJ5ejlrNEtndHFvRkJ3ZUZWTloyVlVtbUo3Ul81TmxURUo0VXRhcGxBX0cyOGg0TEt5N2d6QkV4MXo4eHZ1blFNQ1M0aVFvUnVST3hn0gHLAUFVX3lxTE9YNTIxbXNLRllVN1ppVlB0anIwTmF2eWJGeGt6SHVsLWpyOXJvLW9KWVFQcktjSGR3TjlHVDNXb1FoQkhnZENmbEo2OEU4bmxBb3RycFFoUTdxd05NY3lvYzdXUjBUU1NCS2p1dFh2b0pQTmZnQkFUVVlPdlQxMW1FZnV6bUNWYzltSVdTOGJFVElocTNFNnY1NTNNQXd5dkE5RkY1NEZLZXBqZjdmSExwUlNLNVVJTGlLX25fMUlmdmdIZ0NaVjkwb0hr?oc=5",
    "date": "2026-11-29T12:17:35.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
-   "region": "na"
+   "region": "na",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "new-cybersecurity-guidelines-released-for-organizations-operating-in-h",
@@ -479,7 +515,11 @@
    "date": "2026-11-29T12:13:13.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
    "region": "na",
-   "country": "HK"
+   "country": "HK",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "samsung-plans-debut-of-first-humanoid-robot-at-ces-2027",
@@ -570,7 +610,11 @@
    "date": "2026-11-29T01:33:59.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
    "region": "na",
-   "country": "ZA"
+   "country": "ZA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
@@ -584,7 +628,11 @@
    "date": "2026-11-28T23:56:39.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
    "region": "na",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
@@ -633,7 +681,11 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
    "date": "2026-11-28T20:53:23.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "israel-increases-data-centre-development-to-support-ai-goals",
@@ -647,7 +699,11 @@
    "date": "2026-11-28T20:35:34.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
    "region": "na",
-   "country": "IL"
+   "country": "IL",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",
@@ -661,7 +717,11 @@
    "date": "2026-11-28T20:30:41.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
    "region": "na",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
@@ -692,7 +752,11 @@
    "date": "2026-11-28T14:59:19.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
@@ -723,7 +787,11 @@
    "date": "2026-11-28T12:04:59.000Z",
    "addedAt": "2026-11-30T03:52:29.500Z",
    "region": "na",
-   "country": "AT"
+   "country": "AT",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",
@@ -736,7 +804,11 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBITEVzY1dHdTMwYWNRaW9iY2FRcHlBZEloYVVabTBINzlWaURTVi02WWpWQXJXSjZ2Zk5YemZVZFBhdUtLRnJLMzF0ZFZVNEd5VFh5aFdmNA?oc=5",
    "date": "2026-11-28T08:02:26.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "telangana-requests-massive-rdss-funding-and-energy-storage-assistance",
@@ -750,7 +822,11 @@
    "date": "2026-11-28T07:14:27.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
    "region": "in",
-   "country": "IN"
+   "country": "IN",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
@@ -764,7 +840,11 @@
    "date": "2026-11-28T06:30:36.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
    "region": "na",
-   "country": "PK"
+   "country": "PK",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
@@ -778,7 +858,11 @@
    "date": "2026-11-27T16:24:54.000Z",
    "addedAt": "2026-11-29T23:06:44.588Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "developing-profitable-system-integration-strategies-across-the-automat",
@@ -791,7 +875,11 @@
    "url": "https://www.plantengineering.com/building-a-system-integration-strategy-that-pays-for-itself/",
    "date": "2026-11-27T14:08:00.000Z",
    "addedAt": "2026-11-29T23:06:54.420Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "gxo-logistics-plans-to-expand-robotics-deployments-throughout-2027",
@@ -840,7 +928,11 @@
    "date": "2026-11-26T16:22:37.000Z",
    "addedAt": "2026-11-29T23:43:50.462Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "algoma-steel-and-tenaris-partner-with-skills-ontario-for-female-trades",
@@ -854,7 +946,11 @@
    "date": "2026-11-26T16:03:57.000Z",
    "addedAt": "2026-11-29T23:43:55.992Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "hpq-receives-conditional-order-for-500-endura-minimax-power-units",

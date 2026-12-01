@@ -1,5 +1,5 @@
 {
- "_help": "Main brand colours looked up automatically for companies not in scripts/brands.json. Fix a wrong one by adding the company to brands.json.",
+ "_help": "Logo colours looked up automatically for companies not in scripts/brands.json. Fix a wrong one by adding the company to brands.json.",
  "brands": {
   "exida": [
    "#0054a6",
@@ -60,6 +60,10 @@
   "Innomotics": [
    "#ffcc00",
    "#453700"
+  ],
+  "Pepperl+Fuchs": [
+   "#ff0000",
+   "#450000"
   ]
  }
 }

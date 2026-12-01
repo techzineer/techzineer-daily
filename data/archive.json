@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "new-profinet-interface-available-for-psenscan-systems",
+   "title": "New Profinet Interface Available for PSENscan Systems",
+   "body": "The PSENscan product line has expanded its connectivity options to include a Profinet interface. This update allows for integration into industrial networks using the Profinet communication protocol. The announcement was reported by Manufacturers' Monthly, marking a new hardware capability for these sensing devices within automated environments.",
+   "why": "Profinet support enables easier integration of safety sensors into modern industrial communication networks.",
+   "cat": "Products",
+   "co": "Industry",
+   "src": "Manufacturers' Monthly",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySlFyQW9LRWxFcncwMTdxbHdrQWdfSWtQZHpyd0hWUHdjOUhsVS11VURUTmFwa2VJdVNfNGFXOWYxeXIzMHBQR0tOTVVndkViZEVhTmVIMEc5MDVFem1LeEdqclhUTnphQUJRbW1Zb1FMYU5ZZkE?oc=5",
+   "date": "2026-12-01T03:53:42.000Z",
+   "addedAt": "2026-12-01T05:50:43.263Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
    "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
    "title": "Pepperl+Fuchs Launches Integrated IO-Link Module for Safe Inputs and Outputs",
    "body": "Pepperl+Fuchs has released a new module designed to handle both safe inputs and outputs alongside IO-Link signals. This single device integrates functional safety with standard IO-Link communication capabilities. The product aims to streamline hardware requirements by combining these distinct signal types into one compact unit for industrial automation applications.",
@@ -13,8 +30,8 @@
    "addedAt": "2026-12-01T02:54:48.735Z",
    "region": "global",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#ff0000",
+    "#450000"
    ]
   },
   {
@@ -87,6 +104,41 @@
    ]
   },
   {
+   "id": "new-150-mw-battery-storage-facility-starts-service-in-utah",
+   "title": "New 150-MW Battery Storage Facility Starts Service in Utah",
+   "body": "A large-scale battery storage installation has officially commenced operations in Utah. The project features a 150-MW capacity designed to support the regional energy infrastructure. This development marks a significant addition to the local power grid, providing utility-scale energy storage capabilities as reported by EnergyTech on November 30, 2026.",
+   "why": "Large-scale battery storage projects involve significant electrical infrastructure, grid integration, and power management systems.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "EnergyTech",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaG1VcTV3SmY5UldzWERpbjRSbXE0cVdTaXJwcHZlY1FzY3ZJOW5TQk5mQ2E3MXVnYUxtQkhzUWhSczYtNE9hWWl1TmNWLVJrSE9Qd1duNk11SE8wb1ZkajJiUnN6Zk9aYmlEVnBEYWdhSXNVekYwek5zWFRNNUZtekFkbkl4UzYwR1Y0bFNKT1hkUjlwYnVGWWExemw0cDJrTHp1TXJjY0haMTlVRmRPSnJn?oc=5",
+   "date": "2026-11-30T21:18:49.000Z",
+   "addedAt": "2026-12-01T05:50:43.263Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "innomotics-introduces-new-motor-integrated-line-at-sps-2026",
+   "title": "Innomotics introduces new Motor Integrated Line at SPS 2026",
+   "body": "Innomotics has revealed its Motor Integrated Line during the SPS 2026 exhibition. This announcement highlights the company's latest developments in integrated motor technology. While specific technical details were not provided in the initial report, the unveiling marks a significant product update for the manufacturer within the industrial automation sector.",
+   "why": "New motor integration technology is critical for engineers and integrators designing compact automation systems.",
+   "cat": "Drives & Motors",
+   "co": "Innomotics",
+   "src": "The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWZxMy1uY1dnMVRYSU5TMG9OcnZFQmNlR1BtUTNTWG5sUGJ1TlZ5RHpRai1IUXdRTjktUk9zMnVLYXJMM2JfeXZfaGx4djFpNVBFS01JQzkwQjRIdExnZFhhQkY5OVJic3NqOE9yTjhiRW1ub2xIZWJWRmlqR0N6RFdTZGZzazU0U1ZiUzZuUnhzYVlhX1ZoUzk3WmJUbGI2YmJPUUpMbW1wM3hqNXZjSS1mNElUVUhMT2RkUkdYcjNBRjVFZkREMlRYSXQzVGZpMW5lSDJkd9IB1wFBVV95cUxOLWZxMy1uY1dnMVRYSU5TMG9OcnZFQmNlR1BtUTNTWG5sUGJ1TlZ5RHpRai1IUXdRTjktUk9zMnVLYXJMM2JfeXZfaGx4djFpNVBFS01JQzkwQjRIdExnZFhhQkY5OVJic3NqOE9yTjhiRW1ub2xIZWJWRmlqR0N6RFdTZGZzazU0U1ZiUzZuUnhzYVlhX1ZoUzk3WmJUbGI2YmJPUUpMbW1wM3hqNXZjSS1mNElUVUhMT2RkUkdYcjNBRjVFZkREMlRYSXQzVGZpMW5lSDJkdw?oc=5",
+   "date": "2026-11-30T21:02:17.000Z",
+   "addedAt": "2026-12-01T05:50:43.263Z",
+   "region": "global",
+   "tint": [
+    "#ffcc00",
+    "#453700"
+   ]
+  },
+  {
    "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
    "title": "exida launches software to assist manufacturers with EU Cyber Resilience Act compliance",
    "body": "exida has released new software designed to help manufacturers meet the requirements of the EU Cyber Resilience Act. This tool aims to simplify the compliance process for companies producing digital products. The release focuses on streamlining how manufacturers navigate the regulatory landscape established by the European Union regarding cybersecurity standards.",
@@ -115,7 +167,11 @@
    "date": "2026-11-30T20:31:04.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
@@ -187,6 +243,23 @@
    ]
   },
   {
+   "id": "nordac-fusion-integrates-decentralized-motor-and-drive-control-systems",
+   "title": "NORDAC FUSION integrates decentralized motor and drive control systems",
+   "body": "The NORDAC FUSION system offers a solution that merges decentralized control for both motors and drives. This technology combines motor management with drive functionality into a single decentralized architecture. The announcement highlights a new approach to managing motion control components within industrial automation environments through integrated hardware and software capabilities.",
+   "why": "Decentralized control reduces wiring complexity and improves motor management efficiency in automation systems.",
+   "cat": "Drives & Motors",
+   "co": "NORDAC",
+   "src": "Design World",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTVaOHlnUXNUTTNKZlVBak11VHVKa1RnR3o1XzVZX2VRS1hoR0t4MkVQeFZnWWRQTHZtcHlNbnd2OV8tTUJ1aXpHS1pYYzJjSVFnTG1sMWdYT0xaTVVMdVltb1FMdC1SNk1mckY5V2xLNTVYclBXc29kWHdCMXFtX3VIRDdUV2VQaEFwMGU0VDF6eDF0RTZ4Q2FzMA?oc=5",
+   "date": "2026-11-30T18:49:54.000Z",
+   "addedAt": "2026-12-01T05:50:43.263Z",
+   "region": "global",
+   "tint": [
+    "#0054a6",
+    "#00172d"
+   ]
+  },
+  {
    "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
    "title": "ABB Announces Acquisition of EC Motor Producer Ziehl-Abegg",
    "body": "ABB has reached an agreement to acquire Ziehl-Abegg, a manufacturer specializing in electronically commutated motors. This strategic move involves the purchase of the EC motor producer by the global technology leader. The transaction was reported by ACHR News on November 30, 2026, marking a significant shift in the motor manufacturing landscape.",
@@ -254,6 +327,23 @@
    "tint": [
     "#0054a6",
     "#00172d"
+   ]
+  },
+  {
+   "id": "schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init",
+   "title": "Schneider Electric and Nestlé Partner on Factory Energy Efficiency Initiative",
+   "body": "Schneider Electric and Nestlé have initiated a new factory energy efficiency project. This collaboration follows a successful pilot program that achieved energy savings of up to 50 percent. The partnership aims to implement these efficiency measures across manufacturing operations to reduce power consumption following the results of their initial testing phase.",
+   "why": "Demonstrates large-scale implementation of energy management solutions in industrial manufacturing environments.",
+   "cat": "Electrical & Power",
+   "co": "Schneider",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanZxSElGUzRSTmJpelVScFIyVXU1RHJRNFIwRHk4eThsa2d0NnJIR0hFZVJSVkRSM3I3NVFmcHlMekxvMG5wVjViMGdjdW05V2REOUlNU0RzMVRobjl4bW8yV0ZmdjVUbEJMSk51TC1DX0N6VnkyaVJYTG1iRWUzR3FsZUh3YWpyUk1aQXZ4X3R5bnVKcWRQVGRpdlA?oc=5",
+   "date": "2026-11-30T15:39:24.000Z",
+   "addedAt": "2026-12-01T05:50:43.263Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
    ]
   },
   {
@@ -551,7 +641,11 @@
    "date": "2026-11-29T10:37:34.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
    "region": "na",
-   "country": "NG"
+   "country": "NG",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -565,7 +659,11 @@
    "date": "2026-11-29T04:56:01.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
    "region": "na",
-   "country": "ZW"
+   "country": "ZW",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -579,7 +677,11 @@
    "date": "2026-11-29T03:23:00.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
    "region": "na",
-   "country": "KR"
+   "country": "KR",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
   },
   {
    "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",

@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-01T04:36:14.197Z",
+  "updatedAt": "2026-12-01T05:51:49.333Z",
   "items": [
+    {
+      "id": "new-profinet-interface-available-for-psenscan-systems",
+      "cat": "Products",
+      "co": "Industry",
+      "date": "2026-12-01T03:53:42.000Z",
+      "label": null,
+      "region": "global",
+      "title": "New Profinet Interface Available for PSENscan Systems",
+      "body": "The PSENscan product line has expanded its connectivity options to include a Profinet interface. This update allows for integration into industrial networks using the Profinet communication protocol. The announcement was reported by Manufacturers' Monthly, marking a new hardware capability for these sensing devices within automated environments.",
+      "why": "Profinet support enables easier integration of safety sensors into modern industrial communication networks.",
+      "src": "Manufacturers' Monthly",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySlFyQW9LRWxFcncwMTdxbHdrQWdfSWtQZHpyd0hWUHdjOUhsVS11VURUTmFwa2VJdVNfNGFXOWYxeXIzMHBQR0tOTVVndkViZEVhTmVIMEc5MDVFem1LeEdqclhUTnphQUJRbW1Zb1FMYU5ZZkE?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T05:50:43.263Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ],
+      "video": "videos/new-profinet-interface-available-for-psenscan-systems.mp4",
+      "poster": "videos/new-profinet-interface-available-for-psenscan-systems.jpg",
+      "thumb": "videos/new-profinet-interface-available-for-psenscan-systems-thumb.jpg",
+      "videoDur": 36.5,
+      "videoTint": "#0057a6",
+      "vvideo": "videos/new-profinet-interface-available-for-psenscan-systems-vertical.mp4",
+      "vposter": "videos/new-profinet-interface-available-for-psenscan-systems-vertical.jpg"
+    },
     {
       "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
       "cat": "Products",
@@ -23,8 +49,8 @@
       "vposter": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#ff0000",
+        "#450000"
       ]
     },
     {
@@ -133,6 +159,59 @@
       ]
     },
     {
+      "id": "new-150-mw-battery-storage-facility-starts-service-in-utah",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-30T21:18:49.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "New 150-MW Battery Storage Facility Starts Service in Utah",
+      "body": "A large-scale battery storage installation has officially commenced operations in Utah. The project features a 150-MW capacity designed to support the regional energy infrastructure. This development marks a significant addition to the local power grid, providing utility-scale energy storage capabilities as reported by EnergyTech on November 30, 2026.",
+      "why": "Large-scale battery storage projects involve significant electrical infrastructure, grid integration, and power management systems.",
+      "src": "EnergyTech",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaG1VcTV3SmY5UldzWERpbjRSbXE0cVdTaXJwcHZlY1FzY3ZJOW5TQk5mQ2E3MXVnYUxtQkhzUWhSczYtNE9hWWl1TmNWLVJrSE9Qd1duNk11SE8wb1ZkajJiUnN6Zk9aYmlEVnBEYWdhSXNVekYwek5zWFRNNUZtekFkbkl4UzYwR1Y0bFNKT1hkUjlwYnVGWWExemw0cDJrTHp1TXJjY0haMTlVRmRPSnJn?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T05:50:43.263Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ],
+      "video": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah.mp4",
+      "poster": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah.jpg",
+      "thumb": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah-thumb.jpg",
+      "videoDur": 41.2,
+      "videoTint": "#0057a6",
+      "vvideo": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah-vertical.mp4",
+      "vposter": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah-vertical.jpg"
+    },
+    {
+      "id": "innomotics-introduces-new-motor-integrated-line-at-sps-2026",
+      "cat": "Drives & Motors",
+      "co": "Innomotics",
+      "date": "2026-11-30T21:02:17.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Innomotics introduces new Motor Integrated Line at SPS 2026",
+      "body": "Innomotics has revealed its Motor Integrated Line during the SPS 2026 exhibition. This announcement highlights the company's latest developments in integrated motor technology. While specific technical details were not provided in the initial report, the unveiling marks a significant product update for the manufacturer within the industrial automation sector.",
+      "why": "New motor integration technology is critical for engineers and integrators designing compact automation systems.",
+      "src": "The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWZxMy1uY1dnMVRYSU5TMG9OcnZFQmNlR1BtUTNTWG5sUGJ1TlZ5RHpRai1IUXdRTjktUk9zMnVLYXJMM2JfeXZfaGx4djFpNVBFS01JQzkwQjRIdExnZFhhQkY5OVJic3NqOE9yTjhiRW1ub2xIZWJWRmlqR0N6RFdTZGZzazU0U1ZiUzZuUnhzYVlhX1ZoUzk3WmJUbGI2YmJPUUpMbW1wM3hqNXZjSS1mNElUVUhMT2RkUkdYcjNBRjVFZkREMlRYSXQzVGZpMW5lSDJkd9IB1wFBVV95cUxOLWZxMy1uY1dnMVRYSU5TMG9OcnZFQmNlR1BtUTNTWG5sUGJ1TlZ5RHpRai1IUXdRTjktUk9zMnVLYXJMM2JfeXZfaGx4djFpNVBFS01JQzkwQjRIdExnZFhhQkY5OVJic3NqOE9yTjhiRW1ub2xIZWJWRmlqR0N6RFdTZGZzazU0U1ZiUzZuUnhzYVlhX1ZoUzk3WmJUbGI2YmJPUUpMbW1wM3hqNXZjSS1mNElUVUhMT2RkUkdYcjNBRjVFZkREMlRYSXQzVGZpMW5lSDJkdw?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T05:50:43.263Z",
+      "tint": [
+        "#ffcc00",
+        "#453700"
+      ],
+      "video": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026.mp4",
+      "poster": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026.jpg",
+      "thumb": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026-thumb.jpg",
+      "videoDur": 36.1,
+      "videoTint": "#ffcc00",
+      "vvideo": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026-vertical.mp4",
+      "vposter": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026-vertical.jpg"
+    },
+    {
       "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
       "cat": "Cybersecurity",
       "co": "exida",
@@ -176,10 +255,14 @@
       "video": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta.mp4",
       "poster": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta.jpg",
       "thumb": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-thumb.jpg",
-      "videoDur": 38.0,
+      "videoDur": 38,
       "videoTint": "#f6c324",
       "vvideo": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.mp4",
-      "vposter": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.jpg"
+      "vposter": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.jpg",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
@@ -202,7 +285,7 @@
       "video": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing.mp4",
       "poster": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing.jpg",
       "thumb": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-thumb.jpg",
-      "videoDur": 38.0,
+      "videoDur": 38,
       "videoTint": "#00a0a0",
       "vvideo": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-vertical.mp4",
       "vposter": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-vertical.jpg"
@@ -230,7 +313,9 @@
       "poster": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity.jpg",
       "thumb": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-thumb.jpg",
       "videoDur": 37.2,
-      "videoTint": "#2e7d32"
+      "videoTint": "#2e7d32",
+      "vvideo": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-vertical.mp4",
+      "vposter": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-vertical.jpg"
     },
     {
       "id": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
@@ -253,8 +338,10 @@
       "video": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-.mp4",
       "poster": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-.jpg",
       "thumb": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--thumb.jpg",
-      "videoDur": 35.0,
-      "videoTint": "#0054a6"
+      "videoDur": 35,
+      "videoTint": "#0054a6",
+      "vvideo": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--vertical.mp4",
+      "vposter": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--vertical.jpg"
     },
     {
       "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
@@ -278,7 +365,35 @@
       "poster": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition.jpg",
       "thumb": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-thumb.jpg",
       "videoDur": 36.5,
-      "videoTint": "#e30613"
+      "videoTint": "#e30613",
+      "vvideo": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-vertical.mp4",
+      "vposter": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-vertical.jpg"
+    },
+    {
+      "id": "nordac-fusion-integrates-decentralized-motor-and-drive-control-systems",
+      "cat": "Drives & Motors",
+      "co": "NORDAC",
+      "date": "2026-11-30T18:49:54.000Z",
+      "label": null,
+      "region": "global",
+      "title": "NORDAC FUSION integrates decentralized motor and drive control systems",
+      "body": "The NORDAC FUSION system offers a solution that merges decentralized control for both motors and drives. This technology combines motor management with drive functionality into a single decentralized architecture. The announcement highlights a new approach to managing motion control components within industrial automation environments through integrated hardware and software capabilities.",
+      "why": "Decentralized control reduces wiring complexity and improves motor management efficiency in automation systems.",
+      "src": "Design World",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTVaOHlnUXNUTTNKZlVBak11VHVKa1RnR3o1XzVZX2VRS1hoR0t4MkVQeFZnWWRQTHZtcHlNbnd2OV8tTUJ1aXpHS1pYYzJjSVFnTG1sMWdYT0xaTVVMdVltb1FMdC1SNk1mckY5V2xLNTVYclBXc29kWHdCMXFtX3VIRDdUV2VQaEFwMGU0VDF6eDF0RTZ4Q2FzMA?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T05:50:43.263Z",
+      "tint": [
+        "#0054a6",
+        "#00172d"
+      ],
+      "video": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems.mp4",
+      "poster": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems.jpg",
+      "thumb": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems-thumb.jpg",
+      "videoDur": 38.4,
+      "videoTint": "#0054a6",
+      "vvideo": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems-vertical.mp4",
+      "vposter": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems-vertical.jpg"
     },
     {
       "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
@@ -302,7 +417,9 @@
       "poster": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg.jpg",
       "thumb": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-thumb.jpg",
       "videoDur": 38.5,
-      "videoTint": "#ff2a2a"
+      "videoTint": "#ff2a2a",
+      "vvideo": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-vertical.mp4",
+      "vposter": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-vertical.jpg"
     },
     {
       "id": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
@@ -377,6 +494,25 @@
       "thumb": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri-thumb.jpg",
       "videoDur": 32.6,
       "videoTint": "#0054a6"
+    },
+    {
+      "id": "schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init",
+      "cat": "Electrical & Power",
+      "co": "Schneider",
+      "date": "2026-11-30T15:39:24.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Schneider Electric and Nestl\u00e9 Partner on Factory Energy Efficiency Initiative",
+      "body": "Schneider Electric and Nestl\u00e9 have initiated a new factory energy efficiency project. This collaboration follows a successful pilot program that achieved energy savings of up to 50 percent. The partnership aims to implement these efficiency measures across manufacturing operations to reduce power consumption following the results of their initial testing phase.",
+      "why": "Demonstrates large-scale implementation of energy management solutions in industrial manufacturing environments.",
+      "src": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanZxSElGUzRSTmJpelVScFIyVXU1RHJRNFIwRHk4eThsa2d0NnJIR0hFZVJSVkRSM3I3NVFmcHlMekxvMG5wVjViMGdjdW05V2REOUlNU0RzMVRobjl4bW8yV0ZmdjVUbEJMSk51TC1DX0N6VnkyaVJYTG1iRWUzR3FsZUh3YWpyUk1aQXZ4X3R5bnVKcWRQVGRpdlA?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T05:50:43.263Z",
+      "tint": [
+        "#3dcd58",
+        "#0b4f1f"
+      ]
     },
     {
       "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
@@ -663,12 +799,6 @@
         "#00a0a0",
         "#003c40"
       ],
-      "video": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne.mp4",
-      "poster": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne.jpg",
-      "thumb": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-thumb.jpg",
-      "videoDur": 33.9,
-      "vvideo": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.mp4",
-      "vposter": "videos/siemens-launches-its-first-global-university-based-power-academy-at-ne-vertical.jpg",
       "videoTint": "#00a0a0"
     },
     {
@@ -685,12 +815,6 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRVlTbGVxRFRjSUZ2VVR3ZFVsaTBaNElGYnd0MGJIelZiQi1ROC1WbzFiNng3R3F1bVl3STF6Wnp4dThYcm5RdXRmSS1IUFNKODlYQXZLcEM2c0dwWWxXR3FOZEo4UWZya09MVHFXcWZfQnFzeVFGSzB3ak8ySWY3OUpSdGxmR3dkM3hwZVhUdldXUjc4TXE2cGU0eVFYbEtfOVhNNnl6LWZIMlJkcVZESmhlTHNsZmNINmlWNXZWWnhxdXZSM09pRW5nS3lCTEt1SHBtRDNqTVJjUkpCWWZRaVBONFBLaWFXeldlQ0NkbC1uWk5FajM1TklBMVU?oc=5",
       "image": null,
       "addedAt": "2026-11-29T23:47:35.615Z",
-      "video": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec.mp4",
-      "poster": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec.jpg",
-      "thumb": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-thumb.jpg",
-      "videoDur": 38.1,
-      "vvideo": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.mp4",
-      "vposter": "videos/data-centers-can-support-communities-via-power-generation-and-heat-rec-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
         "#0057a6",
@@ -711,12 +835,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxORU5VTW4tUS1od3hhRmhoYmZTRjJaS0p2QnhJWWgwZWtHenVZYklGRGpKazBTN1ZQV0hoVGpOY21XcDlDWFVfd0FEdTNQSWVlMVVMS3d5cXNNNlVyYW1vRkloWGM4bnpzYTctS3ktOTF6Ym5SMzEtQnhta18ya0VDOTR0d3Z4djNjNnpUN29Eb1o4cVVKd2pHN0lNc09IM0FLSVdsdVRlMDNuV2psamlHZW9paEMzeUZBLU1WcUJ6UmwwTVZXYS1tMkFzTUpnQ0RSRktFX3BNYnJhMlltcGxZWjJtLUFlYUVNM2h1RE8xZzhqVjVTZ2RJNmo0d0ZPenp1RU84cnNmdWl0ZWt0N3BoQ0Jtbm1adlYxSF9xNmFlVVdlOTRSM2VPR011NG5KQ18tLTNGVl85NA?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center.mp4",
-      "poster": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center.jpg",
-      "thumb": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-thumb.jpg",
-      "videoDur": 38.3,
-      "vvideo": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.mp4",
-      "vposter": "videos/developers-propose-converting-downtown-skyscrapers-into-ai-data-center-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
         "#0057a6",
@@ -737,12 +855,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYjNyOGFsZXFjZTJuX1c3dmtyNl9ISGVucE1ldTMyVHl6Z3hBbWxVbTFZNTRjcTIwN3p4Slg2TldFaUtHT0pWM2xvTXV2dEE1MGNwbVd6RFVRd0VDM1d0YkdqV1pjZkx1YW1NMkNLNEllUWRXV1Z6R01uRXJ5ejlrNEtndHFvRkJ3ZUZWTloyVlVtbUo3Ul81TmxURUo0VXRhcGxBX0cyOGg0TEt5N2d6QkV4MXo4eHZ1blFNQ1M0aVFvUnVST3hn0gHLAUFVX3lxTE9YNTIxbXNLRllVN1ppVlB0anIwTmF2eWJGeGt6SHVsLWpyOXJvLW9KWVFQcktjSGR3TjlHVDNXb1FoQkhnZENmbEo2OEU4bmxBb3RycFFoUTdxd05NY3lvYzdXUjBUU1NCS2p1dFh2b0pQTmZnQkFUVVlPdlQxMW1FZnV6bUNWYzltSVdTOGJFVElocTNFNnY1NTNNQXd5dkE5RkY1NEZLZXBqZjdmSExwUlNLNVVJTGlLX25fMUlmdmdIZ0NaVjkwb0hr?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av.mp4",
-      "poster": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av.jpg",
-      "thumb": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-thumb.jpg",
-      "videoDur": 35.8,
-      "vvideo": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.mp4",
-      "vposter": "videos/states-targeting-massive-energy-storage-growth-for-continuous-power-av-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
         "#0057a6",
@@ -764,12 +876,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFh6c3VzbUlrQ3B2eF8wSTk1MGNIT0lDX0hQN2E4YWtDT1pLWS1XYmRQaTJDMG9pRDhZamJGSzBXNVM0cWxkWjlDTFl3M1d5UWN4YkpjTnJwVWNpcUp0SWtlbWdJeGFETEwySGVvclh0NDVCejhScVlodUJhUGZVWDZlaHdKRUU4MDhORmVaX0w1WF9tOFRMeXZiVkgydlA3ZVItVE5GSjUtNnI3UTVyeTVVTG9ob3RKdXA5dzJSSzdFM3M3Z3RyLWdrU0VDSWRTS2hQMnVVbTIzR2M?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h.mp4",
-      "poster": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h.jpg",
-      "thumb": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-thumb.jpg",
-      "videoDur": 38.6,
-      "vvideo": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.mp4",
-      "vposter": "videos/new-cybersecurity-guidelines-released-for-organizations-operating-in-h-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
         "#0057a6",
@@ -812,7 +918,11 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmlrcXJGS3pyYm95bDJsWFRlQ0N3ZjZ6VVlGVXFXTkh1VlRzNC1VY0RrRGIwQ2V4dHV1UkxmTWJaT3ZOVllsMlFBMi1qb2F5Y0xQQmtEVkd2NklsWFdRaGpyRktBSVBWb1FxMzAyWVl3WU50SGdJWnF0V2tWVWxOUUZSZ3NycnI3WVFudEVqOG1hN0tDNDlIYWoyNEFiUXo0elZKTW94NmJMQQ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#0057a6"
+      "videoTint": "#0057a6",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -829,7 +939,11 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUZCb292cFhRR2QwQ2VucUtzUzZaQUhWZTlBb282LWh5Zk1xZV9xLWljcDFmRGZFOVpYbGJZUmJrak9sRm5tTUlzWllyWTR2LXRGQ0FiNGRNd1VscVV6Wk5zc21fQ1FqenZZaFFwRmlVRUdURzFPTEpGREw4SExveGpueHh0b05OYk1NMjczOHAxSWdtam1GT3ZDRy1MbkMyS1p6Z0U2UmlOUFVhUUlWLQ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#0057a6"
+      "videoTint": "#0057a6",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -846,7 +960,11 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdjNOOTd6VFFLUFFSVUZQdU5Hb1pjRGY0ODNUSndtakdiYjIzQTRlUTQ4SFBjZ3gzQUxndlBZcVpVNDVsU1VoQUp6enRaNlRaNnpMaw?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "videoTint": "#0057a6"
+      "videoTint": "#0057a6",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",

@@ -1,6 +1,191 @@
 {
   "posts": [
     {
+      "id": "p-new-profinet-interface-available-for-psenscan-systems",
+      "storyId": "new-profinet-interface-available-for-psenscan-systems",
+      "title": "New Profinet Interface Available for PSENscan Systems",
+      "cat": "Products",
+      "co": "Industry",
+      "region": "global",
+      "thumb": "videos/new-profinet-interface-available-for-psenscan-systems-thumb.jpg",
+      "poster": "videos/new-profinet-interface-available-for-psenscan-systems.jpg",
+      "video": "videos/new-profinet-interface-available-for-psenscan-systems.mp4",
+      "vvideo": "videos/new-profinet-interface-available-for-psenscan-systems-vertical.mp4",
+      "vposter": "videos/new-profinet-interface-available-for-psenscan-systems-vertical.jpg",
+      "link": "https://techzineer.com/news/new-profinet-interface-available-for-psenscan-systems/",
+      "created": "2026-12-01T06:04:43.487Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The PSENscan product line has expanded its connectivity options to include a new Profinet interface. This update allows for integration into industrial networks using the Profinet communication protocol.\n\nThis new hardware capability enables easier integration of safety sensors into modern industrial communication networks within automated environments.\n\nFull story: https://techzineer.com/news/new-profinet-interface-available-for-psenscan-systems/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New connectivity for PSENscan! 🔌\n\nThe PSENscan product line now includes a Profinet interface for easier integration into industrial networks.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "The PSENscan product line just got an upgrade with a new Profinet interface. This makes it much easier to integrate safety sensors into modern industrial communication networks.\n\nRead it in 60 seconds: https://techzineer.com/news/new-profinet-interface-available-for-psenscan-systems/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "PSENscan systems now feature a new Profinet interface for easier industrial network integration. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "New Profinet Interface for PSENscan Systems #Shorts\n\nThe PSENscan product line now includes a Profinet interface for easier integration into industrial networks. Read more here: https://techzineer.com/news/new-profinet-interface-available-for-psenscan-systems/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-new-150-mw-battery-storage-facility-starts-service-in-utah",
+      "storyId": "new-150-mw-battery-storage-facility-starts-service-in-utah",
+      "title": "New 150-MW Battery Storage Facility Starts Service in Utah",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah-thumb.jpg",
+      "poster": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah.jpg",
+      "video": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah.mp4",
+      "vvideo": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah-vertical.mp4",
+      "vposter": "videos/new-150-mw-battery-storage-facility-starts-service-in-utah-vertical.jpg",
+      "link": "https://techzineer.com/news/new-150-mw-battery-storage-facility-starts-service-in-utah/",
+      "created": "2026-12-01T06:04:51.016Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "A new 150-MW battery storage facility has officially commenced operations in Utah. This large-scale installation is designed to support the regional energy infrastructure and provide utility-scale energy storage capabilities.\n\nThis development represents a significant addition to the local power grid. Such projects involve complex electrical infrastructure, grid integration, and power management systems.\n\nFull story: https://techzineer.com/news/new-150-mw-battery-storage-facility-starts-service-in-utah/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Utah's grid gets a massive boost! 🔋\n\nA new 150-MW battery storage facility has officially started service to support regional energy infrastructure.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "A new 150-MW battery storage facility has officially started service in Utah to support the regional energy infrastructure. This project adds significant utility-scale storage capabilities to the local power grid.\n\nRead it in 60 seconds: https://techzineer.com/news/new-150-mw-battery-storage-facility-starts-service-in-utah/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "A new 150-MW battery storage facility is now operational in Utah to support the regional power grid. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "New 150-MW Battery Storage Facility Starts Service in Utah #Shorts\n\nA large-scale battery storage installation has officially commenced operations in Utah to support the regional energy infrastructure. Read more here: https://techzineer.com/news/new-150-mw-battery-storage-facility-starts-service-in-utah/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-innomotics-introduces-new-motor-integrated-line-at-sps-2026",
+      "storyId": "innomotics-introduces-new-motor-integrated-line-at-sps-2026",
+      "title": "Innomotics introduces new Motor Integrated Line at SPS 2026",
+      "cat": "Drives & Motors",
+      "co": "Innomotics",
+      "region": "global",
+      "thumb": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026-thumb.jpg",
+      "poster": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026.jpg",
+      "video": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026.mp4",
+      "vvideo": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026-vertical.mp4",
+      "vposter": "videos/innomotics-introduces-new-motor-integrated-line-at-sps-2026-vertical.jpg",
+      "link": "https://techzineer.com/news/innomotics-introduces-new-motor-integrated-line-at-sps-2026/",
+      "created": "2026-12-01T06:04:59.657Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Innomotics has unveiled its new Motor Integrated Line at the SPS 2026 exhibition. This announcement marks a significant product update for the manufacturer within the industrial automation sector.\n\nNew motor integration technology is critical for engineers and integrators designing compact automation systems. While specific technical details were not provided in the initial report, the unveiling highlights the company's latest developments in integrated motor technology.\n\nFull story: https://techzineer.com/news/innomotics-introduces-new-motor-integrated-line-at-sps-2026/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New motor tech alert! ⚙️\n\nInnomotics reveals its Motor Integrated Line at SPS 2026. This update is key for designing compact automation systems.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Innomotics just introduced its new Motor Integrated Line at SPS 2026. This development is a big deal for engineers looking to design more compact automation systems.\n\nRead it in 60 seconds: https://techzineer.com/news/innomotics-introduces-new-motor-integrated-line-at-sps-2026/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Innomotics unveils new Motor Integrated Line at SPS 2026 for compact automation design. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Innomotics Unveils New Motor Integrated Line at SPS 2026 #Shorts\n\nInnomotics has revealed its new Motor Integrated Line at the SPS 2026 exhibition. This technology is critical for engineers designing compact automation systems. Read more: https://techzineer.com/news/innomotics-introduces-new-motor-integrated-line-at-sps-2026/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-nordac-fusion-integrates-decentralized-motor-and-drive-control-systems",
+      "storyId": "nordac-fusion-integrates-decentralized-motor-and-drive-control-systems",
+      "title": "NORDAC FUSION integrates decentralized motor and drive control systems",
+      "cat": "Drives & Motors",
+      "co": "NORDAC",
+      "region": "global",
+      "thumb": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems-thumb.jpg",
+      "poster": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems.jpg",
+      "video": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems.mp4",
+      "vvideo": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems-vertical.mp4",
+      "vposter": "videos/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems-vertical.jpg",
+      "link": "https://techzineer.com/news/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems/",
+      "created": "2026-12-01T06:05:07.640Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "NORDAC FUSION introduces a new approach to motion control by integrating decentralized motor and drive control systems into a single architecture.\n\nThis technology combines motor management with drive functionality through integrated hardware and software capabilities. By utilizing decentralized control, the system reduces wiring complexity and improves motor management efficiency in industrial automation environments.\n\nFull story: https://techzineer.com/news/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Streamline your motion control ⚙️\nNORDAC FUSION merges decentralized motor and drive control into one architecture to reduce wiring complexity.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Looking to simplify your automation setup? NORDAC FUSION integrates decentralized motor and drive control to reduce wiring complexity and improve efficiency.\n\nRead it in 60 seconds: https://techzineer.com/news/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "NORDAC FUSION integrates decentralized motor and drive control to reduce wiring complexity and improve efficiency. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "NORDAC FUSION Integrates Decentralized Motor and Drive Control #Shorts\n\nNORDAC FUSION combines motor management and drive functionality into a single decentralized architecture. This technology reduces wiring complexity in industrial automation. Learn more: https://techzineer.com/news/nordac-fusion-integrates-decentralized-motor-and-drive-control-systems/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init",
+      "storyId": "schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init",
+      "title": "Schneider Electric and Nestlé Partner on Factory Energy Efficiency Initiative",
+      "cat": "Electrical & Power",
+      "co": "Schneider",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init/",
+      "created": "2026-12-01T06:05:17.357Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Schneider Electric and Nestlé have launched a new factory energy efficiency project. This partnership follows a successful pilot program that achieved energy savings of up to 50 percent.\n\nThe collaboration aims to implement these efficiency measures across manufacturing operations to reduce power consumption. This demonstrates the large-scale implementation of energy management solutions in industrial environments.\n\nFull story: https://techzineer.com/news/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "50% energy savings achieved! ⚡\n\nSchneider Electric and Nestlé are scaling up factory energy efficiency measures across manufacturing operations.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Schneider Electric and Nestlé are partnering to bring energy efficiency measures to manufacturing operations. This follows a pilot program that saw energy savings of up to 50 percent.\n\nRead it in 60 seconds: https://techzineer.com/news/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Schneider Electric and Nestlé partner to scale factory energy efficiency after 50% savings in pilot. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Schneider Electric and Nestlé Partner on Energy Efficiency #Shorts\n\nFollowing a pilot that achieved up to 50 percent energy savings, Schneider Electric and Nestlé are implementing efficiency measures across manufacturing operations. Read more here: https://techzineer.com/news/schneider-electric-and-nestl-partner-on-factory-energy-efficiency-init/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-schneider-electric-expands-software-defined-automation-with-aws-cloud-",
       "storyId": "schneider-electric-expands-software-defined-automation-with-aws-cloud-",
       "title": "Schneider Electric Expands Software-Defined Automation with AWS Cloud and AI Integration",
@@ -81,11 +266,11 @@
       "cat": "AI & Software",
       "co": "Aetina",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--thumb.jpg",
+      "poster": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-.jpg",
+      "video": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-.mp4",
+      "vvideo": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--vertical.mp4",
+      "vposter": "videos/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and--vertical.jpg",
       "link": "https://techzineer.com/news/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-/",
       "created": "2026-12-01T04:46:39.128Z",
       "platforms": {
@@ -118,11 +303,11 @@
       "cat": "Drives & Motors",
       "co": "ABB",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-thumb.jpg",
+      "poster": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg.jpg",
+      "video": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg.mp4",
+      "vvideo": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-vertical.mp4",
+      "vposter": "videos/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg-vertical.jpg",
       "link": "https://techzineer.com/news/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg/",
       "created": "2026-12-01T04:46:50.010Z",
       "platforms": {
@@ -155,9 +340,9 @@
       "cat": "Products",
       "co": "Renesas",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor-thumb.jpg",
+      "poster": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor.jpg",
+      "video": "videos/renesas-launches-new-rz-t2n-64-bit-microprocessor.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/renesas-launches-new-rz-t2n-64-bit-microprocessor/",
@@ -192,9 +377,9 @@
       "cat": "Electrical & Power",
       "co": "Celeo",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile-thumb.jpg",
+      "poster": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile.jpg",
+      "video": "videos/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile/",
@@ -229,9 +414,9 @@
       "cat": "Electrical & Power",
       "co": "Kehua Tech",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri-thumb.jpg",
+      "poster": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri.jpg",
+      "video": "videos/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri/",
@@ -266,9 +451,9 @@
       "cat": "Electrical & Power",
       "co": "Industry",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework-thumb.jpg",
+      "poster": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework.jpg",
+      "video": "videos/ontario-launches-ai-strategy-and-data-centre-development-framework.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/ontario-launches-ai-strategy-and-data-centre-development-framework/",
@@ -525,11 +710,11 @@
       "cat": "Electrical & Power",
       "co": "Adani Green",
       "region": "in",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-thumb.jpg",
+      "poster": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity.jpg",
+      "video": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity.mp4",
+      "vvideo": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-vertical.mp4",
+      "vposter": "videos/adani-green-secures-agreements-for-massive-battery-storage-capacity-vertical.jpg",
       "link": "https://techzineer.com/news/adani-green-secures-agreements-for-massive-battery-storage-capacity/",
       "created": "2026-12-01T03:10:53.286Z",
       "platforms": {
@@ -562,11 +747,11 @@
       "cat": "Products",
       "co": "POSITAL",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-thumb.jpg",
+      "poster": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition.jpg",
+      "video": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition.mp4",
+      "vvideo": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-vertical.mp4",
+      "vposter": "videos/posital-grows-industrial-sensor-offerings-through-resatron-acquisition-vertical.jpg",
       "link": "https://techzineer.com/news/posital-grows-industrial-sensor-offerings-through-resatron-acquisition/",
       "created": "2026-12-01T03:11:01.435Z",
       "platforms": {

@@ -14,7 +14,7 @@ on:
         type: boolean
         default: false
       remake_videos:
-        description: "Remake videos whose company colour changed (up to 30), even when only republishing"
+        description: "Remake videos whose company colour changed (up to 15 per run), even when only republishing"
         type: boolean
         default: false
 
@@ -32,7 +32,7 @@ env:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -103,7 +103,7 @@ jobs:
 
       - name: Remake videos whose company colour changed
         if: ${{ inputs.remake_videos && inputs.publish_only }}
-        run: python3 scripts/make_video.py --news public/news.json --out public/videos --missing --max 30 --update-json
+        run: python3 scripts/make_video.py --news public/news.json --out public/videos --missing --max 15 --update-json
 
       - name: Make vertical versions for Reels, TikTok and Shorts
         if: ${{ !inputs.publish_only && env.MAKE_VERTICAL == 'true' }}

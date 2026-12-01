@@ -700,6 +700,8 @@ def main():
     titles = [x["title"] for x in items]
     todo = [x for x in items if (a.all or a.missing or (a.id and x["id"] in a.id))]
     if a.missing:   # no video yet, or its video was made before the company's brand colour was known/changed
+        keep = {x["id"] for x in items[:int(os.environ.get("KEEP_VIDEOS", "30"))]}   # only the newest stories keep videos on the site
+        todo = [x for x in todo if x["id"] in keep]
         todo = [x for x in todo if not x.get("video")] + [x for x in todo if x.get("video") and x.get("videoTint") and x["videoTint"] != brand_tint(x.get("co"))[0]]
     todo = todo[:a.max]
     rel = os.path.relpath(a.out, os.path.dirname(os.path.abspath(a.news)))

@@ -71,13 +71,7 @@
         "#3dcd58",
         "#0b4f1f"
       ],
-      "video": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.mp4",
-      "poster": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.jpg",
-      "thumb": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--thumb.jpg",
-      "videoDur": 33.6,
-      "videoTint": "#3dcd58",
-      "vvideo": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.mp4",
-      "vposter": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.jpg"
+      "videoTint": "#3dcd58"
     },
     {
       "id": "rockwell-automation-announces-acquisition-of-agilox",

@@ -1,6 +1,302 @@
 {
   "posts": [
     {
+      "id": "p-schneider-electric-expands-software-defined-automation-with-aws-cloud-",
+      "storyId": "schneider-electric-expands-software-defined-automation-with-aws-cloud-",
+      "title": "Schneider Electric Expands Software-Defined Automation with AWS Cloud and AI Integration",
+      "cat": "AI & Software",
+      "co": "Schneider",
+      "region": "global",
+      "thumb": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--thumb.jpg",
+      "poster": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.jpg",
+      "video": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.mp4",
+      "vvideo": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.mp4",
+      "vposter": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.jpg",
+      "link": "https://techzineer.com/news/schneider-electric-expands-software-defined-automation-with-aws-cloud-/",
+      "created": "2026-12-01T04:46:11.036Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Schneider Electric has updated its open software-defined automation platform. The system now includes integrations with AWS cloud services and edge computing.\n\nThe update incorporates new security features and artificial intelligence capabilities into the existing automation framework to enhance operational functionality. This integration of cloud, edge, and AI into control software enables more advanced automation workflows.\n\nFull story: https://techzineer.com/news/schneider-electric-expands-software-defined-automation-with-aws-cloud-/ \n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Schneider Electric goes cloud-native ☁️\nIntegrating AWS, edge computing, and AI into software-defined automation.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Schneider Electric is expanding its software-defined automation platform with new AWS cloud and AI integrations. This update brings edge computing and enhanced security to existing automation workflows.\n\nRead it in 60 seconds: https://techzineer.com/news/schneider-electric-expands-software-defined-automation-with-aws-cloud-/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Schneider Electric integrates AWS cloud and AI into its software-defined automation platform. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Schneider Electric Expands Software-Defined Automation #Shorts\n\nSchneider Electric has updated its automation platform to include AWS cloud, edge computing, and AI capabilities. Learn how this enhances operational functionality: https://techzineer.com/news/schneider-electric-expands-software-defined-automation-with-aws-cloud-/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
+      "storyId": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
+      "title": "PIA Automation and Siemens Pilot AI Humanoid Robots for Manufacturing",
+      "cat": "Robotics",
+      "co": "Siemens",
+      "region": "global",
+      "thumb": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-thumb.jpg",
+      "poster": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing.jpg",
+      "video": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing.mp4",
+      "vvideo": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-vertical.mp4",
+      "vposter": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-vertical.jpg",
+      "link": "https://techzineer.com/news/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing/",
+      "created": "2026-12-01T04:46:26.568Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "PIA Automation and Siemens are conducting tests on AI-powered humanoid robots within industrial manufacturing environments. This collaboration focuses on evaluating how these advanced robotic systems perform during production processes.\n\nThe testing aims to determine the practical application of humanoid technology in factory settings for industrial automation tasks. Humanoid robotics represent a significant shift in how automated tasks are integrated into manufacturing floors.\n\nFull story: https://techzineer.com/news/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Humanoid robots are hitting the factory floor! 🤖\n\nPIA Automation and Siemens are piloting AI-powered humanoids in manufacturing. They are testing how these systems perform during production.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "PIA Automation and Siemens are currently testing AI-powered humanoid robots in manufacturing environments to see how they handle production tasks. This pilot marks a significant shift in how automation is integrated into the factory floor.\n\nRead it in 60 seconds: https://techzineer.com/news/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "PIA Automation and Siemens are piloting AI humanoid robots in manufacturing to test their practical application on the factory floor. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "PIA Automation and Siemens Pilot AI Humanoid Robots #Shorts\n\nPIA Automation and Siemens are testing AI-powered humanoid robots in industrial manufacturing environments. Learn how this pilot aims to integrate humanoid technology into production processes: https://techzineer.com/news/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
+      "storyId": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
+      "title": "Aetina Introduces Rugged Edge AI Hardware for Industrial Vehicles and Heavy Machinery",
+      "cat": "AI & Software",
+      "co": "Aetina",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-/",
+      "created": "2026-12-01T04:46:39.128Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Aetina has released a new ruggedized edge AI system designed specifically for use in heavy equipment and industrial vehicles. This hardware is built to withstand demanding environments while providing edge computing capabilities for machinery.\n\nThe launch aims to support advanced intelligence applications within the construction and heavy industrial sectors. Ruggedized AI hardware is essential for implementing intelligent automation in harsh mobile industrial environments.\n\nFull story: https://techzineer.com/news/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-/ \n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Rugged AI for heavy machinery 🚜\n\nAetina's new edge AI hardware is built for demanding industrial vehicle environments.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Aetina just launched new ruggedized edge AI hardware designed for heavy equipment and industrial vehicles. This system provides the computing power needed for intelligent automation in harsh environments.\n\nRead it in 60 seconds: https://techzineer.com/news/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Aetina launches rugged edge AI hardware for heavy machinery and industrial vehicles. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Aetina Introduces Rugged Edge AI for Heavy Machinery #Shorts\n\nAetina has released new ruggedized edge AI hardware designed for industrial vehicles and heavy equipment. This system supports advanced intelligence in harsh environments. https://techzineer.com/news/aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
+      "storyId": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
+      "title": "ABB Announces Acquisition of EC Motor Producer Ziehl-Abegg",
+      "cat": "Drives & Motors",
+      "co": "ABB",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg/",
+      "created": "2026-12-01T04:46:50.010Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "ABB has reached an agreement to acquire Ziehl-Abegg, a manufacturer specializing in electronically commutated motors. This strategic move involves the global technology leader purchasing the EC motor producer.\n\nThis acquisition marks a significant shift in the motor manufacturing landscape. Such moves by motor specialists can impact the supply chain and product availability for automation professionals.\n\nFull story: https://techzineer.com/news/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Major move in the motor industry! ⚙️\nABB is acquiring EC motor producer Ziehl-Abegg.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "ABB is set to acquire Ziehl-Abegg, a specialist in electronically commutated motors. This acquisition could impact supply chains and product availability for automation professionals. \n\nRead it in 60 seconds: https://techzineer.com/news/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "ABB acquires EC motor producer Ziehl-Abegg, shifting the motor manufacturing landscape. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "ABB to Acquire EC Motor Producer Ziehl-Abegg #Shorts\n\nABB has reached an agreement to acquire Ziehl-Abegg, a specialist in electronically commutated motors. Learn how this impacts the automation supply chain: https://techzineer.com/news/abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-renesas-launches-new-rz-t2n-64-bit-microprocessor",
+      "storyId": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
+      "title": "Renesas Launches New RZ/T2N 64-Bit Microprocessor",
+      "cat": "Products",
+      "co": "Renesas",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/renesas-launches-new-rz-t2n-64-bit-microprocessor/",
+      "created": "2026-12-01T04:47:02.633Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Renesas has announced the release of its new RZ/T2N 64-bit microprocessor. This hardware component is the latest addition to the company's semiconductor lineup for industrial applications.\n\nNew microprocessors are essential for driving the performance and processing capabilities of modern industrial control systems.\n\nFull story: https://techzineer.com/news/renesas-launches-new-rz-t2n-64-bit-microprocessor/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New hardware alert! 🚀\n\nRenesas launches the RZ/T2N 64-bit microprocessor for industrial applications.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Renesas just announced its new RZ/T2N 64-bit microprocessor for industrial applications. These types of components are key to driving the performance of modern control systems.\n\nRead it in 60 seconds: https://techzineer.com/news/renesas-launches-new-rz-t2n-64-bit-microprocessor/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Renesas launches the new RZ/T2N 64-bit microprocessor for industrial control systems. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Renesas Launches New RZ/T2N 64-Bit Microprocessor #Shorts\n\nRenesas has added the RZ/T2N 64-bit microprocessor to its industrial semiconductor lineup. This new hardware helps drive the performance of modern control systems. https://techzineer.com/news/renesas-launches-new-rz-t2n-64-bit-microprocessor/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
+      "storyId": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
+      "title": "Celeo receives approval for solar and battery storage project in Chile",
+      "cat": "Electrical & Power",
+      "co": "Celeo",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile/",
+      "created": "2026-12-01T04:47:08.963Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Spanish firm Celeo has secured authorization to develop a new energy facility in Chile. The project will combine 351 MW of solar power generation with a Battery Energy Storage System (BESS).\n\nThis development represents a significant addition to the regional renewable energy infrastructure and power grid capacity. Large-scale solar and battery storage projects drive demand for electrical infrastructure and grid integration expertise.\n\nFull story: https://techzineer.com/news/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New solar and battery storage project approved in Chile! ☀️\n\nCeleo will develop 351 MW of solar power paired with a BESS. This project adds significant capacity to the regional grid.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Celeo just received approval for a new 351 MW solar and battery storage project in Chile. This development is set to boost regional renewable energy infrastructure and grid capacity.\n\nRead it in 60 seconds: https://techzineer.com/news/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Celeo gets approval for a 351 MW solar and battery storage project in Chile. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Celeo Approved for Solar and BESS Project in Chile #Shorts\n\nSpanish firm Celeo will develop 351 MW of solar power and battery storage in Chile. This project will increase regional renewable energy infrastructure. Read more: https://techzineer.com/news/celeo-receives-approval-for-solar-and-battery-storage-project-in-chile/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
+      "storyId": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
+      "title": "Kehua Tech Supplies Integrated Battery Storage Systems for Latvian Grid Projects",
+      "cat": "Electrical & Power",
+      "co": "Kehua Tech",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri/",
+      "created": "2026-12-01T04:47:20.470Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Kehua Tech has completed the delivery of integrated Battery Energy Storage System solutions for two grid-connected projects in Riga, Latvia. These systems are designed to interface directly with the electrical grid to support local power infrastructure requirements.\n\nBattery energy storage systems serve as critical components for modern grid stability and the integration of renewable energy.\n\nFull story: https://techzineer.com/news/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Grid stability gets a boost in Latvia! 🔋\n\nKehua Tech delivers integrated battery storage systems for two Riga projects. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Kehua Tech is supporting the Latvian grid with new integrated Battery Energy Storage System solutions in Riga. These installations are vital for maintaining grid stability and integrating renewable energy.\n\nRead it in 60 seconds: https://techzineer.com/news/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Kehua Tech delivers battery storage systems to support the Latvian grid. ⚡️\n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Kehua Tech Supplies Battery Storage for Latvian Grid #Shorts\n\nKehua Tech has delivered integrated Battery Energy Storage System solutions for two projects in Riga, Latvia. These systems support grid stability and renewable energy integration. https://techzineer.com/news/kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ontario-launches-ai-strategy-and-data-centre-development-framework",
+      "storyId": "ontario-launches-ai-strategy-and-data-centre-development-framework",
+      "title": "Ontario launches AI strategy and data centre development framework",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ontario-launches-ai-strategy-and-data-centre-development-framework/",
+      "created": "2026-12-01T04:47:32.008Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Ontario has introduced new strategic initiatives focused on artificial intelligence and data centre growth. The provincial playbook aims to safeguard Canadian sovereignty and protect ratepayers.\n\nThese industrial developments are projected to generate $122 billion in GDP growth and support the creation of over 17,000 new jobs annually. Data centre expansion and AI infrastructure drive significant demand for electrical power and industrial control systems.\n\nFull story: https://techzineer.com/news/ontario-launches-ai-strategy-and-data-centre-development-framework/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Ontario's AI and data centre boom is here! 🚀\nNew strategic initiatives aim to drive $122 billion in GDP growth.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Ontario is launching a new AI strategy and data centre development framework. This move is expected to create over 17,000 jobs annually and drive massive demand for electrical power and industrial control systems.\n\nRead it in 60 seconds: https://techzineer.com/news/ontario-launches-ai-strategy-and-data-centre-development-framework/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Ontario's new AI and data centre strategy could add $122B to the GDP. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Ontario Launches AI Strategy and Data Centre Framework #Shorts\n\nNew provincial initiatives aim to drive $122 billion in GDP growth and create 17,000 jobs annually. Learn how this impacts demand for industrial control systems: https://techzineer.com/news/ontario-launches-ai-strategy-and-data-centre-development-framework/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
       "storyId": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
       "title": "Pepperl+Fuchs Launches Integrated IO-Link Module for Safe Inputs and Outputs",
@@ -155,11 +451,11 @@
       "cat": "Cybersecurity",
       "co": "exida",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien-thumb.jpg",
+      "poster": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien.jpg",
+      "video": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien.mp4",
+      "vvideo": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien-vertical.mp4",
+      "vposter": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien-vertical.jpg",
       "link": "https://techzineer.com/news/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien/",
       "created": "2026-12-01T03:10:33.275Z",
       "platforms": {
@@ -192,11 +488,11 @@
       "cat": "Business",
       "co": "Industry",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-thumb.jpg",
+      "poster": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta.jpg",
+      "video": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta.mp4",
+      "vvideo": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.mp4",
+      "vposter": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.jpg",
       "link": "https://techzineer.com/news/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta/",
       "created": "2026-12-01T03:10:43.669Z",
       "platforms": {

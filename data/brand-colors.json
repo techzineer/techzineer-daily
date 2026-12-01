@@ -1,0 +1,65 @@
+{
+ "_help": "Main brand colours looked up automatically for companies not in scripts/brands.json. Fix a wrong one by adding the company to brands.json.",
+ "brands": {
+  "exida": [
+   "#0054a6",
+   "#00172d"
+  ],
+  "Adani Green": [
+   "#2e7d32",
+   "#0c220e"
+  ],
+  "Aetina": [
+   "#0054a6",
+   "#00172d"
+  ],
+  "POSITAL": [
+   "#e30613",
+   "#3d0205"
+  ],
+  "Celeo": [
+   "#00a1e4",
+   "#002b3e"
+  ],
+  "Kehua Tech": [
+   "#0054a6",
+   "#00172d"
+  ],
+  "Pacific Hydro": [
+   "#0072bc",
+   "#001f33"
+  ],
+  "Naver": [
+   "#03c75a",
+   "#013618"
+  ],
+  "SpaceX": [
+   "#000000",
+   "#000000"
+  ],
+  "GXO": [
+   "#ffcc00",
+   "#453700"
+  ],
+  "Atlas Engineered Pro": [
+   "#003366",
+   "#000e1c"
+  ],
+  "NIST": [
+   "#003366",
+   "#000e1c"
+  ],
+  "Trellix": [
+   "#e30613",
+   "#3d0205"
+  ],
+  "NORDAC": [
+   "#0054a6",
+   "#00172d"
+  ],
+  "Innomotics": [
+   "#ffcc00",
+   "#453700"
+  ]
+ }
+}

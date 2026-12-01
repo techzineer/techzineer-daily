@@ -18,6 +18,23 @@
    ]
   },
   {
+   "id": "schneider-electric-expands-software-defined-automation-with-aws-cloud-",
+   "title": "Schneider Electric Expands Software-Defined Automation with AWS Cloud and AI Integration",
+   "body": "Schneider Electric has updated its open software-defined automation platform. The system now includes integrations with AWS cloud services and edge computing. Additionally, the update incorporates new security features and artificial intelligence capabilities into the existing automation framework to enhance operational functionality.",
+   "why": "Integrates cloud, edge, and AI into control software for more advanced automation workflows.",
+   "cat": "AI & Software",
+   "co": "Schneider",
+   "src": "Automation.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX25pLUR4R0xXY0xXc1ROMmhPRTBfSjE4SVd6M050LTNNYS00Uk9zbjdFMEZUejZ5Z2hsc3dfck1xVVdmRW5udzhWcEFud2l1eVNNMTRmeXU4UlkwOWc4cUgwaFZQSU9yeFVCM3dKYmw0a21hbExsc3BISkN4NEg0UkRGQ3IzUlpyR0V1V1VCWVA4dzR4b2dLeVdQNjBCSEhuUmdrVDNSN3NoU1pZbk9YakdLcUxjR2psM0hTTmtwZDgwdU1R?oc=5",
+   "date": "2026-11-30T23:51:07.000Z",
+   "addedAt": "2026-12-01T04:34:29.326Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
    "id": "rockwell-automation-announces-acquisition-of-agilox",
    "title": "Rockwell Automation Announces Acquisition of AGILOX",
    "body": "Rockwell Automation has reached an agreement to purchase AGILOX, according to reports from Wisevoter. This strategic acquisition involves two major players within the industrial sector. While specific details regarding the transaction terms were not provided, the move marks a significant change in the competitive landscape for automation technology providers.",
@@ -80,7 +97,11 @@
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaUdkbTBNRmJ4RUp0cmxtYmtaTGZ3ZHNtTFQ5c2dXbDZudVFhcEc5RExvRHVjNE1MOFNhLUVDMHJqRmdNWTRWUlRkMmxtT0pqNmNSa3pGNUhQN0doQ1c4UTJLUzRpb2hQSTN5UG1ETnJOaUlOSnlwaV9RT3ZXT3h6VTNLaWdJbkZpejZQYWtaZnh1a2pfYjc4bFNlVHY2anBxTGVYZEZlcFlnQVJUZnVUblc3UEw0X3ZFM3pPVnhnX2ljSGFWTTdNUWI5UTg4M00tcjV2czFlbktHWWtHeDhfOUhYQXJkTTNqM2YwRGZFcw?oc=5",
    "date": "2026-11-30T20:35:18.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#0054a6",
+    "#00172d"
+   ]
   },
   {
    "id": "feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta",
@@ -97,6 +118,23 @@
    "country": "CA"
   },
   {
+   "id": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
+   "title": "PIA Automation and Siemens Pilot AI Humanoid Robots for Manufacturing",
+   "body": "PIA Automation and Siemens are currently conducting tests on AI-powered humanoid robots within industrial manufacturing environments. This collaboration focuses on evaluating how these advanced robotic systems perform during production processes. The testing aims to determine the practical application of humanoid technology in factory settings for industrial automation tasks.",
+   "why": "Humanoid robotics represent a significant shift in how automated tasks are integrated into manufacturing floors.",
+   "cat": "Robotics",
+   "co": "Siemens",
+   "src": "citybiz",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWndZd2dzMkJ4dTg2RnVFWGR0T2lwZ05EMy14VTNwVXdQT29RYk1rMktQWkxURm1fb0xOMFVyLVB2TENpNGNOd0t6NVVoNHFieTlwVjdJM2trSUM1OThjXzVwdFF6aE9iTTNMdnA0dWY3Ry1HeENDVGZ0alF5UVpFeHhvYWE3enZmU3h5Y2xVSzVBcGtHVHVSa1dQYTNnYzZoUVJrU19FRFczendvaFZKZnNPcnFkYUZwd3F0RmJ3dldreWM?oc=5",
+   "date": "2026-11-30T20:16:24.000Z",
+   "addedAt": "2026-12-01T04:34:29.326Z",
+   "region": "global",
+   "tint": [
+    "#00a0a0",
+    "#003c40"
+   ]
+  },
+  {
    "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
    "title": "Adani Green Secures Agreements for Massive Battery Storage Capacity",
    "body": "Adani Green has finalized power purchase agreements for a significant battery storage deployment. The project involves a total capacity of 10,258 MWh. This large-scale energy storage initiative represents a major expansion in the company's renewable energy infrastructure and grid support capabilities through these newly signed contracts.",
@@ -108,7 +146,28 @@
    "date": "2026-11-30T20:15:40.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
    "region": "in",
-   "country": "IN"
+   "country": "IN",
+   "tint": [
+    "#2e7d32",
+    "#0c220e"
+   ]
+  },
+  {
+   "id": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
+   "title": "Aetina Introduces Rugged Edge AI Hardware for Industrial Vehicles and Heavy Machinery",
+   "body": "Aetina has released a new ruggedized edge AI system designed specifically for use in heavy equipment and industrial vehicles. This hardware is built to withstand demanding environments while providing edge computing capabilities for machinery. The launch aims to support advanced intelligence applications within the construction and heavy industrial sectors.",
+   "why": "Ruggedized AI hardware is essential for implementing intelligent automation in harsh mobile industrial environments.",
+   "cat": "AI & Software",
+   "co": "Aetina",
+   "src": "For Construction Pros",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZ3E4UThvaVNQa2xFT3hnakJlWG03TjFGTUxVeVIzdDRTNEdaaUR1Y0stU3FLWVNla3BmOHE4akQxUXRSR0Z2X0pxbEVHWXltQ0RVSnNlS1JtQjlOZ2ZLSWszLXFSY3ZzTktQc3ZJUnNsYzlfclZaSnZxV2xwTTg1RzFxcnMwMzZQZEFWNGh1eUtjZ25YcjJZOHdad0o4RTFadzFrM2JEYm1IN0FLWDlnVEpmR0VUYWlsbTVQaG9iV3Z4SGh4UTdKODd1SFBaUG1TTm94V2lPNy1zS2VyM2w1R3k2NlQ?oc=5",
+   "date": "2026-11-30T19:07:22.000Z",
+   "addedAt": "2026-12-01T04:34:29.326Z",
+   "region": "global",
+   "tint": [
+    "#0054a6",
+    "#00172d"
+   ]
   },
   {
    "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
@@ -121,7 +180,11 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmlQLVlic0VSQkFRQTUzZ2p1cmdEX0tsdW5HSnBwRm5GZGZ1dDdLUEg1cGw0U2VKWVFUVHZ5Z3FoV2ZPR1dQZHZ6YXhONHB6N3Uxa3d0N0VsS2pOSTFsOHk4b2hJVTlJNHhZM09ZS1loZl9sek5UZ0tuSzZCNVZXcXlnRlJLXzN4aHFiZ0dVN3dCeVlqbXg5c29DVFBUeXYyLW5vck1Qcw?oc=5",
    "date": "2026-11-30T18:51:05.000Z",
    "addedAt": "2026-12-01T02:54:48.735Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#e30613",
+    "#3d0205"
+   ]
   },
   {
    "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
@@ -155,6 +218,42 @@
    "tint": [
     "#2a289d",
     "#0b0a2a"
+   ]
+  },
+  {
+   "id": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
+   "title": "Celeo receives approval for solar and battery storage project in Chile",
+   "body": "Spanish firm Celeo has secured authorization to develop a new energy facility in Chile. The upcoming project will combine 351 MW of solar power generation with a Battery Energy Storage System (BESS). This development represents a significant addition to the regional renewable energy infrastructure and power grid capacity.",
+   "why": "Large-scale solar and battery storage projects drive demand for electrical infrastructure and grid integration expertise.",
+   "cat": "Electrical & Power",
+   "co": "Celeo",
+   "src": "Renewables Now",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXZOVU0xNnNVNTZCZU9NYmt1THpSWWhXOTdHSDNWYXgzREZCYk5wWUpDdUVobEVVa0pjZ3JYdkhGRWs3cUJ0QTRTcHp4bkk2V2ZFYnBPRUpUSXBOeDhvUHlGdnIxcFY1M3M5MDg3U1YwZDYxTnlKMks1ZGtNUFNjU0tRd1N1cldrQlY5bXk2aHEyX2NVU0Zia2dzUExWZTc0T0IyNWVBak1aamZo?oc=5",
+   "date": "2026-11-30T16:59:03.000Z",
+   "addedAt": "2026-12-01T04:34:29.326Z",
+   "region": "na",
+   "country": "CL",
+   "tint": [
+    "#00a1e4",
+    "#002b3e"
+   ]
+  },
+  {
+   "id": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
+   "title": "Kehua Tech Supplies Integrated Battery Storage Systems for Latvian Grid Projects",
+   "body": "Kehua Tech has completed the delivery of integrated Battery Energy Storage System solutions for two separate grid-connected projects located in Riga, Latvia. These energy storage installations are designed to interface directly with the electrical grid to support local power infrastructure requirements.",
+   "why": "Battery energy storage systems are critical components for modern grid stability and renewable energy integration.",
+   "cat": "Electrical & Power",
+   "co": "Kehua Tech",
+   "src": "PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbXUzcllaVURCVm1iQ1JqVnl3S3VmUFRRN2lGOUxpUnN4d3M2Rk1lVlRkYlkxdWtzWDlYVThOM3doaklCVmNIVEJxLXZyZzB5UzVfYTRaaU9wTHd5SFlPN1VOdkhJQ0VuaDItVUV6SEluWEpTZXlTVEJvVURjSHhxYzdSd1BMbGVBdzRJUmEzYXFmcUcwRzhhY0Y3bG51bDFkT3dXcndfLU03ek5nUXhHWDFESnNFMFZzVmJYWGtCWGFOZHNYOTJhTklpUUxNWFVIUWRlMXMxLWpnOXl6R2Z3VDJuWFd5UzlpZTRpYm9OZldDdEY4MGc?oc=5",
+   "date": "2026-11-30T16:53:00.000Z",
+   "addedAt": "2026-12-01T04:34:29.326Z",
+   "region": "na",
+   "country": "LV",
+   "tint": [
+    "#0054a6",
+    "#00172d"
    ]
   },
   {
@@ -211,7 +310,11 @@
    "date": "2026-11-30T02:02:13.000Z",
    "addedAt": "2026-11-30T05:04:48.053Z",
    "region": "na",
-   "country": "AU"
+   "country": "AU",
+   "tint": [
+    "#0072bc",
+    "#001f33"
+   ]
   },
   {
    "id": "new-large-scale-battery-energy-storage-project-proposed-in-winslow-tow",
@@ -239,7 +342,11 @@
    "date": "2026-11-29T23:35:00.000Z",
    "addedAt": "2026-11-30T02:03:21.716Z",
    "region": "global",
-   "country": "KR"
+   "country": "KR",
+   "tint": [
+    "#03c75a",
+    "#013618"
+   ]
   },
   {
    "id": "rockwell-automation-reports-7-core-sales-growth-in-fourth-quarter-2026",
@@ -284,7 +391,11 @@
    "date": "2026-11-29T19:08:09.000Z",
    "addedAt": "2026-11-29T23:45:45.313Z",
    "region": "na",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#000000",
+    "#000000"
+   ]
   },
   {
    "id": "cyberattack-targets-freezer-controls-and-locks-out-technical-personnel",
@@ -693,7 +804,11 @@
    "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
    "date": "2026-11-27T13:56:43.000Z",
    "addedAt": "2026-11-29T23:07:51.400Z",
-   "region": "global"
+   "region": "global",
+   "tint": [
+    "#ffcc00",
+    "#453700"
+   ]
   },
   {
    "id": "ontario-provides-over-3-6m-to-modernize-atlas-engineered-products",
@@ -707,7 +822,11 @@
    "date": "2026-11-26T22:14:38.000Z",
    "addedAt": "2026-11-29T23:08:03.972Z",
    "region": "na",
-   "country": "CA"
+   "country": "CA",
+   "tint": [
+    "#003366",
+    "#000e1c"
+   ]
   },
   {
    "id": "industry-leaders-call-for-domestic-data-centre-construction-to-meet-ai",
@@ -818,7 +937,11 @@
    "label": "Nov 2026",
    "addedAt": "2026-11-21T19:00:00Z",
    "region": "na",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#003366",
+    "#000e1c"
+   ]
   },
   {
    "id": "new-ot-threat-report-hackers-directly-targeted-us-water-cont",
@@ -832,7 +955,11 @@
    "label": "Nov 2026",
    "addedAt": "2026-11-21T19:00:00Z",
    "region": "na",
-   "country": "US"
+   "country": "US",
+   "tint": [
+    "#e30613",
+    "#3d0205"
+   ]
   },
   {
    "id": "schneider-q3-revenue-jumps-17-to-11-5b-guidance-raised-again",

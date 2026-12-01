@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:56:05.141Z",
+  "updatedAt": "2026-12-01T04:36:14.197Z",
   "items": [
     {
       "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
@@ -26,6 +26,32 @@
         "#0057a6",
         "#00172c"
       ]
+    },
+    {
+      "id": "schneider-electric-expands-software-defined-automation-with-aws-cloud-",
+      "cat": "AI & Software",
+      "co": "Schneider",
+      "date": "2026-11-30T23:51:07.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Schneider Electric Expands Software-Defined Automation with AWS Cloud and AI Integration",
+      "body": "Schneider Electric has updated its open software-defined automation platform. The system now includes integrations with AWS cloud services and edge computing. Additionally, the update incorporates new security features and artificial intelligence capabilities into the existing automation framework to enhance operational functionality.",
+      "why": "Integrates cloud, edge, and AI into control software for more advanced automation workflows.",
+      "src": "Automation.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX25pLUR4R0xXY0xXc1ROMmhPRTBfSjE4SVd6M050LTNNYS00Uk9zbjdFMEZUejZ5Z2hsc3dfck1xVVdmRW5udzhWcEFud2l1eVNNMTRmeXU4UlkwOWc4cUgwaFZQSU9yeFVCM3dKYmw0a21hbExsc3BISkN4NEg0UkRGQ3IzUlpyR0V1V1VCWVA4dzR4b2dLeVdQNjBCSEhuUmdrVDNSN3NoU1pZbk9YakdLcUxjR2psM0hTTmtwZDgwdU1R?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T04:34:29.326Z",
+      "tint": [
+        "#3dcd58",
+        "#0b4f1f"
+      ],
+      "video": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.mp4",
+      "poster": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.jpg",
+      "thumb": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--thumb.jpg",
+      "videoDur": 33.6,
+      "videoTint": "#3dcd58",
+      "vvideo": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.mp4",
+      "vposter": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.jpg"
     },
     {
       "id": "rockwell-automation-announces-acquisition-of-agilox",
@@ -121,9 +147,16 @@
       "image": null,
       "addedAt": "2026-12-01T02:54:48.735Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
+        "#0054a6",
+        "#00172d"
+      ],
+      "video": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien.mp4",
+      "poster": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien.jpg",
+      "thumb": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien-thumb.jpg",
+      "videoDur": 37.4,
+      "videoTint": "#0054a6",
+      "vvideo": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien-vertical.mp4",
+      "vposter": "videos/exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien-vertical.jpg"
     },
     {
       "id": "feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta",
@@ -140,10 +173,39 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzFVZlBxcEhudFBFb0lzcHVtazQtMW9MUGJPRVZiYWFBTTVJbXZiMEJ3R2pvM2tiVThkYUEyOFJkd2JuT3M4T0RHSlJBd19tZ1UxR1pET0ZaQmZwR09SZG8tZXlXNjNvbER6Y3Noamt1aE5idXBJbFRpN1FVbEJoRGduVmpaM3Q0U2YxSjVvYUVwMl9oMm9HeC00R3VLejA2OUpvWm9TQms4dGxRb041a0N1eVR5NXR5dUN3?oc=5",
       "image": null,
       "addedAt": "2026-12-01T02:54:48.735Z",
+      "video": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta.mp4",
+      "poster": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta.jpg",
+      "thumb": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-thumb.jpg",
+      "videoDur": 38.0,
+      "videoTint": "#f6c324",
+      "vvideo": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.mp4",
+      "vposter": "videos/feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta-vertical.jpg"
+    },
+    {
+      "id": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
+      "cat": "Robotics",
+      "co": "Siemens",
+      "date": "2026-11-30T20:16:24.000Z",
+      "label": null,
+      "region": "global",
+      "title": "PIA Automation and Siemens Pilot AI Humanoid Robots for Manufacturing",
+      "body": "PIA Automation and Siemens are currently conducting tests on AI-powered humanoid robots within industrial manufacturing environments. This collaboration focuses on evaluating how these advanced robotic systems perform during production processes. The testing aims to determine the practical application of humanoid technology in factory settings for industrial automation tasks.",
+      "why": "Humanoid robotics represent a significant shift in how automated tasks are integrated into manufacturing floors.",
+      "src": "citybiz",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWndZd2dzMkJ4dTg2RnVFWGR0T2lwZ05EMy14VTNwVXdQT29RYk1rMktQWkxURm1fb0xOMFVyLVB2TENpNGNOd0t6NVVoNHFieTlwVjdJM2trSUM1OThjXzVwdFF6aE9iTTNMdnA0dWY3Ry1HeENDVGZ0alF5UVpFeHhvYWE3enZmU3h5Y2xVSzVBcGtHVHVSa1dQYTNnYzZoUVJrU19FRFczendvaFZKZnNPcnFkYUZwd3F0RmJ3dldreWM?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T04:34:29.326Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
+        "#00a0a0",
+        "#003c40"
+      ],
+      "video": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing.mp4",
+      "poster": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing.jpg",
+      "thumb": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-thumb.jpg",
+      "videoDur": 38.0,
+      "videoTint": "#00a0a0",
+      "vvideo": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-vertical.mp4",
+      "vposter": "videos/pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing-vertical.jpg"
     },
     {
       "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
@@ -161,8 +223,27 @@
       "image": null,
       "addedAt": "2026-12-01T02:54:48.735Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#2e7d32",
+        "#0c220e"
+      ]
+    },
+    {
+      "id": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
+      "cat": "AI & Software",
+      "co": "Aetina",
+      "date": "2026-11-30T19:07:22.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Aetina Introduces Rugged Edge AI Hardware for Industrial Vehicles and Heavy Machinery",
+      "body": "Aetina has released a new ruggedized edge AI system designed specifically for use in heavy equipment and industrial vehicles. This hardware is built to withstand demanding environments while providing edge computing capabilities for machinery. The launch aims to support advanced intelligence applications within the construction and heavy industrial sectors.",
+      "why": "Ruggedized AI hardware is essential for implementing intelligent automation in harsh mobile industrial environments.",
+      "src": "For Construction Pros",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZ3E4UThvaVNQa2xFT3hnakJlWG03TjFGTUxVeVIzdDRTNEdaaUR1Y0stU3FLWVNla3BmOHE4akQxUXRSR0Z2X0pxbEVHWXltQ0RVSnNlS1JtQjlOZ2ZLSWszLXFSY3ZzTktQc3ZJUnNsYzlfclZaSnZxV2xwTTg1RzFxcnMwMzZQZEFWNGh1eUtjZ25YcjJZOHdad0o4RTFadzFrM2JEYm1IN0FLWDlnVEpmR0VUYWlsbTVQaG9iV3Z4SGh4UTdKODd1SFBaUG1TTm94V2lPNy1zS2VyM2w1R3k2NlQ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T04:34:29.326Z",
+      "tint": [
+        "#0054a6",
+        "#00172d"
       ]
     },
     {
@@ -180,8 +261,8 @@
       "image": null,
       "addedAt": "2026-12-01T02:54:48.735Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#e30613",
+        "#3d0205"
       ]
     },
     {
@@ -220,6 +301,46 @@
       "tint": [
         "#2a289d",
         "#0b0a2a"
+      ]
+    },
+    {
+      "id": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
+      "cat": "Electrical & Power",
+      "co": "Celeo",
+      "date": "2026-11-30T16:59:03.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CL",
+      "title": "Celeo receives approval for solar and battery storage project in Chile",
+      "body": "Spanish firm Celeo has secured authorization to develop a new energy facility in Chile. The upcoming project will combine 351 MW of solar power generation with a Battery Energy Storage System (BESS). This development represents a significant addition to the regional renewable energy infrastructure and power grid capacity.",
+      "why": "Large-scale solar and battery storage projects drive demand for electrical infrastructure and grid integration expertise.",
+      "src": "Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXZOVU0xNnNVNTZCZU9NYmt1THpSWWhXOTdHSDNWYXgzREZCYk5wWUpDdUVobEVVa0pjZ3JYdkhGRWs3cUJ0QTRTcHp4bkk2V2ZFYnBPRUpUSXBOeDhvUHlGdnIxcFY1M3M5MDg3U1YwZDYxTnlKMks1ZGtNUFNjU0tRd1N1cldrQlY5bXk2aHEyX2NVU0Zia2dzUExWZTc0T0IyNWVBak1aamZo?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T04:34:29.326Z",
+      "tint": [
+        "#00a1e4",
+        "#002b3e"
+      ]
+    },
+    {
+      "id": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
+      "cat": "Electrical & Power",
+      "co": "Kehua Tech",
+      "date": "2026-11-30T16:53:00.000Z",
+      "label": null,
+      "region": "na",
+      "country": "LV",
+      "title": "Kehua Tech Supplies Integrated Battery Storage Systems for Latvian Grid Projects",
+      "body": "Kehua Tech has completed the delivery of integrated Battery Energy Storage System solutions for two separate grid-connected projects located in Riga, Latvia. These energy storage installations are designed to interface directly with the electrical grid to support local power infrastructure requirements.",
+      "why": "Battery energy storage systems are critical components for modern grid stability and renewable energy integration.",
+      "src": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbXUzcllaVURCVm1iQ1JqVnl3S3VmUFRRN2lGOUxpUnN4d3M2Rk1lVlRkYlkxdWtzWDlYVThOM3doaklCVmNIVEJxLXZyZzB5UzVfYTRaaU9wTHd5SFlPN1VOdkhJQ0VuaDItVUV6SEluWEpTZXlTVEJvVURjSHhxYzdSd1BMbGVBdzRJUmEzYXFmcUcwRzhhY0Y3bG51bDFkT3dXcndfLU03ek5nUXhHWDFESnNFMFZzVmJYWGtCWGFOZHNYOTJhTklpUUxNWFVIUWRlMXMxLWpnOXl6R2Z3VDJuWFd5UzlpZTRpYm9OZldDdEY4MGc?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T04:34:29.326Z",
+      "tint": [
+        "#0054a6",
+        "#00172d"
       ]
     },
     {
@@ -319,8 +440,8 @@
       "vposter": "videos/pacific-hydro-offers-2-3-gw-renewable-energy-and-battery-storage-proje-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#0072bc",
+        "#001f33"
       ]
     },
     {
@@ -373,8 +494,8 @@
       "vposter": "videos/naver-cloud-adopts-direct-liquid-cooling-and-targets-1gw-ai-factory-ca-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#03c75a",
+        "#013618"
       ]
     },
     {
@@ -453,8 +574,8 @@
       "vposter": "videos/spacex-links-colossus-2-to-tva-grid-via-500-kv-connection-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#000000",
+        "#000000"
       ]
     },
     {
@@ -630,12 +751,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlpGQldFd05fWkhoRnU5QTl1c004aVRRNXl0U3c3NHJUc3l1NXhpTUpRWjRvSEdHUlNQVmRIZUlxVjYzUVd0QmQydnhKb21aVGMzLUdmYmFoZWV3Q2w2eFc4YWhlVjhTMzNTbVo5SXBBc0NyRU1pQ0xGZ3JIdmp6ajhiT2ZYSGFYbHMwUWo2Szc3QWlfRERjd2dIVHMycXhFSXVmQg?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027.mp4",
-      "poster": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027.jpg",
-      "thumb": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-thumb.jpg",
-      "videoDur": 38.5,
-      "vvideo": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-vertical.mp4",
-      "vposter": "videos/samsung-plans-debut-of-first-humanoid-robot-at-ces-2027-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
         "#1428a0",
@@ -657,17 +772,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmlrcXJGS3pyYm95bDJsWFRlQ0N3ZjZ6VVlGVXFXTkh1VlRzNC1VY0RrRGIwQ2V4dHV1UkxmTWJaT3ZOVllsMlFBMi1qb2F5Y0xQQmtEVkd2NklsWFdRaGpyRktBSVBWb1FxMzAyWVl3WU50SGdJWnF0V2tWVWxOUUZSZ3NycnI3WVFudEVqOG1hN0tDNDlIYWoyNEFiUXo0elZKTW94NmJMQQ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university.mp4",
-      "poster": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university.jpg",
-      "thumb": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-thumb.jpg",
-      "videoDur": 37,
-      "vvideo": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.mp4",
-      "vposter": "videos/nigeria-launches-3mw-solar-facility-at-abia-state-university-vertical.jpg",
-      "videoTint": "#f6c324",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
+      "videoTint": "#f6c324"
     },
     {
       "id": "batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi",
@@ -684,17 +789,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUZCb292cFhRR2QwQ2VucUtzUzZaQUhWZTlBb282LWh5Zk1xZV9xLWljcDFmRGZFOVpYbGJZUmJrak9sRm5tTUlzWllyWTR2LXRGQ0FiNGRNd1VscVV6Wk5zc21fQ1FqenZZaFFwRmlVRUdURzFPTEpGREw4SExveGpueHh0b05OYk1NMjczOHAxSWdtam1GT3ZDRy1MbkMyS1p6Z0U2UmlOUFVhUUlWLQ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi.mp4",
-      "poster": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi.jpg",
-      "thumb": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-thumb.jpg",
-      "videoDur": 39,
-      "vvideo": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.mp4",
-      "vposter": "videos/batoka-gorge-hydroelectric-project-aimed-at-driving-industrial-expansi-vertical.jpg",
-      "videoTint": "#f6c324",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
+      "videoTint": "#f6c324"
     },
     {
       "id": "construction-begins-on-1-2gw-ai-data-center-in-donghae",
@@ -711,17 +806,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdjNOOTd6VFFLUFFSVUZQdU5Hb1pjRGY0ODNUSndtakdiYjIzQTRlUTQ4SFBjZ3gzQUxndlBZcVpVNDVsU1VoQUp6enRaNlRaNnpMaw?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae.mp4",
-      "poster": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae.jpg",
-      "thumb": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-thumb.jpg",
-      "videoDur": 38.5,
-      "vvideo": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.mp4",
-      "vposter": "videos/construction-begins-on-1-2gw-ai-data-center-in-donghae-vertical.jpg",
-      "videoTint": "#f6c324",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
+      "videoTint": "#f6c324"
     },
     {
       "id": "w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti",
@@ -737,12 +822,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CMjBHWkUwUlNzOTZYMlZrV1dPSVlxcFhCMXRQUjBkbnBxU1lZNUZ2LWhNOFUyX28tbTFZLS02MkhtTzY1MTZqTEswTUpwOGphTWFZQ3dSSS1hS2RTM1NmVmJMTVFzZHlxM1JZ?oc=5",
       "image": null,
       "addedAt": "2026-11-30T02:03:21.716Z",
-      "video": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti.mp4",
-      "poster": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti.jpg",
-      "thumb": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-thumb.jpg",
-      "videoDur": 36.7,
-      "vvideo": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.mp4",
-      "vposter": "videos/w-rtsil-gas-engines-may-reduce-data-center-power-plant-water-consumpti-vertical.jpg",
       "videoTint": "#f6c324",
       "tint": [
         "#ff7300",
@@ -1079,8 +1158,8 @@
       "image": "https://www.automatedwarehouseonline.com/wp-content/uploads/2026/11/GXO-robots-featured-1024x665.jpg",
       "addedAt": "2026-11-29T23:07:51.400Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#ffcc00",
+        "#453700"
       ]
     },
     {
@@ -1099,8 +1178,8 @@
       "image": "https://www.canadianmanufacturing.com/wp-content/uploads/2021/08/GettyImages-1162340507.jpeg",
       "addedAt": "2026-11-29T23:08:03.972Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#003366",
+        "#000e1c"
       ]
     },
     {
@@ -1236,8 +1315,8 @@
       "region": "na",
       "country": "US",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#003366",
+        "#000e1c"
       ]
     },
     {
@@ -1256,8 +1335,8 @@
       "region": "na",
       "country": "US",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#e30613",
+        "#3d0205"
       ]
     },
     {

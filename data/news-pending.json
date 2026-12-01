@@ -1,5 +1,25 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-30T15:36:58.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "Ontario launches AI strategy and data centre development framework",
+      "body": "Ontario has introduced new strategic initiatives focused on artificial intelligence and data centre growth. The provincial playbook aims to safeguard Canadian sovereignty and protect ratepayers. These measures are projected to generate $122 billion in GDP growth and support the creation of over 17,000 new jobs annually through these industrial developments.",
+      "why": "Data centre expansion and AI infrastructure drive significant demand for electrical power and industrial control systems.",
+      "src": "Manufacturing AUTOMATION",
+      "url": "https://www.automationmag.com/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook/",
+      "image": "https://www.automationmag.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.23.02-AM.png",
+      "addedAt": "2026-12-01T00:25:43.293Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-01T00:23:28.011Z"
+    }
+  ],
   "decided": [
     {
       "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
@@ -218,7 +238,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-11-30T22:02:10.361Z",
+  "updatedAt": "2026-12-01T00:23:28.011Z",
   "screened": [
     {
       "title": "Sask. premier and Carney talk economy, electricity and trade during Regina visit",
@@ -269,6 +289,186 @@
       "title": "Cable Line Fault Indicator Market To 2035: FLISR and Grid Automation Drive Demand - News and Statistics",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT0FkaEx6Q1MxRjE4QWJleXctaWdCWUlEZnRfVUhBLVRkcTVDRDhTUVNDMGFqdmRiMWp4WW9vUzgtVjBkZnhMRS1zb01GcWZwcU4wZXlFcVVYS0NvQ0NCa1pzVnVJUDBsejhQaW5uMDQwaUlaa3Z3RV9KWXJESE5mVTZvSkJRcG9jR3dteW9oRmR2aFVHcTh6YXZ0VWgySVpuZUNvLTZlWjMtYWdfaU1xaXBBVHM3UVZ4UnVJa1doaFNiWDNkWFlwbEJ6SQ?oc=5",
       "at": "2026-11-30T22:02:10.361Z"
+    },
+    {
+      "title": "Brasfield & Gorrie Wins Six ENR Regional Awards",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVvSm1RVU8zNDNjSzhlMWlOUnlxUEpqcVRwS3VhNnpPTFNKdXp6Vk5NTFZOX0p3UGxpemZnUkk1QnhHUDdoM0NwZUozNTRwMXNCekFCY2Q0aDl4cHZnUGI1Mkx1bXd5LVBaZFpjUGJXZ0JhRXpqZUJyTkhQZDVmMVhnZEZzMFhYSTdjWG5UQTdncklocUwxUUJ5NEQ4ampQU2c3bnVSNm0wYjgxbGpuYl9mckxLbUdN?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Editorials: Preventing Automation Equipment Installation Delays | ACS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzJ4V3BfQmR0ZlpIbm9EZHdic0szTDhheEkwSzdXYmpFVHkycFRKUHFlMzBNU0dSUXRyeWxuWEdOOUNRR0NUbUJaR2NOU1BxR1BJTGdOMVo0OFVLZHhIUkFMODlVRXNUREgxRzhjcXMzSXFiWEVBQ1ZSRjZQa2IyQVV4Y2xGVk0tRDh1LUdhZDBvenoweHA1djY2Y3hLOWQ2cGxzTnJkNDMwQnNwQTIyMHpLVU9UVmVHeVZUNDhDQjF4Wi1HTEV5Ukd3?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "OPINION: Canada’s $1-Trillion Investment Test: The Toronto Summit Must Be the Beginning, Not Canada’s Victory Lap - Terry Winnitoy",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDdVTWdjMy0wbUdMdkdXUVZnMmkwSnJ1Q085bGl3eElWYUxLLWZmNWxRcGhDT3NoTmppNWZBWUtKV3BCcWlUSFRZbG5TY3dSUEhQOHk2U0FHZUVHTXNnb0Ywa0tscnloZHNhOUYwR21XNFFWendsMmh0eUpqc2FGejBjMlN2LVZoOS15Z3lCcGpyemhULXF2bVFZdjBvSkxmd2ljWFdTUFVDdXVjYUpPZXNUVmd5ZkxCWXh2RFdlRG9rSllUaDJpQ3VKODhBdTcyT1pJ?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+      "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Why humanoids need more than position feedback",
+      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Government of Canada investing $52 million in Ottawa businesses",
+      "url": "https://www.design-engineering.com/government-of-canada-investing-52-million-in-ottawa-businesses-1004049783/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Cdn. economy grew 2.2% annualized in Q3 despite Sept. decline: StatCan",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/cdn-economy-grew-2-2-annualized-in-q3-despite-sept-decline-statcan-323185/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Argo Graphene advances Chicago refinery development",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/argo-graphene-advances-chicago-refinery-development-323177/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Siemens Canada names Christine Herbst-Kubitz as new Managing Director",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/siemens-canada-names-christine-herbst-kubitz-as-new-managing-director-323176/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "A fresh perspective, and keeping things running smoothly",
+      "url": "https://www.plantengineering.com/a-fresh-perspective-and-keeping-things-running-smoothly/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Federal government invests close to $52M in Ottawa-area businesses",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/federal-government-invests-close-to-52m-in-ottawa-area-businesses-323171/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Kepler secures USD $141M investment to advance Canadian-built space infrastructure",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/kepler-secures-usd-141-million-investment-to-advance-canadian-built-space-infrastructure-323165/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Delmar International acquires TullTrans Global Logistics Inc.’s business assets",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/delmar-international-acquires-tulltrans-global-logistics-inc-s-business-assets-323162/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "MDA Space Ltd. completes acquisition of Blue Canyon Technologies",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/mda-space-ltd-completes-acquisition-of-blue-canyon-technologies-323141/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "TC Energy announces second Indigenous investment in Coastal GasLink",
+      "url": "https://www.canadianmanufacturing.com/financing/tc-energy-announces-second-indigenous-investment-in-coastal-gaslink-323135/",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Canadian vitamin maker Jamieson Wellness sold to Tokyo-based global conglomerate",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZE1mQVNRbjVKbjgtYk1SeDVwRnhrX191d2NBUXRadm11Sm5aV0I5UXVjZHJtOWx6RDFGNmhSY2lnbElDOXFRSHZfcHR6QnBfVGRqR3JIRGEtLUZ6VkdHM3pnYzV2RXc2c3E3SFI2aXdLd01jNlktY2lIXzFOMzNDcjRpblUzZWVjSUE2VmgwaDJ5TGZRZ0NUR25fTTg0QXdmVjl4dzA2RnR4eDBiV0hnbjZGV3QyMDQ?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "ADM Montréal Spotlights Manufacturing Tech",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3F6cDlVX1hDeWpVMVpvWm42b1VUU2wwZmJJNzZCVUZmaWpyNUNyckItb2VFSXA4endkNmZibG90aU5fSzhkaVFQYl9BOUtWNUpxTmhsZVlWUlo4X1lGXzlHTjVlbVJVa0ZHZlhHS0hfbGNpdHpxZW1LU3dRNnlHQnd6ejdTck56WWVzS1JvRHdSOF9yZG9JSmNUMUJ1aXFoVEQ5SGhWU04yN2hGckpYaDBFTkQ2WGhZSUd0ajlMRVlwNk41U3FfaVNqeGYzQQ?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Usain Bolt Lands Unexpected New Job Years After Walking Away From Track and Field",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQakpDdzVCZUVXZUtGWVdrejNBdnZHOVdibTRuM2duTnlDcmZDb2JkcGJJVTZNQTdWN2M5Ri1TUVk1S083RnZMX1hRYU1oaklmci1hdm5QN25nSElyLURvcWQ2aUFla0VSVC1ZaTdCN3JHU1dTLU4zbm9mbGpmcWlYQUQ3V0RSUTA5dnM5cVNIYkFMeGZta3k5TEFoMlNKTU41WGQ4Uk5GTGN3al9uNnVnVHpBUkFIU25fVzNWRkxJM3A?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "U.S. tariffs hit Canada’s forestry sector as wood manufacturing falls under five per cent",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTZFZk9XYXdqZEpXUElrbDV5azRkSENPclB6NjRmX0ZNNEdwaFViT1FTM0ZfYUNtemJFb2Z0VzdFNFpxeVRiVUxXSE9BRWFLR0p6T2d3RUQybWRyLXNuNmFaQkJodGJWMUMzM2FNMVptazEzUkQ3azRycDdBVFdjVjJzZDRiVjRnU0RGRlVPYkNkU01xOFA4TWZ1UmlGd2l0ekRDaGEtWE9ycDg5WG1DOUFIMTlId3BCN3NLcUZjSEpSVVFYdmc?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Canada’s economic growth reaches 2.2% in Q3 2026, beating forecasts",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5OEN0bDB1X3FZMTZ3a1o4VVVSOEUxTldMSjNOOHVXOGVHR21tcFNXbnJNN3o5M1hxOS1WcDdMSE1vODgyYnF0QzY5Wm1tSWtJUFhmbHF5UDlfN1NXTUNHTU9tX0JSbHJNV3R3bWN0WUhNY29WaG1B?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Eight Pembina Valley businesses receive share in federal funding",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXRfWkFZRm5jdnJEWTBYQWRpekFIR1JLX29XaW0tdm1hZ190Xy1PRlF1bnMyWVYtUnJBaDhyVEYxTjlveklqdnRzcmxLVFhIRXJUWV9odHkwcnhCN1pCeDBFTnlSaGM2NmtNT3FFeGRLZGpmbVdWdFZqVUNySUlyb0RZQ08ybXAxNDFMenBsLXAxNWszNmxDRmtjNUFRYk5sZ05GYTlQSEc?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Unlocking hidden capacity in Australia’s FMCG manufacturing sector",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc01YZlc1cFprd0MtYXc3SjBTRDJkY3NSYW1HQ1FaRkNpWWh2UWswSmFLX0lSQ3hQc0EtXzJwRzRYcUJuLXdZYjhFVW9naF85TGFaV2k0WU9FSmlvU281OUE0S3dydGQ3Wm85TFEzSlcyVG14bDdlUkpqUWVtaTJ4N0hNNWJsbGlVTG05UzBpUjJGVU5CTVJ5SWpzTFhGZy1ReFFlbWxCXzN1QVE?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Why UMich’s $1.25B nuclear weapons data center is sparking backlash",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkNaSVVLUmhhak1ENS1lVmRFSE05WVhoUmRQT3RBdkl0MjlLZ2RJOE52ellHR1pKTVZublNQX3IzRi1JZTNNcHFtRHF6czJjRzdEYkZBaFBsOVNMVEpPYlBHcVgzd2RsaXNDSkZ2OWJabkxsYzgyZFJjVTNIc0dUeDhnd1psSVFWb1lzb1R1dnIySE40TzNwRENsZmxnTTVJLW04MFlZQnFXcnBncGdTb1N0dDg?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Nature Energy Study Shows Data Centres Shift Grid Costs and Raise Wholesale Power Prices",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN21MWU5fZGdMOVBGNnh0WU15M3h3M05fdDJ5dmhQSVJyTlBsVlJfc1RBYzNtczNndkVYNDRPejVRcEtmRTBrMDdDMmN0Mkx3cHhFMWtfSUNZUGdsbDdPMEtwT2Q2WE5Oc0VxNVlITXhTZHhISm1jMmJMRGdYT0lkOVlHSnl4d3l6UzNXYlB1OGxyejM5VzhNWXF3WWR4ZlBLbC16Z3RqNl9Zbms?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "US readies tariffs over manufacturing capacity, production concerns",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSk96SmFEXzM0WjRMZzdnYldBTmlNREZsakdpcEhFWGs5NVRKV0dpU2hLckd2RVZEWGRieVQ0dnhteUFVNU5ULVplRHJtZTJ6bjlNd2xnYmhMUVVYbmd2Ykp2X2xMQzd1WFY0eGJVaDA1b2ZhMVBfWjJtZUNnY2dWbGN0Nzk3a1o2cVBOSm5FTzkwVU1mSzYyYUktaUg5UUdzZWdjQVdKN2ZXeHc?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Freezer Hacks Should Be a Wake-Up Call for Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjB4WVE5QVBmYkJrWmRZTk5manZ1QUdSU0dBN0hCMjFadXkyNXhRdjcwdGozMzg5R3lrcGpNaVFoY1BKbXRKSnA4WkdpTzBSd3VkU3pLc3FRczJfZHZKWno2RkJqTWlMcmsxSldwUmVYQXRwMlliM2ZfMEVrUXdROEIzOFY4TW5KVm9aY1k4bVlJa1ZXZTR3d0F6VzZkYm52SElxQ2ZSNnQ?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Tories press EU ambassador over possible extra carbon taxes from EU membership",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tVmRRN3RXUzNxNWdyR21MYjk5WlBSTkVwdFVmMVNvdTVtRVFBVmpNRktxY0FERXN1ZHBlNDZZcmpiUUZMbzZzd19TcHE1QmZrcVY0bElxWjM1OFZoSEN0QlloOVJMRjVaRXV6MkVDQVlmUQ?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Cybeats Technologies Corp. Announces Third Quarter Fiscal 2026 Financial Results",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPR1JCVlNySTFYbmI0aEYwQXlyYnp0NHd6dk1uYm52TkVKbDlSX2N2R2JvRGQxUUNDOXhMUHRJQ0xsYm1Od1N3Z2M2cU03NGJQRnNSTUpldDBFUGhGc1R5ZXhQMk02VlV3eGMwZjdIckJGdWk2MlRDNEwxaUpwWUlQNE5YY2R3WVpJVmdaY2xjd0hWdjJER2tSeGV2S0s0cWYzRDNCeFdhSGdFYkRxaDZyTEg4OTNfaHp6ZVFDQWU2VUttWVQ3azJLTVc0dnFhLXlucjZWVnZiQVJrMlQzZHNqVjZ4SkNFaFY3OE5WYnZ0SUUxZw?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Contractor Liaison at PECO Energy Company - Berwyn, PA",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oM2h0SlIwNE1ZRTVtOE5pSnBEMFhMSlc0YWxsM1pWN1MybUJrQk9GblVDdlM5V0FoVk8zT25NblluaU01NkRFZ0diTDY1OG45cENGallVQ29YaDA0RmVlNzZIRmdBTEdFZ0tEWmtZTnNWZw?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Electrical Zone",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJOVZTbURSMWxyc09pZ1JVTUxwNHQzaDJQN3dVeUdaM1VFZWN4eWd3LW1PSkdxaS1MaU9kVzJiblZfeFQ1eFl2Nzg2T1VJeDVmVTlvQkpQUEZsOVEwb05iUkpkRHQ0dGlLaUE?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "An officer plans to sell Rockwell Automation (ROK) shares valued at $1.19M through Charles Schwab.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVBNaThtRUM1S1hxQURvZlpYb045ZDZUczlQSlIyUXVQMGFuRzVNTzYwVmJJUC16TUxGOV9CVE5weFg5cEZKYzZ3c0hYa1Q1Z3ZLRDUwVG05dVgwQ3VKWlFLSW95dk1nOFdnS2xJQnE2UHNFemthcGpGbFdpVVNWYlBwakdPc1FibDJRWHVJSDV4cktGcmRpU1ptdFNBYWln?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Form 144 ROCKWELL AUTOMATION, Filed by: Perducat Cyril",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVHhsaW52eTQzZXRJZll6M0pvblFFQzVaa2xiTjdzSjV2U2pNZFpNWVNWbFJWckdDMHk0OWFUVTdMeEkxanExSnk2ZjNkcXB4QnNneDI4ZU9HWHBTSEZvcHJpdllNNXFkemxnQW1fV29mNk5zUlhPR05lUE5vUE1sUkQ4SE14RVVyOGFFaEcxVzhaQTMxbXZqN1lTQk5VdS1sZV9KYWZEbl9KNFZ0YXlMWXVyUjg?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "VinFast Acquires COMPAS Plant in Mexico for US$370 Million",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMERpNDJtUnhQX3B3MG05YnZsRFlsRHhYYkdHNFJYczVTVG14QkxVeTdySWJrRnVhWDlUWGZwZmUzWmFTbkoyVEJ1cFdzd3B3RDFTOW95MEJOTVVGaTd2bEZvRTZVSlRzdUkwS2FVekNmdUlBSkJnY2tZTlBMWXBQVXRhR2FLMVY4dVFuYVNON0xlNDJJWTJQYmF3?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Why Did Hedge Funds Add Eaton (ETN) While Power Stocks Sold Off?",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONTVBTVhEeWxQV0JvamVsdGdhWFQ3RDZjOWZYcjZFSmI5OHctX19LRnVWVk1oUThyNGVYSURJTTNOQTNyYzgtOW02T1hLQUs4TGVUR3pUbE5VZGoxRXp4cXFVdnZYZVluS0RNOEJYOXV6cVZ5Q0RwMElLbi1qcE8tRVlfa2t5cnc?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "The State Of Life Science Automation In 2027",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmNtaHRDQ0pmRS1pbU1iQnplTkppV2JINGR3RHVxZTk3aVR5WGdHWUxHX2pwLTM5YWVENTdCSmZQOHcyUXdyeVBMTWU3ZmVLQ0ZkSTlrRGk4UEVQclVLbnd0aDRWMzRwajNUblEtdkVvbnFDSENYbURhSmpXcDZLVGtnSXQ0U2QteVFZZVdXNFN6Nm5IR0lYMFZsMEQ2Q0t5V1QwLVplX2FicVplU3RSWFFYS2RWeFJjMmhiSmN6c21rRUtGUElRRURfVER4N1hXMlU5eFdpNHV1RGtUQkRxa2V4MmM3eEswa1ZSdmVLWTVPdUlrdm1qRg?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
+    },
+    {
+      "title": "Building Agility Before Production",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVZzTHVQeUlSbDFBdDZ4TmlLMkRVVG13LTYtVmZKd2FIcjdsaHg2bVVQSXBzVTNUVnBxWURubXNHS3RCNkE4UDZOMUstZXN3MXlvcUdSNTExLW9XX0hOUTMyaUV3NzMwLXlCbS16ZjJKRVlrdVRCVXUtRWR6emdpQ0VJS1JLNXNIS3hHYnktYkhXa1BJSmh1Wk5HSlc?oc=5",
+      "at": "2026-12-01T00:23:28.011Z"
     }
   ]
 }

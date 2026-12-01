@@ -1,6 +1,207 @@
 {
-  "updatedAt": "2026-12-01T00:39:47.426Z",
+  "updatedAt": "2026-12-01T02:56:05.141Z",
   "items": [
+    {
+      "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
+      "cat": "Products",
+      "co": "Pepperl+Fuchs",
+      "date": "2026-11-30T23:52:39.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Pepperl+Fuchs Launches Integrated IO-Link Module for Safe Inputs and Outputs",
+      "body": "Pepperl+Fuchs has released a new module designed to handle both safe inputs and outputs alongside IO-Link signals. This single device integrates functional safety with standard IO-Link communication capabilities. The product aims to streamline hardware requirements by combining these distinct signal types into one compact unit for industrial automation applications.",
+      "why": "Combining safety and IO-Link in one module simplifies wiring and reduces hardware footprint in control cabinets.",
+      "src": "Industrial Equipment News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjdyMmUwaFBpMEZPd2dmNkdQNDdQajBnTFV4eDQyTkhuTmFFc05MM1JpdUNsSkhQX2dOSTBfdHZxbmRrbnlFbUlqd25qckVTaU0zSWhOeGJCYlYyVlhCOXRHNUdzQ3FZVGNXRWhlSk4xTlBMU0pza3BILXY3c0tEbVo5SV93WGRUMDVYQ29HUlNhX0ZiNWJrUkZzdjVQcmpxS251MVdmS3FrUWFPdVNaQ0ZZX0Zyekg5RktkQWxDaktuaEtrdllSbzk2bndmVEcyREpBemV3UXZ1T00?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "video": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o.mp4",
+      "poster": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o.jpg",
+      "thumb": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-thumb.jpg",
+      "videoDur": 37.5,
+      "vvideo": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.mp4",
+      "vposter": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.jpg"
+    },
+    {
+      "id": "rockwell-automation-announces-acquisition-of-agilox",
+      "cat": "Business",
+      "co": "Rockwell",
+      "date": "2026-11-30T22:30:36.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Rockwell Automation Announces Acquisition of AGILOX",
+      "body": "Rockwell Automation has reached an agreement to purchase AGILOX, according to reports from Wisevoter. This strategic acquisition involves two major players within the industrial sector. While specific details regarding the transaction terms were not provided, the move marks a significant change in the competitive landscape for automation technology providers.",
+      "why": "Major acquisitions by industry leaders like Rockwell signal shifts in automation technology and market capabilities.",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hBTVJZbWdrdkZOVHlnbFVRVHdtX2tPcGsxYnpKYVdpTGdnbFJrR0FJTnVKTHhvcWhJdkdjOE9iWmxKZ1h4YWl4eWRETzBwNDk1ZVlCNTVMckdERVMxYXpBVUc3N0ZLVUhtbzJPN2hfd1AzX29GVWhzcUV6M0Y0SlpTaFNiR01SQkE?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#b0213a",
+        "#3b0812"
+      ],
+      "video": "videos/rockwell-automation-announces-acquisition-of-agilox.mp4",
+      "poster": "videos/rockwell-automation-announces-acquisition-of-agilox.jpg",
+      "thumb": "videos/rockwell-automation-announces-acquisition-of-agilox-thumb.jpg",
+      "videoDur": 36.0,
+      "vvideo": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.mp4",
+      "vposter": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.jpg"
+    },
+    {
+      "id": "tesla-introduces-powercore-solution-designed-for-data-center-energy-ne",
+      "cat": "Electrical & Power",
+      "co": "Tesla",
+      "date": "2026-11-30T22:30:36.000Z",
+      "label": null,
+      "region": "global",
+      "country": "US",
+      "title": "Tesla introduces Powercore solution designed for data center energy needs",
+      "body": "Tesla has announced the launch of Powercore, a new product specifically engineered to provide power for data center applications. The company unveiled this technology to address the energy requirements of large-scale computing facilities. This development marks a new entry into the specialized power infrastructure market for high-demand digital environments.",
+      "why": "New power infrastructure products directly impact data center electrical design and installation projects.",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmN6czYwYVphS0hFaThJRTRsSnlzTVZvbDlDNktEQmFNTk1aRm9udVJlX09mTFh6eVJ5MFMzM1VoWl92Qm1pa2JNaDNXUHEzTXRsX2d3enVRWWQ1dXU3UjFlSzhCQWZ5SzY2SkwtQkhkT2RGZ1NwTDZ1YS1zNVhTd3V6SkszWGo4S1dfV2psUzlIWDM0?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "video": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne.mp4",
+      "poster": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne.jpg",
+      "thumb": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-thumb.jpg",
+      "videoDur": 36.2,
+      "vvideo": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.mp4",
+      "vposter": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.jpg"
+    },
+    {
+      "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
+      "cat": "Electrical & Power",
+      "co": "Vertiv",
+      "date": "2026-11-30T21:33:49.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Vertiv Increases 800-VDC Power Architecture Options for AI Data Center Applications",
+      "body": "Vertiv is growing its range of 800-VDC power architectures. These systems are specifically designed to support the power requirements of AI data centers. The expansion focuses on providing more robust electrical infrastructure to meet the increasing energy demands of artificial intelligence computing environments.",
+      "why": "High-voltage DC architectures are critical for managing power density in modern AI data center builds.",
+      "src": "EnergyTech",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzA4UmJxUk12TENLWW9XeU4tLS1yTGN5aEFsbFppQktES0pxUWRKbXYtTThtVldUSUhoSHNDUTZFemVTZU9jV056bFJGNVluUldvdVRFNjZ2T0w5LTVCQ1BhV2FWaGY0cWNKN09qYm4wNkZZNVVzRFZ2WHRvMS0yR1BUT210dVVnNEpsS2JvUzdiMGN5Z1loZTIxRVJoSmVudjgyOW56dVZQekg3ZFJYSS1Iako0WExic1pOOU1R?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "video": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center.mp4",
+      "poster": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center.jpg",
+      "thumb": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-thumb.jpg",
+      "videoDur": 33.9,
+      "vvideo": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-vertical.mp4",
+      "vposter": "videos/vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center-vertical.jpg"
+    },
+    {
+      "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
+      "cat": "Cybersecurity",
+      "co": "exida",
+      "date": "2026-11-30T20:35:18.000Z",
+      "label": null,
+      "region": "global",
+      "title": "exida launches software to assist manufacturers with EU Cyber Resilience Act compliance",
+      "body": "exida has released new software designed to help manufacturers meet the requirements of the EU Cyber Resilience Act. This tool aims to simplify the compliance process for companies producing digital products. The release focuses on streamlining how manufacturers navigate the regulatory landscape established by the European Union regarding cybersecurity standards.",
+      "why": "Helps manufacturers navigate mandatory cybersecurity regulations for products sold within the European Union.",
+      "src": "Automation World",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaUdkbTBNRmJ4RUp0cmxtYmtaTGZ3ZHNtTFQ5c2dXbDZudVFhcEc5RExvRHVjNE1MOFNhLUVDMHJqRmdNWTRWUlRkMmxtT0pqNmNSa3pGNUhQN0doQ1c4UTJLUzRpb2hQSTN5UG1ETnJOaUlOSnlwaV9RT3ZXT3h6VTNLaWdJbkZpejZQYWtaZnh1a2pfYjc4bFNlVHY2anBxTGVYZEZlcFlnQVJUZnVUblc3UEw0X3ZFM3pPVnhnX2ljSGFWTTdNUWI5UTg4M00tcjV2czFlbktHWWtHeDhfOUhYQXJkTTNqM2YwRGZFcw?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta",
+      "cat": "Business",
+      "co": "Industry",
+      "date": "2026-11-30T20:31:04.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "FedDev funding allocated for automation and equipment upgrades in Ottawa manufacturing",
+      "body": "Manufacturers located in the Ottawa region have secured funding from FedDev to support industrial improvements. These financial resources are designated for upgrading equipment and implementing automation technologies within local facilities. This investment aims to enhance manufacturing capabilities through modernized hardware and updated automated systems across the regional industrial sector.",
+      "why": "Government funding for automation directly translates to upcoming installation and integration projects for local technicians.",
+      "src": "MRO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzFVZlBxcEhudFBFb0lzcHVtazQtMW9MUGJPRVZiYWFBTTVJbXZiMEJ3R2pvM2tiVThkYUEyOFJkd2JuT3M4T0RHSlJBd19tZ1UxR1pET0ZaQmZwR09SZG8tZXlXNjNvbER6Y3Noamt1aE5idXBJbFRpN1FVbEJoRGduVmpaM3Q0U2YxSjVvYUVwMl9oMm9HeC00R3VLejA2OUpvWm9TQms4dGxRb041a0N1eVR5NXR5dUN3?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
+      "cat": "Electrical & Power",
+      "co": "Adani Green",
+      "date": "2026-11-30T20:15:40.000Z",
+      "label": null,
+      "region": "in",
+      "country": "IN",
+      "title": "Adani Green Secures Agreements for Massive Battery Storage Capacity",
+      "body": "Adani Green has finalized power purchase agreements for a significant battery storage deployment. The project involves a total capacity of 10,258 MWh. This large-scale energy storage initiative represents a major expansion in the company's renewable energy infrastructure and grid support capabilities through these newly signed contracts.",
+      "why": "Large-scale battery storage projects drive demand for high-capacity electrical infrastructure and grid integration technology.",
+      "src": "https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEJyaWM3bUIta3VaNnlXelpVMUJCZEtsNDJNSnBYdHk1TUpocXc1Q2FNcmt6RkgxcnVPZDhYSHdEdElSSk9feTNQcnY0dDhjdlN4NU5hOGpVamp6NWN6aHphSjY3UWcyY3VuSHVNbk80NDVjLVY0UVRDMUg3N1lFcDloZ3NIcVlIa1RXQ2JPdmJpaVVyb2xaOFJjMXVuMVBQTzVJ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
+      "cat": "Products",
+      "co": "POSITAL",
+      "date": "2026-11-30T18:51:05.000Z",
+      "label": null,
+      "region": "global",
+      "title": "POSITAL grows industrial sensor offerings through RESATRON acquisition",
+      "body": "POSITAL has announced the acquisition of RESATRON to broaden its existing industrial sensor portfolio. This strategic move allows the company to expand its range of sensing technologies available to the market. The transaction aims to strengthen POSITAL's position within the industrial automation sector by integrating new sensor capabilities into their current product lineup.",
+      "why": "Acquisitions like this expand the available sensor technology options for automation system design and integration.",
+      "src": "Design World",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmlQLVlic0VSQkFRQTUzZ2p1cmdEX0tsdW5HSnBwRm5GZGZ1dDdLUEg1cGw0U2VKWVFUVHZ5Z3FoV2ZPR1dQZHZ6YXhONHB6N3Uxa3d0N0VsS2pOSTFsOHk4b2hJVTlJNHhZM09ZS1loZl9sek5UZ0tuSzZCNVZXcXlnRlJLXzN4aHFiZ0dVN3dCeVlqbXg5c29DVFBUeXYyLW5vck1Qcw?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
+      "cat": "Drives & Motors",
+      "co": "ABB",
+      "date": "2026-11-30T18:30:00.000Z",
+      "label": null,
+      "region": "global",
+      "title": "ABB Announces Acquisition of EC Motor Producer Ziehl-Abegg",
+      "body": "ABB has reached an agreement to acquire Ziehl-Abegg, a manufacturer specializing in electronically commutated motors. This strategic move involves the purchase of the EC motor producer by the global technology leader. The transaction was reported by ACHR News on November 30, 2026, marking a significant shift in the motor manufacturing landscape.",
+      "why": "Acquisitions of motor specialists impact the supply chain and product availability for automation professionals.",
+      "src": "ACHR News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlFsUjdxMW5Nc1E2ZkU2amdCU01NdFAyYjk5OV9DaHdHTkNaM1UxcC1yYVlFQTFlRVJhWkNmblkwWFV3ckJKLU5CZW15UzQ2SVR3WUxWSERpTkI4dGJPVHRqaksyUm4wYkdQc1UxMmFXTktWQ0VQdGpqRTlMWG9VYWNxcEt4TFYwX3Nrd1B3?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z",
+      "tint": [
+        "#ff2a2a",
+        "#4d0005"
+      ]
+    },
+    {
+      "id": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
+      "cat": "Products",
+      "co": "Renesas",
+      "date": "2026-11-30T17:55:01.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Renesas Launches New RZ/T2N 64-Bit Microprocessor",
+      "body": "Renesas has announced the release of its RZ/T2N 64-bit microprocessor. This new hardware component is part of the company's latest semiconductor offerings. While specific technical specifications were not provided in the initial announcement, the product represents a new addition to the Renesas microprocessor lineup for industrial applications.",
+      "why": "New microprocessors drive the performance and processing capabilities of modern industrial control systems.",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEdhWEpUdDRON2lKeTNrLWxRVWsxWm5Valh0VzM1MFFoWFp5ZlBXcTJmZFVXNHBHanNuQzlmZlpSTms3MDN1U0lvX0FHX3ZUXzk2X05wOHlrTkNMZ1BsM1MwVkU1N0lmQ2NhYUdiMjVCOE5DWlVPaHJSZkFGZ1pESXpnWi1yS1ZIU3VqVVY4Z2U3N2dLeUd3cTU1Z3dZUQ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-11-30T15:36:58.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "Ontario launches AI strategy and data centre development framework",
+      "body": "Ontario has introduced new strategic initiatives focused on artificial intelligence and data centre growth. The provincial playbook aims to safeguard Canadian sovereignty and protect ratepayers. These measures are projected to generate $122 billion in GDP growth and support the creation of over 17,000 new jobs annually through these industrial developments.",
+      "why": "Data centre expansion and AI infrastructure drive significant demand for electrical power and industrial control systems.",
+      "src": "Manufacturing AUTOMATION",
+      "url": "https://www.automationmag.com/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook/",
+      "image": "https://www.automationmag.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.23.02-AM.png",
+      "addedAt": "2026-12-01T02:54:48.735Z"
+    },
     {
       "id": "tamil-nadu-relaxes-regulations-to-expand-electric-vehicle-charging-inf",
       "cat": "Electrical & Power",
@@ -435,13 +636,7 @@
       "src": "Engineering News-Record",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejMtZEV5ZHBLODl3dDNLLThFS093SmdPalRBblIxUTZIUDdKRkVDZHdpNG5QM05oS1NDbVpLZFFYMlRPS2s1RTlWc0ljLTBqNDlyakhndXBYQUU1ajlBTEthbUg4TEw5cUtnYm5DT0w3emdMZ3VmQzhwV25URGN0S05tRWtVSHhwNnRIcjlvblFUN0hGMTloczhqeEdxQ2xDUjc0ZkZpNnJVTTA?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "video": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat.mp4",
-      "poster": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat.jpg",
-      "thumb": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat-thumb.jpg",
-      "videoDur": 38.6,
-      "vvideo": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat-vertical.mp4",
-      "vposter": "videos/south-africa-progresses-on-2-5-billion-green-hydrogen-jet-fuel-initiat-vertical.jpg"
+      "addedAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2",
@@ -457,13 +652,7 @@
       "src": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM191RzRRSjZTN2R1X2Z3cTkzTW50U1VOUXd3VmYtS0N6Z2lsWHhTUzl4ZjEwR0UyRmk3SUF0WDJlcEtYZm1oMGFxM0V3cmlXbzFqV2hadnJjcWxQUWVNTGM4OVB1VkRyMThoZzIzR2x0SzdoSFRLc25mRVlIQkN6VjNvY0VjWlFQQ2tubF9JcXk5b214MGhRc2NLUHY?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z",
-      "video": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2.mp4",
-      "poster": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2.jpg",
-      "thumb": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2-thumb.jpg",
-      "videoDur": 35.7,
-      "vvideo": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2-vertical.mp4",
-      "vposter": "videos/data-center-expansion-expected-to-drive-ercot-power-demand-higher-by-2-vertical.jpg"
+      "addedAt": "2026-11-30T05:04:48.053Z"
     },
     {
       "id": "ogeechee-technical-college-collaborates-with-rockwell-automation-for-t",
@@ -483,13 +672,7 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ],
-      "video": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t.mp4",
-      "poster": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t.jpg",
-      "thumb": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t-thumb.jpg",
-      "videoDur": 36.3,
-      "vvideo": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t-vertical.mp4",
-      "vposter": "videos/ogeechee-technical-college-collaborates-with-rockwell-automation-for-t-vertical.jpg"
+      ]
     },
     {
       "id": "rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin",
@@ -509,13 +692,7 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ],
-      "video": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin.mp4",
-      "poster": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin.jpg",
-      "thumb": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin-thumb.jpg",
-      "videoDur": 35.5,
-      "vvideo": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin-vertical.mp4",
-      "vposter": "videos/rockwell-academy-of-advanced-manufacturing-launches-at-georgia-trainin-vertical.jpg"
+      ]
     },
     {
       "id": "ai-data-center-growth-faces-power-supply-and-public-support-challenges",
@@ -530,13 +707,7 @@
       "src": "https://economy.ac/",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "video": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges.mp4",
-      "poster": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges.jpg",
-      "thumb": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges-thumb.jpg",
-      "videoDur": 36.3,
-      "vvideo": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges-vertical.mp4",
-      "vposter": "videos/ai-data-center-growth-faces-power-supply-and-public-support-challenges-vertical.jpg"
+      "addedAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "israel-increases-data-centre-development-to-support-ai-goals",
@@ -552,13 +723,7 @@
       "src": "Oz Arab Media",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zR3FaQi1RYm4zcVR0YXhWb2t1N0NhcU1HSUhoN0tIYmJnXzJVUXZjTWl1ZmNCdXFaT3l1aDNuazBUUjZ3cmh3NDFpdlFvNERySGZWME9PUHFGbnctN3NqQzVnck1aeGJ1enhwQUYteDNYN1FEZUVFTmFB?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "video": "videos/israel-increases-data-centre-development-to-support-ai-goals.mp4",
-      "poster": "videos/israel-increases-data-centre-development-to-support-ai-goals.jpg",
-      "thumb": "videos/israel-increases-data-centre-development-to-support-ai-goals-thumb.jpg",
-      "videoDur": 37.5,
-      "vvideo": "videos/israel-increases-data-centre-development-to-support-ai-goals-vertical.mp4",
-      "vposter": "videos/israel-increases-data-centre-development-to-support-ai-goals-vertical.jpg"
+      "addedAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "eia-proposes-new-power-consumption-tracking-requirements-for-data-cent",
@@ -574,13 +739,7 @@
       "src": "Energy News Beat",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDc2MS1CcTNFenYtMW5PNl8yNlZMSjdTQkMwaWtHaFZzUWxCT2tTLW1LUUhvMk8zQXRMS3JsaFBGdmd6bGdCdHI4aHpOaHNNcUNmLWdTZEYxeHpBcFktYXRfUVRvSFlJZTUtak1xbE1VeU04UjhHNlY2T1p3ckwyb04wTm5pVjRiUUcwZzA4bFFFcGI5bkJPWUhMc0o4NGtUc0FNeGN2ZTc2Si1xYzVjVDJlUzBJWnRMcFlEcDg2aU5WR3J2QkE?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "video": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent.mp4",
-      "poster": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent.jpg",
-      "thumb": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent-thumb.jpg",
-      "videoDur": 33.1,
-      "vvideo": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent-vertical.mp4",
-      "vposter": "videos/eia-proposes-new-power-consumption-tracking-requirements-for-data-cent-vertical.jpg"
+      "addedAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "schneider-electric-issues-10-billion-bond-and-launches-open-automation",
@@ -599,13 +758,7 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ],
-      "video": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation.mp4",
-      "poster": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation.jpg",
-      "thumb": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation-thumb.jpg",
-      "videoDur": 36.3,
-      "vvideo": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation-vertical.mp4",
-      "vposter": "videos/schneider-electric-issues-10-billion-bond-and-launches-open-automation-vertical.jpg"
+      ]
     },
     {
       "id": "pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum",
@@ -621,13 +774,7 @@
       "src": "EnergyNow",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWZRZVl2RjRGT1RFNzBQVlVPbFpacFFud1MtWEl6N21MT3NwUG1xUTRzZDFDeV9tT1JnZ2NsLUpadG9WRnlkN1dkSUdNeVdWZW1CMnBfc2FLSl8zU1c5ZGlxNUlfbHV6TS1QN1BCN2dlOWxGMWx5Zk1aTnE1UnBOZDBWWWk2UTd4LUoxam1YUXo5M1U?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "video": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum.mp4",
-      "poster": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum.jpg",
-      "thumb": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum-thumb.jpg",
-      "videoDur": 37.6,
-      "vvideo": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum-vertical.mp4",
-      "vposter": "videos/pm-carney-targets-data-centers-mining-and-lng-at-canada-investment-sum-vertical.jpg"
+      "addedAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
@@ -646,13 +793,7 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ],
-      "video": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo.mp4",
-      "poster": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo.jpg",
-      "thumb": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo-thumb.jpg",
-      "videoDur": 33.7,
-      "vvideo": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo-vertical.mp4",
-      "vposter": "videos/schneider-electric-introduces-starcharge-fast-720-charging-solution-fo-vertical.jpg"
+      ]
     },
     {
       "id": "vienna-announces-new-strategic-plan-for-regional-data-center-developme",
@@ -668,13 +809,7 @@
       "src": "Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSW1uU0pvOW1uSW80ZVluSWxPLVlvZ3BuZUhPRVRCd1JYWEp3THA4dHk5Z3B3MGNzbWRLTGtqYlZVRmMwYmFRTk5BZGM0STVsYWxwMWRqZml2T3plb3NvbFZ2OHM5eTFjczJxYQ?oc=5",
       "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "video": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme.mp4",
-      "poster": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme.jpg",
-      "thumb": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme-thumb.jpg",
-      "videoDur": 33.3,
-      "vvideo": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme-vertical.mp4",
-      "vposter": "videos/vienna-announces-new-strategic-plan-for-regional-data-center-developme-vertical.jpg"
+      "addedAt": "2026-11-30T03:52:29.500Z"
     },
     {
       "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",

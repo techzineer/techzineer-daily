@@ -1,220 +1,187 @@
 {
   "items": [
     {
-      "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
+      "id": "schneider-electric-expands-software-defined-automation-with-aws-cloud-",
+      "cat": "AI & Software",
+      "co": "Schneider",
+      "date": "2026-11-30T23:51:07.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Schneider Electric Expands Software-Defined Automation with AWS Cloud and AI Integration",
+      "body": "Schneider Electric has updated its open software-defined automation platform. The system now includes integrations with AWS cloud services and edge computing. Additionally, the update incorporates new security features and artificial intelligence capabilities into the existing automation framework to enhance operational functionality.",
+      "why": "Integrates cloud, edge, and AI into control software for more advanced automation workflows.",
+      "src": "Automation.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX25pLUR4R0xXY0xXc1ROMmhPRTBfSjE4SVd6M050LTNNYS00Uk9zbjdFMEZUejZ5Z2hsc3dfck1xVVdmRW5udzhWcEFud2l1eVNNMTRmeXU4UlkwOWc4cUgwaFZQSU9yeFVCM3dKYmw0a21hbExsc3BISkN4NEg0UkRGQ3IzUlpyR0V1V1VCWVA4dzR4b2dLeVdQNjBCSEhuUmdrVDNSN3NoU1pZbk9YakdLcUxjR2psM0hTTmtwZDgwdU1R?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:55:10.885Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "pia-automation-and-siemens-pilot-ai-humanoid-robots-for-manufacturing",
+      "cat": "Robotics",
+      "co": "Siemens",
+      "date": "2026-11-30T20:16:24.000Z",
+      "label": null,
+      "region": "global",
+      "title": "PIA Automation and Siemens Pilot AI Humanoid Robots for Manufacturing",
+      "body": "PIA Automation and Siemens are currently conducting tests on AI-powered humanoid robots within industrial manufacturing environments. This collaboration focuses on evaluating how these advanced robotic systems perform during production processes. The testing aims to determine the practical application of humanoid technology in factory settings for industrial automation tasks.",
+      "why": "Humanoid robotics represent a significant shift in how automated tasks are integrated into manufacturing floors.",
+      "src": "citybiz",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWndZd2dzMkJ4dTg2RnVFWGR0T2lwZ05EMy14VTNwVXdQT29RYk1rMktQWkxURm1fb0xOMFVyLVB2TENpNGNOd0t6NVVoNHFieTlwVjdJM2trSUM1OThjXzVwdFF6aE9iTTNMdnA0dWY3Ry1HeENDVGZ0alF5UVpFeHhvYWE3enZmU3h5Y2xVSzVBcGtHVHVSa1dQYTNnYzZoUVJrU19FRFczendvaFZKZnNPcnFkYUZwd3F0RmJ3dldreWM?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:55:23.586Z",
+      "score": 8,
+      "status": "waiting",
+      "foundAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "aetina-introduces-rugged-edge-ai-hardware-for-industrial-vehicles-and-",
+      "cat": "AI & Software",
+      "co": "Aetina",
+      "date": "2026-11-30T19:07:22.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Aetina Introduces Rugged Edge AI Hardware for Industrial Vehicles and Heavy Machinery",
+      "body": "Aetina has released a new ruggedized edge AI system designed specifically for use in heavy equipment and industrial vehicles. This hardware is built to withstand demanding environments while providing edge computing capabilities for machinery. The launch aims to support advanced intelligence applications within the construction and heavy industrial sectors.",
+      "why": "Ruggedized AI hardware is essential for implementing intelligent automation in harsh mobile industrial environments.",
+      "src": "For Construction Pros",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZ3E4UThvaVNQa2xFT3hnakJlWG03TjFGTUxVeVIzdDRTNEdaaUR1Y0stU3FLWVNla3BmOHE4akQxUXRSR0Z2X0pxbEVHWXltQ0RVSnNlS1JtQjlOZ2ZLSWszLXFSY3ZzTktQc3ZJUnNsYzlfclZaSnZxV2xwTTg1RzFxcnMwMzZQZEFWNGh1eUtjZ25YcjJZOHdad0o4RTFadzFrM2JEYm1IN0FLWDlnVEpmR0VUYWlsbTVQaG9iV3Z4SGh4UTdKODd1SFBaUG1TTm94V2lPNy1zS2VyM2w1R3k2NlQ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:55:32.634Z",
+      "score": 8,
+      "status": "waiting",
+      "foundAt": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
       "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-11-30T15:36:58.000Z",
+      "co": "Kehua Tech",
+      "date": "2026-11-30T16:53:00.000Z",
       "label": null,
       "region": "na",
-      "country": "CA",
-      "title": "Ontario launches AI strategy and data centre development framework",
-      "body": "Ontario has introduced new strategic initiatives focused on artificial intelligence and data centre growth. The provincial playbook aims to safeguard Canadian sovereignty and protect ratepayers. These measures are projected to generate $122 billion in GDP growth and support the creation of over 17,000 new jobs annually through these industrial developments.",
-      "why": "Data centre expansion and AI infrastructure drive significant demand for electrical power and industrial control systems.",
-      "src": "Manufacturing AUTOMATION",
-      "url": "https://www.automationmag.com/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook/",
-      "image": "https://www.automationmag.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-10.23.02-AM.png",
-      "addedAt": "2026-12-01T00:25:43.293Z",
+      "country": "LV",
+      "title": "Kehua Tech Supplies Integrated Battery Storage Systems for Latvian Grid Projects",
+      "body": "Kehua Tech has completed the delivery of integrated Battery Energy Storage System solutions for two separate grid-connected projects located in Riga, Latvia. These energy storage installations are designed to interface directly with the electrical grid to support local power infrastructure requirements.",
+      "why": "Battery energy storage systems are critical components for modern grid stability and renewable energy integration.",
+      "src": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbXUzcllaVURCVm1iQ1JqVnl3S3VmUFRRN2lGOUxpUnN4d3M2Rk1lVlRkYlkxdWtzWDlYVThOM3doaklCVmNIVEJxLXZyZzB5UzVfYTRaaU9wTHd5SFlPN1VOdkhJQ0VuaDItVUV6SEluWEpTZXlTVEJvVURjSHhxYzdSd1BMbGVBdzRJUmEzYXFmcUcwRzhhY0Y3bG51bDFkT3dXcndfLU03ek5nUXhHWDFESnNFMFZzVmJYWGtCWGFOZHNYOTJhTklpUUxNWFVIUWRlMXMxLWpnOXl6R2Z3VDJuWFd5UzlpZTRpYm9OZldDdEY4MGc?oc=5",
+      "image": null,
+      "addedAt": "2026-12-01T02:56:00.147Z",
       "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:23:28.011Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
+      "status": "waiting",
+      "foundAt": "2026-12-01T02:54:48.735Z"
     },
     {
-      "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
-      "cat": "Products",
-      "co": "Pepperl+Fuchs",
-      "date": "2026-11-30T23:52:39.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Pepperl+Fuchs Launches Integrated IO-Link Module for Safe Inputs and Outputs",
-      "body": "Pepperl+Fuchs has released a new module designed to handle both safe inputs and outputs alongside IO-Link signals. This single device integrates functional safety with standard IO-Link communication capabilities. The product aims to streamline hardware requirements by combining these distinct signal types into one compact unit for industrial automation applications.",
-      "why": "Combining safety and IO-Link in one module simplifies wiring and reduces hardware footprint in control cabinets.",
-      "src": "Industrial Equipment News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjdyMmUwaFBpMEZPd2dmNkdQNDdQajBnTFV4eDQyTkhuTmFFc05MM1JpdUNsSkhQX2dOSTBfdHZxbmRrbnlFbUlqd25qckVTaU0zSWhOeGJCYlYyVlhCOXRHNUdzQ3FZVGNXRWhlSk4xTlBMU0pza3BILXY3c0tEbVo5SV93WGRUMDVYQ29HUlNhX0ZiNWJrUkZzdjVQcmpxS251MVdmS3FrUWFPdVNaQ0ZZX0Zyekg5RktkQWxDaktuaEtrdllSbzk2bndmVEcyREpBemV3UXZ1T00?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:38:57.109Z",
-      "score": 9,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
-      "cat": "Products",
-      "co": "Renesas",
-      "date": "2026-11-30T17:55:01.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Renesas Launches New RZ/T2N 64-Bit Microprocessor",
-      "body": "Renesas has announced the release of its RZ/T2N 64-bit microprocessor. This new hardware component is part of the company's latest semiconductor offerings. While specific technical specifications were not provided in the initial announcement, the product represents a new addition to the Renesas microprocessor lineup for industrial applications.",
-      "why": "New microprocessors drive the performance and processing capabilities of modern industrial control systems.",
-      "src": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEdhWEpUdDRON2lKeTNrLWxRVWsxWm5Valh0VzM1MFFoWFp5ZlBXcTJmZFVXNHBHanNuQzlmZlpSTms3MDN1U0lvX0FHX3ZUXzk2X05wOHlrTkNMZ1BsM1MwVkU1N0lmQ2NhYUdiMjVCOE5DWlVPaHJSZkFGZ1pESXpnWi1yS1ZIU3VqVVY4Z2U3N2dLeUd3cTU1Z3dZUQ?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:05.728Z",
-      "score": 9,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
-      "cat": "Products",
-      "co": "POSITAL",
-      "date": "2026-11-30T18:51:05.000Z",
-      "label": null,
-      "region": "global",
-      "title": "POSITAL grows industrial sensor offerings through RESATRON acquisition",
-      "body": "POSITAL has announced the acquisition of RESATRON to broaden its existing industrial sensor portfolio. This strategic move allows the company to expand its range of sensing technologies available to the market. The transaction aims to strengthen POSITAL's position within the industrial automation sector by integrating new sensor capabilities into their current product lineup.",
-      "why": "Acquisitions like this expand the available sensor technology options for automation system design and integration.",
-      "src": "Design World",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmlQLVlic0VSQkFRQTUzZ2p1cmdEX0tsdW5HSnBwRm5GZGZ1dDdLUEg1cGw0U2VKWVFUVHZ5Z3FoV2ZPR1dQZHZ6YXhONHB6N3Uxa3d0N0VsS2pOSTFsOHk4b2hJVTlJNHhZM09ZS1loZl9sek5UZ0tuSzZCNVZXcXlnRlJLXzN4aHFiZ0dVN3dCeVlqbXg5c29DVFBUeXYyLW5vck1Qcw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:10.154Z",
-      "score": 9,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "rockwell-automation-announces-acquisition-of-agilox",
-      "cat": "Business",
-      "co": "Rockwell",
-      "date": "2026-11-30T22:30:36.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Rockwell Automation Announces Acquisition of AGILOX",
-      "body": "Rockwell Automation has reached an agreement to purchase AGILOX, according to reports from Wisevoter. This strategic acquisition involves two major players within the industrial sector. While specific details regarding the transaction terms were not provided, the move marks a significant change in the competitive landscape for automation technology providers.",
-      "why": "Major acquisitions by industry leaders like Rockwell signal shifts in automation technology and market capabilities.",
-      "src": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hBTVJZbWdrdkZOVHlnbFVRVHdtX2tPcGsxYnpKYVdpTGdnbFJrR0FJTnVKTHhvcWhJdkdjOE9iWmxKZ1h4YWl4eWRETzBwNDk1ZVlCNTVMckdERVMxYXpBVUc3N0ZLVUhtbzJPN2hfd1AzX29GVWhzcUV6M0Y0SlpTaFNiR01SQkE?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:17.941Z",
-      "score": 9,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
-      "cat": "Drives & Motors",
-      "co": "ABB",
-      "date": "2026-11-30T18:30:00.000Z",
-      "label": null,
-      "region": "global",
-      "title": "ABB Announces Acquisition of EC Motor Producer Ziehl-Abegg",
-      "body": "ABB has reached an agreement to acquire Ziehl-Abegg, a manufacturer specializing in electronically commutated motors. This strategic move involves the purchase of the EC motor producer by the global technology leader. The transaction was reported by ACHR News on November 30, 2026, marking a significant shift in the motor manufacturing landscape.",
-      "why": "Acquisitions of motor specialists impact the supply chain and product availability for automation professionals.",
-      "src": "ACHR News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlFsUjdxMW5Nc1E2ZkU2amdCU01NdFAyYjk5OV9DaHdHTkNaM1UxcC1yYVlFQTFlRVJhWkNmblkwWFV3ckJKLU5CZW15UzQ2SVR3WUxWSERpTkI4dGJPVHRqaksyUm4wYkdQc1UxMmFXTktWQ0VQdGpqRTlMWG9VYWNxcEt4TFYwX3Nrd1B3?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:22.980Z",
-      "score": 9,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "tesla-introduces-powercore-solution-designed-for-data-center-energy-ne",
+      "id": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
       "cat": "Electrical & Power",
-      "co": "Tesla",
-      "date": "2026-11-30T22:30:36.000Z",
-      "label": null,
-      "region": "global",
-      "country": "US",
-      "title": "Tesla introduces Powercore solution designed for data center energy needs",
-      "body": "Tesla has announced the launch of Powercore, a new product specifically engineered to provide power for data center applications. The company unveiled this technology to address the energy requirements of large-scale computing facilities. This development marks a new entry into the specialized power infrastructure market for high-demand digital environments.",
-      "why": "New power infrastructure products directly impact data center electrical design and installation projects.",
-      "src": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmN6czYwYVphS0hFaThJRTRsSnlzTVZvbDlDNktEQmFNTk1aRm9udVJlX09mTFh6eVJ5MFMzM1VoWl92Qm1pa2JNaDNXUHEzTXRsX2d3enVRWWQ1dXU3UjFlSzhCQWZ5SzY2SkwtQkhkT2RGZ1NwTDZ1YS1zNVhTd3V6SkszWGo4S1dfV2psUzlIWDM0?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:26.966Z",
-      "score": 8,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
-      "cat": "Electrical & Power",
-      "co": "Vertiv",
-      "date": "2026-11-30T21:33:49.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Vertiv Increases 800-VDC Power Architecture Options for AI Data Center Applications",
-      "body": "Vertiv is growing its range of 800-VDC power architectures. These systems are specifically designed to support the power requirements of AI data centers. The expansion focuses on providing more robust electrical infrastructure to meet the increasing energy demands of artificial intelligence computing environments.",
-      "why": "High-voltage DC architectures are critical for managing power density in modern AI data center builds.",
-      "src": "EnergyTech",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzA4UmJxUk12TENLWW9XeU4tLS1yTGN5aEFsbFppQktES0pxUWRKbXYtTThtVldUSUhoSHNDUTZFemVTZU9jV056bFJGNVluUldvdVRFNjZ2T0w5LTVCQ1BhV2FWaGY0cWNKN09qYm4wNkZZNVVzRFZ2WHRvMS0yR1BUT210dVVnNEpsS2JvUzdiMGN5Z1loZTIxRVJoSmVudjgyOW56dVZQekg3ZFJYSS1Iako0WExic1pOOU1R?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:32.728Z",
-      "score": 8,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
-      "cat": "Cybersecurity",
-      "co": "exida",
-      "date": "2026-11-30T20:35:18.000Z",
-      "label": null,
-      "region": "global",
-      "title": "exida launches software to assist manufacturers with EU Cyber Resilience Act compliance",
-      "body": "exida has released new software designed to help manufacturers meet the requirements of the EU Cyber Resilience Act. This tool aims to simplify the compliance process for companies producing digital products. The release focuses on streamlining how manufacturers navigate the regulatory landscape established by the European Union regarding cybersecurity standards.",
-      "why": "Helps manufacturers navigate mandatory cybersecurity regulations for products sold within the European Union.",
-      "src": "Automation World",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaUdkbTBNRmJ4RUp0cmxtYmtaTGZ3ZHNtTFQ5c2dXbDZudVFhcEc5RExvRHVjNE1MOFNhLUVDMHJqRmdNWTRWUlRkMmxtT0pqNmNSa3pGNUhQN0doQ1c4UTJLUzRpb2hQSTN5UG1ETnJOaUlOSnlwaV9RT3ZXT3h6VTNLaWdJbkZpejZQYWtaZnh1a2pfYjc4bFNlVHY2anBxTGVYZEZlcFlnQVJUZnVUblc3UEw0X3ZFM3pPVnhnX2ljSGFWTTdNUWI5UTg4M00tcjV2czFlbktHWWtHeDhfOUhYQXJkTTNqM2YwRGZFcw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:39.614Z",
-      "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta",
-      "cat": "Business",
-      "co": "Industry",
-      "date": "2026-11-30T20:31:04.000Z",
+      "co": "Celeo",
+      "date": "2026-11-30T16:59:03.000Z",
       "label": null,
       "region": "na",
-      "country": "CA",
-      "title": "FedDev funding allocated for automation and equipment upgrades in Ottawa manufacturing",
-      "body": "Manufacturers located in the Ottawa region have secured funding from FedDev to support industrial improvements. These financial resources are designated for upgrading equipment and implementing automation technologies within local facilities. This investment aims to enhance manufacturing capabilities through modernized hardware and updated automated systems across the regional industrial sector.",
-      "why": "Government funding for automation directly translates to upcoming installation and integration projects for local technicians.",
-      "src": "MRO Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzFVZlBxcEhudFBFb0lzcHVtazQtMW9MUGJPRVZiYWFBTTVJbXZiMEJ3R2pvM2tiVThkYUEyOFJkd2JuT3M4T0RHSlJBd19tZ1UxR1pET0ZaQmZwR09SZG8tZXlXNjNvbER6Y3Noamt1aE5idXBJbFRpN1FVbEJoRGduVmpaM3Q0U2YxSjVvYUVwMl9oMm9HeC00R3VLejA2OUpvWm9TQms4dGxRb041a0N1eVR5NXR5dUN3?oc=5",
+      "country": "CL",
+      "title": "Celeo receives approval for solar and battery storage project in Chile",
+      "body": "Spanish firm Celeo has secured authorization to develop a new energy facility in Chile. The upcoming project will combine 351 MW of solar power generation with a Battery Energy Storage System (BESS). This development represents a significant addition to the regional renewable energy infrastructure and power grid capacity.",
+      "why": "Large-scale solar and battery storage projects drive demand for electrical infrastructure and grid integration expertise.",
+      "src": "Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXZOVU0xNnNVNTZCZU9NYmt1THpSWWhXOTdHSDNWYXgzREZCYk5wWUpDdUVobEVVa0pjZ3JYdkhGRWs3cUJ0QTRTcHp4bkk2V2ZFYnBPRUpUSXBOeDhvUHlGdnIxcFY1M3M5MDg3U1YwZDYxTnlKMks1ZGtNUFNjU0tRd1N1cldrQlY5bXk2aHEyX2NVU0Zia2dzUExWZTc0T0IyNWVBak1aamZo?oc=5",
       "image": null,
-      "addedAt": "2026-12-01T00:39:43.595Z",
+      "addedAt": "2026-12-01T02:56:05.136Z",
       "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
-    },
-    {
-      "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
-      "cat": "Electrical & Power",
-      "co": "Adani Green",
-      "date": "2026-11-30T20:15:40.000Z",
-      "label": null,
-      "region": "in",
-      "country": "IN",
-      "title": "Adani Green Secures Agreements for Massive Battery Storage Capacity",
-      "body": "Adani Green has finalized power purchase agreements for a significant battery storage deployment. The project involves a total capacity of 10,258 MWh. This large-scale energy storage initiative represents a major expansion in the company's renewable energy infrastructure and grid support capabilities through these newly signed contracts.",
-      "why": "Large-scale battery storage projects drive demand for high-capacity electrical infrastructure and grid integration technology.",
-      "src": "https://megaproject.com/",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEJyaWM3bUIta3VaNnlXelpVMUJCZEtsNDJNSnBYdHk1TUpocXc1Q2FNcmt6RkgxcnVPZDhYSHdEdElSSk9feTNQcnY0dDhjdlN4NU5hOGpVamp6NWN6aHphSjY3UWcyY3VuSHVNbk80NDVjLVY0UVRDMUg3N1lFcDloZ3NIcVlIa1RXQ2JPdmJpaVVyb2xaOFJjMXVuMVBQTzVJ?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T00:39:47.422Z",
-      "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-01T00:38:34.922Z",
-      "decidedAt": "2026-12-01T02:52:59.465Z"
+      "status": "waiting",
+      "foundAt": "2026-12-01T02:54:48.735Z"
     }
   ],
   "decided": [
+    {
+      "id": "adani-green-secures-agreements-for-massive-battery-storage-capacity",
+      "title": "Adani Green Secures Agreements for Massive Battery Storage Capacity",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEJyaWM3bUIta3VaNnlXelpVMUJCZEtsNDJNSnBYdHk1TUpocXc1Q2FNcmt6RkgxcnVPZDhYSHdEdElSSk9feTNQcnY0dDhjdlN4NU5hOGpVamp6NWN6aHphSjY3UWcyY3VuSHVNbk80NDVjLVY0UVRDMUg3N1lFcDloZ3NIcVlIa1RXQ2JPdmJpaVVyb2xaOFJjMXVuMVBQTzVJ?oc=5",
+      "src": "https://megaproject.com/",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "feddev-funding-allocated-for-automation-and-equipment-upgrades-in-otta",
+      "title": "FedDev funding allocated for automation and equipment upgrades in Ottawa manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzFVZlBxcEhudFBFb0lzcHVtazQtMW9MUGJPRVZiYWFBTTVJbXZiMEJ3R2pvM2tiVThkYUEyOFJkd2JuT3M4T0RHSlJBd19tZ1UxR1pET0ZaQmZwR09SZG8tZXlXNjNvbER6Y3Noamt1aE5idXBJbFRpN1FVbEJoRGduVmpaM3Q0U2YxSjVvYUVwMl9oMm9HeC00R3VLejA2OUpvWm9TQms4dGxRb041a0N1eVR5NXR5dUN3?oc=5",
+      "src": "MRO Magazine",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
+      "title": "exida launches software to assist manufacturers with EU Cyber Resilience Act compliance",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaUdkbTBNRmJ4RUp0cmxtYmtaTGZ3ZHNtTFQ5c2dXbDZudVFhcEc5RExvRHVjNE1MOFNhLUVDMHJqRmdNWTRWUlRkMmxtT0pqNmNSa3pGNUhQN0doQ1c4UTJLUzRpb2hQSTN5UG1ETnJOaUlOSnlwaV9RT3ZXT3h6VTNLaWdJbkZpejZQYWtaZnh1a2pfYjc4bFNlVHY2anBxTGVYZEZlcFlnQVJUZnVUblc3UEw0X3ZFM3pPVnhnX2ljSGFWTTdNUWI5UTg4M00tcjV2czFlbktHWWtHeDhfOUhYQXJkTTNqM2YwRGZFcw?oc=5",
+      "src": "Automation World",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
+      "title": "Vertiv Increases 800-VDC Power Architecture Options for AI Data Center Applications",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzA4UmJxUk12TENLWW9XeU4tLS1yTGN5aEFsbFppQktES0pxUWRKbXYtTThtVldUSUhoSHNDUTZFemVTZU9jV056bFJGNVluUldvdVRFNjZ2T0w5LTVCQ1BhV2FWaGY0cWNKN09qYm4wNkZZNVVzRFZ2WHRvMS0yR1BUT210dVVnNEpsS2JvUzdiMGN5Z1loZTIxRVJoSmVudjgyOW56dVZQekg3ZFJYSS1Iako0WExic1pOOU1R?oc=5",
+      "src": "EnergyTech",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "tesla-introduces-powercore-solution-designed-for-data-center-energy-ne",
+      "title": "Tesla introduces Powercore solution designed for data center energy needs",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmN6czYwYVphS0hFaThJRTRsSnlzTVZvbDlDNktEQmFNTk1aRm9udVJlX09mTFh6eVJ5MFMzM1VoWl92Qm1pa2JNaDNXUHEzTXRsX2d3enVRWWQ1dXU3UjFlSzhCQWZ5SzY2SkwtQkhkT2RGZ1NwTDZ1YS1zNVhTd3V6SkszWGo4S1dfV2psUzlIWDM0?oc=5",
+      "src": "Wisevoter",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "abb-announces-acquisition-of-ec-motor-producer-ziehl-abegg",
+      "title": "ABB Announces Acquisition of EC Motor Producer Ziehl-Abegg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlFsUjdxMW5Nc1E2ZkU2amdCU01NdFAyYjk5OV9DaHdHTkNaM1UxcC1yYVlFQTFlRVJhWkNmblkwWFV3ckJKLU5CZW15UzQ2SVR3WUxWSERpTkI4dGJPVHRqaksyUm4wYkdQc1UxMmFXTktWQ0VQdGpqRTlMWG9VYWNxcEt4TFYwX3Nrd1B3?oc=5",
+      "src": "ACHR News",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "rockwell-automation-announces-acquisition-of-agilox",
+      "title": "Rockwell Automation Announces Acquisition of AGILOX",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hBTVJZbWdrdkZOVHlnbFVRVHdtX2tPcGsxYnpKYVdpTGdnbFJrR0FJTnVKTHhvcWhJdkdjOE9iWmxKZ1h4YWl4eWRETzBwNDk1ZVlCNTVMckdERVMxYXpBVUc3N0ZLVUhtbzJPN2hfd1AzX29GVWhzcUV6M0Y0SlpTaFNiR01SQkE?oc=5",
+      "src": "Wisevoter",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "posital-grows-industrial-sensor-offerings-through-resatron-acquisition",
+      "title": "POSITAL grows industrial sensor offerings through RESATRON acquisition",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmlQLVlic0VSQkFRQTUzZ2p1cmdEX0tsdW5HSnBwRm5GZGZ1dDdLUEg1cGw0U2VKWVFUVHZ5Z3FoV2ZPR1dQZHZ6YXhONHB6N3Uxa3d0N0VsS2pOSTFsOHk4b2hJVTlJNHhZM09ZS1loZl9sek5UZ0tuSzZCNVZXcXlnRlJLXzN4aHFiZ0dVN3dCeVlqbXg5c29DVFBUeXYyLW5vck1Qcw?oc=5",
+      "src": "Design World",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "renesas-launches-new-rz-t2n-64-bit-microprocessor",
+      "title": "Renesas Launches New RZ/T2N 64-Bit Microprocessor",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEdhWEpUdDRON2lKeTNrLWxRVWsxWm5Valh0VzM1MFFoWFp5ZlBXcTJmZFVXNHBHanNuQzlmZlpSTms3MDN1U0lvX0FHX3ZUXzk2X05wOHlrTkNMZ1BsM1MwVkU1N0lmQ2NhYUdiMjVCOE5DWlVPaHJSZkFGZ1pESXpnWi1yS1ZIU3VqVVY4Z2U3N2dLeUd3cTU1Z3dZUQ?oc=5",
+      "src": "Wisevoter",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
+      "title": "Pepperl+Fuchs Launches Integrated IO-Link Module for Safe Inputs and Outputs",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjdyMmUwaFBpMEZPd2dmNkdQNDdQajBnTFV4eDQyTkhuTmFFc05MM1JpdUNsSkhQX2dOSTBfdHZxbmRrbnlFbUlqd25qckVTaU0zSWhOeGJCYlYyVlhCOXRHNUdzQ3FZVGNXRWhlSk4xTlBMU0pza3BILXY3c0tEbVo5SV93WGRUMDVYQ29HUlNhX0ZiNWJrUkZzdjVQcmpxS251MVdmS3FrUWFPdVNaQ0ZZX0Zyekg5RktkQWxDaktuaEtrdllSbzk2bndmVEcyREpBemV3UXZ1T00?oc=5",
+      "src": "Industrial Equipment News",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "id": "ontario-launches-ai-strategy-and-data-centre-development-framework",
+      "title": "Ontario launches AI strategy and data centre development framework",
+      "url": "https://www.automationmag.com/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook/",
+      "src": "Manufacturing AUTOMATION",
+      "how": "approved",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
     {
       "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
       "title": "Pakistan holds inaugural summit focused on operational technology cybersecurity",
@@ -432,7 +399,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-01T00:38:34.922Z",
+  "updatedAt": "2026-12-01T02:54:48.735Z",
   "screened": [
     {
       "title": "Sask. premier and Carney talk economy, electricity and trade during Regina visit",
@@ -813,6 +780,166 @@
       "title": "Canada Unveils C$6.5 billion Strategy to Transform Forest Sector",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHUtbVdSVTgtVS05bzMwSVBjOENCNXh6akVJY3NDdUpTNktTeGgtdUtqRk9oMWtTeW5UQkgzQzJ1bmxHX0Jfdm9vbE90MTVRekQxejR1bDlTc1AxcWxtcndYNGpJM1AwSnhlLW1PdDZHREo5b2FWd0VRQU9YcHh5OTRXMjVzc2FSS29GanlHc0tBVldILXo5TUlJUQ?oc=5",
       "at": "2026-12-01T00:38:34.922Z"
+    },
+    {
+      "title": "Editorials: How Real-Time Processing Has Evolved with Industry 4.0",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUtfTExDa1k2S0hoVjVObzRkR3hQTUF1eGdhNTJiR0xyTTUxS25xa1FkSDlXWUR4SXNmZGFmZFlsR2ZWTmlVdFBMQUp4VDBNV3VjbTlERi0wQjBfVGZDRUFhWm13TzZJOWZEWXk2OTdKdG5TbGJnSkE2ZFh2S2tkZEdLTTF0LTNlQUNsbUpvcjBYcDRmSXFvem14WkdMZ09I?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Schneider: Solar, Batteries Could Cut Electricity Costs by 40%",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjZSaTB0cFFXYThuVDZKQVRkOFpuVkttSGtINnpuRWNKZHozMkpvSU5FLTZvZkZldXhHeERuRGFzVHMwS0d1UnotcVRUNjZaTFY2dUZoVkVaVkVzbGFzdXo1am0xTUg5N3hIUVhmdE1KSWkzRnd1MERDRzQzNDNkN1o2SHhUTzVTWS1LU0F3OENtUEQ3SW5HdHhFTlpCc3hP?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Thermal Energy Storage Market to Hit USD 1,215.8 Million by 2034 as Industrial Heat Goes Electric, reports Maximize Market Research",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcGV0TzdsSVhxdTBCbldvQ3ljbzNaRnZnMWRxOTZETVFIX2tFTE9yMzlTWHNCc3FXcHJYTnhyMlViOGJoMFZhcU1SV09TWUk4RWR0bFU0WUxaOS1Ub3UzSEMxa19VZ3JDR3dtZDl3QUhiY2l6U2oxZllyalh1VHI2T0tEV3g2R1RtbmMxVTZ4WWwtRUhaUGZqZGVycndxZ25PSldhYXJGN1RvU0prQVZ3MG9BY1B2UVl3VHBoRktWRXppU3k5OUtTUnZOSEVFUnNyNXlVNEg2OE1nSWxrcTZyRnlTRktFak5yMUVjc3ptMG9YNjBWT2RjbXcyd2d5WUdlNktHY1ZzR1dZN1E2WXJWVnhrNW1NWWM?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Patrick Industries’ Egis Wins IBEX ’26 Innovation Award",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlReGtLd294ajhnME02RGFVZ21taEJkWGZSSVNGQ1dDR3psd2tHVGMxaDZ5QWE5dFdBdEdQOXFMejFzUlQwWi1TaHZMOUlNZlI2TjhYQ0hPY19FekIwdHBMelRBS1ZjZlVkVDlLWElqTjVZekNrNldMZFEyVUVzSGNMUQ?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Global articulated robots market to reach $85.1B by 2032 with 15.5% CAGR, driven by AI and automation advances",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTRHV2VaLWZoUWF4cEV1VFFyT1FodUcyVjJGWVJ0UFRqS1RDV3FHLW9wTVhyN3prcGZoUDNMa3JrYXBEVEdXNU9tY0wwVy0zMG9kcnVMaWZxTEhrYzZnUVZLWlZEN3RlU29aZkxOUUlHTHdKazdpMEdjYW1TVzA5ZWlLTlRXdUVmTk43dlN5Y1l0ZDdzemJGMlRZM3lMbUdBbnlvQTdoam4?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Mitsubishi Electric Reclaims GUINNESS WORLD RECORDS Title for Fastest Robot to Solve Puzzle Cube",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObXV1eUVFazdXS19aMGstaVQxck5kRVhmaGpwMUd3eWgzOWFia0Y5Z25IUnh6MnpVTl9RblVUOWdpeHY2c0lQN3VXbEwtMlJ4azJRTWozLUtGN1M5Sll6NHQxT00tbmpCaVVjdHlaS1NxUUd6VVhVNUZJR0F5eUVrWm1FbG1td1NnRmR0UmloNTdXSDJiSHBGcXU3emh0TzF6d21DeVNMMXZOSzhEY3dKLU5LcXl4V19kYVRJM0oxQnlTXzJSN2hWSGR6WVlsNXY2LXVVVk5mNVlWdDhKSDRiNDJabmxCMXhL?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Singapore PM calls US excess-capacity tariff case 'misguided and wrong'",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOazZoS0lWN2lCbGFLTDZkZ2tDcWhKSXNKLTNER1V1RlpfU0FERVZyWjExVHlncVpvTUhucEYySTY3WnVMT21OQnlsVWtZRm5CRXpncnlZODBuZzFNS190aVBaMjZNUzdQOXo5TWJRUkxXRjh0VkdJY0ZpalhEeWVtb2JQX2dGX2dUdmFHQkY0ZEZhZXpBWTctdDZiamJFcXlkNnBjUU15NjFnaXpIWlNXM3BRMk9aejhKM00xMmJR?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "No Evidence for Claim that Carbon Price, Tailpipe Rules Are Hurting Stellantis: Climate Institute",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeVNtMHlSOGwtcHBZdlVQOUQ4Tjg5d3BiOVRNR2N5RkR3UG05alozTnNTaGgwVEJOc1NqVkdYeUZBYjRRQjk2M3JTM3dOTThBQ3NqYVNzY0dod2tkTXJGd1JZd0JLR2tMQ0c4STZPNHJJYzZTNGZqS1ZrbG9FbnVEbjRrTHVSYzU3YWpFcW9WeUo5bDhkZm5sc2NpTU5qVzdGQ1FnOFFraHdWdFJuODJKYkl0Y2ZFb3hIQ2ozSmRnNFVhNms?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Trump tariffs leave millions of dollars in Canadian plywood sitting in warehouses",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGhyYUlfbHlUUlU2b2lKU0FacExQa29mWDFfS21YaTV6d20tbzBtcHZ3eUt4MXlpa1pvUnB5OU5TR0dINGxSaWVDdkoxcDN2d2Q3UWJMNUtSNy1NeGpXb0o2R1EyWnV1TEw1VTFSQ1dFOVdZYzdCaERBRjFnMGNURFR2M0luNENTazdhM3Q4eEFPcHlGYWswd3hzTExWVG9oM1FVMWRxZW4wTlhDcWtNQS1McUlvNXpEUUdpVjNIU1FkTEc5OHpwcFViLS1DTlE?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Findorff Renovates Milwaukee Distillery Facility",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcjU4S2JVV3drNGxvMkdEQVVRcmhabllzNjd5TDdDNWh4ZkdMY2Y5Y09HTVZYWnlBNzNhVk5idVFGdW9qbF9XckI4M254ZEpQbXdqTWdsdkhrQkFISFdhY0kxQk1oVVJXZEpxNnV1UDh6RUtxS2JTNVlrWmhLb3ljalV3ajFWR3RZUl9fbnNyRzZQd1c1OUJkS3cxRzZZMzk0a0N6YXV1RU9vX0VaN2cyR05qVnBjcm9Ec1oyeDJLX3oxelROUVNuT1ZPMA?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "OEB Staff: Toronto Third Line Transmitter Would Bear Above-cap Overruns",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEhaQ21kZXNDOWUwbE81T25uUTJZMGIxS1hFcHg2bUNwYkVuZDhoYXpVN0F4QlZJbzZ3ZFlwUjRrQ0VHVndfRjV6aVJWbXdsVDB1RmRKbGlfSlh1b1RvRU1UX0VzUHgwQkZUUjNqdmVHWVZCMmp5MUNzWmpUM084UHMtdlVqdUJCV2NuYg?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "AI Infrastructure Demand Holds Strong Into 2027 as Bottlenecks Persist",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdTRIemJ3QlVEOG15V3pXMm5YVGptMzdyQi1LTV9QYm42RVZ3MnFIWXVEZU9mUFVLMGVVd0xnTEFkMkNiQTZhVk0zWExnQjBXUTZtcFBTcFNlOTQ?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Vishay Stock In Focus After Industrial Product Expansion",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFo5LTJQSzg3cHZLRTJkSU1oeTRxMFVGR2dDVzQxNGxIT04xLTNlaUlTVlhBYUtRckZsSEE5S0I2b3YtM0ljQkx4MFZqUVdVc1lDeEQxRFFuYXVMNEZ4N3dsR1k1bDhsUVlzQ1RHa3pCVDA1NzVjTm1QMWJXUGpnaUNDV2tRRUlrUDJobklNTVRzYU05aHctM1V4WE9RWlcxQmQ0Qg?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Biggest Canadian Defense Contractors and ETFs",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QlBKSXgyQ2ZxMk9nTC0tRUV2aVM0Q1ZOZlpYemxmU2c2ZG5KSVpDbzhteldCOFI2LWVrMlBVNGdyY3NHTUJXMlBoRlJHaHhUTHV4SFloMW1heUp1SFVNblFnZlhIQQ?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "THE OTHER SIDE OF THE PIPELINE: It Goes Both Ways - Canada Needs U.S. Oil and Gas Too",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXNzV0dtelFESGpwckF2cGp4R0RQZHh6eVQ4aWVLMlpTQjBGRnVCZlhqSDVWSTg4WGZ0SzhmMHBjZHk4NUVISU01SWV6eEZ1NklQdkFxekYzTFd0ZFQ5SmxIOWFWT292aHpja2pVZEJ6OXJPT3dHTnktS3RXcWNtY0Y1SEpwZ1ZxNFktaERCckVNUlkwRTZkNQ?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Peninsula Energy will reactivate the Lance uranium project in Wyoming",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pMlJNcDRBTDR0RFhyc2pzV3NTVWdSSEp4S2NWaXIwcUVOVmFoTFVvYXJGaWI3dWZWZDJOQ2ZXRUdEWVgxdkp0YXllNlZxZFo1S2YxdWZacjB3ZklCMzRFdzZHMXhDdHc4SVpudndvM0puTDZnZXV3?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "High stakes! India, US resume trade talks as tariff threat looms",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVkZGVElvWUpHalU1elVSME1pT2pzeUxCX05TRlFpcTVwRUcwU0hQUlkzcFlvcU41ckZPU0t6RkRNWHVhSEc1Nk85VldVLTNNN0J0R2dhNElOOUg3RTQ0aW1rbU53QXk5SS1RVzZFWEVqa21HeDh6S2Y1R05OODhSel8teVhyc2tRNmJoVXNLUllIajFMM3N6eDE4OW95bDZ2YzBBYkFFNlFxMUNCNWJZZ3NWdzhOdjNPQ3NEUTFmaHRtT0J3a1dRSm01ME5vN3BIYkHSAdcBQVVfeXFMTnAyWWJYVnROQ1cxWWhrVkZNWVFVaVJycFFFSU5xdUM0b0h0M3pPdEotU3hBbUktSFh4eS1Lcm9vQk82NWt5bEZxeGlnUlBiVjZYdW1nYXlBdmdDS0oxV1pZdk9ST0VFcjFaY0NoLU5rLUpQMFJrczU4TkM1R1JXSHUtLUUxRVlSaVY5QTBuYnNpRUdCYzZDZFRyS2dOUFR3bC1mNUgtYW9mcEVuNGMxbENRajNlVVlULVZpZjZMNEREQXAxWFJzV2x3eEFzSDl4Q0JJdHlHNUk?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "How Trump’s latest tariffs could impact the rubber industry",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWZhN09NLXZ0ZldNcEFWMXoweVBGcGF4aXg3WjFuREtScFFtUEZtTy1GS0pYdDJXbTl1b0xubEQ2WW5pNjlERXNpWWpQWVpfZTF0dXdFa2pLQzFBbmRlS2xXaFNWdF9UYUtrOUYtbXc5cXgxMTdCaElORUdORVpka3dtdGtWZzRWajRvRHRaQi1YU0IzSGc?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "UN drafting global guidelines for recycled plastics in food packaging",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0NMeTNnWE5mYW1rN294R2F2cWtQeFFwWHU1S1lrU3lrNlVxSkVwNVBUVF9GSTFYemV1R0VQb3cxSTVkZjRETzVYSjdDRGdaenI5aC13YUFmNDkxT0xrX3Bxc1lFelJOUHFncjdSV0E1a2dBWHctS3Q0dGFISGlrYTBVaHQzQmVPWS1LeVF1bGRicHg4VlFhMGpR?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Women workers in age of automation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOERZVjhLNWZMblFHM0hmcUJSd0p4bU1rYlNZQXAyTjFyLS10Y01RQVRsQXFBaEhKVkZuTzZPU29oY2VhcUM4WHhYMk1ibkJRWS1zcTVNRHpWZE55cTZPNUgzVTRkeVhPVnJxNExKQlk5VXM2RV9lb2pYeXhfVjcyTzhQZF9KZw?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Ahmedabad plane crash: Pilots' body seeks review of aircraft's tech history",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZEk2bUNXZDZTVF9KbGgwOGMzREhpV3lDcDg2TEVRWjNXWUtxMWZ4MkFXUm85anI4VkRYTnhPMXlJS2NJcEVxSmp2U2tzeDg5YUp1OF9LdkdVUVlpSWVfdmRTcTdSUnlkSHBjOWFIeTNuVWlsTGlYVFZvLTVpNVJ6Qk1pTklTMkVTSXc3bk5OLUNwNi1FcWNwd1FoZHRSemdwRm11VTV4ZV9TX1AxMzFmTFpCSHhvRVZGMVpHMmM0MnhmWkNzUzJLeldwaTNHbUZRUk5Ib1pvZ09kWVpDdXfSAeMBQVVfeXFMUEFSenktaVoyZ1RyY0ZHbFQxWXdFNGFzSjJVTHBEMjJFcWtfa3FPMzEzWFBhRW0zRXNFdW1LZ1pONkxneW1rSF9BUHF0a29PY2NQZkdtZzdUZ19CMDR0eFI2bUxMc1VHMFJBaTlWdC1zcW1YSlNiMUxzUXJCaEMyN21obFktT3VtdXRWQ2Nfa2RtUWIwS1JZQUN6TDJjU1E1cjh1cWtra1A5d1gwbGUxT0RpNnN6VzBGZG56Qmh0YlhZN1otUk1fU3IwVXd4MWl4VnpnZWRvRnNuMlFCTVBHQjNCNDg?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "A CLOSER LOOK: EU Opens Door to Historic “Associate Membership” for Canada - What it Could Mean Including Canadian Energy",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORDBEa3dWVW42Y2RyU2pPNFloVllDSlg2eE5mSmZKZldGRzAySXVJUHFQODZaZ2xKdVFKYXBwWWVPVU11djRjYlFCR3hBcnhaX0djQ2kzZGtRZnFPdHE2dEdlTzBNZ3ltZjFPbDVabnQ1d285SllWYmRNY25pcGhfVUE2TXN3bWhfOWpqWjVCQ1VuVldob3daQmJTck5DUVZoUHo1MEFVZFRGVDdib1VhVU5GZVYweGJwZ2FacldSejB3eEcySWhjQmE3V0NBRks4cU5XcGcyMmNENkRILWFv?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Chicago construction expo and safety conference set for March 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2pDMEdILWEyWnNNTzJ3N0oxeXVJT2I3blpuVzBmR2tMQURIQ1NfSkphTkt0bFh5Z3R2RHZnTE1xLXYtOGstTkVlaXhxQ3d0VUg5YVhvWEcySENpQWhnLVlDTkQ0SUQzRERrY1BRRnMyWGJRV2lybjB0ZGY1aXlfU0RqRlRIV3JPRkxFam1tcElzWmM3eXlqYURqdVctSXNLUGZwakhVMzF6M2s?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkFndDBNdHpPRE9uRTlkQVh6TWhGdkkycFJvTXl1SDFYUnV1M3JrY25EcG1KUmo2WTlDckJMMmtxblktNWdsREpxOEROU0ZEOTFqc3U4Y3BuekliOEhSZnU5czQxVDJmZ19PQkFFQmhBWTFDQ1V6U00zSmVYU3plRURxVzVkY2tFVzJQSm1qWjZDNjVIUk5zYks3NzBpLW5ISDFySUplaVN0d3hGQmxKbnExVWRicXZ5WElZaTVMOGY?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Arconic Lobbies on Defense Bill, Aluminum Tariffs and Tax Credits",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOcGZIMGpRN2FXcFpYSmV1akhLaVdlSzUzcFpmblVLdU56QXprU0dCblVpR05CNElJZ3VjTlNaOFZkZTRqS29rZk5sUEdNOVJSM0JIdkFuMmdRYzB5ZlpxcmdhZ2xoR1RYMXBQclU2V2NEekdSdFhLSXZGVQ?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "AI minister announces $52M for Ottawa businesses in tech, manufacturing, defence",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeVRtaDlPdExWSERMaHFjeGtaN3R4UFljcU95U3UxbXdyN2g3U3JxeS1CMldHby1uTVBpN0o2VHVDSW4wLXRqeGxQMzlOU3ZmYUtqUE1HMng5aGpBOTM5dDB6SzZCUHhMU2gwOWJmTlVXRWRhay1ZS2hxUXFmczBsSGFqOFRoNmtYZGNPbjZjQi1xMDR4VUFaV0MyN3RBanVVTjM3VlIwSDY3dXhrWDM1ZDViLURyQzJEQ05fa0VqOA?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "LOYALIST COLLEGE Loyalist College announces two more programs for Fall 2027",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLTVqQ1NPdHlUdjRhS1BTUnk2eXVVajV2dlI2Y0c5OHg1bDhSNHJEN2FxWGJNXzFIdktTdnJlWkF2Nm9vcVhZSzc4VG5Jei1aQTVJWTlJVHE3eDdFYnc0THplOVFRSURlTERRRldnVlNFcG1vMUUyaDNaYVFyQmEtRWJDVlc1ZHVQMmZXYVM3bUhhUmRGS3RMOGF0T0dKbHlqMUxxbGRSZWFwbmZUeVJ1U0xISHY5dm5ONmgwTl9VWFRNS0RNaEJBbHRicmhGbWxvX1FSNw?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Muhoozi Inspects Shs300bn Paper Factory, Inaugurates Shs9bn Bamboo Lab",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEt5LTBvNDc1dWJaYzY5N1JtVjZJalNONmxxSUp5S203Uy15ZUYyRUpsZEhDRlZ6eVJnZGx5SEhkbUZyTnhTUjZiajhlbUZJRWhXMmU2WUNtNS1RQmk0XzNoYjlPSjJxbkZqeFd6RjkxMjhsSHBYYTJFUVp4UXBDU1JMT0FBcVF6OVZyR1JkV2JaTXFuUm1fUVNXdnBGV0ctSE1FYnNuY9IBrwFBVV95cUxNUXlJWGRPaVctY0VDbzlZNE11UnRwQk5majFvaHRSSnZGVENOeGNlcFdSYU5ueTBMNXFIRmdIeW9nTEV2Y3VqMlM5Ri1CdjR3QUJVLVZJSkJ0T0lBbElOdVl6Zm41VDJ5MDBja01Lb3h0QmJDT19HZTBkV0dTY0xJbjJLV3Y3U0NhYm9wTlRsM0R5ZUVFSkpOS2t0eUpoVHNWZzFpblpsYzg4OHg1d3BJ?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Montreal proposes almost tripling daytime fees at municipal EV chargers",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdy1ZdEJYeE1kSmV5dHpoei03blVDTWdwcUg1VDVWNDBDV19Gamp0ZkNPTTV1b0VNWFpxS1Q2anZmdm10SlNBN1NaVWRvUl9neVBkdTF0SmFCS3Y5THRIWXJRS1lzR2ZHcWVGeTlldlU0QjZ4LVJDbnE0YTItREtnRlhwOGhHc09jRXdXM0Q4cWdoZWhocnVkelppYVItZjZKeGZHYjM4d0hZMW9kWUE?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "AI Data Centers Are Moving Into Skyscrapers Built for Offices",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkIzX3R1N0REckRxQ3lvYm03Mk9EUW5YQnNhRm0wMHRkck5TT0tBOUpHTjdJM2ZpMzZqcTFxQlJZQzdacTlFbWEwUGlhQkVmQUJMREktMlZveHRTc2lWcFdfclk0dGlSLTAxY0tSX01jSHdoejRscWUtdmZaMG5JV0FXSktxTWwzazdTSlp4RlpaMlJ5?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Entergy's data center-driven natural gas buildout",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWwzYzFNTUZnVHVpbnBqMnBEQU1SSDEtVk5UQ1pId1ppYU9LS0VGb1dRbnFra3o3eVQyRGlPalAwS2FyS3I3RmdqUDA4ZnlENzhUelpqRjdabDBMMTVTdE5PR0htVlBUSDJ3N2xEZl8zQlZsTTY0ZW9QVEUzdUhSUDRR?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
+    },
+    {
+      "title": "Adani Green Energy signs deals to sell 10,258 MWh power",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2RtWVRRNDZBVVQ3cWczQ05XQlo5eklFVVpZdFBtNjN3RUcxcWJrNzdxVGl1c2dxQ28wSUV5X1RCbFpUN3VQenh4WUFESmJxd2FDYmZ5X1RhM2hfNmR1MTdPV0tpN2FNSFVMOUpzcC1sN240M1VHdUlNWV9jb0dlQ1FEdS11cDVrN3ItTjBEWWZBZw?oc=5",
+      "at": "2026-12-01T02:54:48.735Z"
     }
   ]
 }

@@ -63,7 +63,11 @@
       "score": 8,
       "status": "approved",
       "foundAt": "2026-12-01T02:54:48.735Z",
-      "decidedAt": "2026-12-01T04:33:02.757Z"
+      "decidedAt": "2026-12-01T04:33:02.757Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "kehua-tech-supplies-integrated-battery-storage-systems-for-latvian-gri",
@@ -83,7 +87,11 @@
       "score": 7,
       "status": "approved",
       "foundAt": "2026-12-01T02:54:48.735Z",
-      "decidedAt": "2026-12-01T04:33:02.757Z"
+      "decidedAt": "2026-12-01T04:33:02.757Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "celeo-receives-approval-for-solar-and-battery-storage-project-in-chile",
@@ -103,7 +111,11 @@
       "score": 7,
       "status": "approved",
       "foundAt": "2026-12-01T02:54:48.735Z",
-      "decidedAt": "2026-12-01T04:33:02.757Z"
+      "decidedAt": "2026-12-01T04:33:02.757Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     }
   ],
   "decided": [

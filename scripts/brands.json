@@ -1,5 +1,5 @@
 {
- "_help": "Company colours used behind video reports, app cards and website cards: always the company's main (primary) brand colour. Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. Companies not listed here get their main colour looked up automatically by the robot and saved in data/brand-colors.json.",
+ "_help": "Company colours used behind video reports, app cards and website cards: the company's main brand colour. Colours only, never logos. Each entry: names to match (company tag), light colour, dark colour. A company not listed here uses the 'unknown' blue. Stories with no company use the TechZineer 'default' colours.",
  "default": [
   "#f6c324",
   "#1e262c"
@@ -247,17 +247,6 @@
    "c": [
     "#1aa0e0",
     "#073b52"
-   ]
-  },
-  {
-   "names": [
-    "Pepperl+Fuchs",
-    "Pepperl Fuchs",
-    "P+F"
-   ],
-   "c": [
-    "#0057a6",
-    "#00172c"
    ]
   },
   {
@@ -717,5 +706,9 @@
     "#412700"
    ]
   }
+ ],
+ "unknown": [
+  "#0057a6",
+  "#00172c"
  ]
 }

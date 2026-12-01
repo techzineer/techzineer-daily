@@ -269,14 +269,11 @@ def shadow(size, radius, blur=18, alpha=70, offset=10):
 
 _BRANDS = None
 def brand_tint(co):
-    """Company's main brand colours (light, dark): brands.json, then data/brand-colors.json; TechZineer colours when unknown."""
+    """Company's main brand colours (light, dark) from brands.json; the standard blue for unlisted companies; TechZineer colours with no company."""
     global _BRANDS
     here = os.path.dirname(os.path.abspath(__file__))
     if _BRANDS is None:
         with open(os.path.join(here, "brands.json"), encoding="utf-8") as f: _BRANDS = json.load(f)
-        try:
-            with open(os.path.join(here, "..", "data", "brand-colors.json"), encoding="utf-8") as f: _BRANDS["learned"] = json.load(f).get("brands", {})
-        except Exception: _BRANDS["learned"] = {}
     import unicodedata
     def norm(s):
         s = "".join(ch for ch in unicodedata.normalize("NFD", str(s or "").lower()) if not unicodedata.combining(ch))
@@ -285,10 +282,9 @@ def brand_tint(co):
     if c and c != "industry":
         for b in _BRANDS["brands"]:
             if any(norm(n) == c for n in b["names"]): return tuple(b["c"])
-        for n, t in _BRANDS["learned"].items():
-            if norm(n) == c: return tuple(t)
         for b in _BRANDS["brands"]:
             if any(c.startswith(norm(n) + " ") for n in b["names"]): return tuple(b["c"])
+        return tuple(_BRANDS["unknown"])      # a company with no colour of its own
     return tuple(_BRANDS["default"])
 
 def category_art(cat, w, h, seed, grad=None):

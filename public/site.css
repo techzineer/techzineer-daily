@@ -313,3 +313,19 @@ html,body{overflow-x:clip}
 .topicbar button.on span{background:var(--caution);color:#1e262c}
 @media (max-width:640px){.topicbar{margin:0 -14px 14px;padding:8px 14px}.topicbar button{font-size:14px;padding:7px 12px}}
 #latest{scroll-margin-top:calc(var(--hdr-h,110px) + 6px)}
+
+/* ---------- main menu, style C: icon over each word, yellow for the page you're on ---------- */
+@media (min-width:1101px){.hbar{padding-top:0;padding-bottom:0;min-height:76px}}
+.menu{align-self:stretch;gap:4px;margin:0 auto 0 26px;padding:0;border:0;border-radius:0;background:none}
+.menu a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0 16px;border-radius:0;font-size:15px;letter-spacing:.01em;color:#c9d7e8;background:none}
+.menu a svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease}
+.menu a::after{left:14px;right:14px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:rgba(255,255,255,.55)}
+.menu a:hover,.menu a:focus-visible{color:#fff;background:none;transform:none}
+.menu a:hover svg{transform:translateY(-2px)}
+.menu a[aria-current="page"]{background:none;color:#ffc94a}
+.menu a[aria-current="page"]::after{display:block;transform:scaleX(1);background:#ffc94a}
+.mmenu a{display:flex;align-items:center;gap:14px}
+.mmenu a svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.mmenu a[aria-current="page"]{background:rgba(255,201,74,.14);color:#ffc94a}
+@media (prefers-reduced-motion:reduce){.menu a svg{transition:none}}
+@media (max-height:500px) and (orientation:landscape) and (min-width:1101px){.hbar{min-height:58px}.menu a{flex-direction:row;gap:7px}.menu a svg{width:19px;height:19px}}

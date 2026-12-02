@@ -52,6 +52,17 @@ function blocked(bl, st) {
 /* ---------- shared bits ---------- */
 const ICON_EXT = `<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>`;
 const ICON_PLAY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>`;
+/* main menu: page, key, label; each gets a small line icon above its name */
+const NAV = [["./#latest", "latest", "Latest"], ["./#watch", "watch", "Watch"], ["learn/", "learn", "Learning Hub"], ["events/", "events", "Events"], ["about/", "about", "About"]];
+const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const NAV_ICON = {
+  latest: ico('<path d="M4 5h16M4 10h16M4 15h10M4 20h7"/>'),
+  watch: ico('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>'),
+  learn: ico('<path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c3 3 9 3 12 0v-5"/>'),
+  events: ico('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+  about: ico('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'),
+};
+
 function head({ title, desc, url, image, type = "website", extra = "", depth = 0 }) {
   const up = "../".repeat(depth);
   return `<!DOCTYPE html>
@@ -84,7 +95,7 @@ ${extra}
  <div class="hbar">
   <a class="mark" href="${up}./" aria-label="TechZineer home"><i aria-hidden="true"></i>TechZineer</a>
   <nav class="menu" aria-label="Main">
-    <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a><a href="${up}learn/" data-nav="learn">Learning Hub</a><a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a>
+    ${NAV.map(([h, k, t]) => `<a href="${up}${h}" data-nav="${k}">${NAV_ICON[k]}<span>${t}</span></a>`).join("")}
   </nav>
   <div class="globewrap">
     <button class="globe" id="globeBtn" aria-label="Choose your region" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span id="globeTag">All</span></button>
@@ -104,7 +115,7 @@ ${extra}
   <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
  </div>
  <nav class="mmenu" id="mmenu" aria-label="Main" hidden>
-  <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a><a href="${up}learn/" data-nav="learn">Learning Hub</a><a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
+  ${NAV.map(([h, k, t]) => `<a href="${up}${h}" data-nav="${k}">${NAV_ICON[k]}<span>${t}</span></a>`).join("")}<a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">${ico('<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M19 8v6M16 11h6"/>')}<span>Follow on LinkedIn</span></a>
  </nav>
 
 </header>

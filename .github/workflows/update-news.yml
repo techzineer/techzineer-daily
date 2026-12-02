@@ -97,6 +97,16 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/events.mjs || echo "events step skipped"
 
+      - name: Give the robot its key to the private website
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          # the key is made from the Cloudflare token (one-way), so no extra secret is needed; it's never printed
+          KEY=$(printf 'tz-robot-sync:%s' "$CLOUDFLARE_API_TOKEN" | sha256sum | cut -d' ' -f1)
+          echo "::add-mask::$KEY"; echo "ROBOT_KEY=$KEY" >> "$GITHUB_ENV"
+          printf '%s' "$KEY" | npx --yes wrangler@4 secret put ROBOT_KEY >/dev/null && echo "Robot key: ready"
+
       - name: Restore existing videos from the live site
         run: python3 scripts/sync_videos.py pull "$SITE_URL"
 

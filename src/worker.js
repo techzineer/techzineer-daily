@@ -35,6 +35,8 @@ export default {
     if (OPEN.some(re => re.test(path))) return env.ASSETS.fetch(request);
     if (path === "/robots.txt" && PRIVATE_SITE) return new Response("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
     if (!path.startsWith("/admin") && !PRIVATE_SITE) return env.ASSETS.fetch(request);
+    // the news robot copies existing videos from the site before each update; it shows its private key (never shown to people)
+    if (PRIVATE_SITE && env.ROBOT_KEY && request.method === "GET" && !path.startsWith("/admin") && await sameText(request.headers.get("X-TZ-Robot") || "", env.ROBOT_KEY)) return env.ASSETS.fetch(request);
 
     if (!env.STORE) return page(`<h1>Almost ready</h1><p>The login store is being created. Try again in a few minutes.</p>`, 503);
     const auth = await getAuth(env);
@@ -537,3 +539,11 @@ ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
 <label for="code">6-digit code from the app</label><input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" maxlength="7" autocomplete="one-time-code" required autofocus placeholder="123456">
 <button>Finish</button></form>
 <p class="muted" style="margin-top:14px">You'll sign in with your password and this app's code from now on.</p>`;
+
+// compare two secrets without leaking how much matched
+async function sameText(a, b) {
+  const enc = new TextEncoder(), [x, y] = await Promise.all([a, b].map(v => crypto.subtle.digest("SHA-256", enc.encode(v))));
+  const u = new Uint8Array(x), v = new Uint8Array(y); let d = a.length ^ b.length;
+  for (let i = 0; i < u.length; i++) d |= u[i] ^ v[i];
+  return d === 0 && b.length >= 32;
+}

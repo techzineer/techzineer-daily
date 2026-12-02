@@ -31,9 +31,15 @@ def pull(site):
             dst = os.path.join("public", rel)
             if os.path.exists(dst): continue
             try:
-                req = urllib.request.Request(f"{site}/{rel}", headers={"User-Agent": "autoshorts-sync"})
-                with urllib.request.urlopen(req, timeout=60) as r, open(dst + ".part", "wb") as f:
-                    f.write(r.read())
+                hdr = {"User-Agent": "autoshorts-sync"}
+                if os.environ.get("ROBOT_KEY"): hdr["X-TZ-Robot"] = os.environ["ROBOT_KEY"]   # the robot's read-only key for the private site
+                req = urllib.request.Request(f"{site}/{rel}", headers=hdr)
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    if "__login" in r.geturl() or r.headers.get_content_type() == "text/html":
+                        raise RuntimeError("the private site showed its sign-in page (robot key not accepted yet)")   # never save that as a video
+                    data = r.read()
+                with open(dst + ".part", "wb") as f:
+                    f.write(data)
                 os.replace(dst + ".part", dst)
             except Exception as e:
                 ok = False; print(f"  could not fetch {rel}: {e}")

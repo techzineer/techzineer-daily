@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:23:35.181Z",
+  "updatedAt": "2026-12-02T11:20:17.312Z",
   "items": [
     {
       "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
@@ -164,7 +164,9 @@
       "thumb": "videos/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj-thumb.jpg",
       "videoDur": 35.2,
       "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj-vertical.mp4",
+      "vposter": "videos/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj-vertical.jpg"
     },
     {
       "id": "duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe",
@@ -272,7 +274,9 @@
       "video": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.mp4",
       "poster": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.jpg",
       "thumb": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-thumb.jpg",
-      "videoDur": 34
+      "videoDur": 34,
+      "vvideo": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-vertical.mp4",
+      "vposter": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-vertical.jpg"
     },
     {
       "id": "proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip",
@@ -297,7 +301,9 @@
       "video": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.mp4",
       "poster": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.jpg",
       "thumb": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip-thumb.jpg",
-      "videoDur": 31.5
+      "videoDur": 31.5,
+      "vvideo": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip-vertical.mp4",
+      "vposter": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip-vertical.jpg"
     },
     {
       "id": "electrify-america-to-deploy-800-kw-charging-stations-by-2027",
@@ -323,7 +329,9 @@
       "video": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.mp4",
       "poster": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.jpg",
       "thumb": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-thumb.jpg",
-      "videoDur": 27.5
+      "videoDur": 27.5,
+      "vvideo": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-vertical.mp4",
+      "vposter": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-vertical.jpg"
     },
     {
       "id": "abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi",
@@ -348,7 +356,9 @@
       "thumb": "videos/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi-thumb.jpg",
       "videoDur": 27.3,
       "videoTint": "#ff2a2a",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi-vertical.mp4",
+      "vposter": "videos/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi-vertical.jpg"
     },
     {
       "id": "edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric",
@@ -374,7 +384,9 @@
       "video": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.mp4",
       "poster": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.jpg",
       "thumb": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric-thumb.jpg",
-      "videoDur": 33.1
+      "videoDur": 33.1,
+      "vvideo": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric-vertical.mp4",
+      "vposter": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric-vertical.jpg"
     },
     {
       "id": "delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr",
@@ -400,7 +412,9 @@
       "video": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.mp4",
       "poster": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.jpg",
       "thumb": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr-thumb.jpg",
-      "videoDur": 34.6
+      "videoDur": 34.6,
+      "vvideo": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr-vertical.mp4",
+      "vposter": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr-vertical.jpg"
     },
     {
       "id": "ec-m-tech-talk-covers-article-690-solar-pv-systems",
@@ -426,7 +440,9 @@
       "video": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.mp4",
       "poster": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.jpg",
       "thumb": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems-thumb.jpg",
-      "videoDur": 35.4
+      "videoDur": 35.4,
+      "vvideo": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems-vertical.mp4",
+      "vposter": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems-vertical.jpg"
     },
     {
       "id": "dte-energy-finishes-significant-power-grid-improvements-in-port-huron",
@@ -580,7 +596,7 @@
       "video": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.mp4",
       "poster": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.jpg",
       "thumb": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-thumb.jpg",
-      "videoDur": 36.0
+      "videoDur": 36
     },
     {
       "id": "siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint",
@@ -730,7 +746,7 @@
       "video": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i.mp4",
       "poster": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i.jpg",
       "thumb": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i-thumb.jpg",
-      "videoDur": 37.0,
+      "videoDur": 37,
       "videoTint": "#0057a6",
       "videoStyle": 2
     },
@@ -756,7 +772,7 @@
       "video": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40.mp4",
       "poster": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40.jpg",
       "thumb": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40-thumb.jpg",
-      "videoDur": 40.0,
+      "videoDur": 40,
       "videoTint": "#00a3e0",
       "videoStyle": 2
     },
@@ -782,7 +798,7 @@
       "video": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project.mp4",
       "poster": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project.jpg",
       "thumb": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project-thumb.jpg",
-      "videoDur": 37.0,
+      "videoDur": 37,
       "videoTint": "#005596",
       "videoStyle": 2
     },

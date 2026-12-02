@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:20:17.312Z",
+  "updatedAt": "2026-12-02T17:07:58.935Z",
   "items": [
     {
       "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
@@ -468,7 +468,9 @@
       "video": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron.mp4",
       "poster": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron.jpg",
       "thumb": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron-thumb.jpg",
-      "videoDur": 26.7
+      "videoDur": 26.7,
+      "vvideo": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron-vertical.mp4",
+      "vposter": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron-vertical.jpg"
     },
     {
       "id": "consumers-energy-announces-10-billion-five-year-grid-reliability-upgra",
@@ -494,7 +496,9 @@
       "video": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra.mp4",
       "poster": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra.jpg",
       "thumb": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra-thumb.jpg",
-      "videoDur": 33.8
+      "videoDur": 33.8,
+      "vvideo": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra-vertical.mp4",
+      "vposter": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra-vertical.jpg"
     },
     {
       "id": "ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-",
@@ -520,7 +524,9 @@
       "video": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-.mp4",
       "poster": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-.jpg",
       "thumb": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in--thumb.jpg",
-      "videoDur": 25.2
+      "videoDur": 25.2,
+      "vvideo": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in--vertical.mp4",
+      "vposter": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in--vertical.jpg"
     },
     {
       "id": "nec-standards-for-outdoor-branch-circuits-and-feeders",
@@ -546,7 +552,9 @@
       "video": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders.mp4",
       "poster": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders.jpg",
       "thumb": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders-thumb.jpg",
-      "videoDur": 34.9
+      "videoDur": 34.9,
+      "vvideo": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders-vertical.mp4",
+      "vposter": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders-vertical.jpg"
     },
     {
       "id": "grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so",
@@ -571,7 +579,9 @@
       "video": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so.mp4",
       "poster": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so.jpg",
       "thumb": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so-thumb.jpg",
-      "videoDur": 38.7
+      "videoDur": 38.7,
+      "vvideo": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so-vertical.mp4",
+      "vposter": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so-vertical.jpg"
     },
     {
       "id": "schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se",
@@ -596,7 +606,9 @@
       "video": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.mp4",
       "poster": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.jpg",
       "thumb": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-thumb.jpg",
-      "videoDur": 36
+      "videoDur": 36,
+      "vvideo": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-vertical.mp4",
+      "vposter": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-vertical.jpg"
     },
     {
       "id": "siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint",
@@ -621,7 +633,9 @@
       "video": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.mp4",
       "poster": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.jpg",
       "thumb": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint-thumb.jpg",
-      "videoDur": 35.9
+      "videoDur": 35.9,
+      "vvideo": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint-vertical.mp4",
+      "vposter": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint-vertical.jpg"
     },
     {
       "id": "ze-energy-selects-catl-batteries-for-large-italian-storage-project",
@@ -647,7 +661,9 @@
       "video": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.mp4",
       "poster": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.jpg",
       "thumb": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project-thumb.jpg",
-      "videoDur": 37.5
+      "videoDur": 37.5,
+      "vvideo": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project-vertical.mp4",
+      "vposter": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project-vertical.jpg"
     },
     {
       "id": "cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en",

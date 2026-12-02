@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:07:58.935Z",
+  "updatedAt": "2026-12-02T22:57:04.045Z",
   "items": [
     {
       "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
@@ -689,7 +689,9 @@
       "video": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.mp4",
       "poster": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.jpg",
       "thumb": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en-thumb.jpg",
-      "videoDur": 38.1
+      "videoDur": 38.1,
+      "vvideo": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en-vertical.mp4",
+      "vposter": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en-vertical.jpg"
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security",
@@ -714,7 +716,9 @@
       "thumb": "videos/waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security-thumb.jpg",
       "videoDur": 34.8,
       "videoTint": "#000000",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security-vertical.mp4",
+      "vposter": "videos/waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security-vertical.jpg"
     },
     {
       "id": "arduino-releases-new-nano-board-designed-for-industrial-automation-app",
@@ -739,7 +743,9 @@
       "thumb": "videos/arduino-releases-new-nano-board-designed-for-industrial-automation-app-thumb.jpg",
       "videoDur": 35.2,
       "videoTint": "#00979d",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/arduino-releases-new-nano-board-designed-for-industrial-automation-app-vertical.mp4",
+      "vposter": "videos/arduino-releases-new-nano-board-designed-for-industrial-automation-app-vertical.jpg"
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i",
@@ -764,7 +770,9 @@
       "thumb": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i-thumb.jpg",
       "videoDur": 37,
       "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i-vertical.mp4",
+      "vposter": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i-vertical.jpg"
     },
     {
       "id": "fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40",
@@ -790,7 +798,9 @@
       "thumb": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40-thumb.jpg",
       "videoDur": 40,
       "videoTint": "#00a3e0",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40-vertical.mp4",
+      "vposter": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40-vertical.jpg"
     },
     {
       "id": "cip-obtains-990-million-debt-for-mexican-solar-and-storage-project",
@@ -816,7 +826,9 @@
       "thumb": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project-thumb.jpg",
       "videoDur": 37,
       "videoTint": "#005596",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project-vertical.mp4",
+      "vposter": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project-vertical.jpg"
     },
     {
       "id": "mexico-set-to-become-home-to-massive-solar-and-battery-storage-hub",

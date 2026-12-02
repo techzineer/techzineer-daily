@@ -40,8 +40,8 @@
       "status": "waiting",
       "foundAt": "2026-12-02T05:22:33.070Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#0054a6",
+        "#00172d"
       ]
     },
     {
@@ -336,6 +336,187 @@
       "tint": [
         "#00ff00",
         "#004500"
+      ]
+    },
+    {
+      "id": "omron-robotics-opens-orders-for-new-ld-series-autonomous-mobile-robots",
+      "cat": "Robotics",
+      "co": "Omron",
+      "date": "2026-12-02T17:40:34.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Omron Robotics Opens Orders for New LD Series Autonomous Mobile Robots",
+      "body": "Omron Robotics has officially started accepting orders for its latest LD Series autonomous mobile robots. The new LD-150 and LD-300 models are designed to provide increased payload capacities while maintaining a small footprint. These units focus on improving operational uptime and offering scalable management for larger robotic fleets within industrial environments.",
+      "why": "The launch of new LD-150 and LD-300 AMRs provides updated hardware options for mobile robotics integration.",
+      "src": "Manufacturing AUTOMATION",
+      "url": "https://www.automationmag.com/omron-robotics-announces-start-of-orders-for-new-ld-series-amrs/",
+      "image": "https://www.automationmag.com/wp-content/uploads/2026/12/OMRON-Robotics-LD-300-AMR-1024x1024.jpg",
+      "addedAt": "2026-12-02T22:56:07.648Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#1a73c9",
+        "#00264d"
+      ]
+    },
+    {
+      "id": "cognex-finalizes-acquisition-of-realsense-for-500-million",
+      "cat": "Business",
+      "co": "Cognex",
+      "date": "2026-12-02T18:18:00.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Cognex finalizes acquisition of RealSense for $500 million",
+      "body": "Cognex has officially concluded its purchase of RealSense in a deal valued at $500 million. This major acquisition marks a significant move for the company within the industrial sector. The transaction is now complete, according to reports from grafa.com, following the finalized agreement between the two entities.",
+      "why": "This acquisition changes the market landscape for machine vision and sensing technology providers.",
+      "src": "grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZWZzSHJkQmtXZkFhc1lTT3huRFhmclFXTFZndEV5elBrbThBUnNqak1mVUUybVVsNGhselZqM1RMdzk2UUZBVXZiMjJrVWJqTkRHVVlVc2F0b0pxNXRRVUVseXhPVTl1b0FYQXlBa3MxSTQ4OWYtMGhHeEJSOFBVQ0xvQTFWbnNuTHBBNU9IVnh2RGhf?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T22:56:24.609Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#ff6600",
+        "#451c00"
+      ]
+    },
+    {
+      "id": "binder-introduces-field-wireable-m5-compact-circular-connectors",
+      "cat": "Products",
+      "co": "binder",
+      "date": "2026-12-02T17:34:28.000Z",
+      "label": null,
+      "region": "global",
+      "title": "binder introduces field wireable M5 compact circular connectors",
+      "body": "Users can now assemble compact M5 circular connectors directly onto cables at the job site. This new capability allows for custom cable lengths tailored to specific application requirements. The field wireable design enables technicians to perform on-site assembly, providing greater flexibility for installations where exact cable measurements are necessary for the task.",
+      "why": "Enables on-site custom cable assembly for M5 circular connectors to meet specific application lengths.",
+      "src": "Manufacturing AUTOMATION",
+      "url": "https://www.automationmag.com/binder-m5-now-field-wireable/",
+      "image": "https://www.automationmag.com/wp-content/uploads/2026/12/binder-M5-Field-Wireable-1024x738.png",
+      "addedAt": "2026-12-02T22:56:30.780Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#ff0000",
+        "#450000"
+      ]
+    },
+    {
+      "id": "vistra-and-diamondback-partner-on-2-3-billion-texas-power-project",
+      "cat": "Electrical & Power",
+      "co": "Vistra",
+      "date": "2026-12-02T16:46:55.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Vistra and Diamondback partner on $2.3 billion Texas power project",
+      "body": "Vistra and Diamondback have established a joint venture to develop a massive power project in Texas. The investment, valued at $2.3 billion, is intended to support an artificial intelligence data center. This large-scale energy infrastructure development aims to meet the specific power requirements of the growing AI sector within the region.",
+      "why": "The $2.3 billion project will require significant electrical infrastructure and power distribution equipment.",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXpMd1lrTEd4UVoyRUs5bmctWTYyMHktakoya29zSTFRSTVJa0ZPMlM4aGpKSUxBTVJoOFBLX1hIOTFROW9nbDd3a1I1UVJZRHY1RHNJTjR5ZHplell1Q3laVkJxb1dBSzFfbUJtLUh0VzBYcXJqMmJkandESDFrU2VrWVlJUnVWcml4MTVaV2tDVGVZR2Z3eFEzNDgzWHFOMW5mNm4wZFRzYmZvemVsLXRBYUVpcDU1T3Jva0U2ZnJSV0ZLNjBHQklNaw?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T22:56:34.894Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#0054a6",
+        "#00172d"
+      ]
+    },
+    {
+      "id": "google-to-construct-17-billion-data-center-campus-in-georgia",
+      "cat": "Electrical & Power",
+      "co": "Google",
+      "date": "2026-12-02T16:37:48.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Google to Construct $17 Billion Data Center Campus in Georgia",
+      "body": "Google is planning the development of a massive data center campus located in Georgia. The project represents a total investment of $17 billion. This significant infrastructure expansion highlights the company's continued commitment to growing its physical computing footprint within the region.",
+      "why": "This massive data center project will require significant electrical infrastructure and power distribution equipment.",
+      "src": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2ROV2RqbkxwU3g1S0k4a1NtS21SaTN3RkJtRF9wWGpHY1IwcVE3VWE3MFNMWmRMSnBQWHk1NGx1eWpxV1FXY05rYzNVd0Z1eV9xWU5pWlZGcGp3QXA3RVA2S1ZyYlhINUdxZ1VESy14amVMZXNSSDlmWlpjdnBYcy1GT1JZRjJRTDdkeVRxNFlxT1pZSDAwa08xRTBQRTh1TFpVYTFqNW51NVpnN2liam1n?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T22:56:39.150Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#4285f4",
+        "#112341"
+      ]
+    },
+    {
+      "id": "eqt-expands-united-states-battery-storage-footprint-through-flatiron-e",
+      "cat": "Electrical & Power",
+      "co": "EQT",
+      "date": "2026-12-02T18:10:27.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "EQT expands United States battery storage footprint through Flatiron Energy acquisition",
+      "body": "EQT is set to acquire Flatiron Energy as part of a strategic move to grow its battery storage presence within the United States. This acquisition aims to bolster the company's capabilities in the energy storage sector, supporting the ongoing expansion of battery technology infrastructure across the American market.",
+      "why": "The acquisition signals upcoming large-scale battery storage projects requiring electrical infrastructure and installation.",
+      "src": "https://www.connectmoney.com/",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkVhanhldEFYQTBNa1ZMYllqQm5ncmVVYjV2M1NwTXF0OUQwX1h3dHZOM3pGaGZOSjVWYmpFOUtCeVc5LXoxNUJKTWpVeU1qQjY0X1kwck14TUh3NVluckNVTlVFUjFTdmV0RHQyQjNJMzR2OWlXQ3RES010NHlPeTR4TFdTMXhtUWlvWUpOWVVoV2lHZG5YMzl2Mk4xRFBfVDZj?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T22:56:46.819Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#003366",
+        "#000e1c"
+      ]
+    },
+    {
+      "id": "plt-energia-obtains-215-million-in-financing-for-texas-battery-project",
+      "cat": "Electrical & Power",
+      "co": "PLT Energia",
+      "date": "2026-12-02T16:41:57.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "PLT Energia obtains $215 million in financing for Texas battery project",
+      "body": "PLT Energia has successfully secured approximately $215 million in loans. This capital is designated for a battery project located in Texas. The funding announcement was reported by Securities.io on December 2, 2026, marking a significant financial milestone for the company's energy storage initiatives within the state.",
+      "why": "The funding supports a major battery project that will require electrical infrastructure and installation work.",
+      "src": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSURIVjg3MkY0b3RsMnNuZFVyMFNCVmVHLU1zeDE1UXVWOElQbm9TUG5wUWdqU3dpc01aZEJpWUVqSmEwMmtXdzBCUGdkSFhXdzgzTGlVdXZ1eUdCcnIwTHR1VWg1SGYtNTFhNzUtdHM1czBUUUJoSFlYT0oxc0QwV3lrUWl2SVY0WVB0LVU0U0dDc2d2SUE?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T22:56:49.609Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "nerc-and-pjm-update-load-reliability-standards-amid-grid-stability-ris",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-02T19:27:22.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "NERC and PJM Update Load Reliability Standards Amid Grid Stability Risks",
+      "body": "NERC and PJM are progressing new computational load reliability requirements. This move follows growing stability concerns caused by large-load transfers within the power system. The updated standards aim to address these technical challenges to ensure more reliable grid operations during significant shifts in electrical demand.",
+      "why": "New reliability requirements and standards for grid stability and load management.",
+      "src": "POWER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0drSzhmZ0N5Z2JxemotNGZzV2lHU3NxT00ydW9xczV5QkVqZjVpRTgxVE9fakpMRHZYUmhMdzV6RUNjNWFOMWxYWXRqMGtIWG01eTR5Z1V0NVFrVzg0TUJQWnNJTGswUFJESWlmVmh5azRIYmFPVFFvN2hFRDFRVzl4Tm9YbE5PMlVfaTZhZDdOcWlvak95ZGxMZldTY0U2N1Y5MlNZWXBabkNYMTN3TjVsZzQzZF9MdmxoODliMTkyVXJFZWxCYWhreGJIVGxn?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T22:56:53.339Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-02T22:55:44.820Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
       ]
     }
   ],
@@ -973,7 +1154,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-02T17:06:50.691Z",
+  "updatedAt": "2026-12-02T22:55:44.820Z",
   "screened": [
     {
       "title": "Sask. premier and Carney talk economy, electricity and trade during Regina visit",
@@ -3309,6 +3490,206 @@
       "title": "transition.inc Signs Exclusive Warranty and Service Partnership with Global Battery Leader Fox ESS",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxORXdKcG1nSm9jdlNSY2l5MTNRV1FFV0E5S0xabkZYQmtGaUpzOXo3U3F4N1hRejhpeXZLRi16MUZsMG8wUGo1NENYOHJyWERoa0lZRFl3UWdJOXZqUWtQR2RTaGlsVURfVmMzOGMwTmV3amZ0Ti1hZHVjVmYxaWY5dFduOUdTT0prWXA0Xy1YdEZKM2N3ZDhIR3RfcThJcjdJUnNqaUIxYXp5enZfZXEyV3ZQTnVjYzE2dlhMTl9Ybjk3SV9XR0cwRGV5eG5TM1hxZjR2UVh3YllrMnBTeFR4MmptZ244ZmdLOGEyU195LUI4cjNzaU9XMHo1eEY2cHlhVTk4bg?oc=5",
       "at": "2026-12-02T17:06:50.691Z"
+    },
+    {
+      "title": "DAN: Dana plans to finish its $2B buyback in 2029 after Eaton deal closes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVlMzTUJmS1lkQW5ZcW9tLW1jWlNBalAxRmRYaFdSLWUwelVVZWN1M3NkOHZYYjdzRmlFejZFWDNFTkpSbFpRZFZTMmVZalo4a2dZd3g0QnM5ckhFVXRja1RiSHhFWDJnMXBYQ29uUHVVQVBpQWgwME1VcWZ2cXRuQ3p6WExKR0FHaGc?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Why Does Lithium Americas (TSX:LAC) Matter Within TSX Smallcap Index Trends?",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelFhWFVNV196TTZWT3ZJRHNzSGROZ3YtU2gzaHZ3ZFBtUl8yeHo1TUlVZUtGc0dwREViZlVGVllfQi1YOTR4NGN6OHJRNE1pWFd2NDZMamc0Y3VFYi0welBtXzQtTWxUZU03VWpqMjlDSi1lVmxtckhNRXJrYXduNWpqaWF1bHRXMGt6TzZKMGVUa3FocnZ0YWQwOHE1U2ZBRjlCVG5ObHdVZ3gxaXp5V2hPS2VvNHRqNHdkTzBzbjhMdw?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Enchanted Tools enters liquidation, seeks buyer",
+      "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Federal government announces $1M for INEO Tech Corp.",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/federal-government-announces-1m-for-ineo-tech-corp-323237/",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Patil Automation Limited Secures ₹9.40 Crore Defence Order",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUtTU1JOdTJ4a1VoeFFmT3U3SkNkOFVEN0Jwd2Jub2h5RURIbUYxVzJ1SGduVVMxS1U4NlBIbnZaSnlxcW1lNmZXRlVPR1BFQzcxU2NLRVJCZmxqNmVsaFZodTV0cVFIRE5ucGFjbzJwUEdOcUJLa3Jnc2xTb3dOVU5tVThXajlnRXo4Q1o0MDNndHB3ZHBDcm1MbC05aFpQUmlkUm1Na1h2Z1hWZDJDWEZ3?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "SCE’s Shift to ROW Vegetation Stabilization",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONFdBOE1wUlR3Z2p1aDZWeFhJeGE5cU5uQTVWcGl0ZHNOdndRUjNtWVJwWjNVZXM4alEwSmlWWlNsc0VKV1BoV0k5U3Npcy1lUHhHUVc1eWxfcDkyMHplMVNfVjMxU3hDZkl1OXYxa0pRc1lfb1pHa0I5TWdsTEYzajl0MkJERkxoaFliaDlJMFpwQTRpU2ZiSjRpOXQxQmRtRXllQkVkM0M?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Automation and traceability in focus at APPEX 2027",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXQ3VVpKYjMwM2FVTDBhV0hJRWtuUFptMkxtWFY1QnQ1VUxENFVHTE1ULUhCVEttYTN1MlV1R2NkNlNTU2M4RElSQjZQbnhuTnhLTDRURnptQ1hvVUsyUzEzTlJudnpEc2s2aU5LOGs2aThLVVZyVC1TLVp1NTdBYUhPaFozS29pdzhia056Zko0OWJkZG5v?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "ZeroSound Establishes Melbourne as Asia-Pacific Headquarters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2FfR3llY2diNWFVemdyTTRBN21aOVVpQ3pGSUc3WS1yaU9ubURnYzBleFZoTGl4ZEhNaUpLQWZFdkl3RUxpa2g5d29WSldKaXpuVkZZeXJkTVJjMHhqNVFkVm5XYm1tNEpaTl9XaDlDNWZIZTVSVkdMY0tVN0xxS1N6aGQ5b2pwYWd4dm5wTXVwdGE3T084c0FvbDFxbDA?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Hydro One holds open house in Barrie for new proposed transmission line",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVdSVXpWWkJMbVN6eUQ0UF9xamdwMnFfLVdKREZQYzRWOXlRMGt5eE9wbHowZnlnd0lIU19TMTBRVmpsbmMwQVBuRzZqS0RRNE0xR0VlbVp3UTBfVkdFc0VLNWpZNFlnZG15bEdsV0VDTzJQNFUtYm5yOU05NTM2RVl5WG9FLTVWNVhDZUxlZzdfekh3UFQyc3VMSkd2cFgtbkdaMzRLbWFBRXBNbWNn?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "PLCs.ai harnesses knowledge graphs for industrial automation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHdxNWttUXRzYU5IdUVNdGV5OS1RQ0xHXzQ0NDdSMjhSZXVYU3VaLXh4V3NHSVVGUDlSVTVTOU9UcFpFd0l3d05RNFdZWVRJODhDbUFpNzctalpYOHhGVEhPd1VYQXk2M1F5QVNKSmoxVGUxV24xTkx5SkZNN3J0VzRfQlFFOHFiYjZvekpMaVc?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Edmunds Names Tesla Model 3 Its Top Rated Electric Car for 2027",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlBOTZjMVVZYnhJR0dYb1gzRnR3TjRCaDdWQ3RLYklIdGFPeFRjdlNvQlo4WGNSWHlOLXF2X0I1UE9oMm9FYk5UWGh0NVNDS1pjMFl1ZW9ON2xkU3dJMnY0NHZra2hjRzljaDhVSHI5LVM1T2ViWFZIV1RYU3VDY01wUi1JUmNPR0pqM1BsQW1TQTg?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Real Estate Specialist at ComEd, An Exelon Company - Oakbrook Terrace, IL",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnNJUnB0a0pTZi1TSFpQbkdPRGZ6amJ4VHk3a3YyblFSbHc2VjJhTlJ4azlVa3FWWWdjbVZGeXc4NE80Zndrb2V5NTd4VmhPbnBCX3pHNDl4Szc5ZnV2aEhWZW9zaUY3d1NMc1B6dVpCY3lzdlFfQzBiMXp6dHFlTVpxZEY?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Nvidia selects six colleges to pilot training for AI data-center jobs",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDdRdkM2OVUwcjJtdnNHZjVSZ3phUThaMVNtWGU4RXJrQnY5bmtRMTd0NFNqNVU5bmdDekFpbXA4X1BoV3N4Snp2MGxxNDlGTFBXMXZyUzg3dTFXcWljS2pvTXowZVFnM3NHVFZPZXpqV1MxcGpNWl9PVlhobHV0TUw2UU5ZUUdVY3dGVU9wUVFlWHFQR29pWi1Ja0huNUlKTEJxWHdR?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Navigating Ontario’s Buy Ontario Procurement Directive: Key requirements and considerations",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnRTcVM3N0lGNXhkeHRoZVpabnJfejJ4TkotZjhPWjRfWEgybFdKNVBnT1FtdS00NE1Za2ZGRTNWZXFjT09vazVLaklTOXR4NGRpOUIxenpscXNXS0N6Q0E2enRXajBQTnMyQ0NYaDFwY3VuMlhYZVc1Q3hRNXhrUnBnT0hNelJzdFVaM29oY1Fxem8xNTJ5akJNUEZBMHJFazREMGlUTmo2Rm5zTXZIZFJCTm1ySkZNeDFtendUTlhzSjVibDg2Qg?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Senator Mike Lee's Bipartisan Bill Targets Electricity Costs",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3JiWUtXeDJVb0c5TXJwQ3JHZDhlZTUwZUJZdW9mWXk3cXlLbFFfblFTUFFQc0NmUll2OGlucEN6WFlabmRmclhxY0pmejluWnV0Ulg3WjJKMmFjX05ndV9UelkzWF9WSWVvZTlqQjNHR1hPR3hhMDFtUHl1SW5BRTNVQQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Daily 5 report for Dec. 2: How Chinese competition is pushing European supplier investment toward the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaDRXeU9uM1BFMGNFQUZFNnh6QktBYy1GSlY0OXExb1RjRnJyaXlxa0FuWU1Jd2RsbnM0bTJKV2xYYWdfTHQzSE10c0FfQ21iV01YTDl4YXpOdTVHVmZFY0o4R3RjcDVEMFhUSjl0bExLODJWNGVoNEh4N0gwZTAxRTZWVzhvOVMxY1BwVXBUYWM1aUZuY2ZCcmNBcy1kQQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Congress passes BAAJA bill. What it means for your electric bill",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSFV0UFpvOS05d1dxcnhnNDRIN25GcWhSNHlkTjZ2bDB2NmZCU3JKeWd6eVNTbUJ3bW8tNTNDaThFU3RUZkFfS2JRSVg0bUp2dmU2NFJyLVZnRWplQkF0Q0hSVzZicFZRaGdtakoyX2NxQmg3QUlCdlBINmhlM3ZOMDJ4V2lPaUNEMFg5Um1nQXpRSzdkZHpZanVXNEJ5VTlDQm5lemctRnE2aE1OUjBUd3NIckI1VmlmUlI0ZV9ZUVVubmxZV2ZMczdDMGNFVHVk?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "International News: More than 500 suspected Barrio 18 members face mass trial in El Salvador",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeHV4SVJMVjJWNVRhVU0zZFVYNXJfN0UzVEFybjVEbE1nTkZJUHUxRnZNMF9zbFBYbndHbjZkdDVGOVhRTWZSRGZSMXgtcEVhc2VHQTd3aG1MOWxudERrNTQ1QnN2Y2dGcXc5ZWJoZW42b2xFc0hhYTVMaWJHUVlPTmthV09hSkRRT3UzZkdiZkFWQXBDTDREQ202YW85eXhhR01FZC1GWlVsQjlxN2lZcml4MlA1ZWZ4dVlaUjBqTzZwZDZjejdkRWZTd2k2YzdOeUMweA?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Financing Automation: How Equipment Leasing Helps Businesses Address Labor Challenges",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVnNtcEhCUW00bWFraFRxdzBha1J2cGV2dnJ3bFRSb3N0LXpVSEM1cmlKenBrdFZVdWYyUTlXZGUyRUxKdzdqNVRVWUhHcjJfTEV5SUxmVC1SUnA4djdIWUZOcFoyc1ZzTldkc3RUb20zQTktVGFGOUVKWnFrVFNseE10bDlta0F4TmhETTJIT3NhUDdYVG0yTGpQeVVQSVlEQWhIVE5IRkViOVVnMnFFTV9rTUdIOEVMWVBMUGJmcU9JZWcwYzMtbXFBUU5PWEpVM0RDSQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Canada Presses Stellantis to Save Brampton Plant Amid Tariff Dispute",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95MjB3OUM5RU5LN0FSZC1QSWhLVHUxa2NTd0E1czBJUzlkTTVKSzNmdnNUWWV4NDA1MmdlU2VVeTM4b3lfMC1FdVA0THV6WmVVOVF0LVd4ZWJPeWhHX0FsTzhlbkNIRVNaeGpRUTlEUlBwWEU?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "EV driver calls for changes after copper theft shuts charging station between Vancouver, Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUExHS2w2QkFHTnJSUVJWLXlpeC01YkxlczF4cWJIRWk0cHRYa2YwQ0VQX3FlMVZheGJOcjlYN3VwemU5Sy1NU0U1dnFWeVhJVHkyNFdDNkJFR01tOElUV2VNbjM5eGJ3dFVFcHhYUC1vTmMzRjBwN2JBOFBZSG9BQkR2MUV2UkZYQTFSZi1TX1VkVEtVTlR6Zi1oY0tzLWs?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "The Missing Dimension",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOXV2TDV3aU00LW56ak94VTBXblZCLWZQLWY1anRfbEoyV1dudU9CZ29yZzNDOEJpZkJZdzV3aVJrVktmTEVPdmNUX2E1VDNPb013emdyeFI1eFF1M3ZnZnowYU9xQTF6Tk1MWWlrR0xQVDVyRmZpaUFjb0ZZQ3dfZFp6cjBhUXduZG56LWI4eU12ZzdvZ1Y2U1lWTVpmV2ZNN0VJd1Atc0EzYWsyVHBBaDV0Y2FvV0JiMkxUaHFCYVlkRGxTX0Vyb3ZuSXJDLTEyZEt1UGhVakh2RGdn?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Land earmarked for San Pedro battery storage project partially cleared; iguana sanctuary remains operational but significantly reduced",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSnVDbHJiTEVIUVlxVU5YYUdsU0kwMzFzR2lqTzZxYXlFSXhFNFZ4aXlNLVFIazFOOEEtSC1oYi1pZVdVWFZHb1NFcjFpeVhxR1o4QmF5VkhPbUxRX1VtX3MxeWR0MGRET1oyT01wWlRhdjN2NDlzRWNxLS03SzZ3T3VlTWNCYk4yN2RPOW9INDY4R0pGbTBuZ2otUURoMUpwRklGeHBRX29VUUg1VkppYmRWUzgxWFlUNjdfd3ROcldXWWllNFhueVN1NkhaWTB1ckhaNFRlZkFWRF82aG1oM2JFSWxia0p1aEE?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Fortinet at UBS tech conference: platform push meets AI demand By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVlZc1oyUTNpemdLVGZJTmRTS3NEVkFOekJNdmFrZUNBaFRhWlUtckZMei1OOFdncVlKa2JiRzNidjBKUE5YbDBFNURpbV9Vejl0UHZkV0dJd2lhWU9xLWlxU25nR05yaDQ2VEhsLUtlcEo5R1JBX0dBaUt0czBVTks5WFN5cGZBaDgtNFB0RjBtckp6MjdUbDBydjhaYXFaMTdZS2tUZktFaWY2amhGYU44SzEydFVvOU44ZDY5RQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Should Record Backlog Require Action From Eaton Stock Investors?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnAtYU4wQ2s3NkNrM0JLZWg1TVRCVWo0QWpPMG9kdE9BVGhWQXcyaGV5V0NySXBZeWdDNXhzUmJPZVNVSWR6TGNPc2JkZzhTR2p5clhxQkU2TzFFQW9XcW9GamlqalRfQWk1V2kxdE8xcTZlMldoWERzeTlWbjhwVEhEU3BNYTV6d0ZyUHY4eHBpWGZ5dkVTbDZWUHRVaFFEM2c?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Schneider Electric (ENXTPA:SU), Why Is Fresh Attention Building Around It?",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX09nMXVxMEJuZVMybTRHNU0wdVcwLUNfVG1vNGltaXdINjhIdW9VTzZ4UkZDemNoRGQ0MUplaXRPeFZqejh5ZnlpYWFDczhkRXUzWU94N0FhNTQxQUVFWmVINWJUUUxqNVROTkhpOUd5MW5ib1JidE9oVl9PTnZvOWdLWS0ydDVvRU52bm1acTAzVmZvYXhyZXBXRkhtRXFxOWlGMUdaTWtoR3dyZU9Tby15OWFXcjZ3MHJ5UU51V2JLTENna3c4aGV3VENSdURvUERod1cwMFZhZ1XSAeABQVVfeXFMUHlNdHZNWkluZnpla3VBOExCeVF4UnpHczE4UVNjNVptSjJxWnJyQ294NlhSNThZTmRkd19TV1hpMVZsVU45MkxtdVFxelV1WDZ5QzY4d2p6d1dnSFRuUV9RQmNRejVOTHFPRDdtMGpCcWgzMnRrME1lRTRMVTNqcjByOWdiajAtZWdlaHczVFNmbWhZVWRwdDF3WGFDRm9xU051dWRQYk11MjBPRi1Sc3d3dTg5OTRqU08wcUZWb2R2YWNZQ0Q4RTlPMWJldTFXdHA5TFVLamJCb2xyUHlMYlk?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Dana at UBS industrials conference: merger, buybacks and cost cuts By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTAtU2QwUEZTOUk5eVl6ajdiNjFteGllbEZTQ1dSYmY3QW5qSVJTMTh6ZmZaVDZkZTdqQnEySDAyNGNpdjZHellKM0xxaWFacUJ1ZEZWVTJfT3lvN2xzWkhnMnVmYlpGejJhbTBFS0dZY0t1RGxDNVlBOWRtN0dYVmtJaGFIM09rUzFrOEh1bzFiZWFaTTZzaG42QXhMV3JMc2xBRnNfYXdDUTBxejlNX1VSeHIxTDVTVkxRWXZUaENaSFE?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Industry Research Firm Names Red Hat a Leader in Infrastructure Automation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDE4cWNIQ3REVXNHWEFURlJscjFWVlctTlhZOWE4UG4wN0JqLXp5ekhxQzNjTFZFcDlnaUZBWER6enY1NU03dnctMVVqMnlaY1ljRExHOEF5OUppd2wwV1hWbS16Y1pyME00aUNpYWFqRjZzSEp4WXpxUklEOERxQUQ1Q0J2SlhJVXBUaTJ2WnZsZy0ycTJ6UDJULWM?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Schneider Electric and Outsight collaborate to advance integrated, passenger-centric airport operations",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFdpb1BqWkp4SDZPSldIazE4Zm1KYXdZdlhHVUlwOWdkcXZoSnUxS01vdFVKbWQwOEI5LUp6VENVWjR4UlZoZFl0MXVSeTdFSjhDY2c2QldoN0RmQ2QtQ0tQZVdabVpvVUttMzBQU3ZtdnZXRFlILUZHOV9NNFdaM1VOWTQtdjQ1UVZObTJKSlo2V050YXZZcDc2M1o1eGU4TEFRZi1HajJzV0dnWUw0TEdVMlh5UjNhOEtCRGR1ZEswZXFLYlphcWJNc1AzQmhYclJZ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "17 Companies Hiring Product Development Professionals",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWEpScjIyRG13elhPUTlvV0lTeng0SjB1cVJqRGdrRWI2SEpWaTBBeWdjNjR5VTZYRTdsZmtrRFF4ZThMSHBtRFV5WDY1cElJcVJseVA3RDE2M0M3SUp6XzJQall5NHdtM1VLRHNGWFFnbDFaSXVYanFOTFRfMDBkTEFjR3hZUQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "MSEDCL Files DRHP for Rs 10,000 Cr IPO",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGZjMFAxUk1xWUdydFNaT21CS3RLV0pyd3A1NzBsUG5sT1F3Zllud0htZWlmQmtnZVRyWWxZTkRaZVZJRVR4bFd1R09icjBmYWlhMVZmdzBlYmNZNjEweDZmb0c2QjJDbkdPRzJVV2EtMFY5N2VjQ3RiVHNSVEJyZU5ya2JvMGRHNnFlc1NnYUE3cTU4MFd4cUFB0gGaAUFVX3lxTE1oZmMwUDFSTXFZR3J0U1pPbUJLdEtXSnJ3cDU3MGxQbmxPUXdmWW53SG1laWZCa2dlVHJZbFlORFplVklFVHhsV3VHT2JyMGZhaWExVmZ3MGViY1k2MTB4NmZvRzZCMkNuR09HMlVXYS0wVjk3ZWNDdGJUc1JUQnJlTnJrYm8wZEc2cWVzU2dhQTdxNTgwV3hxQUE?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "What Just Happened With Eaton (ETN) Shares?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2JfVHptdno5bXVyU1JYYUxabjhSS2I1bGZrMjJ4dzFpRDlwNFJFRFpRMkJFUnVVNjBfSzlFdFVqeXRrMHc2SkJVZUpfWGl1UHpDN1RxcjZrNlpyVlp1OThUT0tscXFFY1pTVXAtUnZmT1BYVEVKV093Y00yWTdPSXdFYjY2X1c0RDZxemROcllHbXRkcHdPNEZ5TQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Siemens (XTRA:SIE) Industrial AI Push Puts Its Valuation Back In Focus",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlpDVGVLYlpkbUo3Q2NPQUVkTDluQWJEV2pQZV85OEZnSXBtWjVuU0N2OEZoZFhZSjdPQkVTTGZRa3l6dDRkSmN1b3hqX3pnRGtWeGVKSjBTTkRUYWlvbXZKN0M1c3NVZldEaGJ5bHVRYWxlT3BTaWFHb0R4QlhqazhPYjhqTHc0X1dVaV9URzQzS1ZsNVZaWkZsd3gzc3lhTE0tQ2Zodzd3QUZHWmkzNFJ4THRkR0U2MzJVSGc3cEt3VWs4QlZLSGdkc0xnaTJmTUVmZdIB1AFBVV95cUxPUlpDVGVLYlpkbUo3Q2NPQUVkTDluQWJEV2pQZV85OEZnSXBtWjVuU0N2OEZoZFhZSjdPQkVTTGZRa3l6dDRkSmN1b3hqX3pnRGtWeGVKSjBTTkRUYWlvbXZKN0M1c3NVZldEaGJ5bHVRYWxlT3BTaWFHb0R4QlhqazhPYjhqTHc0X1dVaV9URzQzS1ZsNVZaWkZsd3gzc3lhTE0tQ2Zodzd3QUZHWmkzNFJ4THRkR0U2MzJVSGc3cEt3VWs4QlZLSGdkc0xnaTJmTUVmZQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Cellular IoT Connectivity Is Transforming the Connected World",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGRfUHE4d2t3b29RWEg2dzlQalo4NGdrbi1ITkJGVTAyRzdsX1VENzltS01KUlVKUzk1VWk4cklMWDlfTC1GVGNhOVJDcV95cnFQNTBvLXZqQjdmT1RSZXBNZFVVZDdZbW9IZnQzZWNTZEFBSk1Pa2x4WW1OSExmNUp3RHNzcDQ?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Unlocking internationally trained talent",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQRmNVSnR4T19MMDJyQWIzUHRrTlp2dklXcUNQZ3VNZnZicDhMVnk5OWJsc1M2ZGhmdGMtM0ExNXVwVFRVb2tJVlM4bmNjRmhQb1laTGFMUmFBSlpSWExSUUoxVFFDTlk1M2ZzYVZ1Qmp3WUtkdFgw?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Hyder Completes $46M Dobson Ice Arena Renovation",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1l0emRuVDctVmxDaUg5SkJRd3AtdE9pTGNMZkYxOFdNLURkUm0xV25TZzdnRDhmcGdSNjhvWHQxcWhEUjZFVWF2TE5LQ3JaTTU1bFV2NmxKQ0VqUk5fUHozWVp2ZFZRRE9Td2tVMUJyWjlkTzYxNHRlSmJ6d2x2ZHNvLVdNVm1PblVLeHhjX2U3NmJONWxqQ0dCR2hZbzdzbm1aak40S1BiZi1rOHpfUFBB?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "NSA warns device makers to accelerate post-quantum security",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0R6NXpRRnRMV3diVmdSeG9Wc3Mza3dMcGdZOVJEUXNBSV9PcmpqSEhRVEtPbGM5VjBSYmhDTG1mTzBPX0FyUVMxTFhjdi1IWFFMRzdNdmotd1lfekdoN0VWeG41ZVBua1dwNG5KS0I1Q2U3NUNwS2V6NFhNQTlnWGRYRWJVRC01UDN3ZjRXU3cycGs?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Power Distribution Firm Among 27 New Branford Businesses Registered In November",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXBsaUtWQmtYQ2hGRGFyWjhFSzZ0aDdCZnBmWHBOSW1na2lHY3FFMkh2RzNtM3VIR29XTEZzeWlXTFpQcENWMzJWREtJaTV1dk1aM1VqajRVeU9hblBDVmUzVjNad1R3N0hYczJVWUU2SXV5Ui01bTZZRmQ4N3VTY0dqQTJGSllDemFOZ2Z1RU1Zb0c5d0xTblpOUHp0RmlDVGxic3BGSi1nQkUyYXg0N2MwcC15QdIBywFBVV95cUxNU1NXYUhzXzk4WFZ0amR4Tk9hOWRpTzdzVWZZY0FYMFljUXpYc0pVU2NaTEkwQl90LWRJbUVhQlNBTUZvNnJoeGdKRlotMG12blJ6ajd1R2M4YzJiSUxKYzduOENiTGVoakVZZmVvUnVUaXg0M1MxZHRjWE5QdUFLeHZJUUdJckF1QTVEMGg1Mm9jc1RLOEMyWlVERXRvZU5PczdsYU9zYm1fZ0xsVGRGaFpTTGF5VFFEX1NJSkJxZFlULTRfaVZERk0wOA?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Land & Expand: Not All Megawatts Are Created Equal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNl9lZlZzUklWaXJPU252ZTdDWE1zcml0cG5jNDJucGFRbWhONWdjOWxrdmM1RlpiSlBZUFAtblcyZlFJZGdRS2Q3UFNZR0UtWVdBTTI2T0I1enpjTll3NnZwWGtwNHlzWkJtb0hhQkN6WHhhZDQ2TmxrTEMxdmVhSXQ4Tmt4MFZQX3piUmpJNjd1S1Z2cDVjel9EaHNDNEhESFVPTWhOYkM0dw?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
+    },
+    {
+      "title": "Signode Brings Wrapping Solutions Together Across Automation Levels",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2lVMGVjZXJ2bHFWb3NLSnRPem1EaW9JdXBWRUVYSnIyZVlVUkQyUWpaRk42bHM3NWNxN2lDZVNZUGFQWVdkOHpHVXNVU3I3WGJXYzJadzVrbmxEVUxheVFmenAyT0Z0aThRT2VPODNVZVBuRVcyanNpUmVzbm12MTZZazVIMVA4LTB6ZU1CMWxfOERmaGg1ZFAyLTdFbzRQTXRIelRWOWpjMVZwTFc4Qg?oc=5",
+      "at": "2026-12-02T22:55:44.820Z"
     }
   ]
 }

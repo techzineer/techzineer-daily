@@ -16,12 +16,13 @@
       "image": null,
       "addedAt": "2026-12-01T05:51:43.042Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T05:50:43.263Z",
       "tint": [
         "#005596",
         "#001729"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "mexico-set-to-become-home-to-massive-solar-and-battery-storage-hub",
@@ -39,12 +40,13 @@
       "image": null,
       "addedAt": "2026-12-01T05:51:48.487Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T05:50:43.263Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "arduino-releases-new-nano-board-designed-for-industrial-automation-app",
@@ -61,12 +63,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:17.168Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#00979d",
         "#00292a"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se",
@@ -83,12 +86,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:21.092Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint",
@@ -105,12 +109,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:25.733Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#00a0a0",
         "#003c40"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "nec-standards-for-outdoor-branch-circuits-and-feeders",
@@ -128,12 +133,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:28.937Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so",
@@ -150,12 +156,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:32.942Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#8cc63f",
         "#263511"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "ze-energy-selects-catl-batteries-for-large-italian-storage-project",
@@ -173,12 +180,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:37.302Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40",
@@ -196,12 +204,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:44.527Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#00a3e0",
         "#002c3c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i",
@@ -218,12 +227,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:48.437Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security",
@@ -240,12 +250,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:24:52.158Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#000000",
         "#000000"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en",
@@ -263,12 +274,13 @@
       "image": null,
       "addedAt": "2026-12-01T11:25:00.633Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T11:23:14.595Z",
       "tint": [
         "#004a99",
         "#001429"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "dte-energy-finishes-significant-power-grid-improvements-in-port-huron",
@@ -286,12 +298,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:01.012Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#005a8b",
         "#001826"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "consumers-energy-announces-10-billion-five-year-grid-reliability-upgra",
@@ -309,12 +322,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:09.306Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#005a8b",
         "#001826"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-",
@@ -332,12 +346,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:13.507Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric",
@@ -355,12 +370,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:17.881Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#0072bc",
         "#001f33"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr",
@@ -378,12 +394,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:21.614Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "electrify-america-to-deploy-800-kw-charging-stations-by-2027",
@@ -401,12 +418,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:30.253Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#00ff00",
         "#004500"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "ec-m-tech-talk-covers-article-690-solar-pv-systems",
@@ -424,12 +442,13 @@
       "image": null,
       "addedAt": "2026-12-01T17:12:34.276Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T17:10:44.942Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu",
@@ -446,12 +465,13 @@
       "image": null,
       "addedAt": "2026-12-01T22:47:56.767Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T22:46:51.903Z",
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "eaton-launches-motor-analytics-software-using-machine-learning-and-mcs",
@@ -468,12 +488,13 @@
       "image": "https://www.plantengineering.com/wp-content/uploads/2026/10/eaton-sponsored-featured-image-november2026.jpg",
       "addedAt": "2026-12-01T22:48:00.419Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T22:46:51.903Z",
       "tint": [
         "#1a6fc4",
         "#002a52"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip",
@@ -490,12 +511,13 @@
       "image": "https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg",
       "addedAt": "2026-12-01T22:48:08.611Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T22:46:51.903Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "prysmian-wins-327-million-framework-agreement-with-terna",
@@ -513,12 +535,13 @@
       "image": null,
       "addedAt": "2026-12-01T22:48:18.928Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T22:46:51.903Z",
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe",
@@ -536,12 +559,13 @@
       "image": null,
       "addedAt": "2026-12-01T22:48:23.598Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T22:46:51.903Z",
       "tint": [
         "#007a33",
         "#00210e"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     },
     {
       "id": "ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0",
@@ -559,12 +583,13 @@
       "image": null,
       "addedAt": "2026-12-01T22:48:30.221Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-01T22:46:51.903Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T03:12:59.356Z"
     }
   ],
   "decided": [

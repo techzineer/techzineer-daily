@@ -20,13 +20,12 @@
         "#0054a6",
         "#00172d"
       ],
+      "videoTint": "#0054a6",
       "video": "videos/prysmian-wins-327-million-framework-agreement-with-terna.mp4",
       "poster": "videos/prysmian-wins-327-million-framework-agreement-with-terna.jpg",
       "thumb": "videos/prysmian-wins-327-million-framework-agreement-with-terna-thumb.jpg",
-      "videoDur": 36.3,
-      "videoTint": "#0054a6",
-      "vvideo": "videos/prysmian-wins-327-million-framework-agreement-with-terna-vertical.mp4",
-      "vposter": "videos/prysmian-wins-327-million-framework-agreement-with-terna-vertical.jpg"
+      "videoDur": 36.4,
+      "videoStyle": 2
     },
     {
       "id": "duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe",
@@ -47,13 +46,12 @@
         "#007a33",
         "#00210e"
       ],
+      "videoTint": "#007a33",
       "video": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe.mp4",
       "poster": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe.jpg",
       "thumb": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe-thumb.jpg",
-      "videoDur": 34.0,
-      "videoTint": "#007a33",
-      "vvideo": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe-vertical.mp4",
-      "vposter": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe-vertical.jpg"
+      "videoDur": 33.4,
+      "videoStyle": 2
     },
     {
       "id": "ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0",
@@ -74,13 +72,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
       "video": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0.mp4",
       "poster": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0.jpg",
       "thumb": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0-thumb.jpg",
-      "videoDur": 28.1,
-      "videoTint": "#0057a6",
-      "vvideo": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0-vertical.mp4",
-      "vposter": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0-vertical.jpg"
+      "videoDur": 27.6,
+      "videoStyle": 2
     },
     {
       "id": "eaton-launches-motor-analytics-software-using-machine-learning-and-mcs",
@@ -100,13 +97,12 @@
         "#1a6fc4",
         "#002a52"
       ],
+      "videoTint": "#1a6fc4",
       "video": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs.mp4",
       "poster": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs.jpg",
       "thumb": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs-thumb.jpg",
-      "videoDur": 30.0,
-      "videoTint": "#1a6fc4",
-      "vvideo": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs-vertical.mp4",
-      "vposter": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs-vertical.jpg"
+      "videoDur": 29.7,
+      "videoStyle": 2
     },
     {
       "id": "abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu",
@@ -126,12 +122,12 @@
         "#ff2a2a",
         "#4d0005"
       ],
+      "videoTint": "#ff2a2a",
+      "videoStyle": 2,
       "video": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.mp4",
       "poster": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.jpg",
       "thumb": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-thumb.jpg",
-      "videoDur": 34.5,
-      "videoTint": "#ff2a2a",
-      "videoStyle": 2
+      "videoDur": 34.0
     },
     {
       "id": "proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip",
@@ -151,12 +147,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
       "video": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.mp4",
       "poster": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.jpg",
       "thumb": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip-thumb.jpg",
-      "videoDur": 29.1,
-      "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoDur": 31.5
     },
     {
       "id": "electrify-america-to-deploy-800-kw-charging-stations-by-2027",
@@ -177,12 +173,12 @@
         "#00ff00",
         "#004500"
       ],
+      "videoTint": "#00ff00",
+      "videoStyle": 2,
       "video": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.mp4",
       "poster": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.jpg",
       "thumb": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-thumb.jpg",
-      "videoDur": 27.5,
-      "videoTint": "#00ff00",
-      "videoStyle": 2
+      "videoDur": 27.5
     },
     {
       "id": "edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric",
@@ -203,12 +199,12 @@
         "#0072bc",
         "#001f33"
       ],
+      "videoTint": "#0072bc",
+      "videoStyle": 2,
       "video": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.mp4",
       "poster": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.jpg",
       "thumb": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric-thumb.jpg",
-      "videoDur": 33.9,
-      "videoTint": "#0072bc",
-      "videoStyle": 2
+      "videoDur": 33.1
     },
     {
       "id": "delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr",
@@ -229,12 +225,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
       "video": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.mp4",
       "poster": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.jpg",
       "thumb": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr-thumb.jpg",
-      "videoDur": 34.1,
-      "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoDur": 34.6
     },
     {
       "id": "ec-m-tech-talk-covers-article-690-solar-pv-systems",
@@ -255,12 +251,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
       "video": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.mp4",
       "poster": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.jpg",
       "thumb": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems-thumb.jpg",
-      "videoDur": 36.8,
-      "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoDur": 35.4
     },
     {
       "id": "dte-energy-finishes-significant-power-grid-improvements-in-port-huron",
@@ -281,12 +277,12 @@
         "#005a8b",
         "#001826"
       ],
+      "videoTint": "#005a8b",
+      "videoStyle": 2,
       "video": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron.mp4",
       "poster": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron.jpg",
       "thumb": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron-thumb.jpg",
-      "videoDur": 26.5,
-      "videoTint": "#005a8b",
-      "videoStyle": 2
+      "videoDur": 26.7
     },
     {
       "id": "consumers-energy-announces-10-billion-five-year-grid-reliability-upgra",
@@ -307,12 +303,12 @@
         "#005a8b",
         "#001826"
       ],
+      "videoTint": "#005a8b",
+      "videoStyle": 2,
       "video": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra.mp4",
       "poster": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra.jpg",
       "thumb": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra-thumb.jpg",
-      "videoDur": 34.5,
-      "videoTint": "#005a8b",
-      "videoStyle": 2
+      "videoDur": 33.8
     },
     {
       "id": "ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-",
@@ -333,12 +329,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
       "video": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-.mp4",
       "poster": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-.jpg",
       "thumb": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in--thumb.jpg",
-      "videoDur": 25.3,
-      "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoDur": 25.2
     },
     {
       "id": "nec-standards-for-outdoor-branch-circuits-and-feeders",
@@ -359,12 +355,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
       "video": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders.mp4",
       "poster": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders.jpg",
       "thumb": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders-thumb.jpg",
-      "videoDur": 34.4,
-      "videoTint": "#0057a6",
-      "videoStyle": 2
+      "videoDur": 34.9
     },
     {
       "id": "grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so",
@@ -384,12 +380,12 @@
         "#8cc63f",
         "#263511"
       ],
+      "videoTint": "#8cc63f",
+      "videoStyle": 2,
       "video": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so.mp4",
       "poster": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so.jpg",
       "thumb": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so-thumb.jpg",
-      "videoDur": 38.6,
-      "videoTint": "#8cc63f",
-      "videoStyle": 2
+      "videoDur": 38.7
     },
     {
       "id": "schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se",
@@ -409,10 +405,6 @@
         "#3dcd58",
         "#0b4f1f"
       ],
-      "video": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.mp4",
-      "poster": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.jpg",
-      "thumb": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-thumb.jpg",
-      "videoDur": 35.6,
       "videoTint": "#3dcd58",
       "videoStyle": 2
     },
@@ -434,10 +426,6 @@
         "#00a0a0",
         "#003c40"
       ],
-      "video": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.mp4",
-      "poster": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.jpg",
-      "thumb": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint-thumb.jpg",
-      "videoDur": 36.2,
       "videoTint": "#00a0a0",
       "videoStyle": 2
     },
@@ -460,10 +448,6 @@
         "#0054a6",
         "#00172d"
       ],
-      "video": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.mp4",
-      "poster": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.jpg",
-      "thumb": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project-thumb.jpg",
-      "videoDur": 36.7,
       "videoTint": "#0054a6",
       "videoStyle": 2
     },
@@ -486,10 +470,6 @@
         "#004a99",
         "#001429"
       ],
-      "video": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.mp4",
-      "poster": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.jpg",
-      "thumb": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en-thumb.jpg",
-      "videoDur": 39.1,
       "videoTint": "#004a99",
       "videoStyle": 2
     },
@@ -628,13 +608,7 @@
         "#0057a6",
         "#00172c"
       ],
-      "video": "videos/new-profinet-interface-available-for-psenscan-systems.mp4",
-      "poster": "videos/new-profinet-interface-available-for-psenscan-systems.jpg",
-      "thumb": "videos/new-profinet-interface-available-for-psenscan-systems-thumb.jpg",
-      "videoDur": 36.5,
-      "videoTint": "#0057a6",
-      "vvideo": "videos/new-profinet-interface-available-for-psenscan-systems-vertical.mp4",
-      "vposter": "videos/new-profinet-interface-available-for-psenscan-systems-vertical.jpg"
+      "videoTint": "#0057a6"
     },
     {
       "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
@@ -650,12 +624,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjdyMmUwaFBpMEZPd2dmNkdQNDdQajBnTFV4eDQyTkhuTmFFc05MM1JpdUNsSkhQX2dOSTBfdHZxbmRrbnlFbUlqd25qckVTaU0zSWhOeGJCYlYyVlhCOXRHNUdzQ3FZVGNXRWhlSk4xTlBMU0pza3BILXY3c0tEbVo5SV93WGRUMDVYQ29HUlNhX0ZiNWJrUkZzdjVQcmpxS251MVdmS3FrUWFPdVNaQ0ZZX0Zyekg5RktkQWxDaktuaEtrdllSbzk2bndmVEcyREpBemV3UXZ1T00?oc=5",
       "image": null,
       "addedAt": "2026-12-01T02:54:48.735Z",
-      "video": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o.mp4",
-      "poster": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o.jpg",
-      "thumb": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-thumb.jpg",
-      "videoDur": 37.4,
-      "vvideo": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.mp4",
-      "vposter": "videos/pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o-vertical.jpg",
       "videoTint": "#ff0000",
       "tint": [
         "#ff0000",
@@ -680,13 +648,7 @@
         "#3dcd58",
         "#0b4f1f"
       ],
-      "videoTint": "#3dcd58",
-      "video": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.mp4",
-      "poster": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud-.jpg",
-      "thumb": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--thumb.jpg",
-      "videoDur": 34.5,
-      "vvideo": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.mp4",
-      "vposter": "videos/schneider-electric-expands-software-defined-automation-with-aws-cloud--vertical.jpg"
+      "videoTint": "#3dcd58"
     },
     {
       "id": "rockwell-automation-announces-acquisition-of-agilox",
@@ -706,12 +668,6 @@
         "#b0213a",
         "#3b0812"
       ],
-      "video": "videos/rockwell-automation-announces-acquisition-of-agilox.mp4",
-      "poster": "videos/rockwell-automation-announces-acquisition-of-agilox.jpg",
-      "thumb": "videos/rockwell-automation-announces-acquisition-of-agilox-thumb.jpg",
-      "videoDur": 36,
-      "vvideo": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.mp4",
-      "vposter": "videos/rockwell-automation-announces-acquisition-of-agilox-vertical.jpg",
       "videoTint": "#b0213a"
     },
     {
@@ -729,12 +685,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmN6czYwYVphS0hFaThJRTRsSnlzTVZvbDlDNktEQmFNTk1aRm9udVJlX09mTFh6eVJ5MFMzM1VoWl92Qm1pa2JNaDNXUHEzTXRsX2d3enVRWWQ1dXU3UjFlSzhCQWZ5SzY2SkwtQkhkT2RGZ1NwTDZ1YS1zNVhTd3V6SkszWGo4S1dfV2psUzlIWDM0?oc=5",
       "image": null,
       "addedAt": "2026-12-01T02:54:48.735Z",
-      "video": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne.mp4",
-      "poster": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne.jpg",
-      "thumb": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-thumb.jpg",
-      "videoDur": 35.4,
-      "vvideo": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.mp4",
-      "vposter": "videos/tesla-introduces-powercore-solution-designed-for-data-center-energy-ne-vertical.jpg",
       "videoTint": "#e31937",
       "tint": [
         "#e31937",

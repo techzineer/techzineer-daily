@@ -1,5 +1,5 @@
 // TechZineer service worker: app shell works offline, news.json always tries the network first.
-const CACHE = "techzineer-v24";
+const CACHE = "techzineer-v25";
 const SHELL = ["app.html", "app.css", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/favicon.png",
   "icons/mark.svg",
   "fonts/fira-400.woff2", "fonts/fira-500.woff2", "fonts/fira-600.woff2", "fonts/fira-700.woff2", "fonts/archivo-black.woff2"];
@@ -27,8 +27,7 @@ self.addEventListener("fetch", e => {
   if (/(news|config|events|learn)\.json$/.test(url.pathname)) {
     e.respondWith(
       fetch(e.request).then(res => {
-        const copy = res.clone();
-        caches.open(CACHE).then(c => c.put(e.request, copy));
+        if (res.ok && !res.redirected) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }   // never keep the sign-in page as news
         return res;
       }).catch(() => caches.match(e.request))
     );
@@ -39,7 +38,7 @@ self.addEventListener("fetch", e => {
   e.respondWith(
     caches.match(e.request).then(hit => {
       const net = fetch(e.request).then(res => {
-        if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }
+        if (res.ok && !res.redirected) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }
         return res;
       }).catch(() => hit);
       return hit || net;

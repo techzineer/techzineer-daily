@@ -1,6 +1,7 @@
 // TechZineer gatekeeper: two-step login in front of /admin: your password, then a 6-digit code from your
 // authenticator app, OR a one-time code sent to your phone (TechZineer alerts via ntfy) or to your email.
-// Everything else on techzineer.com is served straight from static files and never reaches this code.
+// PRIVATE MODE: the whole site (website, app, videos) is behind the same sign-in, so only the owner can see it.
+// To open the site to the public again, set PRIVATE_SITE to false and publish.
 //
 // First visit to /admin: choose a password, scan the QR code, type the 6-digit code. That's all; the
 // settings are kept in a private Cloudflare KV store ("STORE", key "auth"), never in the public code.
@@ -16,7 +17,9 @@ const PBKDF2_ITER = 100000;              // Workers' maximum for PBKDF2
 const MAX_FAILS = 5, LOCK_MIN = 15;      // 5 wrong tries => 15 minutes locked (per network address)
 const OTP_MIN = 10, OTP_TRIES = 5;      // a sent code works for 10 minutes and 5 tries
 const SEND_GAP_S = 60, SEND_MAX_HOUR = 6; // at most one code a minute, 6 an hour
-const OPEN = [/^\/admin\/manifest\.webmanifest$/, /^\/admin\/icon-\d+\.png$/];   // so "Add to Home Screen" works
+const OPEN = [/^\/admin\/manifest\.webmanifest$/, /^\/admin\/icon-\d+\.png$/,   // so "Add to Home Screen" works
+  /^\/manifest\.webmanifest$/, /^\/icons\/[a-z0-9-]+\.(png|svg)$/, /^\/favicon\.(ico|png)$/];
+const PRIVATE_SITE = true;               // true = only you (signed in) can see techzineer.com
 
 const SEC_HEADERS = {
   "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
@@ -29,13 +32,19 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
-    if (!path.startsWith("/admin")) return env.ASSETS.fetch(request);
     if (OPEN.some(re => re.test(path))) return env.ASSETS.fetch(request);
+    if (path === "/robots.txt" && PRIVATE_SITE) return new Response("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
+    if (!path.startsWith("/admin") && !PRIVATE_SITE) return env.ASSETS.fetch(request);
 
     if (!env.STORE) return page(`<h1>Almost ready</h1><p>The login store is being created. Try again in a few minutes.</p>`, 503);
     const auth = await getAuth(env);
     if (!auth) return setup(request, env, url);
-    if (path === "/admin/__logout") return new Response(null, { status: 303, headers: { Location: "/admin/__login", "Set-Cookie": `${COOKIE}=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax`, ...SEC_HEADERS } });
+    if (path === "/admin/__logout") {   // clear the sign-in cookie (new whole-site one and the older Control-room-only one)
+      const out = new Response(null, { status: 303, headers: { Location: "/admin/__login", ...SEC_HEADERS } });
+      out.headers.append("Set-Cookie", `${COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`);
+      out.headers.append("Set-Cookie", `${COOKIE}=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax`);
+      return out;
+    }
     if (path === "/admin/__login") return login(request, env, url, auth);
     if (path === "/admin/__security") return (await validSession(request, auth)) ? security(request, env, url, auth) : new Response(null, { status: 303, headers: { Location: "/admin/__login?next=%2Fadmin%2F", ...SEC_HEADERS } });
     if (path === "/admin/__setup") return Response.redirect(url.origin + "/admin/", 303);
@@ -44,7 +53,8 @@ export default {
       if (path.startsWith("/admin/__linkedin")) return linkedin(request, env, url);
       const res = await env.ASSETS.fetch(request);
       const out = new Response(res.body, res);
-      out.headers.set("Cache-Control", "no-store");
+      if (path.startsWith("/admin")) out.headers.set("Cache-Control", "no-store");
+      else out.headers.set("Cache-Control", "private, no-cache");   // your browser may keep a copy; shared caches never do
       out.headers.set("X-Robots-Tag", "noindex, nofollow");
       out.headers.set("X-Frame-Options", "DENY");
       return out;
@@ -232,7 +242,7 @@ async function signedIn(next, auth) {
   const token = `${exp}.${await hmac(auth.key, "session:" + exp)}`;
   return new Response(null, { status: 303, headers: {
     Location: next, ...SEC_HEADERS,
-    "Set-Cookie": `${COOKIE}=${token}; Path=/admin; Max-Age=${SESSION_DAYS * 86400}; HttpOnly; Secure; SameSite=Lax`
+    "Set-Cookie": `${COOKIE}=${token}; Path=/; Max-Age=${SESSION_DAYS * 86400}; HttpOnly; Secure; SameSite=Lax`
   } });
 }
 
@@ -243,7 +253,7 @@ async function validSession(request, auth) {
   return safeEqual(m[2], await hmac(auth.key, "session:" + m[1]));
 }
 
-const safeNext = n => (typeof n === "string" && /^\/admin(\/[A-Za-z0-9._\-\/]*)?(\?[A-Za-z0-9=&._\-]*)?$/.test(n) && !n.startsWith("/admin/__")) ? n : "/admin/";
+const safeNext = n => (typeof n === "string" && /^\/(?!\/)[A-Za-z0-9._\-\/%~]*(\?[A-Za-z0-9=&._\-%+]*)?$/.test(n) && !n.startsWith("/admin/__") && !n.includes("..")) ? n : "/admin/";
 function sameOrigin(request, url) {
   const site = request.headers.get("Sec-Fetch-Site");             // set by the browser itself; pages can't fake it
   if (site) return site === "same-origin" || site === "none";
@@ -459,7 +469,7 @@ ol{padding-left:20px}li{margin-bottom:10px}
     { status, headers: { "Content-Type": "text/html; charset=utf-8", ...SEC_HEADERS } });
 }
 const loginForm = (next, err, ways = {}) => `
-<h1>Sign in</h1><p class="muted">Your password, then a 6-digit code from your authenticator app${ways.phone || ways.email ? `, or a code we send you` : ""}.</p>
+<h1>Sign in</h1>${PRIVATE_SITE && !next.startsWith("/admin") ? `<p class="muted"><b>This site is private for now.</b></p>` : ""}<p class="muted">Your password, then a 6-digit code from your authenticator app${ways.phone || ways.email ? `, or a code we send you` : ""}.</p>
 ${err ? `<p class="err" role="alert">${esc(err)}</p>` : ""}
 <form method="post" action="/admin/__login?next=${encodeURIComponent(next)}" autocomplete="on">
 <label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>

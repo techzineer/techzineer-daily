@@ -2,7 +2,7 @@ name: Post approved social media
 
 on:
   schedule:
-    - cron: "7 * * * *"      # every hour: posts anything you approved whose time has come
+    - cron: "37 */3 * * *"   # every 3 hours (saves free robot minutes): posts anything you approved whose time has come
   workflow_dispatch: {}      # the admin dashboard also starts it after you approve a post for "now"
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:

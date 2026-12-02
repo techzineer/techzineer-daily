@@ -1,149 +1,122 @@
 {
   "items": [
     {
-      "id": "abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi",
-      "cat": "AI & Software",
+      "id": "abb-introduces-new-flagship-emergency-lighting-series-with-advanced-mo",
+      "cat": "Electrical & Power",
       "co": "ABB",
-      "date": "2026-12-01T16:36:47.000Z",
+      "date": "2026-12-01T19:21:18.000Z",
       "label": null,
       "region": "global",
-      "title": "ABB invests in OctaiPipe to improve data center cooling efficiency using AI",
-      "body": "ABB has announced an investment in OctaiPipe to establish a partnership focused on energy efficiency. The collaboration aims to utilize artificial intelligence to optimize cooling systems within data centers. This initiative seeks to enhance operational performance through advanced software-driven thermal management solutions for large-scale computing environments.",
+      "title": "ABB introduces new flagship emergency lighting series with advanced monitoring",
+      "body": "ABB has released a new flagship line of emergency lighting products. This updated family features precision aiming capabilities and improved battery monitoring technology. The new series is designed to provide smarter oversight of battery health and more accurate light placement for electrical installations.",
       "why": null,
       "src": "ABB",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUDZKQjRZQ1QwVXV6THNnZVhqa3ZET0ZGb2h2R3dzaXIzeWhWaXVpV05CRVhzT0swdFpxSEdObUx1azZVWTVVdDF3emJkT3RpYkEzN1MtbngtcmlyaWVPUnlLamQzQ25FYlZaQUZELWhxeDhCZjgzeDNBUzdGYjEyaHR1TzB6VzIwX0dQbmxYdENWaWtFVmNvRkE2RzJkZTBwb2dDS1NFMm9McVpLeENBMVRnQjh4OU9XWHBTYThua1dBd3JZQ2ZtRUo3MA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3hFOXZqTkw4c2NiNXBPVlNMUmlteGFMaWZNS2Z1UFFYYTFneHNuUWgzdVFncTMycWVjdnVGRXVNRTk0UDh6QW5UeEU3bkVOZnVDMUFTTV9YWDMzVUc5cFNOR1llWFRaX0tYc2NRNERMYWd2ODFIWHpBTjN4d3ZpWnhmT1hkWGE1dV9JSldYQS00cmNQZ2ZsVm0ybGV1MkVUQnJRTEJKY0ZxR1llS1VmR2hIamYzOTVTLVVSbm5yWThTV2tlYUh4NUE0eXY1UGFYMnp0OW5n?oc=5",
       "image": null,
-      "addedAt": "2026-12-02T03:15:13.155Z",
-      "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-02T03:14:41.547Z",
+      "addedAt": "2026-12-02T05:22:53.397Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-02T05:22:33.070Z",
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ],
-      "decidedAt": "2026-12-02T05:18:11.761Z"
+      ]
     },
     {
-      "id": "sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow",
-      "cat": "Electrical & Power",
-      "co": "Sugs Lloyd",
-      "date": "2026-12-01T21:55:00.000Z",
+      "id": "sje-completes-acquisition-of-piedmont-automation-and-industrial-contro",
+      "cat": "Business",
+      "co": "SJE",
+      "date": "2026-12-01T21:27:50.000Z",
       "label": null,
-      "region": "global",
-      "title": "Sugs Lloyd introduces smart integrated fault passage indicator for power grids",
-      "body": "Sugs Lloyd has released a new smart integrated fault passage indicator designed for use within power grids. This product launch aims to provide enhanced monitoring capabilities for electrical distribution networks. The device is specifically engineered to assist in identifying faults during grid operations to improve system reliability and maintenance efficiency.",
-      "why": null,
-      "src": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXRfZ3FiVU83QWNaM2tyb2tic2hEYXhZYW9iRmRERGU0dzZHeEd5TS1oYVpwWkRmaVJaT2JZS0FOS3JYc1lzY1VvZHIwaElDNjl2MTVPLUVzaVBfOG9JRTkzWU9Ub3ZZbk93X3J1REdSODNzaWNEUTdzVVZ6eXlxNWJha3lTcUdoN1c4MVZIbWlISTVHV0JwQk5OVk1GNlJwTFdoRzZJTlhONnVKXzBOUEhIandaRDVEQ0VMSUU3Nzk?oc=5",
+      "region": "na",
+      "title": "SJE completes acquisition of Piedmont Automation and Industrial Control Panels",
+      "body": "SJE has officially acquired Piedmont Automation and Industrial Control Panels. This business transaction involves the integration of Piedmont's automation and control panel operations into the SJE organization. The move marks a significant change in the ownership structure for these industrial control and automation services.",
+      "why": "The acquisition changes the ownership and service structure for industrial control panel providers.",
+      "src": "Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXVGdDRfUjhzUGx3Wm8yNjhmeENKaGYxeFAtMm9SWGZnckRaT2tJb25TRi03OGlOZ3BWYjY1MUx0Z1RodGZNWm5SR2h1XzZjdkFMc0pqN1UybkVpQlZ5dnpDZDN5UHl6OWlPZTFDelRUMERZaWxFZ0g1eU1DUFM4cUM5My1wWEdLM1E?oc=5",
       "image": null,
-      "addedAt": "2026-12-02T03:15:17.465Z",
+      "addedAt": "2026-12-02T05:23:02.099Z",
       "score": 9,
-      "status": "approved",
-      "foundAt": "2026-12-02T03:14:41.547Z",
+      "status": "waiting",
+      "foundAt": "2026-12-02T05:22:33.070Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ],
-      "decidedAt": "2026-12-02T05:18:11.761Z"
+      ]
     },
     {
-      "id": "global-energy-alliance-supports-belize-battery-storage-project-with-te",
+      "id": "camber-secures-buyboard-contract-for-electric-vehicle-fleet-charging-i",
       "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-12-01T21:16:53.000Z",
-      "label": null,
-      "region": "na",
-      "country": "BZ",
-      "title": "Global Energy Alliance Supports Belize Battery Storage Project with Technical Assistance",
-      "body": "The Global Energy Alliance is contributing US$200,000 in technical assistance to support a significant battery storage initiative in Belize. A government tender for the project specifies a capacity exceeding 45 megawatts. This funding aims to provide necessary expertise for the development of the country's large-scale energy storage infrastructure.",
-      "why": "The 45 megawatt battery storage tender represents a major project requiring significant electrical and storage equipment.",
-      "src": "Belize News and Opinion on www.breakingbelizenews.com",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbkt3UkgySW9WbW4xRkc2UkwtTllIaFUwU25xMW1xckFyVENXV2IwX3I0TllfS1NCVlh6eVpod2dxSC1oTzJfWXZXVmdMdGpMR2dwLTN6MC1iZU5LZ2VZTUxDVzZfa0tOY25wVW5yVUxNWERJRXQzVEhnX2lZU29iWjVnM3otUWlaR3RHVDJhdGVXN28waDA2ZFBkXzNYYmhnSS1iRVZLQkpGcEVqc0RlVm43bDN1cm5TTndEYjQ5V2pKU2c2Tm5lUk9aLU55TEdQZS05aW9tYzBwQzVxVU9JQnFVanFxcWpRNlRYZ2c3MllyRl9EZFRPd1ZCTXc5TTV1WUN2MWlDQTNxc3VPcTltVExwc3lERGlWcUJhT25GTUM1emd2MFdn?oc=5",
-      "image": null,
-      "addedAt": "2026-12-02T03:15:54.014Z",
-      "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-02T03:14:41.547Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "decidedAt": "2026-12-02T05:18:11.761Z"
-    },
-    {
-      "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
-      "cat": "Electrical & Power",
-      "co": "Hydro One",
-      "date": "2026-12-02T01:20:00.000Z",
-      "label": null,
-      "region": "na",
-      "country": "CA",
-      "title": "First Nation partners invest C$100M in Waasigan project phase one",
-      "body": "Nine First Nation partners of Hydro One are contributing approximately C$100 million toward the initial phase of the Waasigan project. This investment covers half of the costs for the first stage of the development. The funding comes from the partner groups to support the ongoing infrastructure initiative.",
-      "why": "The Waasigan project represents a major grid infrastructure development requiring electrical work and equipment.",
-      "src": "Mugglehead Investment Magazine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ybHJBYmVUOGprWWc5dnA0aEY1YnRCME9pbE40cDJ3b2g3bUpScG5veGM2Z2NoT0ZCeDNVWlZyd3hTUkhqZGZDUW5ORkxxWEZqSjVkVWV3cXpBTWhNYUozdVVJcU45VGYwVGxHUzQwcHdLTXpMS0dGTloxUFA3MGc?oc=5",
-      "image": null,
-      "addedAt": "2026-12-02T03:16:04.648Z",
-      "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-02T03:14:41.547Z",
-      "tint": [
-        "#007a33",
-        "#00210e"
-      ],
-      "decidedAt": "2026-12-02T05:18:11.761Z"
-    },
-    {
-      "id": "ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-12-01T19:30:00.000Z",
-      "label": null,
-      "region": "na",
-      "country": "CA",
-      "title": "Ontario Backs Indigenous Investment in Waasigan Transmission Line Project",
-      "body": "The Ontario government is providing support for a significant Indigenous-led investment regarding the Waasigan Transmission Line. This initiative focuses on advancing power infrastructure through historic community involvement. While specific technical details are limited, the project represents a major development in regional electrical transmission and grid expansion within the province.",
-      "why": "The Waasigan transmission project involves major grid infrastructure work and electrical construction.",
-      "src": "ontario.ca",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOTJzNV8xa3hnRUdFNkZ6Z3JlVUtZdnlYd2tiTnRBR2I4M21iVmVvWjcyLTc3ZHBGemFkSFpUYndGc0t0Ylc2T1pDMHl1ck9HbHBNNFM4aVFyVTJ3bU0ycmo0VWJMVkcyNmZ5a2dWalVTTUtra0hIYkxKdXZMZk9lNlFqSmhUMUhhN09Vb1RiQTlpWm9ZYXpFVGtLT2N4TFlQZEdaSlhPMzR2d1pkZmcwSWs3dk4zdTdVc0ZNZ0NLbw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-02T03:16:12.736Z",
-      "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-02T03:14:41.547Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "decidedAt": "2026-12-02T05:18:11.761Z"
-    },
-    {
-      "id": "eighteen-billion-dollar-data-center-development-progresses-in-angelina",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-12-01T21:48:00.000Z",
+      "co": "Camber",
+      "date": "2026-12-01T17:05:42.000Z",
       "label": null,
       "region": "na",
       "country": "US",
-      "title": "Eighteen billion dollar data center development progresses in Angelina County",
-      "body": "A massive eighteen billion dollar data center development is continuing to move forward in Angelina County. The developer confirmed that the large-scale project is currently proceeding as planned. This significant infrastructure investment represents a major undertaking for the region as the construction and implementation phases of the facility move ahead.",
-      "why": "The massive scale of this data center project will require significant electrical infrastructure and power equipment.",
-      "src": "KLTV.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenNpNDFmYU0yU2Y3ZERlVzFMWDlkdDA3Z2R4Q1lQeUZCbU1UaUFBU3hydDcwR3ByVkNaUm9yWHhnWDRkY2I4U1lNZ3Z1TEI1S0tKd19XQmRKREt4MDJYLWZWQUZTZndmTWNhbVlvblVQUW85Q2NmczZRbUFfUG5rck1ueUYydnlPU25GYVZnUGhPNDNsZjc5TDIyN1ZHTnFBZkVueVhR?oc=5",
+      "title": "Camber secures BuyBoard contract for electric vehicle fleet charging infrastructure",
+      "body": "Camber has obtained a BuyBoard contract focused on developing charging infrastructure for electric vehicle fleets. This agreement, reported by Solar Builder, facilitates the deployment of essential power systems required for fleet electrification. The contract provides a structured framework for implementing the necessary electrical components and charging stations for these vehicle groups.",
+      "why": "The contract involves the deployment of EV charging infrastructure requiring electrical installation and power systems.",
+      "src": "Solar Builder",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTNBRF9EOUdDYlpMOHk2M1B3cDJfbW5OUklrb01MYjdYVTJYYWhuSE5WUWZ4aUw0bmxzZTlfLXdfR05SY2FNOVg2dC1xUXhvU21oak9RMG9jZnFQVjZaQ1Fpdjl2cE0zRmp1UGktMlJFakRBaWNTRDVTRTJlSTByU0NVR09WZkNyY3IzZnVnQTRhSU84Q1BicF84b1dXQ1hGNzdvTTkxTQ?oc=5",
       "image": null,
-      "addedAt": "2026-12-02T03:16:17.818Z",
+      "addedAt": "2026-12-02T05:23:31.758Z",
       "score": 7,
-      "status": "approved",
-      "foundAt": "2026-12-02T03:14:41.547Z",
+      "status": "waiting",
+      "foundAt": "2026-12-02T05:22:33.070Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ],
-      "decidedAt": "2026-12-02T05:18:11.761Z"
+      ]
     }
   ],
   "decided": [
+    {
+      "id": "eighteen-billion-dollar-data-center-development-progresses-in-angelina",
+      "title": "Eighteen billion dollar data center development progresses in Angelina County",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenNpNDFmYU0yU2Y3ZERlVzFMWDlkdDA3Z2R4Q1lQeUZCbU1UaUFBU3hydDcwR3ByVkNaUm9yWHhnWDRkY2I4U1lNZ3Z1TEI1S0tKd19XQmRKREt4MDJYLWZWQUZTZndmTWNhbVlvblVQUW85Q2NmczZRbUFfUG5rck1ueUYydnlPU25GYVZnUGhPNDNsZjc5TDIyN1ZHTnFBZkVueVhR?oc=5",
+      "src": "KLTV.com",
+      "how": "approved",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "id": "ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj",
+      "title": "Ontario Backs Indigenous Investment in Waasigan Transmission Line Project",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOTJzNV8xa3hnRUdFNkZ6Z3JlVUtZdnlYd2tiTnRBR2I4M21iVmVvWjcyLTc3ZHBGemFkSFpUYndGc0t0Ylc2T1pDMHl1ck9HbHBNNFM4aVFyVTJ3bU0ycmo0VWJMVkcyNmZ5a2dWalVTTUtra0hIYkxKdXZMZk9lNlFqSmhUMUhhN09Vb1RiQTlpWm9ZYXpFVGtLT2N4TFlQZEdaSlhPMzR2d1pkZmcwSWs3dk4zdTdVc0ZNZ0NLbw?oc=5",
+      "src": "ontario.ca",
+      "how": "approved",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
+      "title": "First Nation partners invest C$100M in Waasigan project phase one",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ybHJBYmVUOGprWWc5dnA0aEY1YnRCME9pbE40cDJ3b2g3bUpScG5veGM2Z2NoT0ZCeDNVWlZyd3hTUkhqZGZDUW5ORkxxWEZqSjVkVWV3cXpBTWhNYUozdVVJcU45VGYwVGxHUzQwcHdLTXpMS0dGTloxUFA3MGc?oc=5",
+      "src": "Mugglehead Investment Magazine",
+      "how": "approved",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "id": "global-energy-alliance-supports-belize-battery-storage-project-with-te",
+      "title": "Global Energy Alliance Supports Belize Battery Storage Project with Technical Assistance",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbkt3UkgySW9WbW4xRkc2UkwtTllIaFUwU25xMW1xckFyVENXV2IwX3I0TllfS1NCVlh6eVpod2dxSC1oTzJfWXZXVmdMdGpMR2dwLTN6MC1iZU5LZ2VZTUxDVzZfa0tOY25wVW5yVUxNWERJRXQzVEhnX2lZU29iWjVnM3otUWlaR3RHVDJhdGVXN28waDA2ZFBkXzNYYmhnSS1iRVZLQkpGcEVqc0RlVm43bDN1cm5TTndEYjQ5V2pKU2c2Tm5lUk9aLU55TEdQZS05aW9tYzBwQzVxVU9JQnFVanFxcWpRNlRYZ2c3MllyRl9EZFRPd1ZCTXc5TTV1WUN2MWlDQTNxc3VPcTltVExwc3lERGlWcUJhT25GTUM1emd2MFdn?oc=5",
+      "src": "Belize News and Opinion on www.breakingbelizenews.com",
+      "how": "approved",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "id": "sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow",
+      "title": "Sugs Lloyd introduces smart integrated fault passage indicator for power grids",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXRfZ3FiVU83QWNaM2tyb2tic2hEYXhZYW9iRmRERGU0dzZHeEd5TS1oYVpwWkRmaVJaT2JZS0FOS3JYc1lzY1VvZHIwaElDNjl2MTVPLUVzaVBfOG9JRTkzWU9Ub3ZZbk93X3J1REdSODNzaWNEUTdzVVZ6eXlxNWJha3lTcUdoN1c4MVZIbWlISTVHV0JwQk5OVk1GNlJwTFdoRzZJTlhONnVKXzBOUEhIandaRDVEQ0VMSUU3Nzk?oc=5",
+      "src": "scanx.trade",
+      "how": "approved",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "id": "abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi",
+      "title": "ABB invests in OctaiPipe to improve data center cooling efficiency using AI",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUDZKQjRZQ1QwVXV6THNnZVhqa3ZET0ZGb2h2R3dzaXIzeWhWaXVpV05CRVhzT0swdFpxSEdObUx1azZVWTVVdDF3emJkT3RpYkEzN1MtbngtcmlyaWVPUnlLamQzQ25FYlZaQUZELWhxeDhCZjgzeDNBUzdGYjEyaHR1TzB6VzIwX0dQbmxYdENWaWtFVmNvRkE2RzJkZTBwb2dDS1NFMm9McVpLeENBMVRnQjh4OU9XWHBTYThua1dBd3JZQ2ZtRUo3MA?oc=5",
+      "src": "ABB",
+      "how": "approved",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
     {
       "id": "ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0",
       "title": "Ontario manufacturers can access technology adoption grants up to $15,000",
@@ -729,7 +702,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-02T03:14:41.547Z",
+  "updatedAt": "2026-12-02T05:22:33.070Z",
   "screened": [
     {
       "title": "Sask. premier and Carney talk economy, electricity and trade during Regina visit",
@@ -2535,6 +2508,171 @@
       "title": "Eaton Gains as Investors React to Insider Buying and Strong Growth Backdrop",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkxGd0pHN29YeloyQjY2S2h0SEI0SkJKOHJrQTJmbFMzamVnX2FFblByZjV3VkZTZWl2NHlybkw0dXU3anoxcEJPLTJrUjJWRTBwVzFHQnVxQXlEV0FrN3B3RUh1X0Z3amhkaEFWQW82MDFqdk9zdWtfcXFDUDk3R1FtcWJPNENiaGg0ZDBZZ3pZdUNBX0JXbFZMWjhPWHRqOVNQMTFZMFVOdDZC?oc=5",
       "at": "2026-12-02T03:14:41.547Z"
+    },
+    {
+      "title": "Beryllium Copper For Industrial Equipment Market in Russia: Size, Trends and Forecast to 2035",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFA4RTBvbWM3bjc1dHVxLTlCSWVtVzV6V2U0LUZKVndIR0VLRHZUNlVOM1pBWElGMTlFR1NZcGdscXQ1dXRDWXhsR1FNSWVOOTBzMWtUQjRHOG1Ed1g3aEFEMXRRZHFhT3lLNWxEbG1yZ1lJZXc2TEc2MERuWnY2MEdFYko2S2l5X1g0Tm1Bejk2cDk2bzR2eVFFYWFUWU5jcE04WTVWc3kxV0lSNjg2dEZsZC0ydzVxckFvWldHTFd0UmRZRGEweg?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Industrial Stirrers Market to 2035: Pharmaceutical Scale-Up and Hygienic Processing Demand Drive Forward Growth",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON1hoaW0zY3lwSUZpdmwxZThuelptUTJsa1Iwdjh2X3Z5MDJnXzBmMEdhbmpyOVlPN3VEdjFOWFdRcDZDT2h2Vl93UjhCOUZwXzBiNTFMSlZJbUZjUEk3ellTY3J2UE5OYjVBQjNHdWFpX2ExVy13dE12blZHVWZYYVBUMjV2T3ZQNVlJZ0dBdlp1Q0NYbUxoc09sUlgzWGtXZV9GcFZiUE1ZWmhpTVFrVEZVNVItQ3F4TUpVWmhNMFlnUHFhVGVRRGxtVXAwYmhLSF82WDR1Yw?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Food Plant Openings and Expansions October 2026",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1Jva2NGcmk5RWJna0M5Q1BQUDF1UDdBX2ROU3pRcXRVR3ZEY1JyYWZiQ0c3TEJ0VHJZVDZXNzVnN244TTNqTGszZll3SzV0aVJHTFVONUZZaGkxX0c4eTdJVkRGVFhBRTdDUlVJV0NETFAtOUlNR3F2WERNaG9uc1pkNndLUEVVeXdvZVFpeVRpTEk3NVVndTQ2ekRRSzg?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Best Power Equipments to Open Singapore Assembly Unit",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaW5kQnFIOGx1Nk4xVFJ0VGlKMXNxeFNiaHdGRUpkUkk2OWJZR2tyLUdEbkdOay15NkFVajk5aEMwREhYNExKSUlhSl9XNzNmVnRqcTlscTVQOHZCZVE1QmhnZTVoVzc1U0k0RnExalNQb2loOXVHUzhiX0xvMnQ0R3NWZG1LSDdsREdEbg?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Gus Hurwitz: Data centers could cut your electric bill",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmFPUFZxUkFZTlc4SEo2RDhQeUJJblJHdl9XVDdUWDJkWUpZbFVSbVFNeTd1MVNWX3BtZDFXbTVFa1FkcE5YbW1QNU82VlhORTVOZFBCNVctUDQtMDdHVG5yUFczUkJlRDhlbkd4U1MxZWdkdS1tZTJPS1F3OGhlZHdRcUF5SjZMTjlIMG1aV0dFSlZ4T1llQXZjQ1ZMMEMxbXZKU18tdC10VjFKRGNtWTEwNHZwdHNvZ0FKQnFnMno2UHhYNFBsdUgtcFNaWEZkbGpDbVBxb0dPVXM?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Bournemouth tech firms urged to tap into 1,000-strong talent pool of women",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYi1uTXpNR25YX1BESU1NalVkbUdlM193UldWaFZJMVlBZ1lCcy1nSkpkd0xrNjl6djJuRml4RldnTFoxd1BvNGIzcEdEdGhLTFhoLXZHMHlfbU4wWXlJVW5iR3pORjRqaHMydzRHc2JrcklzNlE0SkNOOWV6cmdpUXM4eFlyQlJmQUl6cDZFdU9MdFFUY1B6bEpQZzJoUTg?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Your LLM Agent Is a Control System, So Stop Tuning It Like a Chatbot",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTNNNXhlVWJ2X0lsUFdyYXlQUXk0Wm9RQ05tTndVdFN6OXdKWjhVanBybHcxWklkWEJvc3hPSFdCMmV3OXpJdmxqRUJlZHQtRlZyTFRmdVRIWGRMZ1ZyS1d6T2lJQzQ3RlJ2ZXNuWmFfUF8xTl9kSllNNE45cjIxbUMxX3ZTNTFfall3dDJtLWh1ZDY0?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "More Than Double the Output: PI USA Scales Up for Photonics, Semiconductor and Aerospace Customers",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wOUtBVlVFTnBjTjRtMTRVSGtrTlU5MzRuQWFZT2tMVXJENG9hb1A1bDZVVEo5S2VTdm1sUEJMMWpkVm5TVUxiV0xLYy1TTnYybG5vWDhtdm84U0ZL?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Form 4 Rockwell Automation : Lisa A. Payne (Director) For: 30 November",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSDRZS0ZvN3BHeWdOd3ZFWFpsUGF0MkZmSnd1LTRpYUtrYzVDTW1DMGVocGc1VmxWTWpvc3RudGpnSXdjbUdBUGVfU1Y4X2VyQUtFazJjQV80LWw4X0dPbldLTHhIclk4NGllWG13azFLTGpOc0xfcGdsRzZzQi14V0tlWUxrOG9oOEVrMnhIZUpMMEhqOGE2OXRxRmxrY1VLQ1lWdVI4UjZuaW55Vy1XdTZGMU5mLUdqZDBBNkdFY096VjZx?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Rockwell Automation CTO sells over $1.19M in company stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZlNvQ05obXJuWEwxTGFpV2haWkpiZk0wczZ2VjIzYlJSejM0UVRSMUh0bk9kWXdOLXM5N3N6TmVEeXdzeVUyUVNBYjJVS0w0bTlINlVZamdhT1NDMjM0Y3pUaGhoVmVXd24ydjk1aUkyMGtFMkZHa0hyZ3ZZT3QxMEQ5SUEyUktrSHJsTjNIZ0hXQ3lRZ216Z0dCTmZhNTd2QnUyajlNdk5yd3h3QzFTeFp2RVczM2lP?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Fort Smith Approves Animal Services Contract Without Bidding",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHpvR1pQejlpYUFaZ0ZvNHFNTkluNldkbWtQNzFvc01aUG9VaFk3aWtDQmRNSDRiWV9oRExkUGRjY3drRzI1Rnc1eFVyUlBRcEQtUEZYY2hweXhKazFhcDd6VEc2M3lhdTRKaUtNU2ctSVF2SU1rTmdma0hTaUtycVZfQTVLNDEwUTJlVFg2OGJCR180R3ZlOUFLUjFwSVU?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "“Make in India Is Not Just About Hardware; It Is Also About Software”- C.S. Krishnadas, MRO TEK Networks Limited",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUnF0WkR5N21sZk0zMGZYSTBaQ3ZsWFh3TlNmSjFNdzk0RDVNSXZOblNlZlFvUmpYdUw4YnUxQ2NqSUNCSl9nOHRYZWJaTlFUYTVrYWszMUE4R0p6M0VhdGFKN1l6dWJFOU92dko5ZHhJTklyRTJGRkVjNVVUUFFnZmJlcU1LREUyVmJQZnBTaHlETy1LZ2NGWnliWURSYmpLbTYwVklkS1U3dHhMQ2pfcTVVeDN2ZENOeEJGYVAzMTVQcW5aMzBVYU9IOU9YajlWdXpkdHB0NkIxMEdnX0dLQzJhNU9ndkdIQXRCbFo5aFlJeUUtd2pNcHNlXzNjcFA3V3JRUXhITHlabG1iYW1PX2NJTFN6czA?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Knowledge-Guided Iterative Augmentation Lifts Compact Cyber Attack Classifier to 82.1% F1",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0xJZGlKeE9RYm1DaEgzcmxJZS03MHZCX3BNNjNPdFBWZmtkNGp5aVhiNVNXeGYza3BfVHp6TEw2THJKM1NZdTBkaDZPRUdwcnpxN0FGbjRYOHdJSGFRY1Y1OEktX0NJZ3RvQUcwTmFYNVBNV3EzWnJQRi1WeWlVcUJJbkpsR3RmdDF6bEEwTXRyVDB6Y1ozSlFSUGJCSkZMVXFxbXpBek1RdWNWZkZlaDRRdw?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Strange new worlds",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWkxU3dnLWVFNXh0dGl5T0ZubE1OSjQyQjBnUmxTQURGQU5oWTBGSlNBOVZLRXVzdHZ3RFBHemZVSmpVdGVmQWxUOGdnWkNsblJxLUF0QnpTR2lsTjNhWGFoZFV4R2dkWWFhLVNiWTVCZVJkMFFfekhzN05CWGhIcGI3dGdMSmxXWFNPMDl6ZDYtLTlkVk02OXNrZ2U1OWN6REFiUXJDQQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "TOP AUTOMATION: ADIPC Recap One-Stop Sourcing for Butterfly and Check Valves",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaTM4T19DYzl4aVRhNEF6RG1fVXpDVFJtTjNXQjlNWW9EdURsY0pjSV8wS2tnSHpnSkJIRmt6TU5zN3haX3hCVXdvN0habzZuRFNYZl85RnhMZkY2a1RQZ3R1WVRSc252REIxMlViLWg4VDBkb3FvZDk5VFFiRHZURklodjBqbWhIWGhfS1U2V3BKcVdvc3VQQnB2V2liYmVoOEd5NW4xT1lvNlowRF9rMm44Z3pDTk5OQkRmazdlVQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Steep Wage Hikes Risk Pushing Factories Out of High-Cost Regions, West Java Shows",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT3Q5YU9TWmJaWkZKUHNuR2VLTXNRenVqOGwtYkRsZUtZTWM5Q0V2SlN0aDY1Q3prN1FZZmdDd0puNERmZUNfT0swNWVUNnJ2MDhsOFh5a2JOMElmcE54OHZ3ZEdQZnVOWU4tajdaR2dRY3U0c3NobThVV2FHdWlMNWtJampQMWtLdVVhb0ZCUFA0ZzRNVXU4cW1DYXM4S2dNUk15S2R0YTY4X0RQeWdneTJqRXBZZC1pQXlidlJXdExtQlkzc2N1N3ZRQ1RJOEsta005UkItQQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Pennsylvania's electric prices increase again, with experts blaming data centers",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFA0cE9CWWxOdElsUzROV3JpUDJKbGhzQUJJRWdlZWtSSWp5YWhENEwxQTNfWHZMMkFnNVpIZ1gtM3ZKZ2FLbVlieUw4ZDdsT3V1M2plTWo4QXM1dWZ3WFFWWXFnRUtEQkV0TF9vWERDdXJ0OHFpV3doRkh4V2dXdmlmUlZET3QxNWYwSUUtM0ZRRXUtRFNjMmZUbV8xcE9FZmw3eTdWZ21KbnJUNEhubTVhdmN2eU40ckhJ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Elephant Robotics Concludes H2 2026 Global Tour, Showcasing Robotics Solutions at Six Major International Events",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd0x2MUd3eFRZRUpaSENobnEzcGgtOUFuaXFaV1dOd3NfaEV4czB4MVdUQjNBdEpJb2FUay1pMTRxRDREV1ltQjlaRURuYUw4d0Y1VWJHTzA4dmRpQks1YW1GbXlZSWVScm9oSWNCcU00QmNXWmJ4UDk3SkZTUHR3VHZQMmhLV0ZjVWdZQnB5LTEyUWZxWWdZZWV5NThXdmhxS2dvSk9zX0RkSjRRdVVma1dhMHQ2d3FnLWJFMWZVTUZEVzQxd2pkcEtvRzBrTm9UeEU1WENNWnpteERQTFNIWWxqSHlrQ2swaTg1U1U3R2VRVl9ibW9qaE5fWQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Just 403 US Data Centers in the US Now Consume Nearly as Much Power as an Entire State",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX2JZbHdiUjhnQzExYi04T3Vadk4zNUQxOVgxQTJqZ29ZTHUwYW1lTGNYZ1VxQVZYSm9uMkh1VGRtcFdhV25KbkFETmRTZ1dsbU5ncXhxTHIzU2JNeVY0N1JxRXlhenRoN2llLWhjTnRPMXFhUmRBMWVRMXIxajhydDVCb1RqdnhBVUhjQnIxRkRSMzNNc204WTFBMWpXUGo5cUE4RnpVRWFuOG1ldFFPT3VBNUxxcUlwd3BaeHgxbEg1Z09fZHhpSEVwcHlYcGVidWRMSlNKNEhETF91eFUzSQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "AI is Driving New Industrial Infrastructure for the Factory of Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLWZELUtkVm1OTG1JMG9aZGdWdWFiY2VnUGNYNDhFQ3hmVDZKSVNMakJzTkNmZHFfVElRSl9GTGFkUmNjVWtYY19HRXlFY09nUEZ4NWs5eUdrbjRzaWU3QmlqTEpvSUowVFBrQTZPd29JVUJwNmZsN01ybmFucWJ2MWVKUTd1UHBSR0NmUGdwS2xJNWhfUnZwMFZVcEZBQy14UkQyZjVMQU41V0ttejY2ZGFhT3h5OU1weXRrb1FHa2s3Ql9ZY0RGRnM5VHI?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Tenaris becomes a growing force in Sault Ste. Marie’s steel industry",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXNkZnNUV00tMVlyakVyYkwwTDBFNDdzaDJWdW4wcFRlUDRyam94MS1sSjJDSlk4UFBrMlY3VWREeWRyTU5UZjNIWFJQa0RKbGx0eTY4R0h2YnpsXzJNbHhDc015Z2diVHRldGs5LWh6c1NyVlhCV3FQZkJGUElGNFE0UHh0b0FpMTBVYV9FcUpnU1p1WnBlYWpndExvazZQZEdISDlHVQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Cyber risk is becoming a procurement and bankability issue",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXFZaHJxQnI3Z2RsZk9BaDFWYjRCaVJOVDFVX1JibWw4T2xvWHdtMlVBT1hicHhDWGRtMnREWUxpYWVZZHE0VDQ3SElpSnkwekpiUDRiUzd6cXhYYmE4VE9zcG1NbEtwbk8zOFJGTFRRWXRPaUJEcEdHcnlhVi1heVdYQVJhSnhIc05INzV5aGdKQlZGSFJzZjBtcw?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "The Critical Power Supplement",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWZTZ0VoTWIwd0FUSE4xbUgtTlBTbWVQR0RqejRCNmR0WnhsVlI4dmlLem9SVXFtWHZVVkltelhfbG4tTnlUTV9jUHBnNjVqTzM0X0lOTEE4cTR3WTZGUUxPbnItZ0ZHeXc1UHNJRnJ5dHhZOHNWRk14Y2RMakNQVlVwTkNZdTgzTnBuUURrdVg2bm1MTUE?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Ericsson and Leonardo extend 5G Standalone to naval missions",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnd6OUNNTWpOcG9HUTZMTFFTOWlHQ1NlZW5jQm1NZ3h6S2ZvaTR1VVRWcXBHdmYza01vVW9Mb0tOR3BVbVI3c3EzOGYtMW1pcmdJRWhXNjIzS1p4NHpMdzc4akIyaVZiZEMybW5IdElrZWhfME4xcERYblI2d3c2dkMwYjI1blZuMXV2b0dNbHVINktoVGRlb0tHSXk?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "ABB stock: US grid orders rise 82 percent",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjZWMm1lZDBReF9OSzk2ZEdUVDY0c0Fnd3lhNGc1WFFGTmlnS1R3a0R4Vm9vUGViWS1iTlhfTHEzU3R6Qm5ROVBOck0wSUhCV0ljSy11aWhoUlpyckp3OEVDbDM2R2pGYVhuTkIwTzNBY0l6a1c2TkRqbjVWN2hRRmU3T3FMbFlRU082amRNOTE4NjNPTm5lenJNclNKOUxaV3lVQmdR?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTXROUjlnR3dhb1VZUUdUekJkdVlhWHRoQ3JtWkQ2dWVyYzNFcThYdUZiUmkwalNjemJjbmpRUjVYYTlodWZDRGtiaThZcDBleTl4bXI5bmo4QnF0NGtBS2lqSmVobzdsUnVyNzNpTFRRWlJYMlBLYUR1Nlo4V1dCVkUzaE8xamd1MnZUM1h3aw?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Welsh Tech Firms Urged to Tap Into Female Talent via Fully Funded Recruitment Support",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXljVzlFQVpMNDk0NmdVWUdKaFg4T3U1V1dBZTRfeUY2T0hJVHE3dmN2UjN6LWdUNUJBYXN4MW1EUDBzVEpmb1lGTGlGbmlna05WYy1CaWlzLWxkcDUxS01LeVQ4ZTNraHI3Z2FfYURpbldPRWd6Ujd4ZVlTN1lyOElpbEJ3QkxNQ0k5Vk5zeUQ0RDJjcThEV19aZ3RGUnN0MWVCeHJtQmFhNUo0bl9wUWdPZmJnY3c?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Indonesian Trade Deal with Plane Supplier Canada Kicks In",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVk5DaUc1TE5EMXJhM3BXWDBfZ3dMZk1icmVuZ3NZN0xJXzM0RmQzaVlwTEFRQXNYVndQOTA4OVZpYm5HQkE3VE1jX0kzcFRUbGJYUHhTNFhUeFRORHdxZjN1YjktR1lHZGJnRTZ1RU5RSklDWFBRazJlNW05ZmkwYWNDMU5jYVBrQVMyOUtLUmswNWY2?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Cenotian Raises $48 Million in Pre-Seed Round",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMW9MQWpsVHNuMUtNVzJOd3oxTGFFUzhkQzRJOGVmTVdIa1phT1Z0RWZPcGkxOC1UQjNlQW1vWHhKeFZVanRTNWUzX3EwVE9PT01DbEJ2SzJWNTFpeUs1aUNYTWJhaXNwZ3lhSlphX01CVHJQRDVNUTlEcWpUQVppWjZOYVU3UUk?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "AI Is Squeezing Data Center Power Supply, and Enterprises Are Next",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0NZNFZkMkluWUFVY3dKaE02V0l0T2ZMVEthWmY4LVM0MFE3UVNBWFYwRkRwZzA3c1NiNUhkQzJ1dzhOc0I0U1JQU3cyUWwyVElreGZ1UnA5RU1rWURtZ0ZQaWtway1EUHY4TTVhVWhIc3JTTkNDdG12eW4wQ0JaaDE0Yk1OVmFrcmJFNng3eEpCMjJ3WWI3cmVZajFaNU9tOEtvbFNuMnFkemdzdWZyUkVuRFVDSUhNVHNXSzZR?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Canada Expects Trump to Lift Sweeping Tariffs Under Trade Deal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVFlpaGtLc3RXNkEzcFAyVmlNWHR2UGk4akdpakYwRURTRFR5Q0VmZjJKRlJQbU5yOGtfbkU3QTBaemczZUQ1czZpVTdaR2RwQlBBdWhjeHc4cXdKS29UOFNsM1VxaV9mMEFTcmUxNnlYZEtWbC1PcDE0dDZkSU1EWUx5VQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "The Most Memorable MRO-Related Articles of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUC1ZTHdsc3Z0NTR6MDNPLXE5Yi1qRzViODVDaE90M0tfVmpoU1NyOEc4WDZmMUdIMjZHNl9RR2JUc3AxbVk4STBZeDRGSlljcnBjYllyVVlHdkUyTVNQZjllaWRLVmR5eURGd0VWRm5saHlqY21VdzFPbmdfX2MzTDA1b3N0aER6MHNMRG9rY25qWDlOMU5VN18tSEhVaFAtRTR1SXloOEJ6OXJoMXdPY1dDTl9iYlVz?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
+    },
+    {
+      "title": "Siemens (XTRA:SIE) Picks Faisal Kazi As Middle East AI And Robotics Lead",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNODZpSGhyWFZueFFIelI1a0NGeHg5dzByZmxuam5pdTBFbGpibEZZd096d1gzcFJ3MzQtT3NiaU15VFZoZEREMUFYODR5YTNhRE93TWxoVEtBV2Y3RGxWLS1vMEQ5LWlncTFlUEFENVVPcDlKbUhhMjFES3ZvcGVfVnlrbjh4TzVmZXNtc2dSdlQ2WUdZUmxKUjFna3NUUXNRV1piNjV6eDZYRjR1amdUVUlveDdQZkVBbU9mV05fM0dHQ3B2bXFGeFpKcmkxQmQ2OE1WedIB1AFBVV95cUxNODZpSGhyWFZueFFIelI1a0NGeHg5dzByZmxuam5pdTBFbGpibEZZd096d1gzcFJ3MzQtT3NiaU15VFZoZEREMUFYODR5YTNhRE93TWxoVEtBV2Y3RGxWLS1vMEQ5LWlncTFlUEFENVVPcDlKbUhhMjFES3ZvcGVfVnlrbjh4TzVmZXNtc2dSdlQ2WUdZUmxKUjFna3NUUXNRV1piNjV6eDZYRjR1amdUVUlveDdQZkVBbU9mV05fM0dHQ3B2bXFGeFpKcmkxQmQ2OE1WeQ?oc=5",
+      "at": "2026-12-02T05:22:33.070Z"
     }
   ]
 }

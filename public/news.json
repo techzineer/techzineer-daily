@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-12-02T03:16:19.420Z",
+  "updatedAt": "2026-12-02T05:23:35.181Z",
   "items": [
+    {
+      "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
+      "cat": "Electrical & Power",
+      "co": "Hydro One",
+      "date": "2026-12-02T01:20:00.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "First Nation partners invest C$100M in Waasigan project phase one",
+      "body": "Nine First Nation partners of Hydro One are contributing approximately C$100 million toward the initial phase of the Waasigan project. This investment covers half of the costs for the first stage of the development. The funding comes from the partner groups to support the ongoing infrastructure initiative.",
+      "why": "The Waasigan project represents a major grid infrastructure development requiring electrical work and equipment.",
+      "src": "Mugglehead Investment Magazine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ybHJBYmVUOGprWWc5dnA0aEY1YnRCME9pbE40cDJ3b2g3bUpScG5veGM2Z2NoT0ZCeDNVWlZyd3hTUkhqZGZDUW5ORkxxWEZqSjVkVWV3cXpBTWhNYUozdVVJcU45VGYwVGxHUzQwcHdLTXpMS0dGTloxUFA3MGc?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T05:22:33.070Z",
+      "tint": [
+        "#007a33",
+        "#00210e"
+      ],
+      "video": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one.mp4",
+      "poster": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one.jpg",
+      "thumb": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one-thumb.jpg",
+      "videoDur": 31.8,
+      "videoTint": "#007a33",
+      "videoStyle": 2,
+      "vvideo": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one-vertical.mp4",
+      "vposter": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one-vertical.jpg"
+    },
+    {
+      "id": "sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow",
+      "cat": "Electrical & Power",
+      "co": "Sugs Lloyd",
+      "date": "2026-12-01T21:55:00.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Sugs Lloyd introduces smart integrated fault passage indicator for power grids",
+      "body": "Sugs Lloyd has released a new smart integrated fault passage indicator designed for use within power grids. This product launch aims to provide enhanced monitoring capabilities for electrical distribution networks. The device is specifically engineered to assist in identifying faults during grid operations to improve system reliability and maintenance efficiency.",
+      "why": null,
+      "src": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXRfZ3FiVU83QWNaM2tyb2tic2hEYXhZYW9iRmRERGU0dzZHeEd5TS1oYVpwWkRmaVJaT2JZS0FOS3JYc1lzY1VvZHIwaElDNjl2MTVPLUVzaVBfOG9JRTkzWU9Ub3ZZbk93X3J1REdSODNzaWNEUTdzVVZ6eXlxNWJha3lTcUdoN1c4MVZIbWlISTVHV0JwQk5OVk1GNlJwTFdoRzZJTlhONnVKXzBOUEhIandaRDVEQ0VMSUU3Nzk?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T05:22:33.070Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ],
+      "video": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow.mp4",
+      "poster": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow.jpg",
+      "thumb": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow-thumb.jpg",
+      "videoDur": 28.1,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow-vertical.mp4",
+      "vposter": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow-vertical.jpg"
+    },
+    {
+      "id": "eighteen-billion-dollar-data-center-development-progresses-in-angelina",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-01T21:48:00.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Eighteen billion dollar data center development progresses in Angelina County",
+      "body": "A massive eighteen billion dollar data center development is continuing to move forward in Angelina County. The developer confirmed that the large-scale project is currently proceeding as planned. This significant infrastructure investment represents a major undertaking for the region as the construction and implementation phases of the facility move ahead.",
+      "why": "The massive scale of this data center project will require significant electrical infrastructure and power equipment.",
+      "src": "KLTV.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenNpNDFmYU0yU2Y3ZERlVzFMWDlkdDA3Z2R4Q1lQeUZCbU1UaUFBU3hydDcwR3ByVkNaUm9yWHhnWDRkY2I4U1lNZ3Z1TEI1S0tKd19XQmRKREt4MDJYLWZWQUZTZndmTWNhbVlvblVQUW85Q2NmczZRbUFfUG5rck1ueUYydnlPU25GYVZnUGhPNDNsZjc5TDIyN1ZHTnFBZkVueVhR?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T05:22:33.070Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ],
+      "video": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina.mp4",
+      "poster": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina.jpg",
+      "thumb": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina-thumb.jpg",
+      "videoDur": 34.3,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina-vertical.mp4",
+      "vposter": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina-vertical.jpg"
+    },
+    {
+      "id": "global-energy-alliance-supports-belize-battery-storage-project-with-te",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-01T21:16:53.000Z",
+      "label": null,
+      "region": "na",
+      "country": "BZ",
+      "title": "Global Energy Alliance Supports Belize Battery Storage Project with Technical Assistance",
+      "body": "The Global Energy Alliance is contributing US$200,000 in technical assistance to support a significant battery storage initiative in Belize. A government tender for the project specifies a capacity exceeding 45 megawatts. This funding aims to provide necessary expertise for the development of the country's large-scale energy storage infrastructure.",
+      "why": "The 45 megawatt battery storage tender represents a major project requiring significant electrical and storage equipment.",
+      "src": "Belize News and Opinion on www.breakingbelizenews.com",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbkt3UkgySW9WbW4xRkc2UkwtTllIaFUwU25xMW1xckFyVENXV2IwX3I0TllfS1NCVlh6eVpod2dxSC1oTzJfWXZXVmdMdGpMR2dwLTN6MC1iZU5LZ2VZTUxDVzZfa0tOY25wVW5yVUxNWERJRXQzVEhnX2lZU29iWjVnM3otUWlaR3RHVDJhdGVXN28waDA2ZFBkXzNYYmhnSS1iRVZLQkpGcEVqc0RlVm43bDN1cm5TTndEYjQ5V2pKU2c2Tm5lUk9aLU55TEdQZS05aW9tYzBwQzVxVU9JQnFVanFxcWpRNlRYZ2c3MllyRl9EZFRPd1ZCTXc5TTV1WUN2MWlDQTNxc3VPcTltVExwc3lERGlWcUJhT25GTUM1emd2MFdn?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T05:22:33.070Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ],
+      "video": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te.mp4",
+      "poster": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te.jpg",
+      "thumb": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-thumb.jpg",
+      "videoDur": 37.6,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-vertical.mp4",
+      "vposter": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-vertical.jpg"
+    },
     {
       "id": "prysmian-wins-327-million-framework-agreement-with-terna",
       "cat": "Electrical & Power",
@@ -25,7 +136,29 @@
       "poster": "videos/prysmian-wins-327-million-framework-agreement-with-terna.jpg",
       "thumb": "videos/prysmian-wins-327-million-framework-agreement-with-terna-thumb.jpg",
       "videoDur": 36.4,
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/prysmian-wins-327-million-framework-agreement-with-terna-vertical.mp4",
+      "vposter": "videos/prysmian-wins-327-million-framework-agreement-with-terna-vertical.jpg"
+    },
+    {
+      "id": "ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-01T19:30:00.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "Ontario Backs Indigenous Investment in Waasigan Transmission Line Project",
+      "body": "The Ontario government is providing support for a significant Indigenous-led investment regarding the Waasigan Transmission Line. This initiative focuses on advancing power infrastructure through historic community involvement. While specific technical details are limited, the project represents a major development in regional electrical transmission and grid expansion within the province.",
+      "why": "The Waasigan transmission project involves major grid infrastructure work and electrical construction.",
+      "src": "ontario.ca",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOTJzNV8xa3hnRUdFNkZ6Z3JlVUtZdnlYd2tiTnRBR2I4M21iVmVvWjcyLTc3ZHBGemFkSFpUYndGc0t0Ylc2T1pDMHl1ck9HbHBNNFM4aVFyVTJ3bU0ycmo0VWJMVkcyNmZ5a2dWalVTTUtra0hIYkxKdXZMZk9lNlFqSmhUMUhhN09Vb1RiQTlpWm9ZYXpFVGtLT2N4TFlQZEdaSlhPMzR2d1pkZmcwSWs3dk4zdTdVc0ZNZ0NLbw?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T05:22:33.070Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     },
     {
       "id": "duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe",
@@ -51,7 +184,9 @@
       "poster": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe.jpg",
       "thumb": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe-thumb.jpg",
       "videoDur": 33.4,
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe-vertical.mp4",
+      "vposter": "videos/duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe-vertical.jpg"
     },
     {
       "id": "ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0",
@@ -77,7 +212,9 @@
       "poster": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0.jpg",
       "thumb": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0-thumb.jpg",
       "videoDur": 27.6,
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0-vertical.mp4",
+      "vposter": "videos/ontario-manufacturers-can-access-technology-adoption-grants-up-to-15-0-vertical.jpg"
     },
     {
       "id": "eaton-launches-motor-analytics-software-using-machine-learning-and-mcs",
@@ -102,7 +239,9 @@
       "poster": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs.jpg",
       "thumb": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs-thumb.jpg",
       "videoDur": 29.7,
-      "videoStyle": 2
+      "videoStyle": 2,
+      "vvideo": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs-vertical.mp4",
+      "vposter": "videos/eaton-launches-motor-analytics-software-using-machine-learning-and-mcs-vertical.jpg"
     },
     {
       "id": "abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu",
@@ -127,7 +266,7 @@
       "video": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.mp4",
       "poster": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.jpg",
       "thumb": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-thumb.jpg",
-      "videoDur": 34.0
+      "videoDur": 34
     },
     {
       "id": "proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip",
@@ -179,6 +318,25 @@
       "poster": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.jpg",
       "thumb": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-thumb.jpg",
       "videoDur": 27.5
+    },
+    {
+      "id": "abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi",
+      "cat": "AI & Software",
+      "co": "ABB",
+      "date": "2026-12-01T16:36:47.000Z",
+      "label": null,
+      "region": "global",
+      "title": "ABB invests in OctaiPipe to improve data center cooling efficiency using AI",
+      "body": "ABB has announced an investment in OctaiPipe to establish a partnership focused on energy efficiency. The collaboration aims to utilize artificial intelligence to optimize cooling systems within data centers. This initiative seeks to enhance operational performance through advanced software-driven thermal management solutions for large-scale computing environments.",
+      "why": null,
+      "src": "ABB",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUDZKQjRZQ1QwVXV6THNnZVhqa3ZET0ZGb2h2R3dzaXIzeWhWaXVpV05CRVhzT0swdFpxSEdObUx1azZVWTVVdDF3emJkT3RpYkEzN1MtbngtcmlyaWVPUnlLamQzQ25FYlZaQUZELWhxeDhCZjgzeDNBUzdGYjEyaHR1TzB6VzIwX0dQbmxYdENWaWtFVmNvRkE2RzJkZTBwb2dDS1NFMm9McVpLeENBMVRnQjh4OU9XWHBTYThua1dBd3JZQ2ZtRUo3MA?oc=5",
+      "image": null,
+      "addedAt": "2026-12-02T05:22:33.070Z",
+      "tint": [
+        "#ff2a2a",
+        "#4d0005"
+      ]
     },
     {
       "id": "edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric",
@@ -1591,130 +1749,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWZRZVl2RjRGT1RFNzBQVlVPbFpacFFud1MtWEl6N21MT3NwUG1xUTRzZDFDeV9tT1JnZ2NsLUpadG9WRnlkN1dkSUdNeVdWZW1CMnBfc2FLSl8zU1c5ZGlxNUlfbHV6TS1QN1BCN2dlOWxGMWx5Zk1aTnE1UnBOZDBWWWk2UTd4LUoxam1YUXo5M1U?oc=5",
       "image": null,
       "addedAt": "2026-11-30T03:52:29.500Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "schneider-electric-introduces-starcharge-fast-720-charging-solution-fo",
-      "cat": "Electrical & Power",
-      "co": "Schneider",
-      "date": "2026-11-28T13:07:11.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Schneider Electric introduces StarCharge Fast 720 charging solution for electric vehicle fleets",
-      "body": "Schneider Electric has announced the launch of the StarCharge Fast 720. This new product is specifically designed to support the requirements of electric vehicle fleets. The unveiling marks a new addition to the company's portfolio aimed at addressing the growing infrastructure needs of commercial electric transportation sectors.",
-      "why": "New EV charging hardware represents significant installation and infrastructure work for electrical contractors.",
-      "src": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1lhVTltRlNtdGE0NlpUdUNocGNFLXF0anRhLUkxZ0ExNUszc0pMZXVNMFVsQnNjLVVSOGNleEtVdnQzZFQwU3pDenphZFhJWXFKMTFkQlpiby03X1ZicDlLZjNFNTdoUVgyS09FSnplVy16djhrZUt5WWRCT1lmN3lxR1ZlYnVCODBtc2VHZThKZGpPYUhPREcxUlNUZy1FV1ZzNXJyNk9DUnY0OFZyc1RB?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "tint": [
-        "#3dcd58",
-        "#0b4f1f"
-      ],
-      "videoTint": "#3dcd58"
-    },
-    {
-      "id": "vienna-announces-new-strategic-plan-for-regional-data-center-developme",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-11-28T12:04:59.000Z",
-      "label": null,
-      "region": "na",
-      "country": "AT",
-      "title": "Vienna Announces New Strategic Plan for Regional Data Center Development",
-      "body": "The federal state of Vienna in Austria has officially released its latest strategy regarding data center operations. This new framework outlines the government's approach to managing data center growth within the region. The publication aims to provide a structured direction for the sector's future development in the Austrian capital.",
-      "why": "Data center expansion drives significant demand for specialized electrical infrastructure and power management systems.",
-      "src": "Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSW1uU0pvOW1uSW80ZVluSWxPLVlvZ3BuZUhPRVRCd1JYWEp3THA4dHk5Z3B3MGNzbWRLTGtqYlZVRmMwYmFRTk5BZGM0STVsYWxwMWRqZml2T3plb3NvbFZ2OHM5eTFjczJxYQ?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T03:52:29.500Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "us-and-eu-strengthen-digital-infrastructure-security-and-supply-chain-",
-      "cat": "Cybersecurity",
-      "co": "Industry",
-      "date": "2026-11-28T08:02:26.000Z",
-      "label": null,
-      "region": "global",
-      "title": "US and EU Strengthen Digital Infrastructure Security and Supply Chain Controls",
-      "body": "Following several hacking incidents, the United States and European Union are implementing stricter security regulations for digital infrastructure. These new rules aim to decrease reliance on Chinese-made equipment. The policy shift focuses on gaining greater control over critical supply chains to protect essential systems from future cyber threats and vulnerabilities.",
-      "why": "Changes in supply chain regulations may impact equipment selection and procurement for infrastructure projects.",
-      "src": "https://economy.ac/",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBITEVzY1dHdTMwYWNRaW9iY2FRcHlBZEloYVVabTBINzlWaURTVi02WWpWQXJXSjZ2Zk5YemZVZFBhdUtLRnJLMzF0ZFZVNEd5VFh5aFdmNA?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "telangana-requests-massive-rdss-funding-and-energy-storage-assistance",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-11-28T07:14:27.000Z",
-      "label": null,
-      "region": "in",
-      "country": "IN",
-      "title": "Telangana Requests Massive RDSS Funding and Energy Storage Assistance",
-      "body": "The state of Telangana is seeking approval for \u20b925,096 crore under the RDSS scheme. Additionally, the regional government is requesting central assistance to develop various energy storage projects. These initiatives aim to bolster the local power infrastructure and enhance grid stability through significant financial investment and new storage technologies.",
-      "why": "Large-scale grid upgrades and energy storage projects create significant opportunities for electrical contractors and infrastructure specialists.",
-      "src": "Munsif News 24x7",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DYzZZa2dTRy13RVFNWmRXVWx3eXVRbjN5T0hqYWpmYUVjaG5xNXhaYTBHMHA5YVp4alplRVpBbHlGUFlfTjk5bTQ5VHR4NU9iYTdndkw4NXRNMElmSWFlX2N5cjlIMlRRcEVubWwzeF9jZEZ3b0E?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "pakistan-holds-inaugural-summit-focused-on-operational-technology-cybe",
-      "cat": "Cybersecurity",
-      "co": "Industry",
-      "date": "2026-11-28T06:30:36.000Z",
-      "label": null,
-      "region": "na",
-      "country": "PK",
-      "title": "Pakistan holds inaugural summit focused on operational technology cybersecurity",
-      "body": "Pakistan has organized its first summit dedicated to operational technology cybersecurity. The event aims to enhance the protection of the nation's critical infrastructure. This gathering focuses on securing the systems that manage essential services and industrial processes against digital threats, marking a significant step for the country's industrial security landscape.",
-      "why": "OT security is vital for protecting industrial control systems and critical infrastructure from cyber attacks.",
-      "src": "Daily Times",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdHliYzJZT2kxc2JuU1R0SnRHYXlWTjdCVHQ2NkRvSXVvMlJNWUxOZUowOHNHMTV0cklJc1AyUG9Xb2IzT3p2N0hESlFJM3ZPRUhweDM1Y3o1QmZaaGJ2QjhCRzVEMXRnQW13NWg1dWI3eVU1aFAzcHpVVFR3NDJuaG5BVl9hb3YySW00c2ZRQTVybmtUeGVyVjNsOEx5OTU0cFNOMUF5SkIxSjdFZEtqQ25RTzFJS2pfb01SQnRfUTFuUUVqanRjcDVmOU1tM0RYZklJdG43VU5IR2c?oc=5",
-      "image": null,
-      "addedAt": "2026-11-30T05:04:48.053Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "manitoba-businesses-to-receive-over-29-2m-for-automation-and-equipment",
-      "cat": "Business",
-      "co": "Industry",
-      "date": "2026-11-27T16:24:54.000Z",
-      "label": null,
-      "region": "na",
-      "country": "CA",
-      "title": "Manitoba Businesses to Receive Over $29.2M for Automation and Equipment Upgrades",
-      "body": "The federal government has allocated more than $29.2 million toward 24 distinct projects throughout Manitoba. This financial support aims to assist local companies in purchasing modern machinery and automation technologies. The initiative focuses on increasing production capacities, moving manufacturing processes in-house, and enabling businesses to enter various new markets through enhanced industrial capabilities.",
-      "why": "Funding directly supports the procurement of new automation technology and industrial equipment for regional manufacturers.",
-      "src": "Canadian Manufacturing",
-      "url": "https://www.canadianmanufacturing.com/manufacturing/federal-government-announces-over-29-2m-for-24-projects-across-manitoba-323137/",
-      "image": "https://www.canadianmanufacturing.com/wp-content/uploads/2026/11/Prairies-Economic-Development-Canada-Federal-government-supports.jpg",
-      "addedAt": "2026-11-29T23:06:44.588Z",
       "tint": [
         "#0057a6",
         "#00172c"

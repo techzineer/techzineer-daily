@@ -1,6 +1,302 @@
 {
   "posts": [
     {
+      "id": "p-first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
+      "storyId": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
+      "title": "First Nation partners invest C$100M in Waasigan project phase one",
+      "cat": "Electrical & Power",
+      "co": "Hydro One",
+      "region": "na",
+      "thumb": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one-thumb.jpg",
+      "poster": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one.jpg",
+      "video": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one.mp4",
+      "vvideo": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one-vertical.mp4",
+      "vposter": "videos/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one-vertical.jpg",
+      "link": "https://techzineer.com/news/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one/",
+      "created": "2026-12-02T05:31:52.454Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Nine First Nation partners of Hydro One are contributing approximately C$100 million toward the initial phase of the Waasigan project. This investment covers half of the costs for the first stage of the development.\n\nThe Waasigan project represents a major grid infrastructure development requiring electrical work and equipment. The funding comes from the partner groups to support this ongoing initiative.\n\nFull story: https://techzineer.com/news/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "C$100M investment for grid infrastructure ⚡️\nNine First Nation partners are funding phase one of the Waasigan project.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Nine First Nation partners are investing C$100 million into the first phase of the Waasigan project. This major grid infrastructure development will require significant electrical work and equipment.\n\nRead it in 60 seconds: https://techzineer.com/news/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Nine First Nation partners invest C$100M in Waasigan grid project phase one. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "First Nation partners invest C$100M in Waasigan project #Shorts\n\nNine First Nation partners are contributing C$100 million toward the initial phase of the Waasigan grid infrastructure project. Read more at https://techzineer.com/news/first-nation-partners-invest-c-100m-in-waasigan-project-phase-one/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow",
+      "storyId": "sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow",
+      "title": "Sugs Lloyd introduces smart integrated fault passage indicator for power grids",
+      "cat": "Electrical & Power",
+      "co": "Sugs Lloyd",
+      "region": "global",
+      "thumb": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow-thumb.jpg",
+      "poster": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow.jpg",
+      "video": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow.mp4",
+      "vvideo": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow-vertical.mp4",
+      "vposter": "videos/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow-vertical.jpg",
+      "link": "https://techzineer.com/news/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow/",
+      "created": "2026-12-02T05:32:01.007Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Sugs Lloyd has released a new smart integrated fault passage indicator designed for use within power grids. \n\nThis product launch aims to provide enhanced monitoring capabilities for electrical distribution networks. The device is engineered to assist in identifying faults during grid operations to improve system reliability and maintenance efficiency.\n\nFull story: https://techzineer.com/news/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow/ \n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Smart grid monitoring is evolving ⚡\n\nSugs Lloyd introduces a new integrated fault passage indicator to improve power grid reliability and maintenance efficiency.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Sugs Lloyd has launched a new smart integrated fault passage indicator to enhance monitoring in electrical distribution networks. This device helps identify faults during grid operations to improve reliability. \n\nRead it in 60 seconds: https://techzineer.com/news/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow/ \n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Sugs Lloyd launches a new smart integrated fault passage indicator for improved power grid monitoring. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Sugs Lloyd launches smart fault passage indicator #Shorts\n\nSugs Lloyd has released a new smart integrated fault passage indicator to enhance power grid monitoring and reliability. Read more here: https://techzineer.com/news/sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow/ \n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-eighteen-billion-dollar-data-center-development-progresses-in-angelina",
+      "storyId": "eighteen-billion-dollar-data-center-development-progresses-in-angelina",
+      "title": "Eighteen billion dollar data center development progresses in Angelina County",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina-thumb.jpg",
+      "poster": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina.jpg",
+      "video": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina.mp4",
+      "vvideo": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina-vertical.mp4",
+      "vposter": "videos/eighteen-billion-dollar-data-center-development-progresses-in-angelina-vertical.jpg",
+      "link": "https://techzineer.com/news/eighteen-billion-dollar-data-center-development-progresses-in-angelina/",
+      "created": "2026-12-02T05:32:09.459Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "An eighteen billion dollar data center development is moving forward in Angelina County. The developer has confirmed that the large-scale project is currently proceeding as planned.\n\nThis significant infrastructure investment represents a major undertaking for the region as construction and implementation phases move ahead. The massive scale of the project will require significant electrical infrastructure and power equipment.\n\nFull story: https://techzineer.com/news/eighteen-billion-dollar-data-center-development-progresses-in-angelina/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "An $18 billion data center is coming to Angelina County! 🏗️\n\nConstruction is proceeding as planned for this massive infrastructure project. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "A massive eighteen billion dollar data center development is continuing to move forward in Angelina County. This large-scale project will require significant electrical infrastructure and power equipment as it progresses.\n\nRead it in 60 seconds: https://techzineer.com/news/eighteen-billion-dollar-data-center-development-progresses-in-angelina/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "An $18 billion data center project is moving forward in Angelina County, requiring massive electrical infrastructure. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "$18 Billion Data Center Project Progresses in Angelina County #Shorts\n\nThis massive data center development is proceeding as planned. The project will require significant electrical infrastructure and power equipment. Full story: https://techzineer.com/news/eighteen-billion-dollar-data-center-development-progresses-in-angelina/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-global-energy-alliance-supports-belize-battery-storage-project-with-te",
+      "storyId": "global-energy-alliance-supports-belize-battery-storage-project-with-te",
+      "title": "Global Energy Alliance Supports Belize Battery Storage Project with Technical Assistance",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-thumb.jpg",
+      "poster": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te.jpg",
+      "video": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te.mp4",
+      "vvideo": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-vertical.mp4",
+      "vposter": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-vertical.jpg",
+      "link": "https://techzineer.com/news/global-energy-alliance-supports-belize-battery-storage-project-with-te/",
+      "created": "2026-12-02T05:32:18.435Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Global Energy Alliance is providing US$200,000 in technical assistance to support a major battery storage initiative in Belize.\n\nA government tender for the project specifies a capacity exceeding 45 megawatts. This funding is intended to provide the expertise required to develop the country's large-scale energy storage infrastructure.\n\nThis 45 megawatt project represents a significant requirement for electrical and storage equipment.\n\nFull story: https://techzineer.com/news/global-energy-alliance-supports-belize-battery-storage-project-with-te/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New battery storage project in Belize! 🔋\n\nThe Global Energy Alliance is providing technical assistance for a 45 megawatt capacity tender.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "The Global Energy Alliance is providing US$200,000 in technical assistance for a new battery storage project in Belize. The government tender specifies a capacity exceeding 45 megawatts.\n\nRead it in 60 seconds: https://techzineer.com/news/global-energy-alliance-supports-belize-battery-storage-project-with-te/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Belize is launching a 45 megawatt battery storage project with technical assistance from the Global Energy Alliance. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Global Energy Alliance Supports Belize Battery Storage Project #Shorts\n\nThe Global Energy Alliance is providing US$200,000 in technical assistance for a 45 megawatt battery storage project in Belize. Read more at https://techzineer.com/news/global-energy-alliance-supports-belize-battery-storage-project-with-te/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj",
+      "storyId": "ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj",
+      "title": "Ontario Backs Indigenous Investment in Waasigan Transmission Line Project",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj/",
+      "created": "2026-12-02T05:32:26.735Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Ontario government is supporting a significant Indigenous-led investment for the Waasigan Transmission Line project. This initiative focuses on advancing power infrastructure through historic community involvement.\n\nThis project represents a major development in regional electrical transmission and grid expansion within the province. It involves major grid infrastructure work and electrical construction.\n\nFull story: https://techzineer.com/news/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Major grid expansion in Ontario! ⚡\n\nIndigenous-led investment is advancing the Waasigan Transmission Line. This project focuses on critical power infrastructure.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Ontario is backing a major Indigenous-led investment for the Waasigan Transmission Line. This project is a significant step for regional electrical transmission and grid expansion. \n\nRead it in 60 seconds: https://techzineer.com/news/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Ontario supports Indigenous-led investment in the Waasigan Transmission Line project. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Ontario Backs Indigenous Investment in Waasigan Project #Shorts\n\nThe Waasigan transmission project involves major grid infrastructure work and electrical construction in Ontario. Learn more at https://techzineer.com/news/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi",
+      "storyId": "abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi",
+      "title": "ABB invests in OctaiPipe to improve data center cooling efficiency using AI",
+      "cat": "AI & Software",
+      "co": "ABB",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi/",
+      "created": "2026-12-02T05:32:35.465Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "ABB has announced an investment in OctaiPipe to establish a partnership focused on energy efficiency. \n\nThe collaboration aims to utilize artificial intelligence to optimize cooling systems within data centers. This initiative seeks to enhance operational performance through advanced software-driven thermal management solutions for large-scale computing environments.\n\nFull story: https://techzineer.com/news/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "AI is cooling the future of data centers ❄️\nABB invests in OctaiPipe to optimize thermal management through advanced software.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "ABB is partnering with OctaiPipe to use artificial intelligence for better data center cooling efficiency. This collaboration focuses on enhancing operational performance through software-driven thermal management.\n\nRead it in 60 seconds: https://techzineer.com/news/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "ABB invests in OctaiPipe to use AI for data center cooling efficiency. 🚀\n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "ABB invests in OctaiPipe for AI data center cooling #Shorts\n\nABB is partnering with OctaiPipe to optimize data center cooling efficiency using artificial intelligence. Learn how this software-driven thermal management improves performance: https://techzineer.com/news/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr",
+      "storyId": "delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr",
+      "title": "Delafield Energy secures $50 million equity for US solar and storage projects",
+      "cat": "Electrical & Power",
+      "co": "Delafield Energy",
+      "region": "na",
+      "thumb": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr-thumb.jpg",
+      "poster": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.jpg",
+      "video": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.mp4",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr/",
+      "created": "2026-12-02T05:32:44.108Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Delafield Energy has secured a $50 million equity commitment to fund solar and energy storage initiatives across the United States.\n\nThis capital injection will support the development of renewable energy infrastructure, specifically focusing on solar power generation and battery storage solutions.\n\nThe funding is expected to drive new projects requiring electrical installation and infrastructure development.\n\nFull story: https://techzineer.com/news/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Big news for US renewable energy! ☀️\n\nDelafield Energy secures $50 million for solar and battery storage projects.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Delafield Energy just secured $50 million in equity to fund solar and energy storage projects across the US. This investment will support new renewable infrastructure and electrical installations.\n\nRead it in 60 seconds: https://techzineer.com/news/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Delafield Energy secures $50M for US solar and battery storage projects. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Delafield Energy Secures $50M for US Solar and Storage #Shorts\n\nDelafield Energy has obtained $50 million in equity to fund solar power and battery storage infrastructure in the US. Read the full details here: https://techzineer.com/news/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ec-m-tech-talk-covers-article-690-solar-pv-systems",
+      "storyId": "ec-m-tech-talk-covers-article-690-solar-pv-systems",
+      "title": "EC&M Tech Talk Covers Article 690 Solar PV Systems",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems-thumb.jpg",
+      "poster": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.jpg",
+      "video": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.mp4",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ec-m-tech-talk-covers-article-690-solar-pv-systems/",
+      "created": "2026-12-02T05:32:51.965Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The EC&M Tech Talk provides technical information regarding Article 690, which governs solar photovoltaic systems.\n\nThis resource is designed to assist professionals in understanding the specific requirements and standards for solar PV installations. The content focuses on the regulatory aspects of solar energy systems as outlined in the electrical code.\n\nFull story: https://techzineer.com/news/ec-m-tech-talk-covers-article-690-solar-pv-systems/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Master Article 690 solar PV standards ☀️\nTechnical guidance on electrical code requirements for solar installations.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Need to understand the electrical code standards for solar PV installations? The EC&M Tech Talk covers the technical requirements of Article 690.\n\nRead it in 60 seconds: https://techzineer.com/news/ec-m-tech-talk-covers-article-690-solar-pv-systems/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Learn the Article 690 electrical code standards for solar PV systems. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "EC&M Tech Talk: Article 690 Solar PV Systems #Shorts\n\nGet technical guidance on electrical code standards for solar photovoltaic system installations. Read more here: https://techzineer.com/news/ec-m-tech-talk-covers-article-690-solar-pv-systems/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-prysmian-wins-327-million-framework-agreement-with-terna",
       "storyId": "prysmian-wins-327-million-framework-agreement-with-terna",
       "title": "Prysmian wins $327 million framework agreement with Terna",
@@ -155,9 +451,9 @@
       "cat": "Drives & Motors",
       "co": "ABB",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-thumb.jpg",
+      "poster": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.jpg",
+      "video": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu/",
@@ -192,9 +488,9 @@
       "cat": "Robotics",
       "co": "Proception",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip-thumb.jpg",
+      "poster": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.jpg",
+      "video": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip/",
@@ -229,9 +525,9 @@
       "cat": "Electrical & Power",
       "co": "Electrify America",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-thumb.jpg",
+      "poster": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.jpg",
+      "video": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/electrify-america-to-deploy-800-kw-charging-stations-by-2027/",
@@ -266,9 +562,9 @@
       "cat": "Electrical & Power",
       "co": "EDF",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
+      "thumb": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric-thumb.jpg",
+      "poster": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.jpg",
+      "video": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.mp4",
       "vvideo": "",
       "vposter": "",
       "link": "https://techzineer.com/news/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric/",

@@ -1,11 +1,11 @@
 {
-  "enabled": false,
+  "enabled": true,
   "cardEvery": 7,
   "lineEvery": 4,
   "ads": [
     {
       "id": "sample-northline-card",
-      "name": "SAMPLE \u00b7 Northline Drives (full card)",
+      "name": "SAMPLE · Northline Drives (full card)",
       "placement": "card",
       "design": "image",
       "on": true,
@@ -18,7 +18,7 @@
     },
     {
       "id": "sample-voltaro-card",
-      "name": "SAMPLE \u00b7 Voltaro Power (full card)",
+      "name": "SAMPLE · Voltaro Power (full card)",
       "placement": "card",
       "design": "image",
       "on": true,
@@ -31,7 +31,7 @@
     },
     {
       "id": "sample-kestrel-card",
-      "name": "SAMPLE \u00b7 Kestrel Automation (full card)",
+      "name": "SAMPLE · Kestrel Automation (full card)",
       "placement": "card",
       "design": "image",
       "on": true,
@@ -44,7 +44,7 @@
     },
     {
       "id": "sample-ampere-card",
-      "name": "SAMPLE \u00b7 Ampere Ridge (full card)",
+      "name": "SAMPLE · Ampere Ridge (full card)",
       "placement": "card",
       "design": "image",
       "on": true,
@@ -57,7 +57,7 @@
     },
     {
       "id": "sample-brightwave-card",
-      "name": "SAMPLE \u00b7 Brightwave Sensors (full card)",
+      "name": "SAMPLE · Brightwave Sensors (full card)",
       "placement": "card",
       "design": "image",
       "on": true,
@@ -70,7 +70,7 @@
     },
     {
       "id": "sample-northline-strip",
-      "name": "SAMPLE \u00b7 Northline Drives (below card)",
+      "name": "SAMPLE · Northline Drives (below card)",
       "placement": "banner",
       "design": "image",
       "on": true,
@@ -83,7 +83,7 @@
     },
     {
       "id": "sample-voltaro-strip",
-      "name": "SAMPLE \u00b7 Voltaro Power (below card)",
+      "name": "SAMPLE · Voltaro Power (below card)",
       "placement": "banner",
       "design": "image",
       "on": true,
@@ -96,7 +96,7 @@
     },
     {
       "id": "sample-kestrel-strip",
-      "name": "SAMPLE \u00b7 Kestrel Automation (below card)",
+      "name": "SAMPLE · Kestrel Automation (below card)",
       "placement": "banner",
       "design": "image",
       "on": true,
@@ -109,7 +109,7 @@
     },
     {
       "id": "sample-ampere-strip",
-      "name": "SAMPLE \u00b7 Ampere Ridge (below card)",
+      "name": "SAMPLE · Ampere Ridge (below card)",
       "placement": "banner",
       "design": "image",
       "on": true,
@@ -122,7 +122,7 @@
     },
     {
       "id": "sample-brightwave-strip",
-      "name": "SAMPLE \u00b7 Brightwave Sensors (below card)",
+      "name": "SAMPLE · Brightwave Sensors (below card)",
       "placement": "banner",
       "design": "image",
       "on": true,
@@ -133,5 +133,6 @@
       "regions": [],
       "color": "#2c1a5c"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-02T00:27:57.827Z"
 }

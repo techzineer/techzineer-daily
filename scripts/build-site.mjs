@@ -106,7 +106,7 @@ ${extra}
  <nav class="mmenu" id="mmenu" aria-label="Main" hidden>
   <a href="${up}./#latest" data-nav="latest">Latest</a><a href="${up}./#watch" data-nav="watch">Watch</a><a href="${up}learn/" data-nav="learn">Learning Hub</a><a href="${up}events/" data-nav="events">Events</a><a href="${up}about/" data-nav="about">About</a><a href="https://www.linkedin.com/in/tech-zineer-6b463b3b5/" rel="noopener" target="_blank">Follow on LinkedIn</a>
  </nav>
- ${TOPICS.length ? `<nav class="tstrip" aria-label="Topics"><a href="${up}./#latest" data-topic="">All topics</a>${TOPICS.map(c => `<a href="${up}./?topic=${esc(slug(c))}#latest" data-topic="${esc(slug(c))}">${esc(c)}</a>`).join("")}</nav>` : ""}
+
 </header>
 <main id="main">`;
 }
@@ -229,7 +229,10 @@ function eventsPage(evs) {
 
 /* ---------- pages ---------- */
 function homePage(items, news, cfg, evs) {
-  const lead = items.find(s => s.id === cfg.breaking?.id && (!cfg.breaking.until || Date.parse(cfg.breaking.until) > Date.now())) || items.find(s => own(s.video)) || items[0];
+  // Top story: breaking news if set; otherwise it rotates every 6 hours through the 4 newest video stories, so the page always looks fresh
+  const pool = items.filter(s => own(s.video)).slice(0, 4);
+  const lead = items.find(s => s.id === cfg.breaking?.id && (!cfg.breaking.until || Date.parse(cfg.breaking.until) > Date.now()))
+    || (pool.length ? pool[Math.floor(Date.now() / 21600000) % pool.length] : items[0]);
   const top = items.filter(s => s !== lead).slice(0, 5);
   const reels = items.filter(s => own(s.video)).slice(0, 12);      // landscape 16:9 reports on the website
   const cats = [...new Set(items.map(s => s.cat))];
@@ -263,8 +266,12 @@ ${lead ? `<section class="brief" aria-labelledby="brief-h">
 </section>` : ""}
 
 ${reels.length ? `<section class="reels" id="watch" aria-labelledby="watch-h">
-  <div class="sh"><h2 id="watch-h">Watch the briefing</h2><p>Each story in under a minute.</p></div>
-  <div class="strip">
+  <div class="sh"><h2 id="watch-h">Watch the briefing</h2>
+    <div class="railnav"><p>Each story in under a minute</p>
+      <button class="rarr" data-rail="-1" aria-label="Previous videos" aria-controls="reelStrip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="rarr" data-rail="1" aria-label="Next videos" aria-controls="reelStrip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div></div>
+  <div class="strip" id="reelStrip">
     ${reels.map(s => `<figure class="reel" data-region="${esc(s.region || "global")}" style="--a:${tintOf(s)[0]}">
       <button class="rplay" data-src="${esc(own(s.video))}" data-poster="${esc(own(s.poster))}" aria-label="Play: ${esc(s.title)}">
         ${own(s.poster) ? `<img src="${esc(own(s.poster))}" alt="" loading="lazy" width="1280" height="720">` : art(s)}<span class="playbtn">${ICON_PLAY}</span>${s.videoDur ? `<span class="dur">${Math.floor(s.videoDur / 60)}:${String(Math.round(s.videoDur % 60)).padStart(2, "0")}</span>` : ""}</button>
@@ -284,10 +291,12 @@ ${evs && upcoming(evs).length ? `<section class="evband" aria-labelledby="ev-h">
 </section>` : ""}
 
 <section class="latest" id="latest" aria-labelledby="latest-h">
-  <div class="sh"><h2 id="latest-h">Latest</h2>
-    <div class="filters">
-    </div>
-  </div>
+  <div class="sh"><h2 id="latest-h">Latest</h2><p class="lcount" id="lcount" aria-live="polite">${Math.min(60, items.length)} stories</p></div>
+  ${(() => { const list = items.slice(0, 60), n = {}; for (const s of list) n[slug(s.cat)] = (n[slug(s.cat)] || 0) + 1;
+    const cats = [...new Set(list.map(s => s.cat))].filter(c => !/^events?$/i.test(c)).sort((x, y) => n[slug(y)] - n[slug(x)]);
+    return cats.length > 1 ? `<nav class="topicbar" aria-label="Show news by topic"><div class="tbin">
+      <button data-f="cat" data-v="" class="on" aria-pressed="true">All topics<span>${list.length}</span></button>
+      ${cats.map(c => `<button data-f="cat" data-v="${esc(slug(c))}" aria-pressed="false">${esc(c)}<span>${n[slug(c)]}</span></button>`).join("")}</div></nav>` : ""; })()}
   <div class="grid">${items.slice(0, 60).map(s => card(s)).join("")}</div>
   <p class="none" hidden>No stories in this topic yet.</p>
 </section>

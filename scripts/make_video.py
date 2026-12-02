@@ -683,6 +683,8 @@ def render(story, all_titles, out_dir, date_text=None, audio_src=None):
     os.replace(os.path.join(out_dir, f".{sid}.tmp.mp4"), os.path.join(out_dir, f"{sid}.mp4"))
     return round(dur, 1)
 
+VIDEO_STYLE = 2
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--news", required=True); ap.add_argument("--out", required=True)
@@ -698,13 +700,14 @@ def main():
     if a.missing:   # no video yet, or its video was made before the company's brand colour was known/changed
         keep = {x["id"] for x in items[:int(os.environ.get("KEEP_VIDEOS", "30"))]}   # only the newest stories keep videos on the site
         todo = [x for x in todo if x["id"] in keep]
-        todo = [x for x in todo if not x.get("video")] + [x for x in todo if x.get("video") and x.get("videoTint") and x["videoTint"] != brand_tint(x.get("co"))[0]]
+        # VIDEO_STYLE goes up when the look changes (2 = "TechZineer" without "Daily"), so older videos get redone too
+        todo = [x for x in todo if not x.get("video")] + [x for x in todo if x.get("video") and ((x.get("videoTint") and x["videoTint"] != brand_tint(x.get("co"))[0]) or x.get("videoStyle", 1) < VIDEO_STYLE)]
     todo = todo[:a.max]
     rel = os.path.relpath(a.out, os.path.dirname(os.path.abspath(a.news)))
     for s in todo:
         src = os.path.join(a.reuse_audio, s["id"] + ".mp4") if a.reuse_audio else None
         d = render(s, titles, a.out, audio_src=src)
-        s["video"] = f"{rel}/{s['id']}.mp4"; s["poster"] = f"{rel}/{s['id']}.jpg"; s["thumb"] = f"{rel}/{s['id']}-thumb.jpg"; s["videoDur"] = d; s["videoTint"] = brand_tint(s.get("co"))[0]
+        s["video"] = f"{rel}/{s['id']}.mp4"; s["poster"] = f"{rel}/{s['id']}.jpg"; s["thumb"] = f"{rel}/{s['id']}-thumb.jpg"; s["videoDur"] = d; s["videoTint"] = brand_tint(s.get("co"))[0]; s["videoStyle"] = VIDEO_STYLE
         print(f"video  {d:>5}s  {s['id']}", flush=True)
         import gc; gc.collect()
         if a.update_json:

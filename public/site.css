@@ -276,3 +276,40 @@ html,body{overflow-x:clip}
 @media (prefers-color-scheme:dark){.why summary{color:var(--caution)}}
 /* phone held sideways: keep the sticky header short */
 @media (max-height:500px) and (orientation:landscape){.hutil{display:none}.hbar{padding:8px 18px}.tstrip{padding:6px 18px 7px}.hdr .mark{font-size:18px}}
+
+/* ---------- panels stand off the background: outline + layered shadow (cards, top story, lists) ---------- */
+:root{--edge:rgba(30,38,44,.13);--lift:0 1px 2px rgba(20,28,34,.06),0 10px 24px -14px rgba(20,28,34,.38)}
+@media (prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.09);--lift:0 1px 2px rgba(0,0,0,.4),0 12px 26px -14px rgba(0,0,0,.7)}}
+.card,.monitor,.top,.evcard,.lcard,.ev{border:1px solid var(--edge);box-shadow:var(--lift)}
+.card,.monitor,.lcard{border-top:4px solid var(--a,var(--caution))}
+.card,.evcard,.lcard{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover,.evcard:hover,.lcard:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(20,28,34,.08),0 18px 34px -16px rgba(20,28,34,.45)}
+@media (prefers-color-scheme:light){.card,.monitor,.top,.evcard,.lcard{background:#fbfcfa}}
+
+/* ---------- Watch the briefing: arrows, no scrollbar, even rows ---------- */
+.railnav{display:flex;align-items:center;gap:8px}.railnav p{color:var(--steel);font-size:14px;margin-right:6px}
+.rarr{width:42px;height:42px;border-radius:50%;border:1px solid var(--edge);background:var(--door);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:var(--lift);transition:background-color .2s,transform .15s,opacity .2s}
+.rarr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.rarr:hover:not(:disabled){background:var(--ink);color:var(--door);transform:scale(1.05)}
+.rarr:disabled{opacity:.35;cursor:default;box-shadow:none}
+.railnav.noscroll .rarr{display:none}
+.strip{scrollbar-width:none;grid-auto-columns:minmax(280px,calc((100% - 42px) / 4));gap:14px;padding:6px 4px 10px;scroll-padding:0 4px}
+.strip::-webkit-scrollbar{display:none}
+.reel figcaption{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em;font-size:15.5px}
+.reel figcaption a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1100px){.strip{grid-auto-columns:minmax(260px,calc((100% - 28px) / 3))}}
+@media (max-width:760px){.railnav p{display:none}.rarr{width:38px;height:38px}.strip{grid-auto-columns:78%}}
+@media (hover:none){.rarr{display:none}}
+
+/* ---------- Latest: topic bar right above the news, pinned under the header while you scroll ---------- */
+.lcount{color:var(--steel);font-size:14.5px}
+.topicbar{position:sticky;top:var(--hdr-h,0px);z-index:12;margin:0 -24px 16px;padding:10px 24px;background:color-mix(in srgb,var(--encl) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+.tbin{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.tbin::-webkit-scrollbar{display:none}
+.topicbar button{flex:none;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--edge);background:var(--door);color:var(--ink2);font:inherit;font-weight:600;font-size:14.5px;cursor:pointer;box-shadow:0 1px 2px rgba(20,28,34,.06);transition:background-color .2s,color .2s,transform .15s}
+.topicbar button span{font-size:12px;font-weight:700;min-width:22px;padding:1px 7px;border-radius:999px;background:var(--soft);color:var(--steel);text-align:center}
+.topicbar button:hover{transform:translateY(-1px);color:var(--ink)}
+.topicbar button.on{background:var(--ink);color:var(--door);border-color:var(--ink)}
+.topicbar button.on span{background:var(--caution);color:#1e262c}
+@media (max-width:640px){.topicbar{margin:0 -14px 14px;padding:8px 14px}.topicbar button{font-size:14px;padding:7px 12px}}
+#latest{scroll-margin-top:calc(var(--hdr-h,110px) + 6px)}

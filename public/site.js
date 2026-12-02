@@ -57,17 +57,34 @@
   document.addEventListener("click", e => {
     const bb = e.target.closest("#burgerBtn"), mm = document.getElementById("mmenu");
     if (bb && mm) { mm.hidden = !mm.hidden; bb.setAttribute("aria-expanded", String(!mm.hidden)); return; }
-    const tp = e.target.closest(".tstrip [data-topic]");
-    if (tp && document.querySelector("[data-cat]")) {          // on the home page: filter in place instead of reloading
-      e.preventDefault(); state.cat = tp.dataset.topic; apply();
-      document.getElementById("latest")?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
   });
-  const onHome = !!document.querySelector("[data-cat]");   // topics filter the news, so only highlight one on the home page
-  const markTopics = () => document.querySelectorAll(".tstrip [data-topic]").forEach(a => a.classList.toggle("on", onHome && a.dataset.topic === (state.cat || "")));
   try { const t = new URLSearchParams(location.search).get("topic"); if (t && /^[a-z0-9-]{1,40}$/.test(t)) state.cat = t; } catch (e) {}
-  apply(); markTopics();
-  document.addEventListener("click", () => setTimeout(markTopics, 0));
+  apply();
+
+  // Latest: the topic bar stays under the header; picking a topic shows only those stories and says how many
+  const hdr = document.querySelector(".hdr");
+  const setHdrH = () => document.documentElement.style.setProperty("--hdr-h", (hdr ? hdr.offsetHeight : 0) + "px");
+  setHdrH(); addEventListener("resize", setHdrH);
+  const lcount = document.getElementById("lcount");
+  const countLatest = () => { if (!lcount) return; const n = [...document.querySelectorAll("#latest .card")].filter(c => !c.hidden).length;
+    const b = document.querySelector(`.topicbar [data-v="${CSS.escape(state.cat || "")}"]`);
+    lcount.textContent = state.cat && b ? `${n} ${n === 1 ? "story" : "stories"} in ${b.firstChild.textContent.trim()}` : `${n} stories`; };
+  countLatest();
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".topicbar [data-f]"); if (!b) return;
+    setTimeout(() => { countLatest(); const L = document.getElementById("latest"); if (L && L.getBoundingClientRect().top < 0) L.scrollIntoView({ behavior: "smooth", block: "start" });
+      b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" }); }, 0);
+  });
+
+  // Watch the briefing: ‹ › arrows move the row; they fade out at either end
+  const rail = document.getElementById("reelStrip");
+  if (rail) {
+    const btns = document.querySelectorAll("[data-rail]");
+    const upd = () => { const max = rail.scrollWidth - rail.clientWidth - 2; btns.forEach(b => { b.disabled = +b.dataset.rail < 0 ? rail.scrollLeft <= 2 : rail.scrollLeft >= max; });
+      document.querySelector(".railnav")?.classList.toggle("noscroll", rail.scrollWidth <= rail.clientWidth + 2); };
+    btns.forEach(b => b.addEventListener("click", () => rail.scrollBy({ left: +b.dataset.rail * Math.max(280, rail.clientWidth * 0.9), behavior: "smooth" })));
+    rail.addEventListener("scroll", () => requestAnimationFrame(upd), { passive: true }); addEventListener("resize", upd); upd();
+  }
 
   // cookie-free view counting, only if set up in the Control room
   fetch((document.querySelector('link[rel="stylesheet"]').getAttribute("href") || "").replace("site.css", "config.json"), { cache: "no-cache" })

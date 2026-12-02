@@ -15,12 +15,13 @@
       "image": null,
       "addedAt": "2026-12-02T03:15:13.155Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-02T03:14:41.547Z",
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "decidedAt": "2026-12-02T05:18:11.761Z"
     },
     {
       "id": "sugs-lloyd-introduces-smart-integrated-fault-passage-indicator-for-pow",
@@ -37,12 +38,13 @@
       "image": null,
       "addedAt": "2026-12-02T03:15:17.465Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-02T03:14:41.547Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T05:18:11.761Z"
     },
     {
       "id": "global-energy-alliance-supports-belize-battery-storage-project-with-te",
@@ -60,12 +62,13 @@
       "image": null,
       "addedAt": "2026-12-02T03:15:54.014Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-02T03:14:41.547Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T05:18:11.761Z"
     },
     {
       "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
@@ -83,12 +86,13 @@
       "image": null,
       "addedAt": "2026-12-02T03:16:04.648Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-02T03:14:41.547Z",
       "tint": [
         "#007a33",
         "#00210e"
-      ]
+      ],
+      "decidedAt": "2026-12-02T05:18:11.761Z"
     },
     {
       "id": "ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj",
@@ -106,12 +110,13 @@
       "image": null,
       "addedAt": "2026-12-02T03:16:12.736Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-02T03:14:41.547Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T05:18:11.761Z"
     },
     {
       "id": "eighteen-billion-dollar-data-center-development-progresses-in-angelina",
@@ -129,12 +134,13 @@
       "image": null,
       "addedAt": "2026-12-02T03:16:17.818Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-02T03:14:41.547Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-02T05:18:11.761Z"
     }
   ],
   "decided": [

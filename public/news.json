@@ -158,7 +158,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj.mp4",
+      "poster": "videos/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj.jpg",
+      "thumb": "videos/ontario-backs-indigenous-investment-in-waasigan-transmission-line-proj-thumb.jpg",
+      "videoDur": 35.2,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "duke-energy-indiana-outlines-three-year-grid-reliability-and-strengthe",
@@ -336,7 +342,13 @@
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "video": "videos/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi.mp4",
+      "poster": "videos/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi.jpg",
+      "thumb": "videos/abb-invests-in-octaipipe-to-improve-data-center-cooling-efficiency-usi-thumb.jpg",
+      "videoDur": 27.3,
+      "videoTint": "#ff2a2a",
+      "videoStyle": 2
     },
     {
       "id": "edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric",
@@ -564,7 +576,11 @@
         "#0b4f1f"
       ],
       "videoTint": "#3dcd58",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "video": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.mp4",
+      "poster": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.jpg",
+      "thumb": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-thumb.jpg",
+      "videoDur": 36.0
     },
     {
       "id": "siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint",
@@ -585,7 +601,11 @@
         "#003c40"
       ],
       "videoTint": "#00a0a0",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "video": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.mp4",
+      "poster": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.jpg",
+      "thumb": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint-thumb.jpg",
+      "videoDur": 35.9
     },
     {
       "id": "ze-energy-selects-catl-batteries-for-large-italian-storage-project",
@@ -607,7 +627,11 @@
         "#00172d"
       ],
       "videoTint": "#0054a6",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "video": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.mp4",
+      "poster": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.jpg",
+      "thumb": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project-thumb.jpg",
+      "videoDur": 37.5
     },
     {
       "id": "cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en",
@@ -629,7 +653,11 @@
         "#001429"
       ],
       "videoTint": "#004a99",
-      "videoStyle": 2
+      "videoStyle": 2,
+      "video": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.mp4",
+      "poster": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.jpg",
+      "thumb": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en-thumb.jpg",
+      "videoDur": 38.1
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security",
@@ -648,7 +676,13 @@
       "tint": [
         "#000000",
         "#000000"
-      ]
+      ],
+      "video": "videos/waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security.mp4",
+      "poster": "videos/waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security.jpg",
+      "thumb": "videos/waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security-thumb.jpg",
+      "videoDur": 34.8,
+      "videoTint": "#000000",
+      "videoStyle": 2
     },
     {
       "id": "arduino-releases-new-nano-board-designed-for-industrial-automation-app",
@@ -667,7 +701,13 @@
       "tint": [
         "#00979d",
         "#00292a"
-      ]
+      ],
+      "video": "videos/arduino-releases-new-nano-board-designed-for-industrial-automation-app.mp4",
+      "poster": "videos/arduino-releases-new-nano-board-designed-for-industrial-automation-app.jpg",
+      "thumb": "videos/arduino-releases-new-nano-board-designed-for-industrial-automation-app-thumb.jpg",
+      "videoDur": 35.2,
+      "videoTint": "#00979d",
+      "videoStyle": 2
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i",
@@ -686,7 +726,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i.mp4",
+      "poster": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i.jpg",
+      "thumb": "videos/waterfall-cloudcomputing-and-msf-partner-to-secure-european-critical-i-thumb.jpg",
+      "videoDur": 37.0,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40",
@@ -706,7 +752,13 @@
       "tint": [
         "#00a3e0",
         "#002c3c"
-      ]
+      ],
+      "video": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40.mp4",
+      "poster": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40.jpg",
+      "thumb": "videos/fluence-retrofit-increases-glenrowan-solar-farm-storage-capacity-to-40-thumb.jpg",
+      "videoDur": 40.0,
+      "videoTint": "#00a3e0",
+      "videoStyle": 2
     },
     {
       "id": "cip-obtains-990-million-debt-for-mexican-solar-and-storage-project",
@@ -726,7 +778,13 @@
       "tint": [
         "#005596",
         "#001729"
-      ]
+      ],
+      "video": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project.mp4",
+      "poster": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project.jpg",
+      "thumb": "videos/cip-obtains-990-million-debt-for-mexican-solar-and-storage-project-thumb.jpg",
+      "videoDur": 37.0,
+      "videoTint": "#005596",
+      "videoStyle": 2
     },
     {
       "id": "mexico-set-to-become-home-to-massive-solar-and-battery-storage-hub",

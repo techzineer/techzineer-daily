@@ -641,3 +641,4 @@ html[data-theme="dark"] .adwarn{color:#ffc94a}
 .adregions label{white-space:nowrap}
 .morepanel a.morelink{display:flex;align-items:center;padding:10px 12px;border-radius:9px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
 .morepanel a.morelink:hover{background:var(--soft)}
+.adphone .pv-imgonly{background:var(--adc)}.adphone .pv-imgonly .adtag{top:auto;left:auto;bottom:9px;right:9px}

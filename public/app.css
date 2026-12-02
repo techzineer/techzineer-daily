@@ -456,3 +456,6 @@ body.theater .adbanner{display:none}
   .slide:not(.brief):not(.end):not(.msg):not(.adslide) .card .foot{grid-column:2;grid-row:3}
   .adslide .card,.brief .card{max-width:860px}
 }
+/* uploaded full-card designs: fill side gaps with the ad's colour; "Sponsored" in the bottom-right so it never covers the advertiser's logo */
+.adimgonly .adfill{background:var(--adc)}
+.adimgonly .adtag{top:auto;left:auto;bottom:12px;right:12px}

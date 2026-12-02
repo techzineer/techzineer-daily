@@ -125,7 +125,13 @@
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "video": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.mp4",
+      "poster": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu.jpg",
+      "thumb": "videos/abb-launches-world-s-first-motor-with-integrated-intelligence-for-indu-thumb.jpg",
+      "videoDur": 34.5,
+      "videoTint": "#ff2a2a",
+      "videoStyle": 2
     },
     {
       "id": "proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip",
@@ -144,7 +150,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.mp4",
+      "poster": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip.jpg",
+      "thumb": "videos/proception-introduces-pro-1-research-robot-for-advanced-bimanual-manip-thumb.jpg",
+      "videoDur": 29.1,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "electrify-america-to-deploy-800-kw-charging-stations-by-2027",
@@ -164,7 +176,13 @@
       "tint": [
         "#00ff00",
         "#004500"
-      ]
+      ],
+      "video": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.mp4",
+      "poster": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027.jpg",
+      "thumb": "videos/electrify-america-to-deploy-800-kw-charging-stations-by-2027-thumb.jpg",
+      "videoDur": 27.5,
+      "videoTint": "#00ff00",
+      "videoStyle": 2
     },
     {
       "id": "edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric",
@@ -184,7 +202,13 @@
       "tint": [
         "#0072bc",
         "#001f33"
-      ]
+      ],
+      "video": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.mp4",
+      "poster": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric.jpg",
+      "thumb": "videos/edf-secures-financing-for-77-mw-battery-storage-project-in-south-afric-thumb.jpg",
+      "videoDur": 33.9,
+      "videoTint": "#0072bc",
+      "videoStyle": 2
     },
     {
       "id": "delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr",
@@ -204,7 +228,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.mp4",
+      "poster": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr.jpg",
+      "thumb": "videos/delafield-energy-secures-50-million-equity-for-us-solar-and-storage-pr-thumb.jpg",
+      "videoDur": 34.1,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "ec-m-tech-talk-covers-article-690-solar-pv-systems",
@@ -224,7 +254,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.mp4",
+      "poster": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems.jpg",
+      "thumb": "videos/ec-m-tech-talk-covers-article-690-solar-pv-systems-thumb.jpg",
+      "videoDur": 36.8,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "dte-energy-finishes-significant-power-grid-improvements-in-port-huron",
@@ -244,7 +280,13 @@
       "tint": [
         "#005a8b",
         "#001826"
-      ]
+      ],
+      "video": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron.mp4",
+      "poster": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron.jpg",
+      "thumb": "videos/dte-energy-finishes-significant-power-grid-improvements-in-port-huron-thumb.jpg",
+      "videoDur": 26.5,
+      "videoTint": "#005a8b",
+      "videoStyle": 2
     },
     {
       "id": "consumers-energy-announces-10-billion-five-year-grid-reliability-upgra",
@@ -264,7 +306,13 @@
       "tint": [
         "#005a8b",
         "#001826"
-      ]
+      ],
+      "video": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra.mp4",
+      "poster": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra.jpg",
+      "thumb": "videos/consumers-energy-announces-10-billion-five-year-grid-reliability-upgra-thumb.jpg",
+      "videoDur": 34.5,
+      "videoTint": "#005a8b",
+      "videoStyle": 2
     },
     {
       "id": "ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-",
@@ -284,7 +332,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-.mp4",
+      "poster": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in-.jpg",
+      "thumb": "videos/ampeak-completes-energisation-of-uskmouth-battery-storage-facility-in--thumb.jpg",
+      "videoDur": 25.3,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "nec-standards-for-outdoor-branch-circuits-and-feeders",
@@ -304,7 +358,13 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders.mp4",
+      "poster": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders.jpg",
+      "thumb": "videos/nec-standards-for-outdoor-branch-circuits-and-feeders-thumb.jpg",
+      "videoDur": 34.4,
+      "videoTint": "#0057a6",
+      "videoStyle": 2
     },
     {
       "id": "grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so",
@@ -323,7 +383,13 @@
       "tint": [
         "#8cc63f",
         "#263511"
-      ]
+      ],
+      "video": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so.mp4",
+      "poster": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so.jpg",
+      "thumb": "videos/grenergy-and-copenhagen-infrastructure-partners-develop-large-scale-so-thumb.jpg",
+      "videoDur": 38.6,
+      "videoTint": "#8cc63f",
+      "videoStyle": 2
     },
     {
       "id": "schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se",
@@ -342,7 +408,13 @@
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "video": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.mp4",
+      "poster": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se.jpg",
+      "thumb": "videos/schneider-electric-and-veolia-partner-on-data-center-liquid-cooling-se-thumb.jpg",
+      "videoDur": 35.6,
+      "videoTint": "#3dcd58",
+      "videoStyle": 2
     },
     {
       "id": "siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint",
@@ -361,7 +433,13 @@
       "tint": [
         "#00a0a0",
         "#003c40"
-      ]
+      ],
+      "video": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.mp4",
+      "poster": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint.jpg",
+      "thumb": "videos/siemens-nvidia-and-stulz-partner-on-100mw-ai-data-center-blueprint-thumb.jpg",
+      "videoDur": 36.2,
+      "videoTint": "#00a0a0",
+      "videoStyle": 2
     },
     {
       "id": "ze-energy-selects-catl-batteries-for-large-italian-storage-project",
@@ -381,7 +459,13 @@
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "video": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.mp4",
+      "poster": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project.jpg",
+      "thumb": "videos/ze-energy-selects-catl-batteries-for-large-italian-storage-project-thumb.jpg",
+      "videoDur": 36.7,
+      "videoTint": "#0054a6",
+      "videoStyle": 2
     },
     {
       "id": "cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en",
@@ -401,7 +485,13 @@
       "tint": [
         "#004a99",
         "#001429"
-      ]
+      ],
+      "video": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.mp4",
+      "poster": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en.jpg",
+      "thumb": "videos/cyberattack-disrupts-wyoming-uranium-mining-operations-at-peninsula-en-thumb.jpg",
+      "videoDur": 39.1,
+      "videoTint": "#004a99",
+      "videoStyle": 2
     },
     {
       "id": "waterfall-cloudcomputing-and-msf-form-partnership-for-ot-security",

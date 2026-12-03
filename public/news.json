@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:29:14.196Z",
+  "updatedAt": "2026-12-03T17:10:00.321Z",
   "items": [
     {
       "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
@@ -103,12 +103,12 @@
         "#0057a6",
         "#00172c"
       ],
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
       "video": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te.mp4",
       "poster": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te.jpg",
       "thumb": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-thumb.jpg",
-      "videoDur": 37.6,
-      "videoTint": "#0057a6",
-      "videoStyle": 2,
+      "videoDur": 36.2,
       "vvideo": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-vertical.mp4",
       "vposter": "videos/global-energy-alliance-supports-belize-battery-storage-project-with-te-vertical.jpg"
     },

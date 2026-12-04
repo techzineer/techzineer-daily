@@ -63,7 +63,7 @@ jobs:
 
       - name: Cache the free AI voice models
         if: ${{ !inputs.publish_only || inputs.remake_videos }}
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             tts

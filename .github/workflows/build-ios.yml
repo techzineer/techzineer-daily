@@ -55,7 +55,7 @@ jobs:
           zip -qry "$GITHUB_WORKSPACE/TechZineerDaily.ipa" Payload
           ls -lh "$GITHUB_WORKSPACE/TechZineerDaily.ipa"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: TechZineerDaily-iPhone-app
           path: TechZineerDaily.ipa

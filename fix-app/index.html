@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechZineer Fix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool for engineers on the plant floor: fast, plain, trustworthy
+   IDEA a drive keypad / HMI alarm panel crossed with a maintenance work order
+   PICTURE the live fault card, styled like an alarm display, beside the AI technician chat
+   COLOUR white ground, machine-black ink, safety yellow #ffc400 as the main field, signal red for trips, run green
+   TYPE Barlow Semi Condensed (DIN-style signage) + Barlow
+   LAYOUT laptop: fault panel left, AI chat right; phone: title, fault card, chat, bottom tab bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1113);--ink:light-dark(#111315,#eef0f2);--mute:light-dark(#5b6168,#9aa1a9);--line:light-dark(#dfe2e6,#2a2e33);--panel:light-dark(#f4f5f6,#181b1f);--yel:#ffc400;--yelink:#151515;--red:light-dark(#d4261c,#ff5a4f);--grn:light-dark(#11804a,#3ccf86);--scr:light-dark(#151a1e,#06090b);--scrink:#e9f3ea}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{background:var(--yel);color:var(--yelink);padding:14px max(4vw,16px) 0;position:relative}
+.top::after{content:"";display:block;height:8px;margin:12px calc(-1*max(4vw,16px)) 0;background:repeating-linear-gradient(-45deg,#151515 0 12px,var(--yel) 12px 24px)}
+.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+.brand svg{flex:none}
+.brand h1{font-size:clamp(26px,4vw,36px);font-weight:800}
+.brand p{margin:0;font-weight:500;flex:1 1 260px}
+.tabs{display:flex;gap:4px;max-width:1240px;margin:12px auto 0}
+.tab{border:0;background:transparent;padding:10px 16px;min-height:44px;font-family:"Barlow Semi Condensed";font-weight:700;font-size:18px;color:var(--yelink);border-radius:8px 8px 0 0;cursor:pointer}
+.tab[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 96px}
+.view{display:none}.view.on{display:block}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1 1 140px}
+select,input[type=text],input[type=search],input[type=number],textarea{width:100%;font-size:16px;padding:10px 12px;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.btn{border:0;border-radius:8px;min-height:44px;padding:10px 16px;font-weight:600;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.y{background:var(--yel);color:var(--yelink)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+.hmi{background:var(--scr);color:var(--scrink);border-radius:12px;padding:18px;margin-top:16px;border:6px solid light-dark(#2b3036,#1d2126);box-shadow:inset 0 0 0 1px #000}
+.hmi .st{display:flex;align-items:center;gap:10px;font-family:"Barlow Semi Condensed";font-weight:700;font-size:15px}
+.dot{width:12px;height:12px;border-radius:50%;background:#ff4b3e;box-shadow:0 0 10px #ff4b3e;flex:none}
+@media (prefers-reduced-motion:no-preference){.dot{animation:blink 1.2s steps(2) infinite}}
+@keyframes blink{50%{opacity:.25}}
+.code{font-family:"Barlow Semi Condensed";font-weight:800;font-size:clamp(40px,7vw,64px);line-height:1;margin:8px 0 2px;color:#ffd84a;white-space:nowrap}
+.fname{font-size:20px;font-weight:600}
+.dev{color:#9fb0a8;font-size:14px}
+.hmi h3{font-size:16px;margin:16px 0 6px;color:#ffd84a}
+.hmi ol,.hmi ul{margin:0;padding-left:22px}
+.hmi li{margin:3px 0}
+.safe{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:10px 12px;border-radius:8px;background:#ffc40022;border:1px solid #ffc40066;font-size:14px}
+.empty{color:var(--mute);padding:14px 0}
+.chat{display:flex;flex-direction:column;height:min(72vh,720px);min-height:460px}
+.msgs{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:4px 2px 12px}
+.m{max-width:92%;padding:10px 14px;border-radius:12px;overflow-wrap:anywhere}
+.m.u{align-self:flex-end;background:var(--ink);color:var(--bg);border-bottom-right-radius:4px}
+.m.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}
+.m.a p{margin:0 0 8px}.m.a p:last-child{margin:0}
+.m.a ul,.m.a ol{margin:4px 0 8px;padding-left:20px}
+.m img{max-width:180px;border-radius:8px;display:block;margin-bottom:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
+.chip{border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;font-size:14px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--yel);color:var(--yelink);border-color:var(--yel)}
+.composer{display:flex;gap:8px;align-items:flex-end;border-top:1px solid var(--line);padding-top:12px}
+.composer textarea{resize:none;min-height:48px;max-height:140px}
+.att{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;background:var(--bg)}
+.att input{display:none}
+.pv{font-size:13px;color:var(--mute);margin-top:6px;display:flex;gap:8px;align-items:center}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin-bottom:20px}
+.kpi{border-left:6px solid var(--yel);padding:6px 14px}
+.kpi b{display:block;font-family:"Barlow Semi Condensed";font-size:clamp(30px,5vw,44px);line-height:1;white-space:nowrap}
+.kpi span{color:var(--mute);font-size:14px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 6px;font-size:14px}
+td{border-bottom:1px solid var(--line);padding:10px 6px;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:1px 8px;border-radius:6px;background:var(--scr);color:#ffd84a;font-family:"Barlow Semi Condensed";font-weight:700;white-space:nowrap}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:14px}
+.li{text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:12px 14px;cursor:pointer}
+.li:hover{border-color:var(--ink)}
+.li b{font-family:"Barlow Semi Condensed";font-size:22px;display:block}
+.li span{color:var(--mute);font-size:14px}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+.wide{grid-column:1/-1}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 14px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.chat{height:auto;min-height:0}.msgs{max-height:60vh;min-height:220px}}
+@media(max-width:600px){
+ .tabs{position:fixed;bottom:0;left:0;right:0;margin:0;background:var(--bg);border-top:1px solid var(--line);z-index:5;padding:4px 6px calc(4px + env(safe-area-inset-bottom,0px))}
+ .tab{flex:1;border-radius:8px;color:var(--ink);font-size:16px;padding:8px 4px}
+ .tab[aria-selected=true]{background:var(--yel);color:var(--yelink)}
+ .top::after{margin-top:12px}
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand">
+  <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#151515"/><path d="M27.5 9.5a8 8 0 0 0-9.7 10.1L9.6 27.8a3 3 0 0 0 4.2 4.2l8.2-8.2a8 8 0 0 0 10.1-9.7l-4.6 4.6-3.8-.6-.6-3.8z" fill="#ffc400"/></svg>
+  <h1>TechZineer Fix</h1>
+  <p>Find the fault, fix it faster. Your AI maintenance technician for drives and PLCs from any maker.</p>
+ </div>
+ <nav class="tabs" role="tablist">
+  <button class="tab" role="tab" data-v="diag" aria-selected="true">Diagnose</button>
+  <button class="tab" role="tab" data-v="lib" aria-selected="false">Fault library</button>
+  <button class="tab" role="tab" data-v="log" aria-selected="false">Breakdown log</button>
+ </nav>
+</header>
+
+<main>
+ <section class="view on" id="v-diag">
+  <div class="grid">
+   <div>
+    <div class="card">
+     <div class="row">
+      <div><label for="mk">Maker and device</label><select id="mk"></select></div>
+      <div><label for="cd">Fault or alarm code</label><input type="search" id="cd" placeholder="e.g. F30001" autocomplete="off"></div>
+     </div>
+     <div class="hmi" id="res" aria-live="polite"></div>
+    </div>
+    <p class="note">Starter fault data for this demo is summarised from common drive and PLC faults. Always confirm against the maker's manual for your exact model and firmware.</p>
+   </div>
+
+   <div class="card chat">
+    <h2>AI technician</h2>
+    <p class="sub" id="ctx">Describe the symptom, or ask about the fault on the left. Attach a photo of the alarm screen or nameplate.</p>
+    <div class="chips" id="quick"></div>
+    <div class="msgs" id="msgs"></div>
+    <div id="pv" class="pv" hidden></div>
+    <form class="composer" id="cf">
+     <label class="att" title="Attach photo" aria-label="Attach photo"><input type="file" id="img" accept="image/png,image/jpeg,image/webp,image/gif"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="4"/></svg></label>
+     <textarea id="q" rows="1" placeholder="e.g. Conveyor drive trips on start, only when loaded"></textarea>
+     <button class="btn y" id="send" type="submit">Ask</button>
+    </form>
+    <p class="note" id="aiState">Answers can be wrong. Isolate and lock out before you touch anything.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="view" id="v-lib">
+  <h2>Fault library</h2>
+  <p class="sub">Search across makers by code or words, like "overvoltage" or "comm loss".</p>
+  <input type="search" id="ls" placeholder="Search codes and descriptions" aria-label="Search fault library">
+  <div class="chips" id="lf"></div>
+  <div class="lib" id="ll"></div>
+ </section>
+
+ <section class="view" id="v-log">
+  <h2>Breakdown log</h2>
+  <p class="sub">Every fix you log becomes your plant's memory. The AI technician checks it before it answers.</p>
+  <div class="kpis" id="kpis"></div>
+  <details class="card" id="addw">
+   <summary class="btn y" style="display:inline-flex;list-style:none">Log a breakdown</summary>
+   <form id="lfm" class="formgrid">
+    <div><label for="f-m">Machine / asset</label><input type="text" id="f-m" required placeholder="Filler line 1, main pump"></div>
+    <div><label for="f-d">Device</label><input type="text" id="f-d" placeholder="PowerFlex 525"></div>
+    <div><label for="f-c">Fault code</label><input type="text" id="f-c" placeholder="F005"></div>
+    <div><label for="f-t">Downtime (min)</label><input type="number" id="f-t" min="1" required value="30"></div>
+    <div class="wide"><label for="f-r">Root cause and fix</label><textarea id="f-r" rows="2" required placeholder="What was wrong and what fixed it"></textarea></div>
+    <div><button class="btn" type="submit">Save entry</button></div>
+   </form>
+  </details>
+  <div class="scroll" style="margin-top:16px"><table class="stack"><thead><tr><th>Date</th><th>Machine</th><th>Device</th><th>Code</th><th>Root cause and fix</th><th style="text-align:right">Down&nbsp;min</th><th></th></tr></thead><tbody id="lt"></tbody></table></div>
+  <p class="note">The first five entries are sample data. New entries stay in this browser only.</p>
+ </section>
+</main>
+
+<script>
+{
+const D=[
+// [make, device, code, name, causes, checks]
+["Siemens","SINAMICS G120","F30001","Power unit: overcurrent",["Short circuit or earth fault in motor cable or motor","Ramp-up time too short for the load","Motor data wrong or motor ID not run","Load jammed or mechanically blocked"],["Isolate, then megger motor and cable with the drive disconnected","Increase ramp-up time (p1120)","Check nameplate data (p0300+) and run motor identification (p1900)","Turn the load by hand to check it is free"]],
+["Siemens","SINAMICS G120","F30002","DC link overvoltage",["Ramp-down time too short","Overhauling or regenerating load","Supply voltage too high","Vdc max controller disabled"],["Increase ramp-down time (p1121)","Enable Vdc max controller (p1240)","Fit or check braking resistor / chopper","Measure supply voltage on all phases"]],
+["Siemens","SINAMICS G120","F30003","DC link undervoltage",["Supply dip or outage","Phase missing","Loose supply terminals","Supply fuse blown"],["Measure supply on all three phases","Check fuses and contactor contacts","Re-torque power terminals (isolated)","Check supply quality for dips"]],
+["Siemens","SINAMICS G120","F30004","Power unit heat sink overtemperature",["Drive fan failed","Ambient or cabinet too hot","Heat sink or filters dirty","Pulse frequency too high for load"],["Check drive and cabinet fans run","Clean heat sink and filter mats","Measure cabinet temperature","Lower pulse frequency (p1800)"]],
+["Siemens","SINAMICS G120","F30005","Power unit overload I2t",["Load above drive rating for too long","Duty cycle too heavy","Wrong motor data"],["Compare actual current (r0027) with rated","Check mechanics for extra friction","Review drive sizing for the duty cycle"]],
+["Siemens","SINAMICS G120","F07801","Motor overcurrent",["Current limit exceeded","Motor data wrong","Ramps too short","Motor blocked or V/f boost too high"],["Check motor data and run motor ID","Lengthen ramps","Check load turns freely","Reduce boost settings"]],
+["Siemens","SINAMICS G120","F07900","Motor blocked",["Mechanical jam","Holding brake not opening","Torque limit set too low","Blocked-motor monitoring set too tight"],["Check brake releases (supply and control)","Free the mechanics","Review torque limits","Review blocked-motor monitoring time"]],
+["Siemens","SINAMICS G120","F07011","Motor overtemperature",["Motor overloaded","Cooling fan blocked or slow at low speed","Temperature sensor or wiring fault","High ambient"],["Clean motor fins and check fan","Measure sensor (PTC/KTY) resistance","Check load current against nameplate","Consider forced cooling for low speed"]],
+["Siemens","SINAMICS G120","F01910","Fieldbus setpoint timeout",["PLC stopped or not sending","PROFINET/PROFIBUS cable or connector fault","Device name or IP mismatch","Bus watchdog too short"],["Check PLC is in RUN","Check bus LEDs and network diagnostics","Verify device name and IP","Reseat or replace connector"]],
+["Siemens","MICROMASTER 440","F0001","Overcurrent",["Motor power does not match drive","Short circuit or earth fault in cable/motor","Ramp-up too short","Motor data wrong"],["Megger motor and cable (drive disconnected)","Increase ramp-up (P1120)","Check motor data parameters","Check mechanics"]],
+["Siemens","MICROMASTER 440","F0002","Overvoltage",["Ramp-down too short","Regenerating load","Supply too high","Vdc controller off"],["Increase ramp-down (P1121)","Enable Vdc max controller (P1240)","Fit braking resistor","Measure supply"]],
+["Siemens","MICROMASTER 440","F0003","Undervoltage",["Supply failure or dip","Shock load beyond limits","Phase loss"],["Measure supply","Check fuses and terminals","Look for large loads starting on same feeder"]],
+["Siemens","MICROMASTER 440","F0004","Inverter overtemperature",["Fan failed","Ambient too high","Pulse frequency too high"],["Check fan","Check cabinet ventilation","Reduce pulse frequency"]],
+["Siemens","MICROMASTER 440","F0011","Motor overtemperature I2t",["Motor overloaded","Motor data or thermal model wrong","Poor cooling"],["Check load current","Check motor thermal parameters","Clean motor"]],
+["Siemens","MICROMASTER 440","F0070","Comms board setpoint fault",["No setpoint from fieldbus within telegram off time","Bus cable or master fault"],["Check bus master and cabling","Check comms board settings"]],
+["Rockwell","PowerFlex 525","F002","Auxiliary input",["External fault input opened (interlock, E-stop chain, thermal switch)"],["Check what is wired to the auxiliary fault input","Trace the interlock chain and find the open contact"]],
+["Rockwell","PowerFlex 525","F003","Power loss",["DC bus dropped below threshold","Supply interrupted or contactor dropped out"],["Measure incoming supply","Check upstream contactor and fuses"]],
+["Rockwell","PowerFlex 525","F004","Undervoltage",["Low supply voltage","Phase loss","Loose connections"],["Measure all phases under load","Check terminals and fuses"]],
+["Rockwell","PowerFlex 525","F005","Overvoltage",["Decel time too short","Regenerating load","High supply voltage"],["Increase decel time","Enable bus regulation or add dynamic braking","Measure supply"]],
+["Rockwell","PowerFlex 525","F007","Motor overload",["Motor drawing above overload setting","Wrong motor nameplate FLA entered","Mechanical binding"],["Check motor FLA parameter against nameplate","Measure running current","Inspect gearbox, bearings and belts"]],
+["Rockwell","PowerFlex 525","F008","Heatsink overtemperature",["Fan blocked or failed","Ambient too high","Dirty heat sink"],["Clean heat sink","Check fan","Check enclosure cooling"]],
+["Rockwell","PowerFlex 525","F012","Hardware overcurrent",["Short circuit at output","Accel too fast","Motor fault"],["Megger motor and cable (drive disconnected)","Increase accel time","Check boost settings"]],
+["Rockwell","PowerFlex 525","F013","Ground fault",["Phase-to-earth fault in cable or motor","Water or contamination in terminal box"],["Megger each phase to earth","Inspect motor terminal box for moisture"]],
+["Rockwell","PowerFlex 525","F063","Software overcurrent",["Current above software limit for set time","Load too heavy or jammed"],["Check load and mechanics","Review current limit settings"]],
+["Rockwell","PowerFlex 525","F081","DSI comm loss",["Keypad or DSI device disconnected","Cable fault"],["Check DSI cable and device","Reseat connector"]],
+["ABB","ACS880 / ACS580","2310","Overcurrent",["Motor or cable short circuit","Acceleration too fast","Wrong motor data","Load jam"],["Megger motor and cable (drive disconnected)","Lengthen acceleration ramp","Check motor nominal values and ID run","Check mechanics"]],
+["ABB","ACS880 / ACS580","2330","Earth leakage",["Earth fault in motor or cable","Long motor cable leakage","Moisture"],["Megger phases to earth","Check cable length and type","Inspect terminal box"]],
+["ABB","ACS880 / ACS580","3130","Input phase loss",["Supply phase missing","Blown input fuse","Loose input terminal"],["Measure input phases","Check fuses","Re-torque terminals (isolated)"]],
+["ABB","ACS880 / ACS580","3210","DC link overvoltage",["Deceleration too fast","Regenerating load","Overvoltage control off"],["Lengthen deceleration ramp","Enable overvoltage control","Add brake chopper and resistor"]],
+["ABB","ACS880 / ACS580","3220","DC link undervoltage",["Supply dip or loss","Undervoltage control off"],["Measure supply","Enable undervoltage control"]],
+["ABB","ACS880 / ACS580","4310","Excess temperature",["Cooling fan failed","Ambient too high","Dirty air path","Overload"],["Check fans","Clean air path","Check cabinet temperature"]],
+["ABB","ACS880 / ACS580","7121","Motor stall",["Mechanical overload or jam","Stall protection set too tight"],["Free the mechanics","Review stall function settings"]],
+["ABB","ACS880 / ACS580","7510","Fieldbus adapter A comms",["Fieldbus master stopped","Adapter or cable fault","Comms settings mismatch"],["Check PLC/master status","Check adapter LEDs and cable","Check fieldbus parameters"]],
+["Danfoss","VLT FC 302","A4","Mains phase loss",["Supply phase missing","Supply unbalance too high"],["Measure supply phases and balance","Check fuses and terminals"]],
+["Danfoss","VLT FC 302","A7","DC overvoltage",["Ramp-down too short","Regenerating load"],["Increase ramp-down time","Enable overvoltage control or fit brake resistor"]],
+["Danfoss","VLT FC 302","A8","DC undervoltage",["Supply dip or loss","Precharge fault"],["Measure supply","Check fuses"]],
+["Danfoss","VLT FC 302","A13","Overcurrent",["Shock load or jam","Ramp too short","Motor data wrong"],["Check mechanics","Increase ramp time","Run automatic motor adaptation (AMA)"]],
+["Danfoss","VLT FC 302","A14","Earth fault",["Phase-to-earth fault in cable or motor"],["Megger motor and cable (drive disconnected)"]],
+["Danfoss","VLT FC 302","A16","Short circuit",["Short circuit in motor or motor cable"],["Isolate and megger, inspect cable and terminal box"]],
+["Danfoss","VLT FC 302","A17","Control word timeout",["No communication from fieldbus master"],["Check PLC and network","Check timeout function settings"]],
+["Danfoss","VLT FC 302","A29","Heat sink temperature",["Fan failed","Ambient high","Dirty heat sink"],["Check fan","Clean heat sink","Check enclosure cooling"]],
+["Rockwell","ControlLogix / CompactLogix","T04:C20","Major fault: array subscript out of range",["Index tag value outside array size","Unvalidated pointer from HMI or calculation"],["Go online, open the fault routine and rung in controller properties","Add limit checks before the indexed instruction","Clear fault and test"]],
+["Rockwell","ControlLogix / CompactLogix","T06:C01","Major fault: task watchdog expired",["Task scan longer than watchdog","Endless loop (JMP/FOR) in logic","Too much logic in a periodic task"],["Check task scan times in task properties","Look for loops that never exit","Raise watchdog or split the task"]],
+["Rockwell","ControlLogix / CompactLogix","T03:C16","I/O fault: required module connection failed",["Module removed or failed","Network cable or switch fault","Module set as major fault on connection loss"],["Check I/O tree for yellow warning icons","Check Ethernet/IP cables and switch","Replace module if failed"]],
+["Siemens","S7-300 / S7-400","OB121","CPU STOP: programming error",["Program error (for example area length error) and OB121 not loaded"],["Read the CPU diagnostic buffer for the block and address","Fix the faulty instruction","Load OB121 if the plant needs it to keep running"]],
+["Siemens","S7-300 / S7-400","OB122","CPU STOP: I/O access error",["Program accesses I/O that is missing or failed and OB122 not loaded"],["Read diagnostic buffer for the address","Check the module and its config","Load OB122 if required"]],
+["Siemens","S7-300 / S7-400","OB86","Rack or distributed I/O failure",["PROFIBUS/PROFINET station lost","Power lost to remote rack","Cable or connector fault"],["Check bus diagnostics for the station","Check remote rack power","Check terminating resistors and connectors"]]
+].map(([make,dev,code,name,causes,checks],i)=>({id:i,make,dev,code,name,causes,checks}));
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s).toUpperCase().replace(/[\s:._-]/g,"");
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+// ---------- tabs ----------
+const show=v=>{document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));store.set("fx-tab",v)};
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>show(t.dataset.v)));
+
+// ---------- diagnose ----------
+const devs=[...new Set(D.map(f=>f.make+" | "+f.dev))];
+$("#mk").innerHTML=devs.map(d=>`<option value="${esc(d)}">${esc(d.replace(" | "," "))}</option>`).join("");
+let cur=null;
+const find=(dev,code)=>{const c=norm(code);if(!c)return null;const pool=D.filter(f=>f.make+" | "+f.dev===dev);return pool.find(f=>norm(f.code)===c)||pool.find(f=>norm(f.code).includes(c))||null};
+const card=f=>`<div class="st"><span class="dot"></span>FAULT ACTIVE</div>
+ <div class="code">${esc(f.code)}</div><div class="fname">${esc(f.name)}</div><div class="dev">${esc(f.make)} ${esc(f.dev)}</div>
+ <h3>Likely causes, most common first</h3><ol>${f.causes.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>
+ <h3>Checks to run</h3><ul>${f.checks.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
+ ${hist(f).length?`<h3>Seen before in your plant</h3><ul>${hist(f).map(e=>`<li>${esc(e.date)}, ${esc(e.machine)}: ${esc(e.fix)}</li>`).join("")}</ul>`:""}
+ <div class="safe"><svg width="20" height="20" viewBox="0 0 24 24" style="flex:none"><path d="M12 2 1 21h22z" fill="#ffc400"/><path d="M12 9v5m0 3v.5" stroke="#151515" stroke-width="2.4" stroke-linecap="round"/></svg><span>Lock out and isolate. Wait for the DC bus to discharge (check the drive label for the time) and prove dead before opening covers.</span></div>`;
+const render=()=>{const f=find($("#mk").value,$("#cd").value);cur=f;
+ $("#res").innerHTML=f?card(f):`<div class="st" style="color:#9fb0a8">READY</div><p class="empty" style="color:#9fb0a8">${$("#cd").value.trim()?"Code not in the starter library for this device. Ask the AI technician, it can still help.":"Enter a fault code to see causes and checks."}</p><p style="color:#9fb0a8;font-size:14px;margin:0">Codes for this device: ${D.filter(x=>x.make+" | "+x.dev===$("#mk").value).map(x=>esc(x.code)).join(", ")}</p>`;
+ $("#ctx").textContent=f?`Context: ${f.make} ${f.dev}, ${f.code} ${f.name}. Ask a follow-up, or describe what you see.`:"Describe the symptom, or ask about a fault code. Attach a photo of the alarm screen or nameplate.";
+ renderQuick();store.set("fx-sel",{mk:$("#mk").value,cd:$("#cd").value})};
+$("#mk").addEventListener("change",render);$("#cd").addEventListener("input",render);
+
+// ---------- breakdown log ----------
+const SAMPLE=[
+{date:"2026-11-03",machine:"Packing line 2, infeed conveyor",dev:"SINAMICS G120",code:"F30001",fix:"Motor cable crushed under guard, phase to earth. Replaced 6 m of cable.",min:95},
+{date:"2026-11-12",machine:"Cooling tower fan 1",dev:"PowerFlex 525",code:"F005",fix:"Fan windmilling on start. Enabled flying start, decel 10 s to 30 s.",min:40},
+{date:"2026-11-19",machine:"Palletiser hoist",dev:"ACS880",code:"7121",fix:"Brake coil open circuit, brake never released. Replaced brake coil.",min:150},
+{date:"2026-11-26",machine:"Packing line 2, infeed conveyor",dev:"SINAMICS G120",code:"F07011",fix:"Motor fins packed with cardboard dust. Cleaned, added to weekly PM.",min:35},
+{date:"2026-12-02",machine:"Filler line 1, main pump",dev:"VLT FC 302",code:"A17",fix:"PROFINET connector loose at drive after vibration. Replaced with angled plug.",min:25}
+];
+let LOG=store.get("fx-log",null)||SAMPLE.slice();
+const hist=f=>LOG.filter(e=>norm(e.code)===norm(f.code));
+const renderLog=()=>{
+ const tot=LOG.reduce((a,e)=>a+(+e.min||0),0),n=LOG.length;
+ const by={};LOG.forEach(e=>{by[e.machine]=(by[e.machine]||0)+1});const top=Object.entries(by).sort((a,b)=>b[1]-a[1])[0];
+ $("#kpis").innerHTML=`<div class="kpi"><b>${n}</b><span>breakdowns logged</span></div><div class="kpi"><b>${n?Math.round(tot/n):0} min</b><span>mean time to repair</span></div><div class="kpi"><b>${(tot/60).toFixed(1)} h</b><span>total downtime</span></div><div class="kpi"><b>${top?top[1]+"×":"-"}</b><span>${top?esc(top[0]):"most frequent asset"}</span></div>`;
+ $("#lt").innerHTML=LOG.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(e=>`<tr><td data-l="Date" class="n">${esc(e.date)}</td><td data-l="Machine">${esc(e.machine)}</td><td data-l="Device">${esc(e.dev)}</td><td data-l="Code"><span class="tag">${esc(e.code||"-")}</span></td><td data-l="Fix">${esc(e.fix)}</td><td data-l="Down min" class="n">${esc(e.min)}</td><td><button class="btn ghost" data-del="${LOG.indexOf(e)}" aria-label="Delete entry" style="min-height:36px;padding:4px 10px">×</button></td></tr>`).join("")||`<tr><td colspan="7" class="empty">No breakdowns logged yet.</td></tr>`;
+};
+$("#lt").addEventListener("click",e=>{const b=e.target.closest("[data-del]");if(!b)return;LOG.splice(+b.dataset.del,1);store.set("fx-log",LOG);renderLog();render()});
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+$("#lfm").addEventListener("submit",e=>{e.preventDefault();LOG.push({date:today(),machine:$("#f-m").value.trim(),dev:$("#f-d").value.trim(),code:$("#f-c").value.trim(),fix:$("#f-r").value.trim(),min:+$("#f-t").value});store.set("fx-log",LOG);e.target.reset();$("#addw").open=false;renderLog();render()});
+
+// ---------- library ----------
+let lfMake="All";
+const makes=["All",...new Set(D.map(f=>f.make))];
+const renderLib=()=>{const q=$("#ls").value.trim().toLowerCase(),qn=norm(q);
+ $("#lf").innerHTML=makes.map(m=>`<button class="chip" aria-pressed="${m===lfMake}" data-m="${esc(m)}">${esc(m)}</button>`).join("");
+ const r=D.filter(f=>(lfMake==="All"||f.make===lfMake)&&(!q||norm(f.code).includes(qn)||(f.name+" "+f.dev+" "+f.causes.join(" ")).toLowerCase().includes(q)));
+ $("#ll").innerHTML=r.map(f=>`<button class="li" data-id="${f.id}"><b>${esc(f.code)}</b>${esc(f.name)}<br><span>${esc(f.make)} ${esc(f.dev)}</span></button>`).join("")||`<p class="empty">Nothing matches. Try a shorter word, or ask the AI technician.</p>`};
+$("#ls").addEventListener("input",renderLib);
+$("#lf").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){lfMake=b.dataset.m;renderLib()}});
+$("#ll").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(!b)return;const f=D[+b.dataset.id];$("#mk").value=f.make+" | "+f.dev;$("#cd").value=f.code;render();show("diag")});
+
+// ---------- AI technician ----------
+let sample=null,busy=false,img=null;const H=[];
+const md=t=>{const L=esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").split(/\n/);let o="",list=null;
+ for(const l of L){const m=l.match(/^\s*(?:[-*•]|(\d+)[.)])\s+(.*)/);
+  if(m){const tg=m[1]?"ol":"ul";if(list!==tg){if(list)o+=`</${list}>`;o+=`<${tg}>`;list=tg}o+=`<li>${m[2]}</li>`}
+  else{if(list){o+=`</${list}>`;list=null}if(l.trim())o+=`<p>${l.replace(/^#+\s*/,"")}</p>`}}
+ return o+(list?`</${list}>`:"")};
+const add=(role,html)=>{const d=document.createElement("div");d.className="m "+(role==="user"?"u":"a");d.innerHTML=html;$("#msgs").appendChild(d);$("#msgs").scrollTop=1e9;return d};
+add("assistant",md("Hi, I'm your maintenance technician. Tell me the machine, the device and what it is doing. I'll check the fault library and your breakdown log, ask a few questions, then give you a step-by-step plan."));
+const renderQuick=()=>{const q=cur?[`Why does ${cur.code} keep coming back?`,`Walk me through fixing ${cur.code}`,`What spare parts should I keep for this?`]:["Drive trips only when loaded","Motor hums but won't turn","PLC went to STOP after power cut"];
+ $("#quick").innerHTML=q.map(t=>`<button class="chip" type="button">${esc(t)}</button>`).join("")};
+$("#quick").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){$("#q").value=b.textContent;ask()}});
+const SYS=`You are TechZineer Fix, an expert industrial maintenance and controls technician helping an engineer on the plant floor. You know drives (VFDs), PLCs, HMIs, motors, sensors and industrial networks from all major makers.
+Rules:
+- Safety first: when a step involves opening panels or touching wiring, remind them to lock out, isolate, wait for DC bus discharge and prove dead. Never suggest bypassing safety circuits or interlocks.
+- Use the tools: call lookup_fault for any fault code mentioned, and search_breakdown_log for the machine, device or code, before answering. If the plant log shows a past fix, mention it first.
+- If a code is not in the library and you are not sure what it means, say so plainly and tell them which manual section to check. Never invent a fault code meaning.
+- If key facts are missing (when it trips: start, run, stop; loaded or unloaded; recent changes), ask at most 2 short questions first.
+- If a photo is attached, read the maker, model, code and any values shown, and say what you read.
+- Answer short and practical for a phone screen: a one-line likely cause, then numbered checks from quickest and most likely to slowest. Use plain text with simple "-" or "1." lists; no tables, no headings.`;
+const tools=[
+{name:"lookup_fault",description:"Look up a drive or PLC fault code in the starter fault library. Returns matches with maker, device, meaning, causes and checks.",inputSchema:{type:"object",properties:{code:{type:"string"},maker:{type:"string",description:"optional maker name"}},required:["code"]},
+ execute:({code,maker})=>{const c=norm(code||"");const r=D.filter(f=>norm(f.code)===c&&(!maker||f.make.toLowerCase().includes(String(maker).toLowerCase())||f.dev.toLowerCase().includes(String(maker).toLowerCase())));return r.length?r.slice(0,4).map(({make,dev,code,name,causes,checks})=>({make,dev,code,name,causes,checks})):{result:"not in starter library"}}},
+{name:"search_breakdown_log",description:"Search this plant's breakdown log of past faults and fixes by machine, device or fault code.",inputSchema:{type:"object",properties:{query:{type:"string"}},required:["query"]},
+ execute:({query})=>{const w=String(query||"").toLowerCase().split(/\s+/).filter(x=>x.length>1);const r=LOG.filter(e=>w.some(x=>(e.machine+" "+e.dev+" "+e.code+" "+e.fix).toLowerCase().includes(x)));return r.length?r.slice(0,6):{result:"no matching past breakdowns"}}}];
+
+$("#img").addEventListener("change",e=>{img=e.target.files[0]||null;const p=$("#pv");if(img){p.hidden=false;p.innerHTML=`Photo attached: ${esc(img.name)} <button type="button" class="chip" id="rmImg">Remove</button>`}else p.hidden=true});
+$("#pv").addEventListener("click",e=>{if(e.target.id==="rmImg"){img=null;$("#img").value="";$("#pv").hidden=true}});
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();ask()}});
+$("#cf").addEventListener("submit",e=>{e.preventDefault();ask()});
+
+async function ask(){
+ const q=$("#q").value.trim();if(busy||(!q&&!img))return;
+ if(!sample){add("assistant",md(cur?`The live AI isn't available in this view. From the library, ${cur.code} on ${cur.dev} is most often: ${cur.causes[0].toLowerCase()}. Start with: ${cur.checks[0].toLowerCase()}.`:"The live AI isn't available in this view. Open this page in Claude to use it. Meanwhile, the fault library and breakdown log work offline."));return}
+ const ctx=cur?`[Selected on screen: ${cur.make} ${cur.dev}, code ${cur.code} "${cur.name}"]\n`:"";
+ const text=q||"What does this photo show and what should I check?";
+ const shot=img;add("user",(shot?`<img alt="Attached photo" src="${URL.createObjectURL(shot)}">`:"")+esc(text));
+ $("#q").value="";img=null;$("#img").value="";$("#pv").hidden=true;
+ H.push({role:"user",content:ctx+text+(shot?"\n[Photo attached]":"")});
+ const msgs=H.map((m,i)=>i===0?{role:"user",content:SYS+"\n\nEngineer:\n"+m.content}:m);
+ const out=add("assistant","<p>Checking the library and your log…</p>");busy=true;$("#send").disabled=true;
+ try{
+  const opts={tools,cache:false,modelTier:"default",onText:({text})=>{out.innerHTML=md(text);$("#msgs").scrollTop=1e9}};
+  if(shot){const lim=await sample.limits().catch(()=>({}));if(lim&&lim.images)opts.images=[shot]}
+  const r=await sample(msgs,opts);out.innerHTML=md(r.text||"(no answer)");H.push({role:"assistant",content:r.text||""});
+ }catch(err){H.pop();out.innerHTML=md(err&&err.code==="rate_limited"?"Too many questions at once. Wait a minute and try again.":err&&err.code==="not_granted"?"AI access was not allowed. The library and log still work.":"Something went wrong reaching the AI. Try again.");
+  if(err&&err.code==="not_granted"){sample=null;$("#aiState").textContent="AI technician is off. Fault library and breakdown log still work."}}
+ busy=false;$("#send").disabled=false;
+}
+
+// ---------- boot ----------
+const sel=store.get("fx-sel",{mk:"Siemens | SINAMICS G120",cd:"F30001"});
+if(devs.includes(sel.mk))$("#mk").value=sel.mk;$("#cd").value=sel.cd??"F30001";
+render();renderLog();renderLib();show(store.get("fx-tab","diag"));
+if(window.claude&&window.claude.use){window.claude.use("sample").then(s=>{sample=s;if(!s)$("#aiState").textContent="Live AI isn't available here. Fault library and breakdown log work offline."}).catch(()=>{})}
+else $("#aiState").textContent="Live AI runs when this page is opened in Claude. Fault library and breakdown log work offline.";
+}
+</script>
+</body>
+</html>

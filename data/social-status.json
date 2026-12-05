@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-05T02:02:25.288Z",
+  "lastRun": "2026-12-05T04:35:36.246Z",
   "connected": {
     "linkedin": false,
     "instagram": false,
@@ -299,6 +299,12 @@
     },
     {
       "at": "2026-12-05T02:02:25.288Z",
+      "posted": 0,
+      "ready": 0,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-05T04:35:36.247Z",
       "posted": 0,
       "ready": 0,
       "failed": 0

@@ -1,51 +1,6 @@
 {
   "items": [
     {
-      "id": "igus-introduces-affordable-miniature-linear-guides-for-compact-spaces",
-      "cat": "Products",
-      "co": "igus",
-      "date": "2026-12-07T02:32:08.000Z",
-      "label": null,
-      "region": "global",
-      "title": "igus introduces affordable miniature linear guides for compact spaces",
-      "body": "The company igus has released a new miniature linear guide designed for use in tight-space applications. This product launch focuses on providing a low-cost solution for machinery requiring compact motion components. The announcement was reported by Design News on December 7, 2026.",
-      "why": null,
-      "src": "Design News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlgxcW1kQkc1cGUwVjlUQXBEdDRrWnRkcHd0clMxdUFiWUI5MlB2M2hvOFo0b2xOMXN1YVZQWUlGRVBQRnhSZVUzNHNvT2EtYUxiTjNwODZoV29RMGNKc2pMQjEzTEVIVU02cVhBbTRmYXVfbjduOUgtUXVvSUFGZTFiSXdDS2wxcGEzSFR3bnV4MTR1akxQLWRzU3JNeWdjNk5yMkd1dDJxYjdnR3MxWmFR?oc=5",
-      "image": null,
-      "addedAt": "2026-12-07T04:19:44.295Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-07T04:19:08.868Z",
-      "tint": [
-        "#005596",
-        "#001729"
-      ]
-    },
-    {
-      "id": "tsa-launches-resilient-si-initiative-to-secure-critical-infrastructure",
-      "cat": "Cybersecurity",
-      "co": "Industry",
-      "date": "2026-12-05T16:15:23.000Z",
-      "label": null,
-      "region": "na",
-      "country": "US",
-      "title": "TSA launches Resilient SI initiative to secure critical infrastructure via AI and cybersecurity",
-      "body": "The TSA has introduced the Resilient SI initiative, a program designed to protect United States critical infrastructure. This effort unites various cybersecurity and artificial intelligence firms to strengthen national security. The collaboration focuses on utilizing advanced technology to defend essential systems against potential threats through integrated digital defense strategies.",
-      "why": null,
-      "src": "Homeland Security Today",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5",
-      "image": null,
-      "addedAt": "2026-12-07T04:20:07.098Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-07T04:19:08.868Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
-    },
-    {
       "id": "rockwell-automation-and-nvidia-introduce-new-offline-industrial-ai-tec",
       "cat": "AI & Software",
       "co": "Rockwell",
@@ -901,9 +856,47 @@
         "#b0213a",
         "#3b0812"
       ]
+    },
+    {
+      "id": "arlog-introduces-ai-vision-robotics-for-continuous-autostore-picking-o",
+      "cat": "Robotics",
+      "co": "ARLOG",
+      "date": "2026-12-09T23:29:14.000Z",
+      "label": null,
+      "region": "global",
+      "title": "ARLOG introduces AI-vision robotics for continuous AutoStore picking operations",
+      "body": "ARLOG has released a new robotic piece-picking system utilizing AI-vision technology. This solution is designed to transform existing AutoStore ports into automated stations capable of operating 24/7. The system allows for the continuous picking of diverse warehouse goods, enhancing the automation capabilities of current storage and retrieval setups.",
+      "why": null,
+      "src": "The Robot Report",
+      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot.jpg",
+      "addedAt": "2026-12-10T04:59:57.491Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-10T04:54:32.359Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     }
   ],
   "decided": [
+    {
+      "id": "tsa-launches-resilient-si-initiative-to-secure-critical-infrastructure",
+      "title": "TSA launches Resilient SI initiative to secure critical infrastructure via AI and cybersecurity",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5",
+      "src": "Homeland Security Today",
+      "how": "expired",
+      "at": "2026-12-10T04:54:32.359Z"
+    },
+    {
+      "id": "igus-introduces-affordable-miniature-linear-guides-for-compact-spaces",
+      "title": "igus introduces affordable miniature linear guides for compact spaces",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlgxcW1kQkc1cGUwVjlUQXBEdDRrWnRkcHd0clMxdUFiWUI5MlB2M2hvOFo0b2xOMXN1YVZQWUlGRVBQRnhSZVUzNHNvT2EtYUxiTjNwODZoV29RMGNKc2pMQjEzTEVIVU02cVhBbTRmYXVfbjduOUgtUXVvSUFGZTFiSXdDS2wxcGEzSFR3bnV4MTR1akxQLWRzU3JNeWdjNk5yMkd1dDJxYjdnR3MxWmFR?oc=5",
+      "src": "Design News",
+      "how": "expired",
+      "at": "2026-12-10T04:54:32.359Z"
+    },
     {
       "id": "indian-government-requests-industry-input-on-proposed-iot-gateway-secu",
       "title": "Indian government requests industry input on proposed IoT gateway security standards",
@@ -2057,7 +2050,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-09T22:17:58.063Z",
+  "updatedAt": "2026-12-10T04:54:32.359Z",
   "screened": [
     {
       "title": "Apollo Funds And CPP Investments To Acquire Capital Power For $14 Billion",

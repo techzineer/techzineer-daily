@@ -1,6 +1,6 @@
 {
  "_help": "Trade shows and events shown in the app and on the website. Managed in the Control room (Events). 'auto' events were found by the news robot and wait for approval (status pending). Dates change: always link to the organizer's site.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
   {
    "id": "sps-2026",

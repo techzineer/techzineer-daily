@@ -1,277 +1,6 @@
 {
   "items": [
     {
-      "id": "abb-robotics-and-meltio-launch-us-assembled-metal-production-robot-cel",
-      "cat": "Robotics",
-      "co": "ABB",
-      "date": "2026-12-08T13:04:20.000Z",
-      "label": null,
-      "region": "na",
-      "country": "US",
-      "title": "ABB Robotics and Meltio Launch US-Assembled Metal Production Robot Cell",
-      "body": "ABB Robotics has partnered with Meltio to debut a new robot cell designed for manufacturing metal components. This specific production system is assembled within the United States. The collaboration combines robotic technology with specialized metal production capabilities to provide localized manufacturing solutions for industrial applications.",
-      "why": null,
-      "src": "AI Insider",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkpNamNKd1Fta0xjR0E5NVVzTUhvOER6d29XMHlNX0FSdElXWG1GbnhsUWdWN0hiVWZSM1ByN3VoRGFBTDl3UHMyQU9nTWJ1TWVXOFVDWm8yMnprU0cwckNCODg2TVJHS0pTZVFaM19pMExPNG16WWJiZTBEWEE3TWtNak05WlpZSjhQWDZBbnY2ZlRDOVNfSGxmSUx3bkNSZjItMzhTNDJZdTFRR2FkVHdfMjdqUlktQVE?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:12:37.562Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#ff2a2a",
-        "#4d0005"
-      ]
-    },
-    {
-      "id": "vadzo-imaging-introduces-bolt-235cgs-2-3mp-camera-for-robotic-part-ori",
-      "cat": "Robotics",
-      "co": "Vadzo Imaging",
-      "date": "2026-12-08T16:00:00.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Vadzo Imaging introduces Bolt-235CGS 2.3MP camera for robotic part orientation",
-      "body": "Vadzo Imaging has released the Bolt-235CGS, a 2.3MP robot vision camera. This new hardware is designed to assist in automated part-orientation detection tasks. The device serves as a specialized vision tool for robotic systems requiring precise identification of component positioning during automated manufacturing processes.",
-      "why": null,
-      "src": "Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOGUwME1UQjJzSzBHZm80NmdtWW5GSmJGT3NPTzZfSkl5Q3JaZ0FOdFRxcWx1c2wwU1RoMTRnTTRvX3M4YlFJUk5qYzgweW1sODNFQ0R2TmdhZm9pMnNQbF84d25lRzluMUVoaENoNkloNkpUcHNXY1JpYlBsb1g5WGk4ZHNSRF9sdWZwX2d2MU1Qa05tRlktaEZRWHRhNXpwaWlleG1lUVZmQ0VJQmh3T2tDRERNaXg2cnR2S3A2T2VzQVoxWm1nbUlKM2Y3ZVlqclZzR3JINDM1clN4UGV5NXg4Qmw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:12:44.653Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
-    },
-    {
-      "id": "festo-introduces-soft-touch-technology-for-cobots-handling-fragile-ite",
-      "cat": "Robotics",
-      "co": "Festo",
-      "date": "2026-12-08T14:00:00.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Festo introduces soft-touch technology for cobots handling fragile items",
-      "body": "Festo has developed new capabilities for collaborative robots to improve the handling of delicate food products and packaging. This technology provides a gentler touch during automated processes, allowing cobots to manipulate fragile goods without causing damage. The advancement aims to increase precision and care when robots interact with sensitive materials in production environments.",
-      "why": null,
-      "src": "PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3IzTF9RdDkwb19WZzgtS3Y5SkYxSlNXazBxVzRjckhoOEhOUGI2MUsyZlNRNWtGNWNOemhPcnl3eHlqWE9MazUtUVA1bE9tLW5QWlRFNkJFZml2R3oydFBaTVkwRElIMW5XdG9PZW1zWHBPQ0ZKeTlUdkt0UTNzcEhYMXdtSDU5dmxsZWlwQlVyREp3NU1ZUEU0c3ZmQ3ZIaTBCZUc3YjZHaldKX1lPTEE4dHpGNEI5bTNxZ3BJUFhpNk03YXdXaWt3?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:13:04.430Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#0091dc",
-        "#003352"
-      ]
-    },
-    {
-      "id": "vertiv-launches-uae-manufacturing-site-for-powerbar-busbar-systems",
-      "cat": "Electrical & Power",
-      "co": "Vertiv",
-      "date": "2026-12-08T15:16:04.000Z",
-      "label": null,
-      "region": "na",
-      "country": "AE",
-      "title": "Vertiv launches UAE manufacturing site for PowerBar busbar systems",
-      "body": "Vertiv has established a new manufacturing facility in the United Arab Emirates. This site will produce PowerBar busbar systems specifically designed to support the AI data center sector. The move aims to provide specialized power distribution hardware for the growing infrastructure requirements of artificial intelligence computing environments.",
-      "why": null,
-      "src": "Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZUNYSTdQOEYzdW1ocXFtdkxXSGc5aGNuWWI4MmdzdnV3TDR5d25SNjQ2TDZvWHo4QXZhN0JJeTVmWkpWSDNveGhOMTNab0h0czgyV2ZHT3NJWUF3dUVFWkExZkU1c1BnSWRmZEpMVmJPRWtkenFMQjhJOEVUTFpWNno0NzFVa3ZYaFVLazh5d3Y4OWRPc19Gc2MwVzgxMTVQMUMwRkF1UlQwOHdhUXJ0Zmt6Zy1QR2lpbU4zbnozN1VzTG5INGxXUTlyT3gwQW8?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:14:06.028Z",
-      "score": 8,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#fe5b1a",
-        "#441807"
-      ]
-    },
-    {
-      "id": "vertiv-to-manufacture-large-power-systems-for-ai-data-centers-in-uae",
-      "cat": "Electrical & Power",
-      "co": "Vertiv",
-      "date": "2026-12-08T13:37:00.000Z",
-      "label": null,
-      "region": "na",
-      "country": "AE",
-      "title": "Vertiv to manufacture large power systems for AI data centers in UAE",
-      "body": "Vertiv is establishing a new manufacturing facility in the United Arab Emirates. This plant will produce power systems reaching lengths of up to 24 feet. These specialized units are being developed specifically to support the infrastructure requirements of AI data centers. The expansion focuses on meeting the growing electrical needs of high-density computing environments.",
-      "why": "New manufacturing capacity for large-scale data center power infrastructure.",
-      "src": "Stock Titan",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajhINzNZUlVlS3dUaDRfQm50S0xQb24tb09NdEhSWHFoWFpuS2ltV1ZvUmJVbGJmWnNyZlpPbWNDMGhyVWJYTHBRNWttazBuMUlTSDhhc0ptdkVUbTZYNGd3MkFDRWZuQ3V2Si03cEFGU2dhWWZHVExLSENnLVNTcUg3QlM2MGVsaF9jM05seDI2VTU4QVBwX0pqWUt0VEQ3ZjZMY3BqOWN3WGlTSjdoeUVkeG10ZXFZRFJmSQ?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:14:10.892Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#fe5b1a",
-        "#441807"
-      ]
-    },
-    {
-      "id": "vertiv-increases-power-manufacturing-output-in-uae-for-ai-and-digital-",
-      "cat": "Electrical & Power",
-      "co": "Vertiv",
-      "date": "2026-12-08T13:45:15.000Z",
-      "label": null,
-      "region": "na",
-      "country": "AE",
-      "title": "Vertiv Increases Power Manufacturing Output in UAE for AI and Digital Infrastructure",
-      "body": "Vertiv is growing its power manufacturing capabilities within the United Arab Emirates. This expansion aims to meet the rising requirements for digital infrastructure and artificial intelligence technologies. The move focuses on increasing local production capacity to support the growing demand for critical power solutions in the region.",
-      "why": null,
-      "src": "Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3l1N2VJdjYtd3BlczFfcTdkaVNPVVlUSG1pSm02dnVMSFF2NHRINjZ2b3h4NjNHQXdRZ0p2MlBZRWpTWFM1M0lVQVlVcTNwWnRoOUFLd2VzNnhiTnRhOFRFUlpYZmEwc1gwcFZfV3E3UVgweUJGbnR5aEtyY3llcUVZSGs0aWZwOUY3X2ZFTllQVUJBdnA2MnFiZlFEMVRTSHRZMGFXdUpEcXcxbTJycmtB?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:14:14.623Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#fe5b1a",
-        "#441807"
-      ]
-    },
-    {
-      "id": "vertiv-launches-second-power-facility-in-uae-to-support-ai-growth",
-      "cat": "Electrical & Power",
-      "co": "Vertiv",
-      "date": "2026-12-08T14:25:00.000Z",
-      "label": null,
-      "region": "na",
-      "country": "AE",
-      "title": "Vertiv launches second power facility in UAE to support AI growth",
-      "body": "Vertiv has inaugurated a second power facility located in the United Arab Emirates. This expansion is intended to address the increasing requirements of artificial intelligence. The new site aims to support the growing demand for power infrastructure within the region's expanding data center sector.",
-      "why": null,
-      "src": "Data Centre Magazine",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWpPb2JMa0FlUWlwNzRUalhnZGo1TkNDOUZ1MmpwZDBlcFY1dVlwTkZ2cnRaaTNiS19HajVkd1FFTHNRdm83Q29Ta0hqWEQ0RGhLSUI5U1owNTNsSngxeS04YUxMM0hmc3M0bjA4RTFURVhEZ2FxMjRJLXQ2bW5ic0EwOGRrNml4b2Y4ZzdwM3VSa2FSZFJ2SmZWNE4?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T16:14:18.572Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-08T16:12:09.849Z",
-      "tint": [
-        "#fe5b1a",
-        "#441807"
-      ]
-    },
-    {
-      "id": "sick-introduces-new-expansion-modules-for-intelligent-safety-light-cur",
-      "cat": "Products",
-      "co": "SICK",
-      "date": "2026-12-08T20:31:34.000Z",
-      "label": null,
-      "region": "global",
-      "title": "SICK introduces new expansion modules for intelligent safety light curtains",
-      "body": "SICK has released new expansion modules designed for use with their intelligent safety light curtain systems. These components aim to enhance the capabilities of existing safety light curtain technology. The announcement was reported by Robotics & Automation News on December 8, 2026, providing updated options for industrial safety applications.",
-      "why": null,
-      "src": "Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzhBY3ZBNUdfWUJ0SjNBSWJlTjFuMmpTLWNsS1ZDVFkzTVdPM09GZ1RpdldTdVBHOUNiRW9NOVRtdlhtOUxHbGdGX0NYSlkzUklWZjhzRGpPcGxWeUpJUFRyYnlESDE1QWliZEVHNjRxY1BnbTNTLUFxSmtCMDlUMVFXTlRGZmE0ZVZyNHFORHRuWUZYenpULVBLdm04YTY4X25qUVBfeTJzRzdTOTRzSUNJRDFwMnpTaVBuaUwtQXZTU01f?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T22:02:26.819Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-08T22:02:00.364Z",
-      "tint": [
-        "#007fc3",
-        "#002d47"
-      ]
-    },
-    {
-      "id": "rockwell-automation-introduces-ai-technology-for-remote-support-servic",
-      "cat": "AI & Software",
-      "co": "Rockwell",
-      "date": "2026-12-08T17:51:48.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Rockwell Automation introduces AI technology for remote support services",
-      "body": "Rockwell Automation is implementing artificial intelligence tools to enhance its remote support capabilities. This new technology aims to assist with technical troubleshooting and assistance from a distance. The integration of AI into their support framework represents a shift in how the company provides technical guidance to its users.",
-      "why": null,
-      "src": "Design World",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGdpNFNNQmlhR3p6ak1iZ19uajRvSTFZQjB4dlJKcC1WTVZBeWo0blN2Si1OMDdsQ2VhelJUN2luVXdQQXdhSzVSQ0hZYnJNOEdta0N1dVAwRUVZdDFuXzhzVmhIQWoxSjgyZ2VWUUNHME1aeXdockJLaE9XV2tyUFJRYmp0cy1XTWpicjBUZWpuWTlBOXMxNUgzOUFLZw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T22:02:30.590Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-08T22:02:00.364Z",
-      "tint": [
-        "#b0213a",
-        "#3b0812"
-      ]
-    },
-    {
-      "id": "festo-introduces-hpszx-end-of-arm-tooling-with-food-safe-silicone-fing",
-      "cat": "Robotics",
-      "co": "Festo",
-      "date": "2026-12-08T21:02:14.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Festo introduces HPSZX end-of-arm tooling with food-safe silicone fingers",
-      "body": "Festo has launched its new HPSZX family of end-of-arm tooling. This product line features silicone fingers that meet EC No. 1935/2004 requirements. These specific components are certified for direct contact with food, making the tooling suitable for applications within food processing and handling environments.",
-      "why": null,
-      "src": "Manufacturing AUTOMATION",
-      "url": "https://www.automationmag.com/festo-releases-hpszx-family-of-end-of-arm-tooling/",
-      "image": "https://www.automationmag.com/wp-content/uploads/2026/12/Festo-HPSX-adaptive-gripper-745x1024.png",
-      "addedAt": "2026-12-08T22:02:36.742Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-08T22:02:00.364Z",
-      "tint": [
-        "#0091dc",
-        "#003352"
-      ]
-    },
-    {
-      "id": "tesla-deploys-372-megapacks-for-dutch-port-project",
-      "cat": "Electrical & Power",
-      "co": "Tesla",
-      "date": "2026-12-08T18:39:45.000Z",
-      "label": null,
-      "region": "na",
-      "country": "NL",
-      "title": "Tesla Deploys 372 Megapacks for Dutch Port Project",
-      "body": "Tesla is currently implementing a large-scale energy storage installation at a port located in the Netherlands. The project involves the deployment of 372 Megapacks to support the facility. This significant battery storage rollout represents a major electrical infrastructure development within the Dutch maritime sector.",
-      "why": "Large-scale battery storage installation requires significant electrical infrastructure and grid integration work.",
-      "src": "TeslaNorth.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHVaQi1lakxnY18zZlNRMFhxQXpQTHJsLWFsS21jbkVOb01uTnRLUmwwV0pkQjBDNUI0NWl0bmdhTUJzcW4zMEU4VUlVSXlTSzJVSm5XaXMybnhHNnVfS1gwMC1qbElZOVc5a3JsZXljMkVDMTZrX0RYVXhnc0NSbVlTZ0RlZksxUUdNNA?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T22:03:05.203Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-08T22:02:00.364Z",
-      "tint": [
-        "#e31937",
-        "#3d060e"
-      ]
-    },
-    {
-      "id": "tesla-plans-1-4-gwh-megapack-energy-storage-project-in-the-netherlands",
-      "cat": "Electrical & Power",
-      "co": "Tesla",
-      "date": "2026-12-08T18:04:30.000Z",
-      "label": null,
-      "region": "na",
-      "country": "NL",
-      "title": "Tesla Plans 1.4 GWh Megapack Energy Storage Project in the Netherlands",
-      "body": "Tesla is developing a large-scale energy storage installation located in the Netherlands. The project will utilize 372 Megapacks to achieve a total capacity of 1.4 GWh. This significant battery storage deployment aims to support the regional energy infrastructure through Tesla's utility-scale technology.",
-      "why": "This major battery storage project will require significant electrical infrastructure and installation work.",
-      "src": "BASENOR",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTVUY19adWcwRlZxSm5kNktJeDRmYzJMSG82Ym9XSVphX3pKVERZTmhMQkFndXg3Z1U4cklJRU1walRBNmhMVElWQVFfaVVmckpuMVZwYnZBMmJsTzFINURrOE9UdXd1ZkxmQVpIUjhPZmZqYVJFVVBIM1N5QUdWVXhyM1BIel9nRnIxWlRVSWdmOHNiTDhZNFlfaS1HUQ?oc=5",
-      "image": null,
-      "addedAt": "2026-12-08T22:03:09.623Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-08T22:02:00.364Z",
-      "tint": [
-        "#e31937",
-        "#3d060e"
-      ]
-    },
-    {
       "id": "ge-vernova-selected-to-provide-aeroderivative-units-for-canadian-power",
       "cat": "Electrical & Power",
       "co": "GE Vernova",
@@ -899,9 +628,332 @@
         "#0057a6",
         "#00172c"
       ]
+    },
+    {
+      "id": "yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-",
+      "cat": "PLCs & Controls",
+      "co": "Yokogawa",
+      "date": "2026-12-11T18:01:47.000Z",
+      "label": null,
+      "region": "global",
+      "country": "CA",
+      "title": "Yokogawa selected as primary automation provider for LNG Canada Phase 2",
+      "body": "JGC Fluor has appointed Yokogawa as the lead automation contractor for the LNG Canada Phase 2 development. This major industrial project will utilize Yokogawa's systems to manage automation requirements. The selection marks a significant milestone for the project's technical infrastructure and control system implementation within the liquefied natural gas sector.",
+      "why": "Major LNG project requiring significant automation systems and control infrastructure.",
+      "src": "Putman Media",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ1h4QlZVYzMtMFhJOERnR0M0SkZRYVlNY1J2Q1pqcXUyQnVMUnFaWDRzbDZ2TkxSMHNybWJIY2g0TFZMSjF0WkNNVTduRV96bDhhVWphMy1sVVlJVVZ0eXlaZkxTOXczTW92OWgzVTBXODhvbERIbjExNEJTcnB3TE1GYUdEN1M5WjJLNXRfNEI2b1VsRGlMVzMtWTI2X1lyTDM2THE0TGd5dVBCN25FMDBJdzVRWjlwUWswbGh6Z1lsakF2eUpNNUN2TjUzMnJ3b0NTRzdRdkVsbWdxejJOTWVjTk9EdmI3ZUhmNlowQ0M3U1FxYkwtWWZWT1RwY0RtbEYyNGtiWWt5MV9XQkZvZW9HS3Zxb3V6?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:09.371Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#1666b0",
+        "#002244"
+      ]
+    },
+    {
+      "id": "siemens-integrates-industrial-ai-agents-into-designcenter-engineering-",
+      "cat": "AI & Software",
+      "co": "Siemens",
+      "date": "2026-12-11T19:35:37.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Siemens integrates industrial AI agents into Designcenter engineering software",
+      "body": "Siemens has announced the addition of industrial AI agents to its Designcenter engineering software platform. This update incorporates artificial intelligence capabilities directly into the existing engineering toolset. The move aims to enhance the software's functionality for users within the industrial automation and engineering sectors.",
+      "why": null,
+      "src": "Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNemFUaEdDd1hpQU80TUZYUXdFR0dvVG5oenEwaFYxd0FXZmFxUmw5ZGRBZVJjUnJ1UkJSWkJYaUxEYUpQOV91T0l1WmVGQlFsSU5IRDFyWUhYR1I0OVh3RlZkU2JkeTFvOG0zb1M1Y0czYXd0RExYMjdPWmtFQ1NuYnhGZ2FCSFM2VDA3cGJySWZ5eTN4LTd4emlYVXRhcmFBOG1rUld3TEpXWmRBaTB1Z1RwSFJWNTZBYjVzUkVxWDBLOHh2ejZpU3ktRQ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:12.644Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#00a0a0",
+        "#003c40"
+      ]
+    },
+    {
+      "id": "robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-",
+      "cat": "Robotics",
+      "co": "RoboDK",
+      "date": "2026-12-11T19:34:39.000Z",
+      "label": null,
+      "region": "global",
+      "title": "RoboDK expands CAM software with new robotic 3D printing and cladding capabilities",
+      "body": "RoboDK has updated its CAM software by introducing specialized tools for robotic cladding and 3D printing. These new features allow for more advanced additive manufacturing applications within robotic workflows. The addition aims to enhance the software's utility for professionals managing robotic production processes and complex material deposition tasks.",
+      "why": null,
+      "src": "Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnh3aVNVcHRMZDAyRG0tU04zemNjZU04V2l2Q1JSV0RweHlFdnFKVWNObDBDNldZTlhhWWE3c2dnY0pzR0pFY29KcWxRRDhzSkhwa1dMWkpZZUJ6NV90TVhVN1BSdExNMTV0bWhhajhHWGlYeXdEb1lvNU5NTER0YnNVTVJBRGdndV9hNm1UQWFMclVldzVyUVJUMTNmazRTU0dGbTg0ZFJhM2c1RjBNdHhlX1NnZjVNX01vUGhMSjI?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:16.691Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#005596",
+        "#001729"
+      ]
+    },
+    {
+      "id": "antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
+      "cat": "Products",
+      "co": "Antaira",
+      "date": "2026-12-11T18:04:07.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Antaira introduces new rugged managed Gigabit Ethernet switches",
+      "body": "Antaira has announced the release of its latest rugged managed Gigabit Ethernet switches. These new networking components are designed for industrial environments. However, specific technical details regarding the hardware specifications and features were not provided in the initial announcement from Robotics & Automation News.",
+      "why": null,
+      "src": "Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjBoTFVSYXR6dE9QcmVVc3FWY3Z5SUd6aVJSSEh6R0lEeG0zLWF3Q3RDcFh1N3VhVll1aVdCaDBUNjh3ajlMZFc3Vl9OUi12QV9QTElSQkxIc25IdGtxa3VmNUg4Q1RiNFdIWFRqYVRMM3lVN2Y4UmhEcF9kdFQzYkxCTGJ2Y0lqZzdTM0pwTXo4YWU0djN3cXBQbTJsRVlxTDF6V2NZSXhIeVA0djBCbXFnVkk?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:20.162Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0054a6",
+        "#00172d"
+      ]
+    },
+    {
+      "id": "adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi",
+      "cat": "Robotics",
+      "co": "Adient",
+      "date": "2026-12-11T19:33:38.000Z",
+      "label": null,
+      "region": "na",
+      "country": "SE",
+      "title": "Adient deploys 32 mobile robots at Swedish automotive seat manufacturing plant",
+      "body": "Adient has implemented a new automation solution at its automotive seat factory located in Sweden. The project involves the integration of 32 mobile robots into the facility's operations. This deployment aims to automate processes within the Swedish manufacturing site to enhance production capabilities for the automotive component manufacturer.",
+      "why": null,
+      "src": "Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGZlLTh2UzRMZWcwa1hsVU9uZ2VkT0Rhc291V0Z1MWVsRE1sU1NCay1mZWNLdzVWNXN5WmdZU3ZITHIybzlreDRUbDBfczgzVjFTaWMzX2dZMXJ4UzdpdEk5MHh2dE5lTUFNTmhPbFlnOUtaYzlSOW5MWVI3U0V2NHRIZVBwUkktblE2QjU3LXpSTTVmbjBqdUw4cHl6dEROczVaLXdXYzdFd2tIY2RyNkhnRF9oaUVoQnJEMHNoalNMZXA3VHc?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:28.924Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0033a0",
+        "#000e2b"
+      ]
+    },
+    {
+      "id": "ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-11T18:30:35.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "Ontario Awards $185.5M in Provincial Contracts for Small Nuclear Reactor Construction",
+      "body": "Nine companies located in southern Ontario have secured $185.5 million in provincial contracts. These funds are designated for the construction of a small nuclear reactor. The project involves multiple regional businesses working under provincial agreements to advance nuclear energy infrastructure within the province.",
+      "why": "Major nuclear construction project will require significant electrical infrastructure and specialized control systems.",
+      "src": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUlRX19mZnZCMmJlMFpEX2JxV0Rtc2NhUnczMlFRbEhRNWFNSWFqU29Gb0xTQjVKTkxINnEzM2VCemx2RXljYV84MjY4VUkzUXRMX1RiUnd5T2IzbllJcVRFTE1IQ0Z3a3h0NTVZSkxsTVpxamNicWJEaFktN1MyMXJzcUFRVF9mMEV0QXpvcVhIdmhORkJ4Zm5DeUYtUUlIU0d1QWZhN1oyMGx0WllCS3lYMUUtaVpfZnE0?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:34.913Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
+      "cat": "Electrical & Power",
+      "co": "Crux",
+      "date": "2026-12-11T17:35:50.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Crux Secures Financing for EnerSmart Battery Project at UC San Diego",
+      "body": "Crux has organized a construction-to-term loan to support EnerSmart in developing a 40 MWh battery storage system. The project is located at the University of California, San Diego. This financing arrangement facilitates the deployment of large-scale energy storage infrastructure for the campus site.",
+      "why": "The 40 MWh battery installation represents a significant energy storage project requiring electrical infrastructure.",
+      "src": "ESG News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wdV91SkNYaFhCYjBUY3VaUTBOUXU5R0F5NGVGRWxfMDJQdXkwcExVNEFBRlpWM3YxN0J3ZlhkRG1BNzJkU1E2Z3A0Mkx3MUVNNDBpTGRYdkZmM0lnSGVYNnBqUmlka05UYkdqTVBn?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:38.911Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-",
+      "cat": "Electrical & Power",
+      "co": "Aukera",
+      "date": "2026-12-11T16:50:05.000Z",
+      "label": null,
+      "region": "na",
+      "country": "GB",
+      "title": "Aukera Secures Financing for Loch Fergus Solar and Battery Project in Scotland",
+      "body": "Aukera has finalized financing through Société Générale for the Loch Fergus project located in Scotland. This renewable energy development features a 63 MWp solar installation combined with battery storage capabilities. The funding closure marks a significant step forward for the large-scale solar and energy storage initiative in the region.",
+      "why": "The 63 MWp solar and battery project will require significant electrical infrastructure and installation work.",
+      "src": "ESG News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGVTc0g1UGdUYzNXOElYZHdDVGlUd0ZpdHBSMG11Tng4N0dQbk43WGxKWVJCY0RCR1hXSFBUX0F6SndsNmVVbGtVMWFWeXBNOWJBdlZuZ2pvdFlZM0J2NDc1UEFIWHdqZ3BWMjZxTUdNSF9vTWd0OFJWYjIwZGFiQmJYQlF5OG8?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:42.918Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "zglobal-to-design-microgrids-for-california-firefighter-support-operat",
+      "cat": "Electrical & Power",
+      "co": "ZGlobal",
+      "date": "2026-12-11T21:01:53.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "ZGlobal to Design Microgrids for California Firefighter Support Operations",
+      "body": "ZGlobal has been chosen to engineer microgrid systems located on California's North Coast. These power projects are intended to provide critical support for firefighting efforts in the region. The development focuses on implementing microgrid technology to assist emergency services during wildfire response activities in the coastal area.",
+      "why": "The project involves engineering microgrids, which requires specialized electrical infrastructure and power management equipment.",
+      "src": "POWER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3BORkxMX1B6eU5Ga2RBM2dLVTVhZ21reGlGUHlVeXhyMkFDMFdSQXJicXRrWm95WHVlc3o0SkdXX0FKc2lpM05SWkIwSE56LS1PaUpQYVJoeHFtOVVSbEJNc2oxYkVjc1pudEJPM28xMHNKb3UxbDZhUFhaVmRrS1M4Z3R6VnRDbzJ1NGRjd2d0dEsta0FrWXE5U09Qc1lfQnhNNlkwRFVKdi0xY2RfR1B0WmR3UDlWMGFSNVhGSQ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:46.755Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj",
+      "cat": "Electrical & Power",
+      "co": "Hypertec",
+      "date": "2026-12-11T17:03:04.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "Anthropic secures long-term lease for new Nova Scotia data centre project",
+      "body": "AI developer Anthropic has committed to a 20-year lease for the initial stage of a new data centre in Nova Scotia. The first phase of the development, managed by Hypertec, will cover 18,600 square metres. This project follows the selection of Montreal-based Hypertec to facilitate the construction of the facility for the Claude LLM creator.",
+      "why": "The construction of a large-scale data centre requires significant electrical infrastructure and power systems installation.",
+      "src": "Canadian Manufacturing",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/everwind-fuels-selects-montreals-hypertec-to-build-data-centre-in-n-s-323474/",
+      "image": null,
+      "addedAt": "2026-12-11T22:14:51.141Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-11T22:13:42.637Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     }
   ],
   "decided": [
+    {
+      "id": "tesla-plans-1-4-gwh-megapack-energy-storage-project-in-the-netherlands",
+      "title": "Tesla Plans 1.4 GWh Megapack Energy Storage Project in the Netherlands",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTVUY19adWcwRlZxSm5kNktJeDRmYzJMSG82Ym9XSVphX3pKVERZTmhMQkFndXg3Z1U4cklJRU1walRBNmhMVElWQVFfaVVmckpuMVZwYnZBMmJsTzFINURrOE9UdXd1ZkxmQVpIUjhPZmZqYVJFVVBIM1N5QUdWVXhyM1BIel9nRnIxWlRVSWdmOHNiTDhZNFlfaS1HUQ?oc=5",
+      "src": "BASENOR",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "tesla-deploys-372-megapacks-for-dutch-port-project",
+      "title": "Tesla Deploys 372 Megapacks for Dutch Port Project",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHVaQi1lakxnY18zZlNRMFhxQXpQTHJsLWFsS21jbkVOb01uTnRLUmwwV0pkQjBDNUI0NWl0bmdhTUJzcW4zMEU4VUlVSXlTSzJVSm5XaXMybnhHNnVfS1gwMC1qbElZOVc5a3JsZXljMkVDMTZrX0RYVXhnc0NSbVlTZ0RlZksxUUdNNA?oc=5",
+      "src": "TeslaNorth.com",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "festo-introduces-hpszx-end-of-arm-tooling-with-food-safe-silicone-fing",
+      "title": "Festo introduces HPSZX end-of-arm tooling with food-safe silicone fingers",
+      "url": "https://www.automationmag.com/festo-releases-hpszx-family-of-end-of-arm-tooling/",
+      "src": "Manufacturing AUTOMATION",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "rockwell-automation-introduces-ai-technology-for-remote-support-servic",
+      "title": "Rockwell Automation introduces AI technology for remote support services",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGdpNFNNQmlhR3p6ak1iZ19uajRvSTFZQjB4dlJKcC1WTVZBeWo0blN2Si1OMDdsQ2VhelJUN2luVXdQQXdhSzVSQ0hZYnJNOEdta0N1dVAwRUVZdDFuXzhzVmhIQWoxSjgyZ2VWUUNHME1aeXdockJLaE9XV2tyUFJRYmp0cy1XTWpicjBUZWpuWTlBOXMxNUgzOUFLZw?oc=5",
+      "src": "Design World",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "sick-introduces-new-expansion-modules-for-intelligent-safety-light-cur",
+      "title": "SICK introduces new expansion modules for intelligent safety light curtains",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzhBY3ZBNUdfWUJ0SjNBSWJlTjFuMmpTLWNsS1ZDVFkzTVdPM09GZ1RpdldTdVBHOUNiRW9NOVRtdlhtOUxHbGdGX0NYSlkzUklWZjhzRGpPcGxWeUpJUFRyYnlESDE1QWliZEVHNjRxY1BnbTNTLUFxSmtCMDlUMVFXTlRGZmE0ZVZyNHFORHRuWUZYenpULVBLdm04YTY4X25qUVBfeTJzRzdTOTRzSUNJRDFwMnpTaVBuaUwtQXZTU01f?oc=5",
+      "src": "Robotics & Automation News",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "vertiv-launches-second-power-facility-in-uae-to-support-ai-growth",
+      "title": "Vertiv launches second power facility in UAE to support AI growth",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWpPb2JMa0FlUWlwNzRUalhnZGo1TkNDOUZ1MmpwZDBlcFY1dVlwTkZ2cnRaaTNiS19HajVkd1FFTHNRdm83Q29Ta0hqWEQ0RGhLSUI5U1owNTNsSngxeS04YUxMM0hmc3M0bjA4RTFURVhEZ2FxMjRJLXQ2bW5ic0EwOGRrNml4b2Y4ZzdwM3VSa2FSZFJ2SmZWNE4?oc=5",
+      "src": "Data Centre Magazine",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "vertiv-increases-power-manufacturing-output-in-uae-for-ai-and-digital-",
+      "title": "Vertiv Increases Power Manufacturing Output in UAE for AI and Digital Infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3l1N2VJdjYtd3BlczFfcTdkaVNPVVlUSG1pSm02dnVMSFF2NHRINjZ2b3h4NjNHQXdRZ0p2MlBZRWpTWFM1M0lVQVlVcTNwWnRoOUFLd2VzNnhiTnRhOFRFUlpYZmEwc1gwcFZfV3E3UVgweUJGbnR5aEtyY3llcUVZSGs0aWZwOUY3X2ZFTllQVUJBdnA2MnFiZlFEMVRTSHRZMGFXdUpEcXcxbTJycmtB?oc=5",
+      "src": "Quantisnow",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "vertiv-to-manufacture-large-power-systems-for-ai-data-centers-in-uae",
+      "title": "Vertiv to manufacture large power systems for AI data centers in UAE",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajhINzNZUlVlS3dUaDRfQm50S0xQb24tb09NdEhSWHFoWFpuS2ltV1ZvUmJVbGJmWnNyZlpPbWNDMGhyVWJYTHBRNWttazBuMUlTSDhhc0ptdkVUbTZYNGd3MkFDRWZuQ3V2Si03cEFGU2dhWWZHVExLSENnLVNTcUg3QlM2MGVsaF9jM05seDI2VTU4QVBwX0pqWUt0VEQ3ZjZMY3BqOWN3WGlTSjdoeUVkeG10ZXFZRFJmSQ?oc=5",
+      "src": "Stock Titan",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "vertiv-launches-uae-manufacturing-site-for-powerbar-busbar-systems",
+      "title": "Vertiv launches UAE manufacturing site for PowerBar busbar systems",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZUNYSTdQOEYzdW1ocXFtdkxXSGc5aGNuWWI4MmdzdnV3TDR5d25SNjQ2TDZvWHo4QXZhN0JJeTVmWkpWSDNveGhOMTNab0h0czgyV2ZHT3NJWUF3dUVFWkExZkU1c1BnSWRmZEpMVmJPRWtkenFMQjhJOEVUTFpWNno0NzFVa3ZYaFVLazh5d3Y4OWRPc19Gc2MwVzgxMTVQMUMwRkF1UlQwOHdhUXJ0Zmt6Zy1QR2lpbU4zbnozN1VzTG5INGxXUTlyT3gwQW8?oc=5",
+      "src": "Data Center Dynamics",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "festo-introduces-soft-touch-technology-for-cobots-handling-fragile-ite",
+      "title": "Festo introduces soft-touch technology for cobots handling fragile items",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3IzTF9RdDkwb19WZzgtS3Y5SkYxSlNXazBxVzRjckhoOEhOUGI2MUsyZlNRNWtGNWNOemhPcnl3eHlqWE9MazUtUVA1bE9tLW5QWlRFNkJFZml2R3oydFBaTVkwRElIMW5XdG9PZW1zWHBPQ0ZKeTlUdkt0UTNzcEhYMXdtSDU5dmxsZWlwQlVyREp3NU1ZUEU0c3ZmQ3ZIaTBCZUc3YjZHaldKX1lPTEE4dHpGNEI5bTNxZ3BJUFhpNk03YXdXaWt3?oc=5",
+      "src": "PR Newswire",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "vadzo-imaging-introduces-bolt-235cgs-2-3mp-camera-for-robotic-part-ori",
+      "title": "Vadzo Imaging introduces Bolt-235CGS 2.3MP camera for robotic part orientation",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOGUwME1UQjJzSzBHZm80NmdtWW5GSmJGT3NPTzZfSkl5Q3JaZ0FOdFRxcWx1c2wwU1RoMTRnTTRvX3M4YlFJUk5qYzgweW1sODNFQ0R2TmdhZm9pMnNQbF84d25lRzluMUVoaENoNkloNkpUcHNXY1JpYlBsb1g5WGk4ZHNSRF9sdWZwX2d2MU1Qa05tRlktaEZRWHRhNXpwaWlleG1lUVZmQ0VJQmh3T2tDRERNaXg2cnR2S3A2T2VzQVoxWm1nbUlKM2Y3ZVlqclZzR3JINDM1clN4UGV5NXg4Qmw?oc=5",
+      "src": "Newswire",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "id": "abb-robotics-and-meltio-launch-us-assembled-metal-production-robot-cel",
+      "title": "ABB Robotics and Meltio Launch US-Assembled Metal Production Robot Cell",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkpNamNKd1Fta0xjR0E5NVVzTUhvOER6d29XMHlNX0FSdElXWG1GbnhsUWdWN0hiVWZSM1ByN3VoRGFBTDl3UHMyQU9nTWJ1TWVXOFVDWm8yMnprU0cwckNCODg2TVJHS0pTZVFaM19pMExPNG16WWJiZTBEWEE3TWtNak05WlpZSjhQWDZBbnY2ZlRDOVNfSGxmSUx3bkNSZjItMzhTNDJZdTFRR2FkVHdfMjdqUlktQVE?oc=5",
+      "src": "AI Insider",
+      "how": "expired",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
     {
       "id": "data-center-security-vulnerabilities-threaten-ot-and-ics-environments",
       "title": "Data center security vulnerabilities threaten OT and ICS environments",
@@ -2199,263 +2251,8 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-11T10:48:48.374Z",
+  "updatedAt": "2026-12-11T22:13:42.637Z",
   "screened": [
-    {
-      "title": "Eaton’s Quarterly Sales Grew 4 Times as Fast as Emerson’s, but Dividend Safety Is Another Story",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMEI4TF9DaGZuLVd5REJDVUd5bE11MDFyQ3FFeHJRM2RmeG5wbDJWMDdGcXQ2bHlZeFh1eFd4VWwwSGhLZlJxcTRET3FBX0c3aHpNeGg5UkUxQzZoNk82THNEZ0lRR1BMSGY4R0JzNlk1ZVd3eGhWaUo5QU53U0hXdmtaamtBeEN0cDR3eTQ0Ny10bndtenNzcQ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "STORAGE BET | Business Today India - business",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yd1kwdHZXRF9zbkZnS3lYb3hmdi1vTmtoZnFVYkpMb2c3MHVDVG80eGZxWTNwcDNITDRmbUl2NE1JNG5DXzF6RE42LU1UdTFua0N4eUR4ZXJxN1pXY3o2T1l5dkVQSzA1bnBabldZTS10Mlc4cFR4UHpkcnFlZw?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Carolinas’ electricity reserves face pressure from heating and data centers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDJVNklmSVNMN1pvVjdtSUhRU3UwZkhQR0xyZmpLOGhRd2p2bmVXcW5EZWRzLU8wOENMT2NUeUhTTk1yVlVjVVBlZUVtTTZFZmQ0dkUyaGJsb21uaGhCRTllZjVvZmdkaUJCT3VqbUJMNzhQeFV0cFo4dF9qdTRKTGVjblo0UTJoM1hNYjVEcTdCSFpWZ285VjRYdXBwSjA?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "5 Things to Know: December 5",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUTElzUUR0RjZBeVNtQWNldDFzQ2tTekVmeG9xSEVZSFlyN3V1MlY3UmlPT1dWcGI1VW93aWVfbnE0U0xzQkNsMXR5QUx5bXVtYUp5Q1lWbEFlSFJJNjQ2Y3pPd2JrZkJKSkNJ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Renewable energy in Australia: HSBC to acquire 4 GW",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tc0hIZnhXQk9TeHc1WDVXSVgySXRyVW9vUFI5UEJlRkhVcWV2Smdnd0tvYldGVTkwOWhpT1d6OTltQ0xSZkc0RDRybW4zbk5Ib183NDBSU3o2VUJGbjc5RzNsZ1I4WHV3dDY3UTJR?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "American EcoFuels electrical infrastructure update",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1lna2Z5dXNGTkROQkxJOEdiVUZNUm55bnYxdU9FZnZOSFZ3bXBaal8wN1VCVHdJbXlfOE5KaW91U180bjVFMHZySE9KQVI1U1B5blFtdzlqNzhIYVNMU3A2M1FPMEk5eXFvTDJhR3Y2VDhkbGVueU1JSEx6c0d3YnVOemR0SUNlZHdGRWhid2lPc2dYWG8zck5hYWJEYTJkRXpKaGFaMlJlMzYweTVVaGRVcy1BcGJRRFE?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "ENERGY SERVICES DEAL: Investment Giant Brookfield Buys Edmonton’s Gregg Distributors for $1.6 Billion",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa0RuaXk4X1dMSDNXZXpVZjRPYU85S1IxaHlhemNiVUJkOEwyM0Z6am5vN3c4VU1DTWhtSGJ1STVIWUhEYkRBeS1ZTnNkWnlKWTFWa2hsTkNuT1dLYlRMQm9YUE9yTnFIZ1dCSGFqNjBSMEVMaFNJaWRpQzZvek5GLW93X29IUkhQakl0c2RnWi1fcFhqcmRrb2NuVW9yZHVFNGxPNVhFRlhrMkZuWXFWaW1aV0FUdnB1Mlc4TUtxbE1ybHdvODI0?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Oman to launch industrial automation programme at two-day forum",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3h6ZFI2dkcwblBWelR0YklrT3ZtLVhFUHl1dWtWNEd0RDNKX1pTOWY2X05OcEozSTdiY0tQRDQyNDlzVEJTV2YwTjZabWRtTGVBTGVpQ1BsOHV0a0VHQmVUMWllZGxwU1lvTnNzdHZRcW4zV3B6Ny13dGtJbUpZeVdPcjNOZ0hSTThmNmNpd1pWbHJCbUZ3WndCeFZ1U0tycmI5eg?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Qatar-Germany State Visit",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81NEdqZlM1ejViNmFwWnFFaTNkQ3RLV0dITjhteUdJVUVHMUFxckxNSjYtbkNLbXFma3AybTl4RHdGcWtPNmNLRFdTeVlwZ0pNOTVwT0RGRVZwWVhNZDZXWkwwMk1sLTRaa3h5STdMMnluT2M?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1BiTjlwdWREU2JFcXVqSmR2Y0FSeGd1bm1oZ1ZxUkt1eG1KODZCVkowUkxRZGFXQkNZSWFody1JVHpwNzdNTGg4aXRwVjRwNUtkdHlfb3ZUV0txWU5jVkNfSDdWbHVwOWRnenRVaWdMZm15NFAzeVltVDFXOERNX3dMcDY?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "TKD helping reduce cable-related process costs",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd24ySHItbXN3QjFuamtfMjJrWk1lWFZ1clZFV0Y1dWptcVhvZ3NCeVBnUnczOHdJT2RUM2w2TXIxV1V5N3VTd3FLa3pLc2ZyUTFVWHA4OUp6TkhtSnp3QjljWFpBcFhrU1FPQ0NWV3ptYVZqVUllY2wyenp6VXV2VkNqMmRBU2NGNFF5VnN6UXNmRnZNbHRB?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "The New Challenge in Automation: Managing Continuous Change",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeS02YzlfUHlXNFMyUFJvcTlEOE1xX2RweEhWa0ZpZkdDNXVRSUhESUQtZXZ4WUJVa0F5RHVvLVhkelQwQm9NUDFMQ2lIT1Z6UHpjLUhXemVvZFhhYXBuSDZlWEVmQnQ0U2s2aTA0NElCVzAyWUpwN1RCcExYZUo1NjRNNmtyUkdiamJKZ2RzRldRc3M?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "ABB stock: Citi upgrades rating with CHF 85 target",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHphU00xeTdYQURrQ3lPTmFyUXltaG5IYVVoTUtFZkNQOXpDdFd0SWZfNk0yV3lOWHhIOFU3RzMySEZrVjlZY1U5WXp3Z2JwYmZtQTN5ODV6MkVHVnpFc2JqS05sajltWTVPRnFWc1A0Yk82VjVtMFZtbWRSX1pFd3YydFo4cVdqbmxmMWszRVI2dHFoMGdmcXBTQ0tzdE5RVDdieTIzdlNRQ2h4ZTlrYlZR?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Wildfires Break Out in Canada’s Oil Sands Region - Energy News, Top Headlines, Commentaries, Features & Events",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdnAxZDQyZDNDMlh4aTdCaUFFbnlNb0xEbkVoV09HVFZMaV9zM3hjWDEyM3dXYlNfZHk4WERpSnhMenN2eEpnNVZWMEpzbWtYZ2dIUTBIcEE1SDE2NjVkcjhUenJFS2tfU0NBaXlOMXVqdjFfR3RGZ1o3aXpjN0luQmtuY1g?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "India’s Manufacturing Boom Worries US, Fresh Tariff Threat Emerges",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXR1bXk1VXBjVXdmNG1vZjZQUTZ1NkxXaVQ0djN5VXBaY0p6ajc1aEFVZ0FuM3R6czFGZGJRd3h5WlFybUVZaGk3NVhXb0c1NEZ6SzRtSkk5M2hOYzZmRVJNOTNjMkR0cG84dDd1cWFNaVRsbmpYYXg5cVZYYzZFems3OEZvckF2QmViR3dqdEdQU0h1MFR3NzFMMS1oeVk?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "BYD Is Building Its Ultra-Fast Flash Charging Network At A Ferocious Pace",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wMmU2SmtydTBaZlNVNEJBN2lERUNwODUzY1dSVXQzUm1BY1p3MjZlb2p0WDRxRlJnYUZPZEtSMkVpaW51Ui0tVlVKQk5oYTZjQnpybHRpME1QeFg5cFgzRUdNc3dRZzFNbUdRYVZ5UQ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Digital twin simulation enhances the musical experience",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yMU1nSGtablY0aWt2cDc1S0l2R0VZaUl6Y2V6Wmp0YV9fNGU1dFFTeUJVV0p0STNLa3lKS0ZfekJrUm5RbXRhU3p3NHV5ZTdQWUZkLS1leVg2bGphV3Z1Tmp6S3ZxaFJsWHFjZ2FodVNWRVNHczdkNS1XVkc?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Palo Alto Networks Draws Fresh Price Target Hike as Analysts Split on Quantum Computing Payoff",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcTZwdndoeTZZb1dhVHRtOU5kc1lPRDR6T1NDb183dV92YmJSNkp4R21QOFVfckcwOTA1b01keEtmY1ZYU1p6TXByNVFoc182d29mMnlhN21KSGFGb09kLTVrMHFNampDdnRrNDBVckN2RXdhMFJFNGl0bUJNM1ZsN2VDSHdrYUE5QUxrSTJ0Wlh4dmxpX2c3NzMwUFVXSEEwMHQ3NkxWVFFYNDBQeDB6TG5TMHV5OWpPb040bVc3ZzZtWXh2NHl2aFY1SmtMd0hYRElGdUhqV3haandWTTRYenFUeEtsUkJuYmtWNEFNSnIyMmx2TEo3bWpR?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "AUDUSD Better Chinese Manufacturing PMI",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkVGV2tsZ2VfbDhLQkc1bU9lT3RyWENVMkxBV0ZQSHdKZ1dSWXBTLUNxOGFfc0ZjeEFHOHBLUDcwTXIxRXM5MWlxOE1ZZXAyYkp6NHdiMzJPdXhsVWtacUNWMkNORkxSNXNiN2NrYjJNN0JYbGFhM2JPTW5kMjYxT21hdHQ1aVRtN08xMzRuTQ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Electrical Engineer at DEPARTMENT OF THE NAVY",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01SEZQUFoxS3A3YW1UUXZYUlpBYWVxTzU0YWw4enN5d0ROMk5RWXdhWXR2V2xtVnV5eS1NSmNFV1hQZlZlNVFkR2x4MFlia0xiX0Q2RjAxaWZreUR0czFJZ1VRUTZKODFDWXktZ2FiZ0p0V2J2dGxsVmx2LTROUQ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Hitachi signs $455M deal to build 40 mining trucks at Guelph manufacturing facility",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlSSHNfZWU5T0d4eHJ3d1pHNVM0Qk5zV2JyWDg2VGtLVEtnYzdNbVJDNERoTlpxdUUwZHFmX3h4UjFxVWhtS2FLcm03T05tQzNiMnNkNmFHTVRKUnFTRWlUZDNrenRqS3FlMFNZWi10THFnaFRNVFlneE9kVldwSENUZzVMX0JXOE5rRWtmMzg4aC1KR01JZkdpVDdNeFNrVzNqTA?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "SK Hynix Scraps $45bn New York Chip Factory Plan Amid US-China Trade Tensions",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUlkdk9HWkxqZEVDMGRUVjVDcTFhMWMyWUE3RktfWkpKSTFqczJMVUZEcVJ5RjZIUjI2Yno1Wk95MXg3dlRjc2dpa1ZpM3JyMmdiQ1pjc0hvQUdBYWVvTjFYckMwNXk3ZmRoU00yTmRnQ1RDaGdscGg2djQzQWRVTTJlUTY?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Washington Is Waking Up to the Cyber Threat. Corporate America Should, Too.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjNEdkdIaGFIcGpvQnVBQ1B2OGYzNU9SWURpVXlLc2NEd2RETnR6dEJIVFBoRk1lbTEzdTVvWEhNWU5qa2s1bFMzNmY2NTFyMllnUzJpb0c1UUpoaEpRODdHeTRBWlEyNm5yUUE1dXpvOHpuQ1ByRUlYUXZ0bkJmSGFFcExFWnBPdXNvTEJUTEJtWXJIZ1g3YjBWTDF4WUpZaFVqdmo3dDJsbU9PYUI4U0N2X1BTV0ZiMW5EYmJkNnhBN1E?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "MYR Group Inc. to Attend Goldman Sachs Energy, CleanTech & Utilities Conference in January",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm9LcjVHbE0wMWg4SEhGSWZGdk1jMUZCb2pEMjlvcDZzV0p2bWhiSXVpT0FrejJlRHB1OE1EQ0p6bHhZdmpNZEhWd3RTamlUbS1ld0dBUUp2UTd0dEg0UmJsRmotUU1VTThHYXFmcGFqb1hVcUxzdi1XbVlrSXdSZWxXcXlPMnpOYi1ORzk1dDlMTllzcUlyU05RWEVYWUVZVWxkZXk5RnVhVXdXM2cyZEpYLUpuemVxMU5iZGZwTHR1SW91ZVRvdDRXWmx4YnhhaXY0VDFVZmg5UU42OVRDcjJuSEpWSWpGM0txbmRSNHhTQdIB9wFBVV95cUxNSjQwNGRMUGsxRVVZamx1aWllV1dwN3VjZTdMbXVwcW1QN1BQaXBLWnpEeG9CTktjdDVOV1ZNR3QzVXpfeFVzYkdDdXpVZi04Y1UtU0FZT29iU2pXZC1YUlJxcm1RXzNaTjdRU0s5akJXUjR0ek4yNWFDNWFqQmxyeHBpeDY2eUlkeVpsbWg0am03UldybnJZandibjNuZzhEM2l4ZkZuMVFscWpFaWRVMnROdmo5Y192cm9wS1V2bVR1b0Z2X2hBN29fajdqYjRtUTE1NFdmc2hoa09XXzR0LXY2Q0JVVWE2U0VSaV9UaXBVWkV5QTNJ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "Getting On With Delivering Tasmania's Energy Future",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEZmbTl6MWk5TmlzbUVWTnZfMmhyZ2ZIQm9LYWRxanl3VDFBd29TQlhXYXFKZWVOX3ZkcE9UbnFTSV85TWFraUZjZkh1SXR3NXBTekVOMEVwUk5vUGFvMHJGME5uUTg0ZGV5aDQ1X2dtQ3JjX1NlSVlPSXg5bEpvMDBzLS02QQ?oc=5",
-      "at": "2026-12-05T21:53:00.660Z"
-    },
-    {
-      "title": "3 Automation Stocks Investors Are Watching As Skilled Labor Shortages Deepen",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzVQTnc2Mm9seTR2RXdYaUp4N2tNeENTYzFRWk9jbDd5cHlaTjFXVW9WaUJKLWZDRXhJNURaZ1N3OVJNdGRjSzFBaXI4TDR0NlljSGZRbGM3dEQ4b1IzTDdPaHI0ai1LcVdaaW5vRDU1cl9JQ1ZyYkdRT0lnb2hPaWFjRE05dGhTVUhmeTRWRE9FeVdoYWVDMGN1V2ppV1ZGZmtSbG9n?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Smart Airport Market Size to Reach USD 12.19 Billion by 2031, Driven by Passenger Traffic Growth and Airport Digitalization – Mordor Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPSExwNFllaDN6NE1oTVM5aWd2bVBhaHhIY2NRMDQ1X28wSXFhdl9MMG1TdVBPajBrZWpnWmF5eUZ2dDE1NHktc3Q3MFhZUnZheGNHaWswV0lXZWNtSlJuNTNJb2NnVGNiS1h5Z1J1Yk1qR1Vrb183eHF5OGxmS1Y0UkpjZHBTVk9Ib1luMHM5NTl6R3BvTzlYRm5mQ1RJMVBKX3hEME1veHdaUGt4TDV6M1ExLTA4MUpPMDdoNEVOVmZvamZKQnBxRDF1VF9SQUhLUHR6YUU2VE9QanA5amJFVDhhU1ZLd2pzaENpU0dJVG50NlZINFExeDhTRjRnbzFZUXc1YmdmVm1SOFZYZGtKQTVVX0p5LTZnVHVmSmEzd3hvTFdxVUF0c2VaT3N3c0Nt?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "How to choose the right perception for mobile robots",
-      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Sejong University professor's proposed counter-drone data exchange standard passes ISO vote",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ3AtbVBLaDFueENic0xpNDB5QW1rVFdKRlMtZFc5WkFld2xEcnhaUU05czRoVnBwbE9JZEdxWE5jZHc1VjlGUXBhS0xWLWN6NHlVVXg2cmJZZm5oMjRmNHdrLWRNbnNPNlJmVkhHRmh4LThEY09uQWNVRnNzc2RQcTBxUWEtNWhrUGsxZm1NUjB3WXdaeXB6dWtsNF9KRUtxTDRPaXNEZGhUTWg4c0ptMnA1c1FJemZtSl9RZDZpUUV6UXNoU19qbkZXRGh1Tzd0OGtZNjNRNkNiaVdUaFRUU05GRdIB6AFBVV95cUxOYjJucUd2a2NnSFBPU2xvSXdMT1RqWlpFWEdFQy1DTGJNZFJab21FVzJwNENNOWpGWEwwUE44aG1EYjd3aWluMEtBVVY1S3VLZU9lTnF2OXVzQjJXc1FDdnF1bVlFSm1XMkhUZE5ORkNCRjAyWGx3UEhzMm9tTFFpbm5JdnJtRkVBUUozbnltZldERlJKUW9DdDVyV1F4bVVqeGhlaTZES0QxS1huRjM0bklORDB3cEFFTC1tZXJwb29HUlJNdUNsNzZrRi03bTlMdVhNVHRyVGpGdFJCdncyakJDTU9CRTk5?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "MassRobotics partners with ClimaTech 2027 to advance robotics in climate technology",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmRzRDdNTFdRZHl0c1VocWV4czY2QjQxZC1acDBtRHh5WDdQbVh5TDFwNG9Kb2RZbHI1cDNRYndkakkzRFk1UXlMNEZYWmFEYjI4TWdiVUplamVYMF92YmQtY1Ftc1NzYWQxWjhMbjh2OERqRlNWQVlqQzRFNjBhSmp0d1ZFRW1LREJUTnI1S21WMTBDdUNiSUp6QS1wMmp3VXh4VkdJWE5nM0l3ckY4WV92ekhPLWNTZ3dGMm5BMVVEQUZ2N1FyRUFja0kxTWh3THhCbldiRQ?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Grid investment is the next big energy boom: Maguire",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFM2N1NNQmJ2eUt4VXpVNE4zdnhpak11WUl5VFhEbDRhdkprbWIwVGpRaEJzM09zOFp5NnE5eXpzSVFyRktrcC1Rb2g4dEJlZU83WVBEMWppdHRfaEZiM2lCVzJidEd6NTI0RlNqT1dreVlzTEppTzQ5bm10a01YRm9sSmgza3B6VzNiYjJIZUFzQTRBSmowM0tPLWpGaS1kRGE1btIBqgFBVV95cUxQaFRJSWpHRlVPTkpleFpSRmhrdmpXOG95U1BLRXJUNUNBbDR2a3NfME5MQjVmUkE3SzR4TS1SVEo1cWJMOHJxc0dySUhwd1kwTGx5UzJleUFiekNCNDhRTmlmUzFOMndNZk9CMzdBckxScTJ6QW9vUU9yUUNmT3BXOENQVHRQbWZjTjhfUV93VFJBZWctN3E2OGxIdzA4dDA4OXNiOGg1dVQtZw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "ABB (SWX:ABBN) Stock Looks Near Fair Value On Intelleqt Launch",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYXJjeG5SSUd5NUxzU3YtRUpWZzN1cjlNRGJIdmdqcHUzdEdOS01KNzVXZm50QzZUdExpcUN2Ykd1bVhsVkllQnlZWnZOU1JHYUdmcmJaaURwNG5SSUt6UnRlRVFBclJBWU9JNTZwQVhackxJYmVHOGtRUTFRZUoyLWtIQkJydjh1VlZ1U3NqQTJoM3NSVzdESzRIc0xmekVIWnl6RnppLWVFX2lxaFZSY3dnR3FQZk1VYzNXLURPYnN6aTVjODlhaURR0gHPAUFVX3lxTE5CTDZXOHpPMjFTT3gzYTJrQnZGYnVRM2lqVjlrQW9kaWNiZjFlU3MyT1VnZzAwaTdiMi02al96VDM1c2tEWmllMjdhLWtVREVqalY1LXdaRnpJeWlaUmtJZy1sbHNwUHpzMlZhY0Z1bExyQ0lYeFBMbUxhWE9FYVV1d0V1X3VMaXlTbENkSGRiOWx2YzIwVHhNbHZ0LTFWa2E0THZoSVJCNDQ0ZE1yMjVTb3ItMnJfUTR4VWU3UEtvR3RtSFUzSTBOa2Q1eTZKdw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Wieland acquires Italian automated manufacturing specialist CMO",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVJiU1JoSVFCWXlUVm5hOVRrWUQ4Mng1VTJyZjYzelE4ZTV1SFNMWUt4OThFQlp2eEM4MHJmVHJ6V1VqdnJVQXJhZlZQNzhfNkFVbDgwWno5N0ZBaE5LWjBVeWFFXzBNM0dZVkNPRzIzcjMtUEJrNmVlUmtJclFqUVYwZTNYd091MHZ5V2M5cUZXNWVEcVRWV09nMl9FUGFEbkhnaXoxd2FrSVFVdE9iTFd3bHJONnJqRTJaUw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "The nation’s largest electric grid operator, PJM Interconnection, should delay next week’s auction for power capacity — or else customers throughout the region will be stuck paying billions of dollars for data centers’ power demands, warned Maryland’s consumer advocate.\n\nRead More at https://radiofreehubcity.com/2026/12/05/maryland-and-pennsylvania-delay-pjm-auction-so-customers-dont-pay-to-power-data-centers/",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3R2QU8wa2FwMkxqVzRUX2Yxa2dGWTkwQzlVS0pnTkRRcFRiNXNlTjJvZm1tMWRyY2thQ2g5VUN0cXQxbEdtUWQ1SDZYcTJOR3lETGdESGU4clZwT0tQUnRvbXRZTExQNWh6U3gwZTdMbXU5TFZ4anlqTmlJVlR5RTNqYkF2MGhVZjJiWEFrY2NPRDlOSTFMQTQwa0hKX2JjbG9EWmVVMlBIOERHX2R6OTF5SGVnNUhfQ2xLNnVOWjRHUnFBSVBFZEx3VmNxSnNLdWNqTDB3eWJQeGZ1VW5FeA?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "New HVAC manufacturing plant opening in Pitt Meadows",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSERzTl92a1JvREFKUk5DM215NkZsRDlCR04ydVNTWnFwMG0zVXBZOTZUeUg3ZlVyOFA1ZV94Q3lOVlZzd1o4QWRvV0RRNVItdWZodzNvRE5HTXFySGZxal9nYzYyNE5VYWo2Z0NsSzltWFE1M2VlZEJqS3BRWXdrUV9tWi1nMkV6QnluempaTkpjWjE2bGc?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "MIT scientists reveal the hidden death toll of America’s data centers",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WTBheWdvVUJYbjR3aExnWFdHZlZNQmFRWU4xMGQweldBMVZ2bnE2ZE1zOEVEbC1FZG92RXJxRkdDbngxbmdSZjdoR3htczRlaldLaFd4UlJFOHpCaThXM25iX2N6WDZqRUFqTFJldw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Canada courts American politicians at Disneyland to counter Trump's tariffs",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3JXWVczRTFia3ptWFRoNzBsRk9jUVdoOEIyUi1LZHdkOUV0R3RTOUpURUtLNnNzVFVMd3ZrMWd0WmF5R1RDS3pWMjdlVGQ1VXNGX3NDckhwaWtyNi1fek9UQzBTOXNqUG9vOHNTT3l5bmR6Rlk0RExhdUNUYkR3Mnc3M2hFNHNRWEl5MW1OLXBzSlNVVVZYbElaZ3RkcWhKRE1YNFNoY2Fad2lSVkJzRQ?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Why the U.S. Must Lead the New Era of Autonomous Logistics",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDB6OWF6MFlCNHhMb19mN1k4S0lIS0tqQVJlaWxSU2dFaVFrdUNadEw1NkNFZUJ2Z1dhandwRmpJMXZBS2JNMlgwVEZrS0xseDFJSERVbGRXUlRZQWVWODZfdnFQT3ZOQ3hoZE5Ub1hBY3BuUW1ScHFidGdHcUdOWDR4eXhsNmw4WU5hVkZEalFoR19IdmtkdEdaV2ttUmZRR0IyV0piaDB2N0Fwc0JGWHVyYXRiZmpEbk9iXzJ6cld5Ui0xUFl5T3V6ZlVIdw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Chinese Cars Can’t Cross From Canada to U.S., Trump’s Envoy Says",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaDdxbEk0RGFadHRjUW9fZFRaNm1CMVBIQk9ydDJYTWROWVh1eWhVZ3NyaHBaMVpMTnpGSlM4dkdhQUJicXZ4dVZQQ2FSZGlqaUhSV1VnVEhXVHFmN0NFaFlKSDZIMmhlWlkySm1IdmhEMkEyeEY1U0pwS3BpTGF1VlVReHJUNVNtWlAzTVpzUDNzNDNiYnc?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "'Of extreme gravity': Hacked freezers in Europe expose a blind spot in America's food, blood, and medicine supply",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2hOUmxpT2hDbHE4SmVOeGJuM3l4a1Zmdlh4R1NVMXJPZFp0dmY1R05CZ1NNXzhKc3FfdkxxdmJZdmhpZ0NJVWF0aVdYS1dLZjFYT1BDeFdkLVEyaV9lQTFqN2NPaFZjdTNqZ1k0Y0gyVUVVbHlzUVlHOGNZYllFOEdlU3BuQQ?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Canada’s Second Chance to Fuel the World",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12R3FfUEx4YVJLUFZ3d3RnT2VvV2h4QWgwVm5naFNaeW9RQnptVG5XQ3hBNEtmYkpRN25aXzQ2YlZSU1BWaTRmOGpsZWVGenQtSHF6Tzl6RnV1bHVKNDNqTk1GLXktcTZCbVIwZmozeTNnc3dPOXdZVA?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Monk Automation Showcases Three Decades of Control Expertise at Factory Automation 2026",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcnNWaTJILUpILS1ZV2E1aWR4TDltMFRwb1NQS1pTNWtnM2U5QTljcXNxdEY2RFdVVU1PbTl4MEN5ZFAzanlqZkJXSlhvRmZ5SWU0ZzZGMTRmNjB0eXBvUHJEc0hHdWkzTjFvZld1ZHhQMTFzR2Vxek5Lb3cweXUzZzNENTE3M2dnWHVFYlNkSkxsZm1vX3d2WlhzMHF1RU53bm11VldYRjE3NVBGRDRlYkJlTzhfRWt3V0tac2tNM0xXLXZRcDBPeg?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "West Coast Pipeline Push Sparks Optimism for Canadian Steelmakers",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2hlU3JKM19BNU54RmZLZXpSbGE4MC1IRFdRa0xvc1Y4Tlg1Slhnc3BPdjB5YVJBX3hyei1fVnNnbzZWNTF5UjZaQVdYWGdXd050V1RFeVZZQjRaSk1iOU00azA2SFIyTXpOcjRQaGw4MDdmWHN6T19vS05qeGI5OHlQZ1o3UW9VNlo3d19uVmdFOENUYUVIOHplcw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "First Chinese-Made EVs Arrive in Canada Under Deal Carney Struck With Xi",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTk1WaTROMUcwdGxINVlWWVUzeG9uTFhuanVFalRkcFFtVmcxMHFGbnVrdHptbDA1VzFlb1l1dExzSzA3Skg1ZURoQVVlcVZXQnFwLWpwSnRQRmxVWFlRT05rUnJzRW5UeHkxOEs1aTlFdXVuQnNXRk9CbnhyMTNpVndoNzYwQVp3bFdtdnR6eHlEN3U2b1dlemN5X1pWQjkxb3BNVQ?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "UAE Business: Nestlé boosts Dubai chocolate production with key investment",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEMyTUZkMmNybjhTTm9XUWQzS0ZaR3ctOW1DUmVBWTlVbnFubkowTVBmSC1fMUdTaGR0N0h4RHpuOUtpb1ZpM3diVlkwOUEwOUpRLUxlTDExUDU1WWoxSlg5Vml4WlZfQVhPN2JUT3FrdGNkdGNZRm5UWXpac192MFBpejVCTmVKamhlUDF0cW9TWGljakRjbDhCVUtranpvd280ZUZIbzh3SzQ?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Stellantis Could Scrap Brampton Plant—2,200 Jobs At Risk",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbVlnejdvR0N3cEp6dTRFeUJjTXBpR3pjOTlfYkhtSWtXQm85YVhNN0lBZlZoRUNVM291REE0eDBhazNVX2dkczRLTzE1RTlTaFRuVVlaQ1laZjVuaTI4WXMycnB1eEVGRG9nRFZXbFJibWgza3pIQ2Q0MTh1RVFiZzE1QQ?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Trump Tariffs — Up to 300% Import Tax Warning for Foreign Factories",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNNzVpcVk5eWh6Tm16UjZJMThTT0lwY3FkbUcxRWJnMGhvUjg2VzdPZ3h3UU91VDRSU0xGZzhwZWJscktOZEVKcnhBeUFoMEdVTmpVNjNDTTlwS1o3T0NhSTRINFh0TFpWVFJpMVVfaE8?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNTVPaXU3cm90SmxxOXJWUnhnWUtxQXdSOFZyR1pDWG8yN3FEQ3RGSy1PT3l0SkJSb21mN0x0S3Zwa3pCcG9lZHdfWEhxVmlzaUs5TmZzejdGVVdEcXJwYzh3WTVEZUdhTXJjU2ZZTHZQcEJNVld0UFQzNFZBR2Mzc2JIZFZWQUZzSDdSUFAtc1c5dEpMSnhRa21oYUNFa3ZLUWotMFoxWHBVVHhCLWw1ZTAtRHpwUkxKUk1KOFhSZWo0UVFfdEE3SHlQM3JYN0l0UzZyam9QU1JHR3RS0gHcAUFVX3lxTE81NU9pdTdyb3RKbHE5clZSeGdZS3FBd1I4VnJHWkNYbzI3cURDdEZLLU9PeXRKQlJvbWY3THRLdnBrekJwb2Vkd19YSHFWaXNpSzlOZnN6N0ZVV0RxcnBjOHdZNURlR2FNcmNTZllMdlBwQk1WV3RQVDM0VkFHYzNzYkhkVlZBRnNIN1JQUC1zVzl0SkxKeFFrbWhhQ0VrdktRai0wWjFYcFVUeEItbDVlMC1EenBSTEpSTUo4WFJlajRRUV90QTdIeVAzclg3SXRTNnJqb1BTUkdHdFI?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "PACCAR secures Canadian funding to modernize Quebec heavy-duty truck plant",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0tkdnZJbXlrYWpSTVBUN0xpVGxoSHFGMUQyRnZLaGV6anE4R3V5aU5OT29FeXIzNG84RXlaM0V0ei1Scll0OVRQZmNzZGZyYVFCWmxvUkxwTTI4UUNqOWkzYlBOdzBXb0k5eXZMOUpLWXduMjZGRzZXbmswT2RKZ1dUaVExOW9vYUdrNU1sVmhCdTFvRlhoUl85dnM?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "Stellantis Seeks to Exit Battery Venture With Samsung as EV Losses Mount",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGxKRzVzM1dEUkdlSmNwN2VSNENlRU02V2JtM2NjYzZLNklDbnctOE9CdlBmck4ydF9EeEljOHJaUjJ6WXRMeXEyOTlJQUpXbTJUU0dGVjBITkNlTXpwZjRIMzRPSzY5WUIxdzRYcmdDS2lJZk9BUzhqamhjODRQdjI5MFFhM2tLQ25aRFhNZ3BHa1hWWGJBTERNYm1pLVM5YncyOA?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
-    {
-      "title": "NAM Survey Highlights Widespread Cost Pressures",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iRE5TdEROWV9pd2ExWkQtQnpiaXE1MkptY3lxZVZuMW1scXdVMHdaUG5Cb0NtbF81NERMclB4SGtOOWlXVFJsbk4ycjhneWpXRzhoTnIwUzJXNWVnb29TWmJ5djVRR3Jmbkp0ZVNIcjVOdw?oc=5",
-      "at": "2026-12-06T04:01:39.700Z"
-    },
     {
       "title": "How Canadian businesses are transforming enterprise management through smarter ERP systems",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU2pPdFc3T3VnWldLUzhadTZSb3QwNXcxU29mUnk3b3hJeWpFeVF4QU9oS3h4TmF5M2lrNGd3RHdKZm1PdWVPd3VFVmVtR3U0NDhuNU1DNkIyZVl0SC1EOGhhVjdyWnFKZng1bWZrZFhsYlNBMEdSQW9oOEdVXzhrYlVOTjhkdjVyTXZteTJmWHl3VU5NZUhxVkppZVREanJNVUplRHo4SE5mRGFQRDluZHRJVWVSWk1PbFR3NnI1cEhQb2hrT1FPNWdB?oc=5",
@@ -6200,6 +5997,261 @@
       "title": "Quanying Technology: 10 Years of Physical AI Hard Work – Marching from Unmanned Thermal Power Operation to the Trillion-Scale Industrial Intelligence Track",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sRnhkSzgtZWtpUkFwcDFkVmZwSVhwQk9QVnRXdlltbmVfV2Z5Q1NtNEJaM2dBak1haHI5VnJkRVRTWDhWS1o0RW5OQmVqc2pQX1Fr?oc=5",
       "at": "2026-12-11T10:48:48.374Z"
+    },
+    {
+      "title": "Nehring: Why I am proposing a ban on hyperscale data centers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVk4zOHIxam5rTHRqX3RsTDFGOEp5MUlleTd4MU5xVE9mNXpQdENPajVWYVFJV1FhQ1pIYS05SURWa2V5T2toYzBPdUlYSVMxWnBkc2tfbUxWX1RjaUs1NXZMUURGTUhNQ2RFeXVpbUtqN21hN3E4WHpDS1NEZWh3YkctOHoyMXRtaUdDLTBwS0EtdHZVRnFuMFl5TTk5Zw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Tesla Stock And 2 Clean Energy Picks For The Shift Away From Oil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV0MtM2lyMnFNTjNwTHd0ZkN4UlBKRTZ0aXRYbXZ1RzhlN0pGWF9xOGQ1a3NTVnA5TFRzMVlyZjJ3R0gtNTZPWV9lb013SkgzQXpKNEFER0I5SXZLcWRVU2tMY29OWlpEWEZRdTlBdHR4bHZic29KTEp3WksteXhSV1EtUllkMGo0Q1pJendfVzZWZldYd2ZsS1lmZWpDellDbVZidDRYNzFMaWJkQlh5V2xKVk5pQ3R0bkVhQnNRQVRhRG5PcTEzcW1R?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Ontario Awards $185.5 Million in Contracts for Darlington Small Modular Reactor Project",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWRqeXJEbFJuQ194U05RdGpXZjZIT3laS1B2M1BwWFJyUlJLV1NOajN2YTdsR1M1UGFZU3I4clI4T01odkRhWmk4NEUyV0FjMVhNMk91ZGR4UkJjYjVteXRaWHI5MDB4UjF4NEVKQmc1UjRPc3l5ek1YdnpuWlpFR3Z6TXZ4MzV2OEYtcmdaXzNJeUEzaVJIOUhJdw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Cambridge company awarded $28.7M nuclear contract to help build SMR",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWU9tUHlLZGdZMzNQRkZUTnl6Y0F4TjdMZVhDVV9oc2pXaE5jWnJpLUZobks5OEtqYVBoRGRlQTVVNVp3Sk9CWUNNSHpVOUtEVmJWTU5TRVp0V2JFLTNEcmlDdmN2a0tDUktzdFB3OTBON1UwUlZ5ZEczNjQ3LUJNMW9hTTdKVjRjWUxyU1NtMVZrdC1uNVl6Y01pN1VKQU91WG8ybkprS2lZYWx5?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Actuator Market Size, Forecasts Report 2026-2035",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxdFFpSS1TelFFQjVFMmtVTGtPY3A2cERPVGp4eThoNnlZWExBazZ0SEppaHBaTUpENlJ6bDA5djRzUlNaTTJ3SnhWcjFqQkd5eGh2LXFmcWYwNlktMDIxRXRKSzJnaDVqeFJmZw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Primer: nVent Electric (NVT US) - Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGg2STZaX3lRdVhBa2VaYWh2Y1J6a09DNlkyeTY4amRxckYwUnRUb3dGZ0RDYllPeEZIRkJNZFkxRHRSaWg1ejBBV0RQMlFZdlZnbkw3ZVlabVU3Wm5iYzVNY2VmbDRHT2hhajRwbmVCaEZyYkJ5MzE1c3F4ek5hQm0wTjRsdHpxYnNBRUdoUTJyaDJzR0xiRHhoT0EyVmJLLWxGaDdnTQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "LaSalle business awarded $110 million to help build small modular reactor",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0ZCbThfUDh0S1VDNzU5WEU0a09rVkk5M3J1MVF4WUJ4dUpKcjNWNG9xbDVQUkhUT1BtT1hHcGM2NHROYnUydElndkpueW83aGFCQ0J4dHVDYzJ4eWMzY1NvYUR5U2sxc2RxVTJoc0xpb3o5dWJ5akV0Mlk2bUVxeU5CLVNvN0thLVoxYkExWDJJNl8zYXlTaHBGVkV3bHJFSFRWUFdPMXd3ZGIwNnZ5ZF9RbE5yM2VhVEJV?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Report: Texas’ AI Data Center Boom Could Nearly Double Grid’s All-Time Peak, Tripling Load Demand by 2032",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNGd2eUNZbWpMaUU4QlZLWDBURnNCNW9NZU5ndmwyUHZmRnJnYXo1VlRIVW1XaG5zRERNWWVZU3VDRzVPaFpDR2tJbHBlOGRBSloxNGNuSl9NTnRsbmpUQlZobnU0RVNHSWlqaThaeEMxLW9sSExhOEJ0RGtCczJvUm5qNWNSS2lOc2oyQ2JsOWllVUpvcDc0YWtNWUZ3ZEY0cFJtUWNiNFNpQmd6VTZoeWs4UUdFSGxnVTR3N0NyZkVDZzNrcldxc3RPUEV3Y2t5S2tVVEVEajBOU3k2ZDBv?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "TECHNOLOGY: China’s CATL Debuts EV Battery With Speedy Six-Minute Recharge and a 1,000-km Range",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczVaV2N2SHRnbHpKaUNaVXBIRV9DNXA4SEpKS1Z1b2lvVnlWRUNpV3pjY2daanVxR0oyajFhM2JLbDJNQ1ZkT1lTM19RM0Z0aG82dnFMbm5QRDB2LVpyYVdfeG92bC1HbzRmbXJMNE8zYk9NYUxRclNya3RpSXZ6MzZQbVl4czFmSjNvYTNhV1RHTzhpQ2x3dHpuaTdZLWV6c20yUzZ2dW82a0VlNEROUQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Outdoor Outlet Cover Plate Market To 2035: Safety and Durability Needs Support Growth - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHFkX2pCTnNydkpWZGdkN2xYQnl1ZS1POUptcWM1b09yWlJ1bHl2U1VzOEwzUnczVVJyX2NiYmVxWmFudl9vMnVneFBqa2w2c3ZWbUptYVlhVTY2NENLMGRtb1gzTGZKSHRDdmR5QTZXZENaTDVuMGh2aGV4X1MzcE9aUE9rcW1VRnQxSkh4dmVVY1Rxc1VpN0dqM2ZWMFYyaklITllPbWk2T0ZDMEpCZDJHN1NHbTJtcTJOcWVnUG1HUQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
+      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Arbec signs intent letter as it mulls N.B. mill purchase: minister",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/arbec-signs-intent-letter-as-it-mulls-n-b-mill-purchase-minister-323470/",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Skills Ontario names Andrew Pariser board chair, six new directors join",
+      "url": "https://www.canadianmanufacturing.com/manufacturing/skills-ontario-names-andrew-pariser-board-chair-six-new-directors-join-323465/",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
+      "url": "https://www.canadianmanufacturing.com/financing/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-323446/",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Carney says AI poses existential risk that must be managed",
+      "url": "https://www.canadianmanufacturing.com/financing/carney-says-ai-poses-existential-risk-that-must-be-managed-323444/",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "EV charging station in works for Barry’s Bay",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU1scnJyN2hPT1A0MGlGYVI3Q1dfWG04VnRIcnJ6Qi1nVXl5R2xzeTlaanhsaGhqcEZORzRlbkpjLUx5V3hUWG03bGRESzI5YXU1bnk1dFF2WUlXV2VVdElGcTltNVYxc3hJZFJQZHotUVlsSW1RZGk5X2NaQVo3ZlkyWmpQcHpBX2QzV2UxMy1tdGhwR2pnbVMwY3U?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Canfor invests in Wynndel sawmill",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0hZVlNTMVlUUFo5TFhwbGxHTmstcVlfcVVoZWdpSFQtb25lWnM4dm54MUQ5MktYT1RwSmV6OHZ1cUNJdEphSDJ6QTZTS2Zrd1h0X3NoMWpMOWs5RTdhVmNYODcxTTZidDlWeXpnODM4bDF1Q2tzUzJhVkhVZW9GdWNKZFE?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Emmanuel Mwamba. . Security researcher Eaton Zveare revealed flaws in the immigration and border systems of six countries—including Zambia, Ghana, and Nigeria—that exposed millions of traveler records and led to redacted passport images of high-profile figures being posted online, prompting an urgent U.K. government investigation and responses from affected authorities",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON1hLY01PeU1PYkRTaUpOdU16OFF1TVJEOF9XZ2ZKajZ1UlUyNnppTXJ6Q25nTHdESmU0V3NfekNETFlYamhqQnl6dlI3SEV2dk1RMC1uZG5md3M4bUNpR3pCYzMwSUNHY05MdHhPZW85eVNqZjdjUEFWUjN1TmQ3dUJCdlZ1NGhzMnZoeVplVm8yTmNqU1NHVGhZTUtJVlN4X0NGSHVCRnRXdXlEYm43a2tOR1N4S0lwU1NsSWFtb3JVcmlxNEpWWi1LWFhtZThtMkw2Mk9kYnM3UTE0V1BRdHlrVQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Mouser and Qorvo eBook Tackles Agile RF Design for Next-Gen Wireless Systems",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR3RjTGd5MzNYSnlsMUlrM1ltc1pCZ0xNdVgwaDh4amgzNXptUDJsZUdUQmp6Z0txdVh2WFpTU3N0WWpQT2d0T3hHcTQ5TGUtY0VPdFhmNlBjbVRaMWVKaWtqZUhzY2UxVWxUaF9SYW1xVE1iM0JDcHBGVi0tRjBLUHdFdE56QUdhUk5LR3k5WTFfbzRVcWhLMzVYVHBOWk0wdEhxWTFtd2ltX1A3MGVGV1lGMU90dw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Brampton plant stays with Stellantis, backed by up to $159 million a year in taxpayer funding",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa3J4ckdZNWs0ZG9LVENvLWtHUmNjMDFEdV9Gd2xJSF9OR18zci1YVmtKYWRqaFh1NkQ5RndjODE4N0R1SkNuSDFSZ3ROcXhWZVRSdkUxTGxBNXpTekxmSUlhcEthWk5ydWZwNHRnYy1XTElBSElscTJwcmEyOEhYdlhxc0NVaUlmSGpEMnA4Q2psN2c?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Haselden Completes Denver Summit FC Performance Center",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2NNUHlKNnA5MWExVzNMUnlaWDUwMGdkeTlhc2xPNDlya2o5dlBScHhDYUwxQ1U3Q3o5ODZLZHYxNFNxSndKam9YWlBZY3FjVWtPazJaZEZuM09VZmtIenpyU2FBa2VieWlRajhBNjEtVHdmSmVGTVBWNHdIQVJYVXVsNmJnUzlPSk0tbXlqWkFkN1hrVnJuN2xZNUJyRlVXRy1VdEhialZRVUJrMjZpOTlZb1lUemNKdndoYQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Siemens Releases Sustainability Statement for Fiscal 2026",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzIxQzZQQ2QtYjRfMTg1ek9URTJlZ0hsTjNSOVRjWTN5ZzNFRjNqOUNSTGRudmp0LXFtbThoUGhJYlVpQ1dyeWJkRjQtcmM2SFZBNk1YdW1xQnF1ZFNDV2MyUE5aaE44cWE3MUtVa2NqLTBNaDcycFJfdjRTd0FiSEZJbFdxcVFWOGU2c2JGaVoweWpkVjVEaHNHYjJYQQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Siemens and Siemens Healthineers Conclude Spin-Off Agreement",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2hWejFjOU9UVWYwazZCQnFHTzc0dTI2U3JjVVdWclplOTJYa3RRR3BUUWoyaFNIRnRERS1YeEFxZzlXRzdCd3VaSkY2Q25xYjVVcHlpd0lFZXR1bDl0SjM4ZW4za2MzdVdpSC1SNHNpa1JKdFZCM3VRSHJzNkpUcjRDN1BOYXhFU095ZFRtVG11dXFhR2k3aVZBcWNHMXFmVUE?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Siemens and Inception42 partner on agentic AI",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TSmRJRFp1Z1dKNVRURmZhaEszMW9XWW9fb1Y3aTVPT3c5WjZvUjlxOWxPdVBlZmgzRDdrX0lvRFFkQWozaGdYM2FYMEg3V0VJLW13N2lETDI3Rnd4ampXc1c1WmwtOFhkNWd1RF9yWnhGWFQ0NVFmWQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Oxford Properties secures occupier for new U.K. warehouse building, BCI selling telecommunications asset to Verizon",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdkFkN29PNzlodHNRMXhnTzVfZHNSbGg5dDYyVXhqWUJxTmdGdlFoM3cwOHEzWnNwUTB0N0FsNUliTndWZkZpdzdNREd6a2JUV2tmdnZjYmUzVFlvQ1hJN2JabHJZM0hHeW1kQXNtMmktY2ZCem9WR1p4WGxGeW5XeGt0aFlRSTN4MTdlakVOb091dG13NE14ZnNVbnFIUXNKei1JSFRxQTlvQmRTd013ZXQ1VncySkp3UG9iYVV4M0ZWbi14X2hua2ExdDF3M3p3TFZzOVlsaHNPdlhxT1cyQ3BOaUkybER2NDAwMFBsb1BNWURUaXJjX1JqakxEcnZhTVpiaG5TakU?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "December 2026 issue: Vision for the future",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTltYXNTdDZGV2wwWEVtTlNqOHh6c2hIbkpjWXIwSXRudk43dWM0RFZIV2hZVVItNzV5eVI4UnFIVVVqaTNCbTFJU1VDY2hzZEdLTzJEVEhvc1M2N0c2SEdzNVh4dnZlVERpQm41b2liMTZmcE1pLVNFVlRZR0Vscm53?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Quantum Tencore Industries begins production of 2,000 ground robots in Germany",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUpJXzc5YzJHY3VtS0lTV2NGaHRDbXhob1ZKb3VnNndCZmFzcGxIYWM5U21keFFRbVN1WHRrOHRaZ3FteWFjRzRHc2xwTHpfXzd0UDhoMWNQMkJORG5NQjRYX0RkRjRJMVl3eEMwemFzX21PSTRDeHcxNHlYOUJUZjdOd2ZXMkpTeFlXMW1ZbnFoQ1BtcVlsbXAzSmxQUVc5dW9PVHpsanVPYjdjVWlqWDh4ZmxVVmVFMHRDYVA0bnI5RnhUc1E3RFc0cW5tdzA?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Emerson Has Been Raising Dividends for 7 Decades and Just Increased Its Payout Again",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3ZFREZONDNPNzlPc29oWlc1ZGtCZXl3bTJ1YXNud0VUVVdBNWxjY1RxNi1pcWVuN1F2NW1hdThWRFFTOVBKOFdzem5EZEhaRGg2Qm1SbXN5bXhHZjQtSG14NVZUN0VlaGpfNzdCaHBIQWtOYlgxbDllMEs3WnhtRDFrMFRmRWE2Rjh6OFdaWUpSNWRPdkJRdWFXeEUydVFUYXpqU1AxamI5dFZjZmdvMHJjdlhRdFRfRFNnWVpVc3hJOUpINjV3?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Ottawa Prepares Emergency Winter Infrastructure Package",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVZrNTZDaHpuUmZHQl9CUjlMUlpLME14TjFUTWNUamU5MHBqYjhIQVE3RDdsZVhuWUZyemI4cUF6OXBFS0NlZlNEMnlTa1lDUlVIVTJrX3JFYWV3LThnc0ZJLXVjemZsdzBUUy05SUxEVkxNd2pLVDNudEE0TkpMQnI3ZWx5aklCY000VDJCeExBTFRW?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "U.S. Construction Input Prices Jump 11.9% as Metals and Equipment Costs Surge",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdW0tcmRabUdvTW9FTFlkbVpITnl1ajZfQl81QkdCM1pGbk5pSjhZcEtRTVY5cUROUXRIdTBwRXY5d0FJWkpITWpXRVh6MFY4aGZaU2pXWHFXMmdsc01jZzN4N20xSTRTSExMdlJkV3BUdXVaQkZYczNLeUFZdmtzbnRHa2FBcG5xaW1ISjVfSzF2Yng0RHR6T1pjcHphcW1fVVZIZjN0VC1fZlI2QUR5ODNkY3d0WFdzT29jaWIwUjM?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Dodge Momentum Index Rises 6.8% in November",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWpHbUJUMVBoRWxndUJ0X3RGemg3SG0yWjlKWHVLb09XRHV0bjFtdlVBQ2ZwZTY2eEZaVGRldERXblFGSUItdy1MLWRiV2hYSWtadDlxeGF6cUdYMHpOVDV4d0hhZlBQRmRseW5jX1dhOVdtWVZ6R0swbFVWMHVMd1pWd3VEdm5TOWtzcjhzR3dZSHgwZ1E?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "LatentWorlds raises $31 million to build data infrastructure for physical AI",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXE0eEpoQkhMa21HNDFTMy1rajBUVjB6XzdmelpIOEtuT196R3RLeGdDT19ZOEJIQXk4WVV3WUpZS0tvdjdkblZ3X1VwYnJqSXpXM0djUmQ5Wk90Xy1PWE1QQXlKS2xMUG5lUml6Y3k2ZTlhVG9sdmU2ejQ1X0ViVkRvQ3Q3X0tIWkVWd2pkdmEwaXo1dGxmRjVHRVV5RlVQRVJjeXNUOGdHbFdLMktZTFNXSDVTY2ZnVHVDX2pKSE9vSDk0QUk4X2tVQUY?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "CanAm Industrial LLC will build $4.3 million facility in Okaloosa",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWlhHR29lVWFGRG5MYlRHUHVRNmFlSlM4aUxfbXpqTUxveldmNlFrOWVieHdnN2VOSm9pd2phWFNrX2s1SVhoVmNJWTE1TGpkaTNCZUtBZ2NnOTB4NV9WYVg2ZTdDdnk5Rm1GSHhlSVNFNDdKRExnRnpZcXJ3RWY3WGFEODJXTnR5eUp6UkUzQmg2WnAzdzNxMUNjODZPMllHRU83VDB2a3hEQnUzWVhmdWxNN1pMT2htRUlhTElhbUVYZ1JxOFJJU0VvYmdtZw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Dürr cuts detailed engineering design time by up to 60 percent",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM3BjZG1veXF0M1FWVUotdkJMbl8ycUUtZnphN0ZjQkpUR2VpYWZFalNBa005TlN4NlRFUExUejBibUVVOFJjVUI1VGtnTEZFdEtYZkxqbTdENGhiSEdsMHIzWmo4YmRGV0xtNUFpTE4xb0VkTjhMUEZEazhvWDl4Z20wek12RGprVjl4YUpYT0I1UExYT1cxbnk5VUtJZWtXMWtDeW5uRjNFUnZmZnYyRkRZRzFCV19qNVQw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Utility Wildfire Crises: PG&E to Lahaina and Eaton",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LTWZ4S2VHRWlTbjhsNThyeUx2UEpoaGIxUVlZTXhRZjdyLUFiSzAwWHZ4MmxRdUhvcDZObjJCQncxMGZrdU9KUERNTFhvR0p5aXRvdjJnT2tmUzhRMXV1NlItY2F4SVVC?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "This Week In Canadian Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnNyQzJPdU1ERlJhOWtsa3VWNVpNR2h0VThEdnRFa1MzTE5ZYUxMV2pjaGpjUDVtNGFpZU1DbENMU05tYWtEbDZ6LUEyVG9YN2hINU1JZTd1OVNFQ3MzY21IeWVZUFdZZkJTbUJDN21id2xMTnpMZzFZQm1lY0puQTVlclVnbE51djkxZV9n?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Nakuru Governor Susan Kihika (fourth left) with Canadian High Commissioner to Kenya H.E. Joshua Tabah (to her left) and other officials during a luncheon meeting in Nairobi to explore investment and technical cooperation between Canada and Nakuru County. \n\nKihika said improving agricultural value chains would help farmers reduce post-harvest losses, access markets and increase the value of their produce. \n\n“Investments in storage and processing facilities could also support local manufacturing and create employment beyond primary production,” Kihika added.\n\nThe discussions come as Nakuru continues to strengthen its position as one of Kenya's leading dairy-producing counties.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVzQxVFRiLUtMWXBET1FzRnhnOGZPaGtSS00xU0p5OE9OdFZpVW5Yby0tREpKQ0JuSE9XeEhQU2h2aWlGazFCVnRNcU1weWxtX2QtTkV2ajJxVkZSVEpDMUhPYk9VdHVaUVB2RE15b2R2d3laR2c4X3doSTVndDk2Y1Z1S2xBRDVVVk5CeWJXNTVydXFad2JVRWRYTjBCcHdhOTZ2bVRBLUtHUzRqZ3ZFS3lKNWtrR3hJbE41TWxUcXowa2VkeGIwYjJpQmNMOExRZ3BDdUhFR0E3ZV82aFE?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "What’s coming up at ATW 2027: an interview with Niamh Middlemass",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWY3dzF6UFNmRUJDcEo3YkRid2NuT1lFNWZOTk9jVXNySEN3aGdodi0zNTl5QjNvZ3V6Mk50Xzd6MXRtSWQ3Q0RpTFZpaVRqdmR2ck9KcXEtSkcwMWQ4Qy16bS10UXppaUFCM2REN2pIM0pNMVVzMGNVRnJRcWZNYVphN0VSVlh2ZFpaZmxBZFRKNWc?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yNVhVNkg5ODJza3FMNl9zODBWekpacVJ3RXJJNURob2VaV1dFNjYwbXA2cHowLUN3NERmcjRXbDVOOWtCdjdvWV9wSlpjQ3ZmSlk4bTUyRUNWYlQ5a2tGNkIzUUp4WGd1TS1RMEwzclJRd3dOUzNoWVByNkJMUQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Can Eaton's Expanding Electrical Business Drive Higher Free Cash Flow?",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX1lJemJ3YnRDMVdKOFhpOHBVLTZrQWR1VFEzZjRXWmdheDJPbVpYZ0MzZXB4VmtkY2RJWnJJNllGcUtDU1RqbVUzQlcyYUtCakVOOXVIcHBlOU9FdzFidzZ3TWxZZGd5UmhfODdQNlJkOVdJOVF6STMyM0NQR2dqMGFObVE5VV94a3dydFRLcGlCcUNZbkNSNUdyNGJQcjJwY0R0OEVOXzFTQW9OQ01NcjJ1d0tNSElfdFZ0UV9renJuYUxBNVlzRlFZUFIzc1hiM1NCVjVMWmVMU0tkTUlfME00Y0YwNTA?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "East Harding Starts Work on UA-Pine Bluff Health Building",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXEyNGdjVU1nWVBDNVNMcFlBVEdlSGZoY05zWXU1OUprVkl1OHRJV1JWZzBvWkhvdFRzN3V4XzkxTVdRN1dySC15dkF2Vk9mNDVIR3ZNZnNkZzdxUUM2ZDdCV2Y0WWZFUzdQSzctSXlOcjlyZVkycTJ3Y2xXX2U3OEhmQ1dIUVlhT0tETUQ2eGdSbmFDQVF3cEgwT0tmYmhSbGl0VHNfX0E4TmFaUWp2NnpXZU8?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3RyY3N6N09BVU9zYW9YUC1FakVvaW05ZGdVTldrSVVtT0hGZy1Nc1oyWXdpMWJLWWJQSGt1QjBvUkNTcy13VzJJeEpNSmVobWJYc09ybnc2SkFrS0FfN3FmWG13ai1yQ001dWNFckNBX3RDS1ZpdUdnM1lkS21BTzBWRjVEUzBKc0R6am5PR3E?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "GITEX announces dedicated robotics and mobility show for September 2027",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVpVa1RJM1dERXk2cVh4Y2hKSTBsSFg4VFp4akgtSG9KOEw3SjRjSGhTXzVpV0lSN3NGV3dJZ1p4NjRlSTlIcVY0WFlwbHVmZDBfcHgycU12QWN2MlMyMUZZN19VeG9mU2k4NjJ2aDh6eENCQVZYMDI4RDNvejZvV3c2dzJFWXZCV2FsSHlER1FwZ1JaT3NLb3NrcENGVmpvN1ItZjFIbXMzUTBUWkhwUnJMUmxNaGcwalBQcnJpeUhiX1I0TjEw?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Electrify America launches a suite of features to help Uber drivers switch to EVs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWptV0Fzbm9qVXRSR1NLZ01FWW12V3J6OXgxRU9XcmtlZzYwLWF0b3Z2MkJXZHBHZGNGeHdDWUxXTE9icnUxTmRvSEthRFdqZnJKZk1MN2NieV9GRTg5LXBkUlpCbGppUURRTVc3RmNybjNka1lURFdXc0hHNWYzUWxNNlljTXJhb2VsWkZRX25QWktTRVR1SVRGeWY3SlFRTnBRdktiamtoZS1XMnZac0tWY18?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Markets round-up: CREST, CTERA, BICS, Cohesity, HYCU…",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01SnNRV1NVNVI3U2hTTlBmRFh6LWgtcTBmbjdhSVp2ZF9rc2xaeTFGanQzbVhkcFBYdm5maERtRzhHdTh4QW02SC1rRkZXNTktalNmXy1welhLd2ZhcWFyaTlYRkJ6VGxtYm5xR1lRdXRkYlc2allIejRyaE1uYkE?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Eaton supports Waukesha North metals fabrication program",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGs3c3VhS3drbjFkcXh4X2pZVGtaSXU3SHFLRTlKcXJBb2IzUl9UQjdWUFJPSXlwT0d6TnJxU2g0R1d1ZEozRmEyVlh6OTRBbV85XzM4RUFoaUNBV0ltVzRsb3JPaUFvUkotN1MtMGUtTGFsVy1kc01WTmZVLVc5R2RUMExiM2FNWnZtS2JsWVRBeUVsSUlvWWFWSDdDT3dvbko4Vi1qNXFNRDNfRmdULTF6RVhZY1VPcnRqdld3?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "CSG says it will invest €51m in Estonia's Hexest to build the first RDX explosives plant in the Baltics",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZnM2aEQ4NWtxY1ljN3RIeVNRVEV0VjdKRGVnQjVhSnNnd0dzUUR6bUR0NDNGanV4U1pRT3lhQ20zeEZBc1dsZEdQLVJ3bGlKdmVENlFnVWw3SU9Ecms3NGxlWlRjUDB2RnFQOHk5bXFnanQ5NHRRbGJWemtuMXk4a1dWY1lKdkdfWnpHX21fc1lTQ2NLUEh3ckdIYjFDVWQwcW94YkE4emZOOVhNSHhZVzZQeHFELTlNOURJbUF5dnl0Nm5iSjFqTkVJTQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Eight Computers in Your Hand: The Engineering Behind a Screen-Covered Puzzle Cube",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTEJYbE41OEstbUNjaTRmTmdvRlpQaUtTbzIxSlJjMzN3V2VGNFQtUGdva0RzUmtoQ3dMX1B5RlY3TUJNWFp5aF92Q1ZjU3l5LXhfWFdRcm5DLWx2RHNXNnpkSVl4OXZwTDVUTlJhallWcEhQNXM4QmlJTm5GeVdvaVZBa25CNmNuNTJ5U1NJTHRYRzZTa3k1dmtUUGxYVHVpRW5qWmNYM3ZwVzZoNmplWmxfT01hTjZjSTNleEIycUdYcHVScm5QQ21WQTF6cEVqQlVr?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "The Department of Know: Keep calm and migrate to PQC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXhpSU9NRjZGSFVPYUI1VVlBNHY0akc2amlVcjhjUThBZEZXNTkyTk9HT0RJQUdtSE1rV19QZVFHeXRucFNmYXZodEVRNUZjOHZ0M3dyVXhwNjNCOTgxUzQ0SC14U3BqOWhKcVMwYkNvMmttd1hDeXZtZjRUNC1vUQ?oc=5",
+      "at": "2026-12-11T22:13:42.637Z"
     }
   ]
 }

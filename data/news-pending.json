@@ -15,12 +15,13 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:54.074Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T14:52:12.455Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T17:17:48.392Z"
     },
     {
       "id": "stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli",
@@ -37,12 +38,13 @@
       "image": null,
       "addedAt": "2026-12-12T14:53:02.337Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T14:52:12.455Z",
       "tint": [
         "#003399",
         "#000e29"
-      ]
+      ],
+      "decidedAt": "2026-12-12T17:17:48.392Z"
     },
     {
       "id": "helm-ai-introduces-open-box-physical-ai-software-platform",
@@ -59,12 +61,13 @@
       "image": null,
       "addedAt": "2026-12-12T14:53:05.520Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T14:52:12.455Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T17:17:48.392Z"
     },
     {
       "id": "ats-corporation-secures-28-7-million-nuclear-project-in-ontario",
@@ -82,12 +85,13 @@
       "image": null,
       "addedAt": "2026-12-12T16:14:31.331Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T16:13:07.970Z",
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-12T17:17:48.392Z"
     },
     {
       "id": "censys-confirms-declining-plc-exposure-following-turntag-attack-data-v",
@@ -104,12 +108,13 @@
       "image": null,
       "addedAt": "2026-12-12T16:14:35.297Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T16:13:07.970Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T17:17:48.392Z"
     },
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
@@ -127,12 +132,13 @@
       "image": null,
       "addedAt": "2026-12-12T16:14:52.292Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T16:13:07.970Z",
       "tint": [
         "#ff9900",
         "#442900"
-      ]
+      ],
+      "decidedAt": "2026-12-12T17:17:48.392Z"
     }
   ],
   "decided": [

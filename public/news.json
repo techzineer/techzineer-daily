@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:21:15.171Z",
+  "updatedAt": "2026-12-12T21:54:37.923Z",
   "items": [
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
@@ -28,6 +28,62 @@
       "videoStyle": 2,
       "vvideo": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-vertical.mp4",
       "vposter": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-vertical.jpg"
+    },
+    {
+      "id": "stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives",
+      "cat": "Cybersecurity",
+      "co": "STV",
+      "date": "2026-12-12T11:34:00.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "STV to Provide Cybersecurity Guidance for Rural Electric Cooperatives",
+      "body": "STV has been chosen to offer cybersecurity advisory services to rural electric cooperatives. This work will be conducted through the ICS-REC initiative. The selection focuses on helping these utility organizations strengthen their security posture against digital threats within their operational environments.",
+      "why": null,
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3FBSWJYRG1MQjVycXdjREtYSnZaSG9sTXJpaDhoTlJsQUJRcTc5dHBoNkNhTnI3MWV3NDZUSmUxakFmS0ZJNUpjYVFjTlFMaUtpRWNCSVZ3MU1oeGxzWVRfS2l5SDFReklDaUZTazJObnlkQUx1UjJOUVBRMExUMUFHaGE1UlZOTUFDYi1WQVU?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T21:53:24.823Z",
+      "tint": [
+        "#0055a4",
+        "#00172c"
+      ],
+      "video": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives.mp4",
+      "poster": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives.jpg",
+      "thumb": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives-thumb.jpg",
+      "videoDur": 25.6,
+      "videoTint": "#0055a4",
+      "videoStyle": 2,
+      "vvideo": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives-vertical.mp4",
+      "vposter": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives-vertical.jpg"
+    },
+    {
+      "id": "quicktron-introduces-modular-warehouse-automation-systems-to-the-unite",
+      "cat": "Robotics",
+      "co": "Quicktron",
+      "date": "2026-12-12T08:07:37.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Quicktron introduces modular warehouse automation systems to the United States",
+      "body": "Quicktron has launched its modular platform designed for warehouse automation within the U.S. market. This expansion brings new automated solutions to American logistics operations. The company aims to provide scalable technology for warehouse environments through this new regional availability of its modular systems.",
+      "why": null,
+      "src": "Design World",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGx0S3NlaUhzT3hQVDBOdnZjVm9zc283dHNmQU4yTERSZmdvTFQ1SFR1c21KV1RZT0FESXY5SnVObDhuLVZ0RXJMODBnVDRId0FTSFVOeWtBVGdRV0dRWURYY3ZtMk9uLW1rRkhUTGdaTVNoZm96SUdtbzlpdm8zRnFMOGU2cjl3dXE0dklaOGVMbk04?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T21:53:24.823Z",
+      "tint": [
+        "#ff6600",
+        "#451c00"
+      ],
+      "video": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite.mp4",
+      "poster": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite.jpg",
+      "thumb": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite-thumb.jpg",
+      "videoDur": 25.5,
+      "videoTint": "#ff6600",
+      "videoStyle": 2,
+      "vvideo": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite-vertical.mp4",
+      "vposter": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite-vertical.jpg"
     },
     {
       "id": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
@@ -209,7 +265,15 @@
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "video": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario.mp4",
+      "poster": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario.jpg",
+      "thumb": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario-thumb.jpg",
+      "videoDur": 35.7,
+      "videoTint": "#0054a6",
+      "videoStyle": 2,
+      "vvideo": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario-vertical.mp4",
+      "vposter": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario-vertical.jpg"
     },
     {
       "id": "zglobal-to-design-microgrids-for-california-firefighter-support-operat",
@@ -366,7 +430,15 @@
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "video": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches.mp4",
+      "poster": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches.jpg",
+      "thumb": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches-thumb.jpg",
+      "videoDur": 25.6,
+      "videoTint": "#0054a6",
+      "videoStyle": 2,
+      "vvideo": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches-vertical.mp4",
+      "vposter": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches-vertical.jpg"
     },
     {
       "id": "yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-",
@@ -465,6 +537,64 @@
       "tint": [
         "#0055ff",
         "#001745"
+      ]
+    },
+    {
+      "id": "hitachi-energy-and-ecodatacenter-form-infrastructure-partnership",
+      "cat": "Electrical & Power",
+      "co": "Hitachi Energy",
+      "date": "2026-12-11T15:03:20.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Hitachi Energy and EcoDataCenter Form Infrastructure Partnership",
+      "body": "Hitachi Energy has entered into a partnership with EcoDataCenter. The two companies will collaborate on developing infrastructure specifically designed for data center environments. This collaboration focuses on providing specialized electrical and power solutions to support the growing requirements of data center facilities.",
+      "why": null,
+      "src": "the Electrical Distributor magazine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEFoSmF2alB6RVQ3QjRwa0laMHRqcWY4ZXZXcTAzeTl4M2RheXo4QkVkU0dEOEJLN3VUaTZVTmlKekFXTzFnZV83NXhEaDJSMi0yYXRGVjdvV1F0Z0cyblRuNU1kbmsyUHNsaFVLZXp0Y1BHQ1M0cXNpLXhmVkphbnotZU96V1Z1S0ZCVkd4QkhpSFVO?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T21:53:24.823Z",
+      "tint": [
+        "#e60027",
+        "#4a000d"
+      ]
+    },
+    {
+      "id": "cloud-simulation-technology-enables-pre-construction-stress-testing-fo",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-11T14:14:25.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Cloud simulation technology enables pre-construction stress testing for AI data centers",
+      "body": "Engineers are utilizing cloud-based simulation tools to perform stress tests on AI data centers prior to the construction phase. This technology allows for the evaluation of facility performance and stability before physical building begins, helping to ensure that the infrastructure can handle the specific demands of artificial intelligence workloads.",
+      "why": null,
+      "src": "Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVhEMGZwVC1tYW9YMHZBRXFTZG5zYUdfR2pMUHlCdnZFaUVpdGxFS3I2MW9yV1VudzBZaUdRS2FUMUhoUmlTRFpGY0hZblBRYjhZNU1Dd29YUFNyT09LeUxNVDJwTnhtaDFaYVFJdG1JcWZaNGlQdlBCQ0pnMHFhOE1pcGZTZzBKY055Ykl3LXgyZ0ZNRmxQMnM3ZEJ3QTBqNlFKbVhZUnNsSjAxWmtDdU5VUlNrWjRBWi1QaWRUeFVxbms?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T21:53:24.823Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range",
+      "cat": "Drives & Motors",
+      "co": "AutomationDirect",
+      "date": "2026-12-11T13:41:20.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "AutomationDirect adds PINNACLE FD80 to its AC drive product range",
+      "body": "AutomationDirect has announced an expansion of its existing AC drive offerings. The company is introducing the PINNACLE FD80 to its product lineup. This addition increases the available options within their motor control solutions for industrial applications.",
+      "why": null,
+      "src": "Design World",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2V2SWQtcHFIR1VZa25haXJOMU9keGdnZUJqaWNraUtjaTlxSG1PUmRqR2cwanE0MmZUbUxkbm4wYWJtX3g2RHk3bXdMQjVmcUg3VnY3X0lRQVR2Rlg0VGhNWHpwMkc1b1pHTkNoMzY4TkpKNlBfUzUyM3I1b1lJb3hxNGJMNDBCR2JWS2F5bUV6dzltZVV3?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T21:53:24.823Z",
+      "tint": [
+        "#ff0000",
+        "#450000"
       ]
     },
     {
@@ -1618,108 +1748,6 @@
       ],
       "videoTint": "#00a3e0",
       "videoStyle": 2
-    },
-    {
-      "id": "cip-obtains-990-million-debt-for-mexican-solar-and-storage-project",
-      "cat": "Electrical & Power",
-      "co": "CIP",
-      "date": "2026-12-01T05:07:27.000Z",
-      "label": null,
-      "region": "na",
-      "country": "MX",
-      "title": "CIP Obtains $990 Million Debt for Mexican Solar and Storage Project",
-      "body": "CIP has successfully secured $990 million in bank debt to fund the La Alegr\u00eda project in Mexico. This large-scale development will feature 864 MWdc of solar capacity combined with energy storage capabilities. The financing supports the construction of this significant renewable energy infrastructure within the Mexican power sector.",
-      "why": "Large-scale solar and battery storage projects drive demand for electrical infrastructure and grid integration work.",
-      "src": "Construction Review",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjVwS1NCMFZ4R3BkWWw0LXIwYzkxT1VJX1RHa3V3SG9KUW1xQXNpQXpPemt2cmlCU1R0UkhDbXphNXBVRHR1V0gxaXhINml3UktBbWJyaHY2cVQ0TXl3ZXVsZ2ItUHFVNXRqRTA0cDJ0bmtsMHQwdDZNbnZMWlJyVWhNLXg1ZTFUQkxkc3QtRFY1NGVxNlctd1duUGRIZ2ZjbDlKVDJJaFZwSGQ0SmF0SDQ5WXNCazFMbWFUX0l6OGxJR1hYa2g1bkpLRmZpNTg?oc=5",
-      "image": null,
-      "addedAt": "2026-12-02T03:14:41.547Z",
-      "tint": [
-        "#005596",
-        "#001729"
-      ],
-      "videoTint": "#005596",
-      "videoStyle": 2
-    },
-    {
-      "id": "mexico-set-to-become-home-to-massive-solar-and-battery-storage-hub",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-12-01T05:03:45.000Z",
-      "label": null,
-      "region": "na",
-      "country": "MX",
-      "title": "Mexico Set to Become Home to Massive Solar and Battery Storage Hub",
-      "body": "Mexico is preparing to host a major cluster dedicated to solar energy and battery storage technology. This large-scale development aims to centralize renewable energy resources and storage capabilities within the country. The project represents a significant expansion of the regional energy infrastructure and power management landscape for the upcoming years.",
-      "why": "Large-scale renewable and storage projects create significant opportunities for electrical contractors and power infrastructure specialists.",
-      "src": "Mining.com.au",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclJ2ZjNnTGpHSTMtMnN5NGducXNYTzMyaUY1b3FCZHZtb2ZJcFh0VW5CSUNRcVVvVTgyeHlvamdXRWJPSVljbnk4bVUzS2Vnb0h2Zk55VFhuSGpXakhYeTIwSVpZcl9YWFplNWktUUNXcklLQjBUaHZhbjlxLUJPNGU3cjU2QQ?oc=5",
-      "image": null,
-      "addedAt": "2026-12-02T03:14:41.547Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
-    },
-    {
-      "id": "new-profinet-interface-available-for-psenscan-systems",
-      "cat": "Products",
-      "co": "Industry",
-      "date": "2026-12-01T03:53:42.000Z",
-      "label": null,
-      "region": "global",
-      "title": "New Profinet Interface Available for PSENscan Systems",
-      "body": "The PSENscan product line has expanded its connectivity options to include a Profinet interface. This update allows for integration into industrial networks using the Profinet communication protocol. The announcement was reported by Manufacturers' Monthly, marking a new hardware capability for these sensing devices within automated environments.",
-      "why": "Profinet support enables easier integration of safety sensors into modern industrial communication networks.",
-      "src": "Manufacturers' Monthly",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySlFyQW9LRWxFcncwMTdxbHdrQWdfSWtQZHpyd0hWUHdjOUhsVS11VURUTmFwa2VJdVNfNGFXOWYxeXIzMHBQR0tOTVVndkViZEVhTmVIMEc5MDVFem1LeEdqclhUTnphQUJRbW1Zb1FMYU5ZZkE?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T05:50:43.263Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "pepperl-fuchs-launches-integrated-io-link-module-for-safe-inputs-and-o",
-      "cat": "Products",
-      "co": "Pepperl+Fuchs",
-      "date": "2026-11-30T23:52:39.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Pepperl+Fuchs Launches Integrated IO-Link Module for Safe Inputs and Outputs",
-      "body": "Pepperl+Fuchs has released a new module designed to handle both safe inputs and outputs alongside IO-Link signals. This single device integrates functional safety with standard IO-Link communication capabilities. The product aims to streamline hardware requirements by combining these distinct signal types into one compact unit for industrial automation applications.",
-      "why": "Combining safety and IO-Link in one module simplifies wiring and reduces hardware footprint in control cabinets.",
-      "src": "Industrial Equipment News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjdyMmUwaFBpMEZPd2dmNkdQNDdQajBnTFV4eDQyTkhuTmFFc05MM1JpdUNsSkhQX2dOSTBfdHZxbmRrbnlFbUlqd25qckVTaU0zSWhOeGJCYlYyVlhCOXRHNUdzQ3FZVGNXRWhlSk4xTlBMU0pza3BILXY3c0tEbVo5SV93WGRUMDVYQ29HUlNhX0ZiNWJrUkZzdjVQcmpxS251MVdmS3FrUWFPdVNaQ0ZZX0Zyekg5RktkQWxDaktuaEtrdllSbzk2bndmVEcyREpBemV3UXZ1T00?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z",
-      "videoTint": "#ff0000",
-      "tint": [
-        "#ff0000",
-        "#450000"
-      ]
-    },
-    {
-      "id": "schneider-electric-expands-software-defined-automation-with-aws-cloud-",
-      "cat": "AI & Software",
-      "co": "Schneider",
-      "date": "2026-11-30T23:51:07.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Schneider Electric Expands Software-Defined Automation with AWS Cloud and AI Integration",
-      "body": "Schneider Electric has updated its open software-defined automation platform. The system now includes integrations with AWS cloud services and edge computing. Additionally, the update incorporates new security features and artificial intelligence capabilities into the existing automation framework to enhance operational functionality.",
-      "why": "Integrates cloud, edge, and AI into control software for more advanced automation workflows.",
-      "src": "Automation.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX25pLUR4R0xXY0xXc1ROMmhPRTBfSjE4SVd6M050LTNNYS00Uk9zbjdFMEZUejZ5Z2hsc3dfck1xVVdmRW5udzhWcEFud2l1eVNNMTRmeXU4UlkwOWc4cUgwaFZQSU9yeFVCM3dKYmw0a21hbExsc3BISkN4NEg0UkRGQ3IzUlpyR0V1V1VCWVA4dzR4b2dLeVdQNjBCSEhuUmdrVDNSN3NoU1pZbk9YakdLcUxjR2psM0hTTmtwZDgwdU1R?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T04:34:29.326Z",
-      "tint": [
-        "#3dcd58",
-        "#0b4f1f"
-      ],
-      "videoTint": "#3dcd58"
     }
   ]
 }

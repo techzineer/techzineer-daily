@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "p-stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives",
+      "storyId": "stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives",
+      "title": "STV to Provide Cybersecurity Guidance for Rural Electric Cooperatives",
+      "cat": "Cybersecurity",
+      "co": "STV",
+      "region": "na",
+      "thumb": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives-thumb.jpg",
+      "poster": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives.jpg",
+      "video": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives.mp4",
+      "vvideo": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives-vertical.mp4",
+      "vposter": "videos/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives-vertical.jpg",
+      "link": "https://techzineer.com/news/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives/",
+      "created": "2026-12-12T22:03:01.859Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "STV has been selected to provide cybersecurity advisory services to rural electric cooperatives. This initiative aims to help these utility organizations strengthen their security posture against digital threats.\n\nThe work will be conducted through the ICS-REC initiative, focusing on security within operational environments.\n\nFull story: https://techzineer.com/news/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Strengthening rural grid security 🛡️\nSTV to provide cybersecurity guidance for electric cooperatives via the ICS-REC initiative.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "STV is stepping in to offer cybersecurity advisory services to rural electric cooperatives through the ICS-REC initiative. This work focuses on helping these utilities strengthen their security against digital threats in their operational environments.\n\nRead it in 60 seconds: https://techzineer.com/news/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "STV to provide cybersecurity guidance for rural electric cooperatives via the ICS-REC initiative. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "STV to Provide Cybersecurity Guidance for Rural Electric Cooperatives #Shorts\n\nSTV will offer cybersecurity advisory services to rural electric cooperatives through the ICS-REC initiative. Learn how they are strengthening security postures: https://techzineer.com/news/stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-quicktron-introduces-modular-warehouse-automation-systems-to-the-unite",
+      "storyId": "quicktron-introduces-modular-warehouse-automation-systems-to-the-unite",
+      "title": "Quicktron introduces modular warehouse automation systems to the United States",
+      "cat": "Robotics",
+      "co": "Quicktron",
+      "region": "na",
+      "thumb": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite-thumb.jpg",
+      "poster": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite.jpg",
+      "video": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite.mp4",
+      "vvideo": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite-vertical.mp4",
+      "vposter": "videos/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite-vertical.jpg",
+      "link": "https://techzineer.com/news/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite/",
+      "created": "2026-12-12T22:03:11.280Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Quicktron has officially launched its modular warehouse automation platform within the United States market. This expansion introduces new automated solutions specifically for American logistics operations.\n\nThe company aims to provide scalable technology designed to meet the needs of various warehouse environments through this new regional availability.\n\nFull story: https://techzineer.com/news/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New automation arrives in the U.S.! 📦\nQuicktron launches modular warehouse systems designed for scalable logistics operations.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Quicktron is expanding into the U.S. market with its new modular warehouse automation platform. These scalable systems are designed to bring new automated solutions to American logistics operations.\n\nRead it in 60 seconds: https://techzineer.com/news/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Quicktron brings modular warehouse automation to the U.S. market for scalable logistics. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Quicktron Launches Modular Warehouse Automation in the U.S. #Shorts\n\nQuicktron has introduced its modular platform to the American market to provide scalable technology for warehouse environments. Learn more at https://techzineer.com/news/quicktron-introduces-modular-warehouse-automation-systems-to-the-unite/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
       "storyId": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
       "title": "Texas Regulators Greenlight Amazon Data Center Project Near Nuclear Facility",
@@ -155,11 +229,11 @@
       "cat": "Electrical & Power",
       "co": "ATS Corporation",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario-thumb.jpg",
+      "poster": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario.jpg",
+      "video": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario.mp4",
+      "vvideo": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario-vertical.mp4",
+      "vposter": "videos/ats-corporation-secures-28-7-million-nuclear-project-in-ontario-vertical.jpg",
       "link": "https://techzineer.com/news/ats-corporation-secures-28-7-million-nuclear-project-in-ontario/",
       "created": "2026-12-12T17:31:25.030Z",
       "platforms": {
@@ -229,11 +303,11 @@
       "cat": "Products",
       "co": "Antaira",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches-thumb.jpg",
+      "poster": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches.jpg",
+      "video": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches.mp4",
+      "vvideo": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches-vertical.mp4",
+      "vposter": "videos/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches-vertical.jpg",
       "link": "https://techzineer.com/news/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches/",
       "created": "2026-12-12T16:23:39.997Z",
       "platforms": {

@@ -185,6 +185,23 @@
    "status": "live"
   },
   {
+   "id": "gitex-robotics-and-mobility-show-2027-2027",
+   "name": "GITEX robotics and mobility show 2027",
+   "start": "2027-09-01",
+   "end": "2027-09-30",
+   "city": "",
+   "region": "",
+   "country": "",
+   "venue": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVpVa1RJM1dERXk2cVh4Y2hKSTBsSFg4VFp4akgtSG9KOEw3SjRjSGhTXzVpV0lSN3NGV3dJZ1p4NjRlSTlIcVY0WFlwbHVmZDBfcHgycU12QWN2MlMyMUZZN19VeG9mU2k4NjJ2aDh6eENCQVZYMDI4RDNvejZvV3c2dzJFWXZCV2FsSHlER1FwZ1JaT3NLb3NrcENGVmpvN1ItZjFIbXMzUTBUWkhwUnJMUmxNaGcwalBQcnJpeUhiX1I0TjEw?oc=5",
+   "about": "A new dedicated exhibition focusing on robotics and mobility technologies.",
+   "note": "Found in the news: find the organizer's site before approving",
+   "source": "auto",
+   "status": "pending",
+   "foundIn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVpVa1RJM1dERXk2cVh4Y2hKSTBsSFg4VFp4akgtSG9KOEw3SjRjSGhTXzVpV0lSN3NGV3dJZ1p4NjRlSTlIcVY0WFlwbHVmZDBfcHgycU12QWN2MlMyMUZZN19VeG9mU2k4NjJ2aDh6eENCQVZYMDI4RDNvejZvV3c2dzJFWXZCV2FsSHlER1FwZ1JaT3NLb3NrcENGVmpvN1ItZjFIbXMzUTBUWkhwUnJMUmxNaGcwalBQcnJpeUhiX1I0TjEw?oc=5",
+   "foundAt": "2026-12-12T10:28:14.172Z"
+  },
+  {
    "id": "cmts-2027",
    "name": "Canadian Manufacturing Technology Show (CMTS) 2027",
    "start": "2027-09-27",

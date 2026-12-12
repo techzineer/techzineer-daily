@@ -15,12 +15,13 @@
       "image": null,
       "addedAt": "2026-12-09T10:55:18.888Z",
       "score": 8,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T10:54:44.332Z",
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "schneider-electric-implements-smart-technology-at-cucina-lenta-food-fa",
@@ -38,12 +39,13 @@
       "image": null,
       "addedAt": "2026-12-09T10:55:40.799Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T10:54:44.332Z",
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "turntag-malware-targets-rockwell-plcs-via-internet-connections-to-chan",
@@ -60,12 +62,13 @@
       "image": null,
       "addedAt": "2026-12-09T16:52:04.980Z",
       "score": 8,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T16:51:37.686Z",
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "aggreko-introduces-rental-ups-fleet-ranging-from-10-kw-to-500-kw",
@@ -82,12 +85,13 @@
       "image": null,
       "addedAt": "2026-12-09T16:52:07.275Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T16:51:37.686Z",
       "tint": [
         "#ffcc00",
         "#453700"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "aggreko-launches-new-uninterruptible-power-supply-fleet-for-critical-i",
@@ -104,12 +108,13 @@
       "image": null,
       "addedAt": "2026-12-09T16:52:11.074Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T16:51:37.686Z",
       "tint": [
         "#ffcc00",
         "#453700"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "robodk-introduces-new-3d-printing-and-cladding-tools-for-additive-manu",
@@ -126,12 +131,13 @@
       "image": "https://www.automationmag.com/wp-content/uploads/2026/12/Cladding.png",
       "addedAt": "2026-12-09T16:52:13.890Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T16:51:37.686Z",
       "tint": [
         "#005596",
         "#001729"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "abb-chooses-corvus-energy-batteries-for-washington-state-hybrid-ferry-",
@@ -149,12 +155,13 @@
       "image": null,
       "addedAt": "2026-12-09T16:52:26.816Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T16:51:37.686Z",
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "tesla-to-launch-cold-weather-powerwall-3p-in-sweden",
@@ -172,12 +179,13 @@
       "image": null,
       "addedAt": "2026-12-09T16:52:45.352Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T16:51:37.686Z",
       "tint": [
         "#e31937",
         "#3d060e"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "turntag-malware-and-struvite-target-exposed-rockwell-plcs-in-critical-",
@@ -194,12 +202,13 @@
       "image": null,
       "addedAt": "2026-12-09T22:18:27.587Z",
       "score": 8,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-09T22:17:58.063Z",
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "arlog-introduces-ai-vision-robotics-for-continuous-autostore-picking-o",
@@ -216,12 +225,13 @@
       "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot.jpg",
       "addedAt": "2026-12-10T04:59:57.491Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T04:54:32.359Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "us-calls-for-voluntary-reporting-of-cyber-vulnerabilities-in-aging-inf",
@@ -239,12 +249,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:46:25.261Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "united-kingdom-introduces-national-strategy-to-combat-advanced-cyber-t",
@@ -262,12 +273,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:46:34.651Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "tesla-megapacks-to-support-retirement-of-ohio-coal-power-plant",
@@ -285,12 +297,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:46:40.292Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#e31937",
         "#3d060e"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "otero-county-authorizes-468-million-in-bonds-for-nextera-battery-stora",
@@ -308,12 +321,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:46:47.387Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#ff6600",
         "#451c00"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "roofsol-energy-and-lloyds-metals-secure-ppa-for-solar-and-battery-stor",
@@ -331,12 +345,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:46:51.208Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "federal-funding-allocated-for-ontario-electrical-grid-modernization-pr",
@@ -354,12 +369,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:46:57.352Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "edify-energy-secures-3-8-gwh-in-australian-state-tenders",
@@ -377,12 +393,13 @@
       "image": null,
       "addedAt": "2026-12-10T16:47:01.615Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T16:45:22.988Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "ampyr-activates-large-scale-battery-storage-project-in-new-south-wales",
@@ -400,12 +417,13 @@
       "image": null,
       "addedAt": "2026-12-10T22:23:51.968Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T22:23:20.534Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "meridiam-purchases-lightshift-energy-to-grow-us-battery-storage-presen",
@@ -423,12 +441,13 @@
       "image": null,
       "addedAt": "2026-12-10T22:23:55.478Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T22:23:20.534Z",
       "tint": [
         "#003366",
         "#000e1c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "new-regulations-prioritize-cybersecurity-during-grid-modernization-eff",
@@ -445,12 +464,13 @@
       "image": null,
       "addedAt": "2026-12-10T22:23:59.096Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T22:23:20.534Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "turntag-malware-targets-water-utility-settings-via-ics-attacks",
@@ -467,12 +487,13 @@
       "image": null,
       "addedAt": "2026-12-10T22:24:02.325Z",
       "score": 8,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-10T22:23:20.534Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "new-turntag-malware-identified-targeting-rockwell-plc-systems",
@@ -489,12 +510,13 @@
       "image": null,
       "addedAt": "2026-12-11T04:45:52.724Z",
       "score": 8,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T04:45:24.699Z",
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en",
@@ -511,12 +533,13 @@
       "image": null,
       "addedAt": "2026-12-11T04:46:05.496Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T04:45:24.699Z",
       "tint": [
         "#e30613",
         "#3d0205"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "noble-machines-begins-taking-pre-orders-for-moby-industrial-humanoid-r",
@@ -533,12 +556,13 @@
       "image": null,
       "addedAt": "2026-12-11T04:46:10.249Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T04:45:24.699Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million",
@@ -555,12 +579,13 @@
       "image": null,
       "addedAt": "2026-12-11T10:49:16.650Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T10:48:48.374Z",
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol",
@@ -577,12 +602,13 @@
       "image": null,
       "addedAt": "2026-12-11T10:49:20.542Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T10:48:48.374Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e",
@@ -599,12 +625,13 @@
       "image": null,
       "addedAt": "2026-12-11T10:49:32.354Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T10:48:48.374Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-",
@@ -622,12 +649,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:09.371Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#1666b0",
         "#002244"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "siemens-integrates-industrial-ai-agents-into-designcenter-engineering-",
@@ -644,12 +672,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:12.644Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#00a0a0",
         "#003c40"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-",
@@ -666,12 +695,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:16.691Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#005596",
         "#001729"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
@@ -688,12 +718,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:20.162Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0054a6",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi",
@@ -711,12 +742,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:28.924Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0033a0",
         "#000e2b"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto",
@@ -734,12 +766,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:34.913Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
@@ -757,12 +790,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:38.911Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-",
@@ -780,12 +814,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:42.918Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "zglobal-to-design-microgrids-for-california-firefighter-support-operat",
@@ -803,12 +838,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:46.755Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj",
@@ -826,12 +862,13 @@
       "image": null,
       "addedAt": "2026-12-11T22:14:51.141Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-11T22:13:42.637Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million",
@@ -848,12 +885,13 @@
       "image": null,
       "addedAt": "2026-12-12T04:39:01.554Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T04:38:31.533Z",
       "tint": [
         "#00a0a0",
         "#003c40"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion",
@@ -870,12 +908,13 @@
       "image": null,
       "addedAt": "2026-12-12T10:27:28.610Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T10:27:07.034Z",
       "tint": [
         "#0091dc",
         "#003352"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     },
     {
       "id": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
@@ -892,12 +931,13 @@
       "image": null,
       "addedAt": "2026-12-12T10:28:06.663Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T10:27:07.034Z",
       "tint": [
         "#3dcd58",
         "#0b4f1f"
-      ]
+      ],
+      "decidedAt": "2026-12-12T14:50:20.695Z"
     }
   ],
   "decided": [

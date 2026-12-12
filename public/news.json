@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:53:18.481Z",
+  "updatedAt": "2026-12-12T16:14:55.842Z",
   "items": [
     {
       "id": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
@@ -127,7 +127,15 @@
       "tint": [
         "#00a0a0",
         "#003c40"
-      ]
+      ],
+      "video": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-.mp4",
+      "poster": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-.jpg",
+      "thumb": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering--thumb.jpg",
+      "videoDur": 26.3,
+      "videoTint": "#00a0a0",
+      "videoStyle": 2,
+      "vvideo": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering--vertical.mp4",
+      "vposter": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering--vertical.jpg"
     },
     {
       "id": "robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-",
@@ -146,7 +154,15 @@
       "tint": [
         "#005596",
         "#001729"
-      ]
+      ],
+      "video": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-.mp4",
+      "poster": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-.jpg",
+      "thumb": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding--thumb.jpg",
+      "videoDur": 28.6,
+      "videoTint": "#005596",
+      "videoStyle": 2,
+      "vvideo": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding--vertical.mp4",
+      "vposter": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding--vertical.jpg"
     },
     {
       "id": "adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi",
@@ -166,7 +182,15 @@
       "tint": [
         "#0033a0",
         "#000e2b"
-      ]
+      ],
+      "video": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi.mp4",
+      "poster": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi.jpg",
+      "thumb": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi-thumb.jpg",
+      "videoDur": 27.4,
+      "videoTint": "#0033a0",
+      "videoStyle": 2,
+      "vvideo": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi-vertical.mp4",
+      "vposter": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi-vertical.jpg"
     },
     {
       "id": "ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto",
@@ -186,7 +210,15 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto.mp4",
+      "poster": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto.jpg",
+      "thumb": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto-thumb.jpg",
+      "videoDur": 34.5,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto-vertical.mp4",
+      "vposter": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto-vertical.jpg"
     },
     {
       "id": "antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",

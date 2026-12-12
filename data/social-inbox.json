@@ -1,6 +1,302 @@
 {
   "posts": [
     {
+      "id": "p-antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
+      "storyId": "antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
+      "title": "Antaira introduces new rugged managed Gigabit Ethernet switches",
+      "cat": "Products",
+      "co": "Antaira",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches/",
+      "created": "2026-12-12T16:23:39.997Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Antaira has announced the release of its latest rugged managed Gigabit Ethernet switches. These new networking components are specifically designed for industrial environments.\n\nWhile the initial announcement does not provide specific technical details regarding hardware specifications and features, the new lineup marks a new addition to Antaira's industrial networking portfolio.\n\nFull story: https://techzineer.com/news/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New rugged networking gear is here! ⚙️\n\nAntaira announces its latest managed Gigabit Ethernet switches for industrial use.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Antaira is expanding its industrial networking lineup with the announcement of new rugged managed Gigabit Ethernet switches. These components are designed to handle demanding industrial environments.\n\nRead it in 60 seconds: https://techzineer.com/news/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Antaira announces new rugged managed Gigabit Ethernet switches for industrial environments. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Antaira introduces new rugged managed Gigabit Ethernet switches #Shorts\n\nAntaira has announced its latest rugged managed Gigabit Ethernet switches designed for industrial environments. Read more at https://techzineer.com/news/antaira-introduces-new-rugged-managed-gigabit-ethernet-switches/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-",
+      "storyId": "yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-",
+      "title": "Yokogawa selected as primary automation provider for LNG Canada Phase 2",
+      "cat": "PLCs & Controls",
+      "co": "Yokogawa",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-/",
+      "created": "2026-12-12T16:23:52.389Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "JGC Fluor has appointed Yokogawa as the lead automation contractor for the LNG Canada Phase 2 development. This major industrial project will utilize Yokogawa's systems to manage automation requirements.\n\nThe selection marks a significant milestone for the project's technical infrastructure and control system implementation within the liquefied natural gas sector.\n\nFull story: https://techzineer.com/news/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-/ #IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Big win for Yokogawa! 🏗️\nSelected as the primary automation provider for LNG Canada Phase 2.\n\nFull story: link in bio #automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Yokogawa has been appointed as the lead automation contractor for the LNG Canada Phase 2 development. This major project will rely on their systems for critical control infrastructure.\n\nRead it in 60 seconds: https://techzineer.com/news/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-/ #Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Yokogawa selected as primary automation provider for LNG Canada Phase 2! #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Yokogawa to lead automation for LNG Canada Phase 2 #Shorts\n\nJGC Fluor has appointed Yokogawa as the lead automation contractor for the LNG Canada Phase 2 development. Read more here: https://techzineer.com/news/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
+      "storyId": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
+      "title": "Crux Secures Financing for EnerSmart Battery Project at UC San Diego",
+      "cat": "Electrical & Power",
+      "co": "Crux",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego/",
+      "created": "2026-12-12T16:24:04.063Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Crux has organized a construction-to-term loan to support EnerSmart in the development of a 40 MWh battery storage system at the University of California, San Diego.\n\nThis financing arrangement facilitates the deployment of large-scale energy storage infrastructure for the campus site. The 40 MWh installation represents a significant project requiring electrical infrastructure.\n\nFull story: https://techzineer.com/news/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New energy storage project at UC San Diego! 🔋\n\nCrux has secured financing for EnerSmart's 40 MWh battery system. This project supports large-scale infrastructure deployment.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Crux is supporting EnerSmart with a new financing arrangement for a 40 MWh battery storage project at UC San Diego. This large-scale installation will bring significant energy storage infrastructure to the campus.\n\nRead it in 60 seconds: https://techzineer.com/news/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Crux secures financing for a 40 MWh battery storage project at UC San Diego. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Crux Secures Financing for UC San Diego Battery Project #Shorts\n\nCrux has organized a loan to support EnerSmart's 40 MWh battery storage system at UC San Diego. Read more here: https://techzineer.com/news/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj",
+      "storyId": "anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj",
+      "title": "Anthropic secures long-term lease for new Nova Scotia data centre project",
+      "cat": "Electrical & Power",
+      "co": "Hypertec",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj/",
+      "created": "2026-12-12T16:24:08.744Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "AI developer Anthropic has committed to a 20-year lease for the initial stage of a new data centre project in Nova Scotia. The first phase, managed by Montreal-based Hypertec, will cover 18,600 square metres.\n\nThis development for the Claude LLM creator will require significant electrical infrastructure and power systems installation. The project follows Hypertec's selection to facilitate the construction of the facility.\n\nFull story: https://techzineer.com/news/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Anthropic is heading to Nova Scotia! 🇨🇦\n\nA new 18,600 square metre data centre project is underway with a 20-year lease.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Anthropic has secured a 20-year lease for a new data centre project in Nova Scotia. Managed by Hypertec, this large-scale development will require significant electrical infrastructure and power systems installation.\n\nRead it in 60 seconds: https://techzineer.com/news/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Anthropic secures 20-year lease for new Nova Scotia data centre project. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Anthropic Secures New Nova Scotia Data Centre Project #Shorts\n\nAI developer Anthropic has committed to a 20-year lease for a new data centre in Nova Scotia. The project, managed by Hypertec, will require major electrical infrastructure installation. https://techzineer.com/news/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-",
+      "storyId": "aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-",
+      "title": "Aukera Secures Financing for Loch Fergus Solar and Battery Project in Scotland",
+      "cat": "Electrical & Power",
+      "co": "Aukera",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-/",
+      "created": "2026-12-12T16:24:14.874Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Aukera has finalized financing through Société Générale for the Loch Fergus project in Scotland. This renewable energy development features a 63 MWp solar installation combined with battery storage capabilities.\n\nThe funding closure marks a significant step forward for this large-scale solar and energy storage initiative. The project will require significant electrical infrastructure and installation work.\n\nFull story: https://techzineer.com/news/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-/ \n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New solar project funding secured! ☀️\n\nAukera's 63 MWp Loch Fergus project in Scotland includes solar and battery storage. This development will drive significant electrical infrastructure work.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Aukera has secured financing for the Loch Fergus solar and battery project in Scotland. This 63 MWp installation will require substantial electrical infrastructure and installation work.\n\nRead it in 60 seconds: https://techzineer.com/news/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-/ \n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Aukera secures financing for Scotland's 63 MWp Loch Fergus solar and battery project. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Aukera Secures Financing for Loch Fergus Solar Project #Shorts\n\nAukera has finalized financing for a 63 MWp solar and battery project in Scotland. This large-scale initiative will require significant electrical infrastructure work. Full story: https://techzineer.com/news/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-/ \n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol",
+      "storyId": "oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol",
+      "title": "OYMotion introduces new two-finger gripper with force-feedback technology",
+      "cat": "Robotics",
+      "co": "OYMotion",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol/",
+      "created": "2026-12-12T16:24:25.465Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "OYMotion has announced the release of its new two-finger gripper, a new addition to the company's robotic end-effector lineup.\n\nThis hardware focuses on providing tactile force-feedback capabilities during robotic grasping operations. While specific technical specifications have not yet been released, the product aims to enhance feedback during handling.\n\nFull story: https://techzineer.com/news/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New tactile tech alert! 🤖\nOYMotion introduces a two-finger gripper featuring force-feedback capabilities.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "OYMotion just released a new two-finger gripper designed with force-feedback technology for robotic grasping. This new addition to their end-effector lineup focuses on providing tactile feedback.\n\nRead it in 60 seconds: https://techzineer.com/news/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "OYMotion's new two-finger gripper adds force-feedback to robotic grasping operations. 🤖\n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "OYMotion Unveils New Force-Feedback Gripper #Shorts\n\nOYMotion has released a new two-finger gripper designed to provide tactile force-feedback during robotic grasping. Read the full details here: https://techzineer.com/news/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million",
+      "storyId": "abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million",
+      "title": "ABB acquires stake in Mitsubishi low-voltage division for $495 million",
+      "cat": "Electrical & Power",
+      "co": "ABB",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million/",
+      "created": "2026-12-12T16:24:35.529Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "ABB has completed a $495 million acquisition of a stake in the low-voltage business unit of Mitsubishi. This transaction marks a significant shift in the ownership structure of Mitsubishi's electrical division.\n\nThe deal involves a substantial capital investment by ABB into this specific low-voltage segment. This acquisition changes the market positioning and ownership of Mitsubishi's low-voltage electrical products.\n\nFull story: https://techzineer.com/news/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Major shift in low-voltage ownership ⚡️\n\nABB acquires a stake in Mitsubishi's low-voltage division for $495 million.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "ABB is making moves in the electrical market with a $495 million stake in Mitsubishi's low-voltage business unit. This acquisition changes the ownership and market positioning of Mitsubishi's low-voltage products.\n\nRead it in 60 seconds: https://techzineer.com/news/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "ABB acquires stake in Mitsubishi low-voltage division for $495 million. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "ABB acquires stake in Mitsubishi low-voltage division #Shorts\n\nABB has completed a $495 million acquisition of a stake in Mitsubishi's low-voltage business unit. This deal changes the ownership and market positioning of their electrical products. https://techzineer.com/news/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e",
+      "storyId": "rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e",
+      "title": "Rasotec identifies cybersecurity vulnerabilities in manufacturing OT environments",
+      "cat": "Cybersecurity",
+      "co": "Rasotec",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e/",
+      "created": "2026-12-12T16:24:43.713Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Rasotec has issued a warning regarding increased ransomware threats within the manufacturing sector. The company highlights that specific weaknesses in operational technology environments are elevating risks.\n\nKey vulnerabilities include legacy OT systems, flat network architectures, and weaknesses in Active Directory. These issues can allow attackers to compromise industrial environments more easily if not addressed by technical teams.\n\nFull story: https://techzineer.com/news/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Is your OT environment at risk? ⚠️\n\nRasotec warns that legacy systems and flat networks increase ransomware threats. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Rasotec is warning the manufacturing sector about rising ransomware threats. They have identified that legacy OT systems and flat network architectures are making industrial environments more vulnerable. \n\nRead it in 60 seconds: https://techzineer.com/news/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Rasotec warns of rising ransomware threats in manufacturing OT due to legacy systems and flat networks. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Rasotec Warns of Manufacturing OT Cybersecurity Risks #Shorts\n\nRasotec has identified vulnerabilities like legacy OT systems and flat network architectures that increase ransomware risks. Read the full report here: https://techzineer.com/news/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
       "storyId": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
       "title": "Schneider Electric releases 800 VDC deployment guidelines for AI server racks",
@@ -155,11 +451,11 @@
       "cat": "AI & Software",
       "co": "Siemens",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering--thumb.jpg",
+      "poster": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-.jpg",
+      "video": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-.mp4",
+      "vvideo": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering--vertical.mp4",
+      "vposter": "videos/siemens-integrates-industrial-ai-agents-into-designcenter-engineering--vertical.jpg",
       "link": "https://techzineer.com/news/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-/",
       "created": "2026-12-12T15:04:03.756Z",
       "platforms": {
@@ -192,11 +488,11 @@
       "cat": "Robotics",
       "co": "RoboDK",
       "region": "global",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding--thumb.jpg",
+      "poster": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-.jpg",
+      "video": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-.mp4",
+      "vvideo": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding--vertical.mp4",
+      "vposter": "videos/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding--vertical.jpg",
       "link": "https://techzineer.com/news/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-/",
       "created": "2026-12-12T15:04:10.545Z",
       "platforms": {
@@ -229,11 +525,11 @@
       "cat": "Robotics",
       "co": "Adient",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi-thumb.jpg",
+      "poster": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi.jpg",
+      "video": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi.mp4",
+      "vvideo": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi-vertical.mp4",
+      "vposter": "videos/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi-vertical.jpg",
       "link": "https://techzineer.com/news/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi/",
       "created": "2026-12-12T15:04:23.877Z",
       "platforms": {
@@ -266,11 +562,11 @@
       "cat": "Electrical & Power",
       "co": "Industry",
       "region": "na",
-      "thumb": "",
-      "poster": "",
-      "video": "",
-      "vvideo": "",
-      "vposter": "",
+      "thumb": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto-thumb.jpg",
+      "poster": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto.jpg",
+      "video": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto.mp4",
+      "vvideo": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto-vertical.mp4",
+      "vposter": "videos/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto-vertical.jpg",
       "link": "https://techzineer.com/news/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto/",
       "created": "2026-12-12T15:04:35.235Z",
       "platforms": {

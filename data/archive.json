@@ -1,6 +1,684 @@
 {
  "items": [
   {
+   "id": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
+   "title": "Schneider Electric releases 800 VDC deployment guidelines for AI server racks",
+   "body": "Schneider Electric has published a new deployment guide focused on 800 VDC systems for AI racks. This technical resource provides instructions for implementing high-voltage direct current architectures within data center environments. The guide aims to assist with the integration of these power configurations specifically for artificial intelligence hardware requirements.",
+   "cat": "Electrical & Power",
+   "co": "Schneider",
+   "src": "ET Datacenters",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTXpiMndvNTRwTnFta3pvY0J5QWpSR3NtbmJPbjhrX3F4RjJrYWttUlJqWFVoTjd1dlhJdnhqYk8yVzNDQkZWcVg4ZXV3NGUtdTByQ2FRQlpYWU1INlJlQVcwdVBqWm4zcF9aUWs5bHF3VFpaZlgzZmd5aGtyRHNCSW9vNXZWYjBGa3I3WEhRYzFreUp2bmFLNHV6TWdKdGpXY3p3dEFrMm1nWC1pU2ktMVdTZ3c3aktRMVQ4Mjk5UmdrbGgxQWNKNXlOSDFhS2xHU0pERzdTWGY4ek5jdFJmcWNHM2JhQTExbE5ySjdn0gHzAUFVX3lxTFBSci1mNDhIdW92V1VWeFNlZGR3dFJDSnFEUTFIUXN5c0NTTUc5cjMwdlR0VTgwVTFLSHg1UElwc2J6MGh1Zm9GSTlFMTNBaXZvV3dxdERSREozUkVvZjd0UUpDZk1uNWNER3JCdTlaWFlMYm9qbGxVWUl4dHplRmxIVHo1UzhoNDRqWFBWc3F6d3V0MEttY0pEbFoxVHpvSlozbG5DTGp6VlNhQjNCYWVDbVRMSFg3VC00RW5IT1A4VnNZS1ZDckNJcDJoQ2twejlFbTBxOXZfejNnMkFmRVdJUmlkSHIxYkswbnM2V2hwMHFLNA?oc=5",
+   "date": "2026-12-12T06:45:03.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
+   "id": "siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million",
+   "title": "Siemens to Purchase PSCAD Grid Simulation Software for CAD 665 Million",
+   "body": "Siemens has announced plans to buy the PSCAD grid simulation software business. The acquisition is valued at CAD 665 million. This move integrates specialized power grid simulation capabilities into the Siemens portfolio, following the reported deal details from Machine Maker.",
+   "why": "This acquisition changes the ownership and availability of critical grid simulation software used in electrical engineering.",
+   "cat": "AI & Software",
+   "co": "Siemens",
+   "src": "Machine Maker",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkRKRGxTQnE5bU1DSktPcXVaclVvNWE0VkNwQ2JHRl9xRzNqbnF0TlhYTEYtT2lIeVdJc3E0Uk5USm8xRnJYM2p1NVVnNFBObDZ4UW5wTkh3TkMyVkFReGtPVHMtbWdreFlDaHphb3c0Q0ZwMC1sdFg2UUpwem5Vb0VBN2pDdGZ2a2MyUUZuYUxocXNEQUpoXzdyeXJJOG1fYU12SnhRSk10WWpfb3BlOGln?oc=5",
+   "date": "2026-12-12T04:37:55.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#00a0a0",
+    "#003c40"
+   ]
+  },
+  {
+   "id": "festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion",
+   "title": "Festo introduces new end plates for remote I/O machine zone expansion",
+   "body": "Festo has launched new end plates designed to extend remote I/O capabilities across different machine zones. This hardware allows for expanded connectivity within automated systems. The development aims to facilitate easier integration of I/O modules across various sections of industrial machinery.",
+   "cat": "PLCs & Controls",
+   "co": "Festo",
+   "src": "Design World",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnVINHNtMHFJQ1NWWXJzcHJjcTM1anBKaUVhZE83S3J1X1R3UW1JNlNBcW00OGdYVTA2MFdkdlc3WXBCU2NWOVBxTWphUm5mSFY0M1J2RUUwdkVPVENGY1ZoYlgwVm93WGloaDhqSXY0dWxGUHNzN21CTU9lVXcxUzJldFJmTGJYekhaRXJDa1d3VU91QlE5S05Bb3VEN3BuTXc?oc=5",
+   "date": "2026-12-12T02:12:08.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0091dc",
+    "#003352"
+   ]
+  },
+  {
+   "id": "zglobal-to-design-microgrids-for-california-firefighter-support-operat",
+   "title": "ZGlobal to Design Microgrids for California Firefighter Support Operations",
+   "body": "ZGlobal has been chosen to engineer microgrid systems located on California's North Coast. These power projects are intended to provide critical support for firefighting efforts in the region. The development focuses on implementing microgrid technology to assist emergency services during wildfire response activities in the coastal area.",
+   "why": "The project involves engineering microgrids, which requires specialized electrical infrastructure and power management equipment.",
+   "cat": "Electrical & Power",
+   "co": "ZGlobal",
+   "src": "POWER Magazine",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3BORkxMX1B6eU5Ga2RBM2dLVTVhZ21reGlGUHlVeXhyMkFDMFdSQXJicXRrWm95WHVlc3o0SkdXX0FKc2lpM05SWkIwSE56LS1PaUpQYVJoeHFtOVVSbEJNc2oxYkVjc1pudEJPM28xMHNKb3UxbDZhUFhaVmRrS1M4Z3R6VnRDbzJ1NGRjd2d0dEsta0FrWXE5U09Qc1lfQnhNNlkwRFVKdi0xY2RfR1B0WmR3UDlWMGFSNVhGSQ?oc=5",
+   "date": "2026-12-11T21:01:53.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "siemens-integrates-industrial-ai-agents-into-designcenter-engineering-",
+   "title": "Siemens integrates industrial AI agents into Designcenter engineering software",
+   "body": "Siemens has announced the addition of industrial AI agents to its Designcenter engineering software platform. This update incorporates artificial intelligence capabilities directly into the existing engineering toolset. The move aims to enhance the software's functionality for users within the industrial automation and engineering sectors.",
+   "cat": "AI & Software",
+   "co": "Siemens",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNemFUaEdDd1hpQU80TUZYUXdFR0dvVG5oenEwaFYxd0FXZmFxUmw5ZGRBZVJjUnJ1UkJSWkJYaUxEYUpQOV91T0l1WmVGQlFsSU5IRDFyWUhYR1I0OVh3RlZkU2JkeTFvOG0zb1M1Y0czYXd0RExYMjdPWmtFQ1NuYnhGZ2FCSFM2VDA3cGJySWZ5eTN4LTd4emlYVXRhcmFBOG1rUld3TEpXWmRBaTB1Z1RwSFJWNTZBYjVzUkVxWDBLOHh2ejZpU3ktRQ?oc=5",
+   "date": "2026-12-11T19:35:37.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#00a0a0",
+    "#003c40"
+   ]
+  },
+  {
+   "id": "robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-",
+   "title": "RoboDK expands CAM software with new robotic 3D printing and cladding capabilities",
+   "body": "RoboDK has updated its CAM software by introducing specialized tools for robotic cladding and 3D printing. These new features allow for more advanced additive manufacturing applications within robotic workflows. The addition aims to enhance the software's utility for professionals managing robotic production processes and complex material deposition tasks.",
+   "cat": "Robotics",
+   "co": "RoboDK",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnh3aVNVcHRMZDAyRG0tU04zemNjZU04V2l2Q1JSV0RweHlFdnFKVWNObDBDNldZTlhhWWE3c2dnY0pzR0pFY29KcWxRRDhzSkhwa1dMWkpZZUJ6NV90TVhVN1BSdExNMTV0bWhhajhHWGlYeXdEb1lvNU5NTER0YnNVTVJBRGdndV9hNm1UQWFMclVldzVyUVJUMTNmazRTU0dGbTg0ZFJhM2c1RjBNdHhlX1NnZjVNX01vUGhMSjI?oc=5",
+   "date": "2026-12-11T19:34:39.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#005596",
+    "#001729"
+   ]
+  },
+  {
+   "id": "adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi",
+   "title": "Adient deploys 32 mobile robots at Swedish automotive seat manufacturing plant",
+   "body": "Adient has implemented a new automation solution at its automotive seat factory located in Sweden. The project involves the integration of 32 mobile robots into the facility's operations. This deployment aims to automate processes within the Swedish manufacturing site to enhance production capabilities for the automotive component manufacturer.",
+   "cat": "Robotics",
+   "co": "Adient",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGZlLTh2UzRMZWcwa1hsVU9uZ2VkT0Rhc291V0Z1MWVsRE1sU1NCay1mZWNLdzVWNXN5WmdZU3ZITHIybzlreDRUbDBfczgzVjFTaWMzX2dZMXJ4UzdpdEk5MHh2dE5lTUFNTmhPbFlnOUtaYzlSOW5MWVI3U0V2NHRIZVBwUkktblE2QjU3LXpSTTVmbjBqdUw4cHl6dEROczVaLXdXYzdFd2tIY2RyNkhnRF9oaUVoQnJEMHNoalNMZXA3VHc?oc=5",
+   "date": "2026-12-11T19:33:38.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "SE",
+   "tint": [
+    "#0033a0",
+    "#000e2b"
+   ]
+  },
+  {
+   "id": "ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto",
+   "title": "Ontario Awards $185.5M in Provincial Contracts for Small Nuclear Reactor Construction",
+   "body": "Nine companies located in southern Ontario have secured $185.5 million in provincial contracts. These funds are designated for the construction of a small nuclear reactor. The project involves multiple regional businesses working under provincial agreements to advance nuclear energy infrastructure within the province.",
+   "why": "Major nuclear construction project will require significant electrical infrastructure and specialized control systems.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUlRX19mZnZCMmJlMFpEX2JxV0Rtc2NhUnczMlFRbEhRNWFNSWFqU29Gb0xTQjVKTkxINnEzM2VCemx2RXljYV84MjY4VUkzUXRMX1RiUnd5T2IzbllJcVRFTE1IQ0Z3a3h0NTVZSkxsTVpxamNicWJEaFktN1MyMXJzcUFRVF9mMEV0QXpvcVhIdmhORkJ4Zm5DeUYtUUlIU0d1QWZhN1oyMGx0WllCS3lYMUUtaVpfZnE0?oc=5",
+   "date": "2026-12-11T18:30:35.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
+   "title": "Antaira introduces new rugged managed Gigabit Ethernet switches",
+   "body": "Antaira has announced the release of its latest rugged managed Gigabit Ethernet switches. These new networking components are designed for industrial environments. However, specific technical details regarding the hardware specifications and features were not provided in the initial announcement from Robotics & Automation News.",
+   "cat": "Products",
+   "co": "Antaira",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjBoTFVSYXR6dE9QcmVVc3FWY3Z5SUd6aVJSSEh6R0lEeG0zLWF3Q3RDcFh1N3VhVll1aVdCaDBUNjh3ajlMZFc3Vl9OUi12QV9QTElSQkxIc25IdGtxa3VmNUg4Q1RiNFdIWFRqYVRMM3lVN2Y4UmhEcF9kdFQzYkxCTGJ2Y0lqZzdTM0pwTXo4YWU0djN3cXBQbTJsRVlxTDF6V2NZSXhIeVA0djBCbXFnVkk?oc=5",
+   "date": "2026-12-11T18:04:07.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0054a6",
+    "#00172d"
+   ]
+  },
+  {
+   "id": "yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-",
+   "title": "Yokogawa selected as primary automation provider for LNG Canada Phase 2",
+   "body": "JGC Fluor has appointed Yokogawa as the lead automation contractor for the LNG Canada Phase 2 development. This major industrial project will utilize Yokogawa's systems to manage automation requirements. The selection marks a significant milestone for the project's technical infrastructure and control system implementation within the liquefied natural gas sector.",
+   "why": "Major LNG project requiring significant automation systems and control infrastructure.",
+   "cat": "PLCs & Controls",
+   "co": "Yokogawa",
+   "src": "Putman Media",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ1h4QlZVYzMtMFhJOERnR0M0SkZRYVlNY1J2Q1pqcXUyQnVMUnFaWDRzbDZ2TkxSMHNybWJIY2g0TFZMSjF0WkNNVTduRV96bDhhVWphMy1sVVlJVVZ0eXlaZkxTOXczTW92OWgzVTBXODhvbERIbjExNEJTcnB3TE1GYUdEN1M5WjJLNXRfNEI2b1VsRGlMVzMtWTI2X1lyTDM2THE0TGd5dVBCN25FMDBJdzVRWjlwUWswbGh6Z1lsakF2eUpNNUN2TjUzMnJ3b0NTRzdRdkVsbWdxejJOTWVjTk9EdmI3ZUhmNlowQ0M3U1FxYkwtWWZWT1RwY0RtbEYyNGtiWWt5MV9XQkZvZW9HS3Zxb3V6?oc=5",
+   "date": "2026-12-11T18:01:47.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "country": "CA",
+   "tint": [
+    "#1666b0",
+    "#002244"
+   ]
+  },
+  {
+   "id": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
+   "title": "Crux Secures Financing for EnerSmart Battery Project at UC San Diego",
+   "body": "Crux has organized a construction-to-term loan to support EnerSmart in developing a 40 MWh battery storage system. The project is located at the University of California, San Diego. This financing arrangement facilitates the deployment of large-scale energy storage infrastructure for the campus site.",
+   "why": "The 40 MWh battery installation represents a significant energy storage project requiring electrical infrastructure.",
+   "cat": "Electrical & Power",
+   "co": "Crux",
+   "src": "ESG News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wdV91SkNYaFhCYjBUY3VaUTBOUXU5R0F5NGVGRWxfMDJQdXkwcExVNEFBRlpWM3YxN0J3ZlhkRG1BNzJkU1E2Z3A0Mkx3MUVNNDBpTGRYdkZmM0lnSGVYNnBqUmlka05UYkdqTVBn?oc=5",
+   "date": "2026-12-11T17:35:50.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj",
+   "title": "Anthropic secures long-term lease for new Nova Scotia data centre project",
+   "body": "AI developer Anthropic has committed to a 20-year lease for the initial stage of a new data centre in Nova Scotia. The first phase of the development, managed by Hypertec, will cover 18,600 square metres. This project follows the selection of Montreal-based Hypertec to facilitate the construction of the facility for the Claude LLM creator.",
+   "why": "The construction of a large-scale data centre requires significant electrical infrastructure and power systems installation.",
+   "cat": "Electrical & Power",
+   "co": "Hypertec",
+   "src": "Canadian Manufacturing",
+   "url": "https://www.canadianmanufacturing.com/manufacturing/everwind-fuels-selects-montreals-hypertec-to-build-data-centre-in-n-s-323474/",
+   "date": "2026-12-11T17:03:04.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "CA",
+   "tint": [
+    "#0055ff",
+    "#001745"
+   ]
+  },
+  {
+   "id": "aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-",
+   "title": "Aukera Secures Financing for Loch Fergus Solar and Battery Project in Scotland",
+   "body": "Aukera has finalized financing through Société Générale for the Loch Fergus project located in Scotland. This renewable energy development features a 63 MWp solar installation combined with battery storage capabilities. The funding closure marks a significant step forward for the large-scale solar and energy storage initiative in the region.",
+   "why": "The 63 MWp solar and battery project will require significant electrical infrastructure and installation work.",
+   "cat": "Electrical & Power",
+   "co": "Aukera",
+   "src": "ESG News",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGVTc0g1UGdUYzNXOElYZHdDVGlUd0ZpdHBSMG11Tng4N0dQbk43WGxKWVJCY0RCR1hXSFBUX0F6SndsNmVVbGtVMWFWeXBNOWJBdlZuZ2pvdFlZM0J2NDc1UEFIWHdqZ3BWMjZxTUdNSF9vTWd0OFJWYjIwZGFiQmJYQlF5OG8?oc=5",
+   "date": "2026-12-11T16:50:05.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "GB",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol",
+   "title": "OYMotion introduces new two-finger gripper with force-feedback technology",
+   "body": "OYMotion has released a new two-finger gripper designed with force-feedback capabilities. This hardware release focuses on providing tactile feedback during robotic grasping operations. While specific technical specifications were not provided in the initial announcement, the product represents a new addition to the company's robotic end-effector lineup.",
+   "cat": "Robotics",
+   "co": "OYMotion",
+   "src": "Gasgoo",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzg1S3RpcFA2N0NlYVl3NFN2UE0xdk9fUnVlemM1LTVoazdjWTlYOUkxUDk4MFRJUEh4OGVILWFkQW5DWjk0OEVMeDE2aUxRVGNaVjZ0YU9GTVVRTlBiWmNkaFBoTXU0NlRRZ3k3Uml0dDVaNDFYbmEtQWNqb0pfbjIwYndlLTlBSXF2b2hoUl9ERV9yQWRMUmVTSllfT1BYVlc5UFZ2NmtyRFMwc1dhUWdsTQ?oc=5",
+   "date": "2026-12-11T06:55:17.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million",
+   "title": "ABB acquires stake in Mitsubishi low-voltage division for $495 million",
+   "body": "ABB has completed a $495 million acquisition of a stake in the low-voltage business unit of Mitsubishi. This transaction, reported by Dealroom, marks a significant shift in the ownership structure of Mitsubishi's electrical division. The deal involves a substantial capital investment by ABB into the specific low-voltage segment of the company.",
+   "why": "This acquisition changes the ownership and market positioning of Mitsubishi's low-voltage electrical products.",
+   "cat": "Electrical & Power",
+   "co": "ABB",
+   "src": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUMwbENweXEteVFVY1d2UDlUc181aXgyWDIzZlJTRTVaeTFZUVpjdllNUkdfd1B2eHVYdVgta3JIU0R4UHl3Z3FmeFpRSlB5SGdGOGZVRWE5NmhnaHhQeVZIRVFILWR0RUxXSmVWY2J2Tk1xU2dTdXZ2c2tXTE1ybmJ4OVNOS1k3Rjl0Z1pac0J5b1BX?oc=5",
+   "date": "2026-12-11T06:36:25.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#ff2a2a",
+    "#4d0005"
+   ]
+  },
+  {
+   "id": "rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e",
+   "title": "Rasotec identifies cybersecurity vulnerabilities in manufacturing OT environments",
+   "body": "Rasotec has issued a warning regarding increased ransomware threats within the manufacturing sector. The company highlights that legacy operational technology systems, flat network architectures, and vulnerabilities in Active Directory significantly elevate risks. These specific weaknesses can allow attackers to compromise industrial environments more easily if not properly addressed by technical teams.",
+   "cat": "Cybersecurity",
+   "co": "Rasotec",
+   "src": "Industrial Cyber",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUktKNGRVamh3TjRFc2FEeGw5eTFwcktSWWk3NHJXZTV6eFFYSGFOMENwM2F5ZjA2eGpFbnhhalIyVGFoRVpGYWZYRy1CUHB3VmVfTnlHMVB3NExmSXF6SDRzWG95MHRNbnBtY0dQVjctTkdianhMYVI3Zkc3YmRlUDZKRlc0cVhNU2lFdkpYNXMwVGdabVAwUEtQOWExWHNLR2kyLVZHLWFObkFJc3MtNHctV2NFWnE4R0pObnA2cy1jRnhVQlJyN1F0amx2WjR6MU9RMlBwTE9uekU?oc=5",
+   "date": "2026-12-11T06:34:49.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "new-turntag-malware-identified-targeting-rockwell-plc-systems",
+   "title": "New Turntag malware identified targeting Rockwell PLC systems",
+   "body": "Dragos has identified a new industrial control system malware named Turntag. This discovery marks the tenth specific malware strain found to be targeting Rockwell programmable logic controllers. The finding highlights ongoing cybersecurity threats directed at specific automation hardware used within industrial environments.",
+   "why": "New malware specifically targeting Rockwell PLCs poses a direct cybersecurity threat to industrial control systems.",
+   "cat": "Cybersecurity",
+   "co": "Rockwell",
+   "src": "TechGig",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPakpvcE5BSG9oNnctUjNFTDd1QXdfb0R0OXRUbmxyLTB4N1BzRWQtZTBQcHpHbDZ4NGdrc3I0Q0F6V3lQQnBFSlVlZm10NlFuelpPVS1hdi1CNUF5TFNDQjMtd3NZRmpOWDRnaV9nVXpJQWwyTGdSNnJSd2JKbVVfMGtpYTRzV05BUGJkeVZ3Tm9oR3I5ZVVPUjcyaG5sTTc3dzFfRnJVNmxGREhLc204Wm92UkhRYmRMcHlMU0ZxONIBvwFBVV95cUxPakpvcE5BSG9oNnctUjNFTDd1QXdfb0R0OXRUbmxyLTB4N1BzRWQtZTBQcHpHbDZ4NGdrc3I0Q0F6V3lQQnBFSlVlZm10NlFuelpPVS1hdi1CNUF5TFNDQjMtd3NZRmpOWDRnaV9nVXpJQWwyTGdSNnJSd2JKbVVfMGtpYTRzV05BUGJkeVZ3Tm9oR3I5ZVVPUjcyaG5sTTc3dzFfRnJVNmxGREhLc204Wm92UkhRYmRMcHlMU0ZxOA?oc=5",
+   "date": "2026-12-10T23:35:50.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "id": "pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en",
+   "title": "Pfannenberg launches connected signaling hardware for smart factory environments",
+   "body": "Pfannenberg has released a new line of connected signaling devices designed for use within smart factories. These products aim to integrate signaling capabilities into modern automated manufacturing environments. The announcement focuses on providing connected solutions for industrial notification and status indication within highly digitalized production facilities.",
+   "cat": "Products",
+   "co": "Pfannenberg",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNEUyeC1nMjl6eWFNa2ZGUWFtSkJmeERqSVdGYzFTLWdVRU9JemsxclUwQkdTSlFqaWUxM3J5QUN1V2VIeExod2k3NjcxX0ctVU9MVUVfQjI1LTkyYjdFQXdCSmgxT2JxcXBtZzFqcXEwdDNUU1hja3NxZGJ3dVNmS0wtRGltbFVyeF9CYk9YajNQVl9LM0h4eXVlRVlDeXlaWm1DU2ZQREtmVzJocVFKZzRCdG8tOVE5RW1XQkdkQ2d5UkdMYUE?oc=5",
+   "date": "2026-12-10T22:00:53.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#e30613",
+    "#3d0205"
+   ]
+  },
+  {
+   "id": "turntag-malware-targets-water-utility-settings-via-ics-attacks",
+   "title": "TurnTag malware targets water utility settings via ICS attacks",
+   "body": "A new strain of industrial control system malware named TurnTag has been identified. This software specifically targets water utility infrastructure by altering operational settings during cyberattacks. The discovery highlights a growing threat to critical water management systems through the manipulation of industrial control environments.",
+   "why": "New ICS malware specifically targeting water utility settings poses a direct OT cybersecurity threat.",
+   "cat": "Cybersecurity",
+   "co": "Industry",
+   "src": "BleepingComputer",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RvTEdxVTE3WW1ZRE9SRDZmcDVSM2d4Rk9FQ2drdDBkN2F0QWc5LXFCMW5jMDBKNEZPY0FCNjhISVJPemxlMVlEV25VeVhVM1ZPb3VRRHBSYmQ4ZW0yc2IwZk5GcGVFT3huZmpSMmxNRER6NEw2bEM1WlVrbTQ1bkxpd01PWXhocXhRVnhnc2VXVWdROTJPTmZfT01zbmYybVRUdzBqTUlNdVNhQW9lTlA5dWtGQlhramc?oc=5",
+   "date": "2026-12-10T21:38:10.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "noble-machines-begins-taking-pre-orders-for-moby-industrial-humanoid-r",
+   "title": "Noble Machines begins taking pre-orders for Moby industrial humanoid robot",
+   "body": "Noble Machines has officially launched the pre-order phase for its Moby industrial humanoid robot. This new robotic system is designed for industrial applications. The announcement was reported by Robotics & Automation News on December 10, 2026, marking the start of availability for the humanoid machine through the company's new ordering process.",
+   "cat": "Robotics",
+   "co": "Noble Machines",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc0Q2TF9JdDJLVlNETjFlV1VzOFIyRW5ReEZwOWFnVkdDdWxMTE00NG02cVhmLWI3WVQyb0hkeUt4R0FDVVdBVjZlZWkzUkR2ZjBPMFJwNzluSlA0N3BzOHBtTGFfdFlfRW9LWnlPRkFtLURSejRzblV2aEtzMEV3QmpnbklxMWFPaGJLb196SG5CZ2dwdHM2MDZkVE9INkJ0dGp1U2RaM3pianA4dlVwVTA2TmJQYnQzOExoWnZzX0c?oc=5",
+   "date": "2026-12-10T21:23:18.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "ampyr-activates-large-scale-battery-storage-project-in-new-south-wales",
+   "title": "AMPYR activates large-scale battery storage project in New South Wales",
+   "body": "AMPYR has successfully energized its first major battery storage installation located in New South Wales. This development marks a significant milestone for the company's operations within the region. While specific technical details regarding the capacity and exact location were not provided, the project represents a key addition to the local energy infrastructure.",
+   "cat": "Electrical & Power",
+   "co": "AMPYR",
+   "src": "energynews.pro",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTR5VXJCUmc0VXBQeHlyS2VsT0xkN2kyb1BfNXdkSTZzY0FHNEdHT0FER0NsTVY3dmd6YTFhTTNJQ1R6ZEZRNF9yamxuSzdmMlFDZmhpVkdrbVJRQWIwWUhKbkZWbmNhTTNlLTZCaFU4elNfVEtTc1FkUWVBNk1WZ2lrTmNXMzBFNWc?oc=5",
+   "date": "2026-12-10T20:47:02.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "AU",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "meridiam-purchases-lightshift-energy-to-grow-us-battery-storage-presen",
+   "title": "Meridiam Purchases Lightshift Energy to Grow US Battery Storage Presence",
+   "body": "Meridiam has completed the acquisition of Lightshift Energy. This strategic move is intended to facilitate the expansion of Meridiam's battery storage operations within the United States market. The transaction focuses on increasing their footprint in the energy storage sector through the capabilities of the acquired company.",
+   "why": "The acquisition signals upcoming battery storage projects requiring electrical infrastructure and installation.",
+   "cat": "Electrical & Power",
+   "co": "Meridiam",
+   "src": "energynews.pro",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjIxX091YklBWVFqNThzSXlMdkhndEtUQXhPVTRTdlRkMFJQUGpuWTJXOWNULWVfb1VMVHd1WnRiQXhXSGVxNDJNUGhvTjJDMUc5ZWstNF9XY3dRNzNuaGpvVnVqVTVpUEp1alJVcUlzT0N2UVdUU0w5enNDc19BT1pCOUo0MDMtVWdqdFNwU0w5Rk1OOTlKSUpMcGV5ZzAxOUxtdDRCdjl6R296SVQ1dA?oc=5",
+   "date": "2026-12-10T19:31:50.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#003366",
+    "#000e1c"
+   ]
+  },
+  {
+   "id": "new-regulations-prioritize-cybersecurity-during-grid-modernization-eff",
+   "title": "New regulations prioritize cybersecurity during grid modernization efforts",
+   "body": "Recent regulatory updates are placing a stronger emphasis on cybersecurity within the context of modernizing the electrical grid. These new rules aim to integrate enhanced digital protection measures as essential components of ongoing infrastructure upgrades. The shift ensures that security protocols remain a primary focus during the transition to more advanced power systems.",
+   "why": "New regulations introduce cybersecurity requirements for grid modernization projects.",
+   "cat": "Cybersecurity",
+   "co": "Industry",
+   "src": "Powerline Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeVRSMXJGcGd3cUs1S3UxVXlJMzFOa3FGY3A0YTlWWmpWckUtR3VFYmV5TGJNTUY4WU4zRlJIOUZGTmphM3AyUGxZdkNzc19qMTRHYXBaY29GV0FxUVVCdlhCQ2g0N080ZzBsQllWSzI3c3FJdEE2bDB2blN1Zl9hdXoyZjJGaUhnSXlSWS1xZzRnU0VqMzJOTm9KVTBRSGZIMV9DVEw3Y21WaTMzSlZPd21TT0x2WWpVck5KdXlpUXczSGZqUUE3cERIbzBXWlozVzEtSkVn?oc=5",
+   "date": "2026-12-10T18:30:37.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "tesla-megapacks-to-support-retirement-of-ohio-coal-power-plant",
+   "title": "Tesla Megapacks to Support Retirement of Ohio Coal Power Plant",
+   "body": "An Ohio city plans to decommission its coal-fired power station. Tesla Megapacks will be utilized to assist with this transition. This project involves replacing traditional coal generation with large-scale battery storage technology to maintain energy reliability during the plant's retirement process.",
+   "cat": "Electrical & Power",
+   "co": "Tesla",
+   "src": "Drive Tesla Canada",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0RsQ3Y3MkUzT2EyS0c0MHVrcDR3UHRtREZhZ2dlYV8wZWExR0paSmcxdTMyRWZwU2JyVmo1TnY3WDQtWFJzbFZGNThaMWNUMXZlZG95SWxBdUxnc25lWlZlcGxRbmJiVFRKZWg2NTlmM3dVUzJSUzZyajByc0RqZWlwOTNYWUlNWkE?oc=5",
+   "date": "2026-12-10T15:44:00.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#e31937",
+    "#3d060e"
+   ]
+  },
+  {
+   "id": "united-kingdom-introduces-national-strategy-to-combat-advanced-cyber-t",
+   "title": "United Kingdom introduces national strategy to combat advanced cyber threats",
+   "body": "The UK government has launched a National Cyber Action Plan. This initiative aims to defend against ransomware and state-sponsored attacks. The strategy also addresses new risks posed by artificial intelligence. The plan focuses on countering emerging digital threats to enhance national security and resilience against sophisticated cyberattacks.",
+   "cat": "Cybersecurity",
+   "co": "Industry",
+   "src": "Industrial Cyber",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY0pwS2Fsd3ZZOFpaanRUVTNQaHlTOTluamE4aEhxNkpmaTVsWEZwUkhob2dnVmJ0Unp2UE8wZjgwMl9XeDFDNXdCWHhMMGd6MHRnczNIYWVlTkZFRjRrc2VGVDVMNS04RkdndUtXY0h1Y0szRXJ1bXFGRmM2bkFhZ0p2eXFacGdrVzBfR05rV05Sb25YLVllekJyOHhqMzlteENNb3N2VWVhY3k1ZzlWaURlbHFxUEpJVjk2Znh4M0plSEZkdWVaeGYzdmFJUG1kMzM5b3FjWlZIeVN0ZzJBYXBQRlpkM0hVZE5DdWU4aWZMN1U5N0szR19VM0VlVHpQOEp1aTVtaVRIVjB3VHc?oc=5",
+   "date": "2026-12-10T15:29:17.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "GB",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "us-calls-for-voluntary-reporting-of-cyber-vulnerabilities-in-aging-inf",
+   "title": "US calls for voluntary reporting of cyber vulnerabilities in aging infrastructure",
+   "body": "The United States is encouraging voluntary disclosures regarding cyber vulnerabilities. This initiative comes as aging information technology and operational technology systems increase the risk to critical infrastructure. The move aims to address mounting security threats facing essential industrial and electrical systems across the country.",
+   "cat": "Cybersecurity",
+   "co": "Industry",
+   "src": "Industrial Cyber",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa090QlRILXFJVWhpNUlwZy1OcVY4Qk9Sc1RTU3NjN203NXRya1RUX2pLX2xwR2NTc1kwYXAxUGptQnFEWU5fVS1YWGR6dlBCV0RDSjdFY2hqYXYwbWtxSDBfY3pNcXkySlpZNC1HSDNKSXRxQ213bzF4TEkweHlFN2paWGVCOXJZdVFQNVVGeEltQnJGYm1YZTd6UlFkNWVQZU9NNWdrNTItWXd4RmpRSDFzcWg5QU5Wakpncmhwc2lSeUs0bWhHR3dSOWk2REhMY2NCbjQ2ZmlsanpDMVgzS2pyX3B6WnRxQlFOZ3JuN2tKV05tdENDYmdR?oc=5",
+   "date": "2026-12-10T15:24:17.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "edify-energy-secures-3-8-gwh-in-australian-state-tenders",
+   "title": "Edify Energy secures 3.8 GWh in Australian state tenders",
+   "body": "Edify Energy has successfully won multiple state-level tenders in Australia. The company secured a total capacity of 3.8 GWh through these competitive bidding processes. This development marks a significant achievement for the firm within the Australian energy sector as it expands its footprint through these government-led procurement initiatives.",
+   "why": "Large-scale battery storage projects will require significant electrical infrastructure and installation services.",
+   "cat": "Electrical & Power",
+   "co": "Edify Energy",
+   "src": "pv magazine Global",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNczZfTGdvTTQwZ1VPODVpd1h6RzhUdERfdkZvTVdqMGFPVk9CTjlYRFo3TnljNWk5em5scDZiNHdxalFOaWtaOVo2NUNMb181bnEwWi1SMW51SUN6T3lpV0Vuc2YzY0ZSZ2FlR1k4UFU4VlMzN0tTN1NNUkQxT1JuWUcxbmZSUTBJU2pLaldEbWt3aHFPVTROOWRkMkNaQQ?oc=5",
+   "date": "2026-12-10T14:00:49.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "AU",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "otero-county-authorizes-468-million-in-bonds-for-nextera-battery-stora",
+   "title": "Otero County authorizes $468 million in bonds for NextEra battery storage projects",
+   "body": "Otero County has granted approval for up to US$468 million in bonds to support two battery energy storage system projects in New Mexico. These developments, led by NextEra, represent a significant investment in the region's energy infrastructure. The funding is designated to facilitate the construction and implementation of these large-scale storage facilities.",
+   "why": "Large-scale battery storage projects will require significant electrical infrastructure and specialized equipment installation.",
+   "cat": "Electrical & Power",
+   "co": "NextEra",
+   "src": "Energy-Storage.News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcnpUQ19xeDFSRnlxTUo1aXA4TDVTRHlKcmV3UzhZX1B3NHVhSlR2WEZKdEUzSXkwRGZOLTlwUDFxa0VoVENfZTJXQlNXUk4xYlF0VjY1VXJyS0M2M1VYQ2NmNmc5NDF1WXlZRURvdnpVZllWemFFZV9vZmxDazZ3dGdpVkxXTFhpRnFBdkhOa2JLT292c3lMRnJGNkNmcm1mdzR1V0pkUFNfZktlZXJmcHJfR3J5MGYteUUwMExuR1gxT2V0OHc?oc=5",
+   "date": "2026-12-10T13:32:52.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#ff6600",
+    "#451c00"
+   ]
+  },
+  {
+   "id": "federal-funding-allocated-for-ontario-electrical-grid-modernization-pr",
+   "title": "Federal Funding Allocated for Ontario Electrical Grid Modernization Projects",
+   "body": "The federal government has announced a nine-million-dollar investment aimed at upgrading the electricity grid in Ontario. This funding is designated to support modernization efforts within the province's power infrastructure. The initiative focuses on enhancing the reliability and technological capabilities of the existing electrical network through targeted federal financial assistance.",
+   "why": "The funding supports grid modernization projects that will require electrical infrastructure and equipment.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "Ontario Construction News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGt0NE5Wd2E4ZUhzVkFGSmFUWUdFTklGYjNmT1VxNFJSaTR5c0pQOWpodmZYeXRlR2ROZlptYkxlZjBOVkRuU0JTQVUxYzVZRHhTc2dUZGNGT25lU2FhSlBZWkg5Z2FvbVo0SDZMRk1EVlhCYnFIQ2xWSnJCU0dqdWlkcUNpWElHaHFfQktid3RzbThfb1RTYUxna0ZGelN3SnpKb1VPQ291bF84MVBmUTRIVWVPOVU?oc=5",
+   "date": "2026-12-10T13:00:31.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "CA",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "roofsol-energy-and-lloyds-metals-secure-ppa-for-solar-and-battery-stor",
+   "title": "Roofsol Energy and Lloyds Metals Secure PPA for Solar and Battery Storage Project",
+   "body": "Roofsol Energy has entered into a power purchase agreement with Lloyds Metals & Energy. The deal involves the implementation of 19.9 MWp solar power projects. This renewable energy installation will be integrated with 14.7 MWh of battery storage capacity to support the energy requirements of the project.",
+   "why": "This large-scale solar and battery storage installation will require significant electrical infrastructure and integration work.",
+   "cat": "Electrical & Power",
+   "co": "Roofsol Energy",
+   "src": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYjhWZmF0SmFXUF9Ka1lFWGY1YWo3R1poTVpuUzAtTkFGZzNJb0JxMDJzcGVULWhjREtjY2JlTkFWS05aYXlXSkJFSE1qT0VVRlo0VGVJRnNLOGdvSXUtYnV3bEdoaW9Nc1Rjd2RhNzB6OHRabnY0RG5BSzJZOEs2SDl5ZFFkRnJ1TV9JdTNGbnNyVXdYd2xqYVhtbmNvNUxlX0k3QlBKaW1tLUVVZjZsODJHZmJOR0dxMW96b0FxRFBsUVY5Z1huYTRXR2QtdEJuN2hUNUlqU2hQb1NlQzhVcFEwWkZ3YjNrYU9pNUVzbllSdGR2bndzaDR30gH6AUFVX3lxTE5iOFZmYXRKYVdQX0prWUVYZjVhajdHWmhNWm5TMC1OQUZnM0lvQnEwMnNwZVQtaGNES2NjYmVOQVZLTlpheVdKQkVITWpPRVVGWjRUZUlGc0s4Z29JdS1idXdsR2hpb01zVGN3ZGE3MHo4dFpudjREbkFLMlk4SzZIOXlkUWRGcnVNX0l1M0Zuc3JVd1h3bGphWG1uY281TGVfSTdCUEppbW0tRVVmNmw4MkdmYk5HR3Exb3pvQXFEUGxRVjlnWG5hNFdHZC10Qm43aFQ1SWpTaFBvU2VDOFVwUTBaRndiM2thT2k1RXNuWVJ0ZHZud3NoNHc?oc=5",
+   "date": "2026-12-10T12:57:31.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "in",
+   "country": "IN",
+   "tint": [
+    "#ff6600",
+    "#451c00"
+   ]
+  },
+  {
+   "id": "arlog-introduces-ai-vision-robotics-for-continuous-autostore-picking-o",
+   "title": "ARLOG introduces AI-vision robotics for continuous AutoStore picking operations",
+   "body": "ARLOG has released a new robotic piece-picking system utilizing AI-vision technology. This solution is designed to transform existing AutoStore ports into automated stations capable of operating 24/7. The system allows for the continuous picking of diverse warehouse goods, enhancing the automation capabilities of current storage and retrieval setups.",
+   "cat": "Robotics",
+   "co": "ARLOG",
+   "src": "The Robot Report",
+   "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+   "date": "2026-12-09T23:29:14.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
+   "id": "turntag-malware-and-struvite-target-exposed-rockwell-plcs-in-critical-",
+   "title": "TURNTAG Malware and STRUVITE Target Exposed Rockwell PLCs in Critical Infrastructure Attacks",
+   "body": "New cybersecurity threats known as TURNTAG malware and STRUVITE have been identified. These threats exploit exposed Rockwell PLCs to trigger automated disruptions within operational technology environments. The attacks specifically target critical infrastructure, causing significant operational technology disturbances through these vulnerabilities in programmable logic controllers.",
+   "cat": "Cybersecurity",
+   "co": "Rockwell",
+   "src": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TdnYxYmoxQXhWM0ZjMzZSa2g4MGJZNk02bnNpU3VqQkVwYV9OZkZyeDJTblJVWVEzZE5z?oc=5",
+   "date": "2026-12-09T19:57:02.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "id": "tesla-to-launch-cold-weather-powerwall-3p-in-sweden",
+   "title": "Tesla to Launch Cold-Weather Powerwall 3P in Sweden",
+   "body": "Tesla is expanding its energy storage offerings by introducing the Powerwall 3P to the Swedish market. This specific model is designed to operate effectively in cold-weather environments. The move brings specialized battery storage technology to the region, providing a solution for energy management in climates with lower temperatures.",
+   "cat": "Electrical & Power",
+   "co": "Tesla",
+   "src": "TeslaNorth.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BRzh5cWdXX0ppaTA0RGJfd2RmNmNwMkU4cWg4c1QxaWJST0xTRjJyanBWT2djcEx4amNwRmIzcHBTSlAxV3FrQ0VsMWNLNGljRDhzU0NabVhFZ1N4R0lZbjNKaEtyeHd0S2RKbQ?oc=5",
+   "date": "2026-12-09T15:03:00.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "SE",
+   "tint": [
+    "#e31937",
+    "#3d060e"
+   ]
+  },
+  {
+   "id": "robodk-introduces-new-3d-printing-and-cladding-tools-for-additive-manu",
+   "title": "RoboDK introduces new 3D printing and cladding tools for additive manufacturing",
+   "body": "RoboDK has launched new features designed for additive manufacturing applications. The software allows users to manage the entire process within a single environment, starting from the initial design of the cell. The system can then automatically produce the final robot code required for 3D printing and cladding tasks, streamlining the development workflow for robotic cells.",
+   "cat": "Robotics",
+   "co": "RoboDK",
+   "src": "Manufacturing AUTOMATION",
+   "url": "https://www.automationmag.com/robodk-releases-robotic-3d-printing-and-cladding-features-for-additive-manufacturing-applications/",
+   "date": "2026-12-09T14:53:03.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#005596",
+    "#001729"
+   ]
+  },
+  {
+   "id": "aggreko-introduces-rental-ups-fleet-ranging-from-10-kw-to-500-kw",
+   "title": "Aggreko introduces rental UPS fleet ranging from 10 kW to 500 kW",
+   "body": "Aggreko has announced the launch of a new rental fleet of Uninterruptible Power Supply units. The available equipment covers a power range starting at 10 kW and reaching up to 500 kW. This new fleet provides rental options for various power backup requirements within the electrical infrastructure sector.",
+   "cat": "Electrical & Power",
+   "co": "Aggreko",
+   "src": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3NoQjdhb2lReUdNV3djeTU0bmZYRTZ2RkhNeUtkZlZqSmtkV196dTNUd3ptanVpblUzMUlJMWhmOWlGTllTOW9NN3lHaGdNSGstLXdyTG5BQWNDRDEyRzZsOXVGc3Z5TEpNRDBJaEl5ejJjOVE5bHhUZzdvQ3pOUkpzTQ?oc=5",
+   "date": "2026-12-09T14:46:00.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#ffcc00",
+    "#453700"
+   ]
+  },
+  {
+   "id": "turntag-malware-targets-rockwell-plcs-via-internet-connections-to-chan",
+   "title": "TURNTAG malware targets Rockwell PLCs via internet connections to change safety settings",
+   "body": "A new malware strain named TURNTAG has been identified targeting Rockwell programmable logic controllers. The threat specifically targets devices exposed to the internet, where it can modify critical alarm and safety configurations. This discovery highlights a direct risk to industrial control systems that lack proper network isolation or security protocols.",
+   "why": "New malware directly compromises the safety and alarm settings of Rockwell PLCs.",
+   "cat": "Cybersecurity",
+   "co": "Rockwell",
+   "src": "The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDZabFAyNk9RbmN5LXZuZ3FiQmlvV2pjU0V1aFh6WXJwY2xpYkVNZGdLMEotV2NMaUxEclY0bXExVE5sZzZUQmZmT25GakdRamtCOENjNDY0a3VRb2RPdFFSWXBjZjlCWlh1N05qaHZZZkxuVjgyWEpQcmlGSFZSTg?oc=5",
+   "date": "2026-12-09T14:27:00.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#b0213a",
+    "#3b0812"
+   ]
+  },
+  {
+   "id": "aggreko-launches-new-uninterruptible-power-supply-fleet-for-critical-i",
+   "title": "Aggreko launches new uninterruptible power supply fleet for critical infrastructure",
+   "body": "Aggreko has introduced a new fleet of uninterruptible power supply units. This equipment is designed to provide continuous power to mission-critical sectors and essential infrastructure. The launch aims to support industries that require reliable energy backup to prevent operational downtime during power failures or transitions.",
+   "cat": "Electrical & Power",
+   "co": "Aggreko",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlV0RWlOUndUZ3F4M3BXNV9DSHZYcXc2NngyQnZVcnZTbGVHWHRlMXN4d1FwRDZxRUJsck1UQ3Q1S1ZDRXVYUU91a0NNNWx3RjBDNzNqN0tOcjN3SW9WSXpUd2J5dGpNWWVHVi12a1hEREQ3T3p6eHJmYzU0TEJ2WUdQOFhGTW9GVGhQWEliNHhQb0o1V0J1OXhSdzRwTERGaG84eklDNA?oc=5",
+   "date": "2026-12-09T14:04:00.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#ffcc00",
+    "#453700"
+   ]
+  },
+  {
+   "id": "abb-chooses-corvus-energy-batteries-for-washington-state-hybrid-ferry-",
+   "title": "ABB chooses Corvus Energy batteries for Washington State hybrid ferry project",
+   "body": "ABB has designated Corvus Energy battery systems for use in the third hybrid electric ferry for Washington State Ferries. This project involves integrating advanced energy storage solutions into maritime transport infrastructure. The selection marks a continued partnership in developing sustainable hybrid propulsion systems for public transit vessels within the region.",
+   "why": "The project involves large-scale battery storage and hybrid propulsion integration for maritime infrastructure.",
+   "cat": "Electrical & Power",
+   "co": "ABB",
+   "src": "Fuel Cells Works",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGkyalBhbGhKTXoySXNpMUVRZjZDYm5TbXJoVS1nYl9nUDBHb2ZYYS1fb3Bza1h4SDdIdTBLNVpEVXphVDk5VnlPdy1MUHhuY1hqdzJlR2ZTNkZRZlZhcm5RSlZLMEttakhWWjA1X2R6dmxLX3FSUGV1LVJhLUJ3cGVQVWpGUGxtUE1yRy1PSkxjRy0yV19Zb3B3bGktM2RSZUs1TW8yUWt5QXRhLThXVGR6ajI0UklEMnQtNjJGUndNY09KRE5oamFWaVJGZFFlU29GcWVINEtHWDA?oc=5",
+   "date": "2026-12-09T13:27:00.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#ff2a2a",
+    "#4d0005"
+   ]
+  },
+  {
+   "id": "hirose-introduces-new-connectors-for-battery-backup-and-ups-data-centr",
+   "title": "Hirose introduces new connectors for battery backup and UPS data centre systems",
+   "body": "Hirose has broadened its selection of connectors specifically designed for use in data centre environments. The updated product range targets uninterruptible power supply (UPS) and battery backup systems. This expansion provides more component options for managing power reliability within critical data infrastructure applications.",
+   "cat": "Electrical & Power",
+   "co": "Hirose",
+   "src": "Data Centre Solutions",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEs1aHRkU1BjdjZJYVVLZkcwY0tJYnh0Zjl6ekk1T3BYdTJMcnhqY1hNc2tMTHl3V05zRzc1VUdGRFRSXzdUdVJ3a2tvTUFjUThlWkFpdnFfOE1wQVVMRU5sUDViY3B4TEdiS2M4cEJiZkxhZzBLYlMxZXpEbXF3VnJFY2lBSkFJSE0ta2xYR1JjSHZ5R3ZoOVhnZk4tTHRtak9pYm5CNlBibVNQN0poN2JBYXYxS0VQRkE?oc=5",
+   "date": "2026-12-09T08:50:17.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "global",
+   "tint": [
+    "#0054a6",
+    "#00172d"
+   ]
+  },
+  {
+   "id": "schneider-electric-implements-smart-technology-at-cucina-lenta-food-fa",
+   "title": "Schneider Electric implements smart technology at Cucina Lenta food facility",
+   "body": "Schneider Electric has completed a significant automation project for the Cucina Lenta factory. This landmark initiative introduces smart technology into the food industry production site. The project marks a major technological upgrade for the facility, utilizing Schneider's solutions to enhance the manufacturing environment through advanced digital integration and smart systems.",
+   "why": "The project involves a major factory automation installation using Schneider Electric technology.",
+   "cat": "AI & Software",
+   "co": "Schneider",
+   "src": "The Diplomat Bucharest",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWQybjVQN0pRSEZwblJ3OXk4TnlYc0o1MnRaZ0ZOQzZRMnZoVDgyNFBMdXMzUjU3bHJId0Rxcy10UUFEcmc3Zk5MMHpmUHBSWDMtclJnMFdCODBRRmlFTno3cVJDSS1BLVhQYmhIcWhEVUNrWGZYcTBwbDVQd0FYWi1OSGhld1ctaXdnbEREckU4RnZFY3hqNGp4eVRLMnc0UE9XeGRUbGdld1R4RnloTW81ajh1bE1UbERFbDZoT3JBODFDOHd2eWJyeko2a3hiMW55a05ocHY?oc=5",
+   "date": "2026-12-09T08:06:51.000Z",
+   "addedAt": "2026-12-12T14:52:12.455Z",
+   "region": "na",
+   "country": "RO",
+   "tint": [
+    "#3dcd58",
+    "#0b4f1f"
+   ]
+  },
+  {
    "id": "first-nation-partners-invest-c-100m-in-waasigan-project-phase-one",
    "title": "First Nation partners invest C$100M in Waasigan project phase one",
    "body": "Nine First Nation partners of Hydro One are contributing approximately C$100 million toward the initial phase of the Waasigan project. This investment covers half of the costs for the first stage of the development. The funding comes from the partner groups to support the ongoing infrastructure initiative.",
@@ -325,8 +1003,8 @@
    "region": "na",
    "country": "GB",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#ff0000",
+    "#450000"
    ]
   },
   {

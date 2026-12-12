@@ -1,6 +1,302 @@
 {
   "posts": [
     {
+      "id": "p-schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
+      "storyId": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
+      "title": "Schneider Electric releases 800 VDC deployment guidelines for AI server racks",
+      "cat": "Electrical & Power",
+      "co": "Schneider",
+      "region": "global",
+      "thumb": "videos/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve-thumb.jpg",
+      "poster": "videos/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve.jpg",
+      "video": "videos/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve.mp4",
+      "vvideo": "videos/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve-vertical.mp4",
+      "vposter": "videos/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve-vertical.jpg",
+      "link": "https://techzineer.com/news/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve/",
+      "created": "2026-12-12T15:03:05.655Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Schneider Electric has released a new technical deployment guide focused on 800 VDC systems for AI server racks.\n\nThis resource provides specific instructions for implementing high-voltage direct current architectures within data center environments. The guide is designed to assist with integrating these power configurations to meet the requirements of artificial intelligence hardware.\n\nFull story: https://techzineer.com/news/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Powering the future of AI ⚡\n\nSchneider Electric releases new 800 VDC deployment guidelines for AI server racks.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Schneider Electric just published a new deployment guide for 800 VDC systems designed for AI server racks. This technical resource helps data centers integrate high-voltage direct current architectures for AI hardware.\n\nRead it in 60 seconds: https://techzineer.com/news/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Schneider Electric releases 800 VDC deployment guidelines for AI server racks. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Schneider Electric Releases 800 VDC Guidelines for AI Racks #Shorts\n\nSchneider Electric has published a new guide for implementing 800 VDC systems in data centers. Learn how these architectures support AI hardware requirements at https://techzineer.com/news/schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million",
+      "storyId": "siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million",
+      "title": "Siemens to Purchase PSCAD Grid Simulation Software for CAD 665 Million",
+      "cat": "AI & Software",
+      "co": "Siemens",
+      "region": "global",
+      "thumb": "videos/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million-thumb.jpg",
+      "poster": "videos/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million.jpg",
+      "video": "videos/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million.mp4",
+      "vvideo": "videos/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million-vertical.mp4",
+      "vposter": "videos/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million-vertical.jpg",
+      "link": "https://techzineer.com/news/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million/",
+      "created": "2026-12-12T15:03:17.350Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Siemens has announced plans to acquire the PSCAD grid simulation software business for CAD 665 million. This acquisition integrates specialized power grid simulation capabilities directly into the Siemens portfolio.\n\nThe move changes the ownership and availability of critical grid simulation software used extensively in electrical engineering.\n\nFull story: https://techzineer.com/news/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Big move in grid simulation! ⚡\n\nSiemens is acquiring PSCAD for CAD 665 million. This integrates specialized power grid capabilities into their portfolio.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Siemens is set to purchase the PSCAD grid simulation software business for CAD 665 million. This acquisition changes the ownership and availability of critical software used in electrical engineering.\n\nRead it in 60 seconds: https://techzineer.com/news/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Siemens is acquiring PSCAD grid simulation software for CAD 665 million. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Siemens to Purchase PSCAD Grid Simulation Software for CAD 665 Million #Shorts\n\nSiemens is acquiring the PSCAD grid simulation software business for CAD 665 million. This move integrates specialized power grid simulation capabilities into the Siemens portfolio. Read more at https://techzineer.com/news/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion",
+      "storyId": "festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion",
+      "title": "Festo introduces new end plates for remote I/O machine zone expansion",
+      "cat": "PLCs & Controls",
+      "co": "Festo",
+      "region": "global",
+      "thumb": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion-thumb.jpg",
+      "poster": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion.jpg",
+      "video": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion.mp4",
+      "vvideo": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion-vertical.mp4",
+      "vposter": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion-vertical.jpg",
+      "link": "https://techzineer.com/news/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion/",
+      "created": "2026-12-12T15:03:27.618Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Festo has launched new end plates designed to extend remote I/O capabilities across different machine zones. This hardware allows for expanded connectivity within automated systems.\n\nThe development aims to facilitate easier integration of I/O modules across various sections of industrial machinery.\n\nFull story: https://techzineer.com/news/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Expand your machine zones ⚙️\nFesto's new end plates allow for easier I/O module integration and expanded connectivity.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Festo just released new end plates to help expand remote I/O capabilities across different machine zones. This makes integrating I/O modules across industrial machinery much easier.\n\nRead it in 60 seconds: https://techzineer.com/news/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Festo introduces new end plates for remote I/O machine zone expansion. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Festo introduces new end plates for remote I/O expansion #Shorts\n\nFesto has launched new end plates to facilitate easier integration of I/O modules across machine zones. Learn more at https://techzineer.com/news/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-zglobal-to-design-microgrids-for-california-firefighter-support-operat",
+      "storyId": "zglobal-to-design-microgrids-for-california-firefighter-support-operat",
+      "title": "ZGlobal to Design Microgrids for California Firefighter Support Operations",
+      "cat": "Electrical & Power",
+      "co": "ZGlobal",
+      "region": "na",
+      "thumb": "videos/zglobal-to-design-microgrids-for-california-firefighter-support-operat-thumb.jpg",
+      "poster": "videos/zglobal-to-design-microgrids-for-california-firefighter-support-operat.jpg",
+      "video": "videos/zglobal-to-design-microgrids-for-california-firefighter-support-operat.mp4",
+      "vvideo": "videos/zglobal-to-design-microgrids-for-california-firefighter-support-operat-vertical.mp4",
+      "vposter": "videos/zglobal-to-design-microgrids-for-california-firefighter-support-operat-vertical.jpg",
+      "link": "https://techzineer.com/news/zglobal-to-design-microgrids-for-california-firefighter-support-operat/",
+      "created": "2026-12-12T15:03:36.647Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "ZGlobal has been selected to engineer microgrid systems for California's North Coast. These power projects are designed to provide critical support for firefighting efforts in the region.\n\nThe development focuses on implementing microgrid technology to assist emergency services during wildfire response activities. This project requires specialized electrical infrastructure and power management equipment.\n\nFull story: https://techzineer.com/news/zglobal-to-design-microgrids-for-california-firefighter-support-operat/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Powering wildfire response 🚒\n\nZGlobal is designing microgrids for California firefighter support operations. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "ZGlobal is engineering new microgrid systems to support firefighting efforts on California's North Coast. These projects will provide critical power management and infrastructure for emergency services during wildfire responses.\n\nRead it in 60 seconds: https://techzineer.com/news/zglobal-to-design-microgrids-for-california-firefighter-support-operat/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "ZGlobal to design microgrids for California wildfire response operations. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "ZGlobal to Design Microgrids for California Firefighters #Shorts\n\nZGlobal will engineer microgrid systems to support firefighting efforts on California's North Coast. Learn more at https://techzineer.com/news/zglobal-to-design-microgrids-for-california-firefighter-support-operat/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-siemens-integrates-industrial-ai-agents-into-designcenter-engineering-",
+      "storyId": "siemens-integrates-industrial-ai-agents-into-designcenter-engineering-",
+      "title": "Siemens integrates industrial AI agents into Designcenter engineering software",
+      "cat": "AI & Software",
+      "co": "Siemens",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-/",
+      "created": "2026-12-12T15:04:03.756Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Siemens has announced the integration of industrial AI agents into its Designcenter engineering software platform. \n\nThis update incorporates artificial intelligence capabilities directly into the existing engineering toolset. The move aims to enhance software functionality for users within the industrial automation and engineering sectors.\n\nFull story: https://techzineer.com/news/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-/ \n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "AI agents are coming to Siemens Designcenter 🤖\n\nNew industrial AI capabilities are being integrated directly into the existing engineering software platform.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Siemens is adding industrial AI agents directly into its Designcenter engineering software. This update aims to enhance functionality for those working in industrial automation and engineering.\n\nRead it in 60 seconds: https://techzineer.com/news/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Siemens integrates industrial AI agents into Designcenter engineering software. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Siemens Adds Industrial AI Agents to Designcenter #Shorts\n\nSiemens has integrated industrial AI agents into its Designcenter engineering software platform to enhance functionality for the industrial automation sector. Read more here: https://techzineer.com/news/siemens-integrates-industrial-ai-agents-into-designcenter-engineering-/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-",
+      "storyId": "robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-",
+      "title": "RoboDK expands CAM software with new robotic 3D printing and cladding capabilities",
+      "cat": "Robotics",
+      "co": "RoboDK",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-/",
+      "created": "2026-12-12T15:04:10.545Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "RoboDK has updated its CAM software by introducing specialized tools for robotic cladding and 3D printing.\n\nThese new features allow for more advanced additive manufacturing applications within robotic workflows. The addition aims to enhance software utility for professionals managing robotic production processes and complex material deposition tasks.\n\nFull story: https://techzineer.com/news/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New additive manufacturing tools are here! 🤖\n\nRoboDK expands CAM software with robotic 3D printing and cladding capabilities.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "RoboDK is expanding its CAM software capabilities with new tools for robotic 3D printing and cladding. These updates aim to enhance workflows for professionals managing complex material deposition tasks.\n\nRead it in 60 seconds: https://techzineer.com/news/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "RoboDK adds new robotic 3D printing and cladding tools to its CAM software. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "RoboDK adds robotic 3D printing and cladding to CAM software #Shorts\n\nRoboDK has introduced specialized tools for robotic cladding and 3D printing to its CAM software. Learn how these features enhance additive manufacturing workflows at https://techzineer.com/news/robodk-expands-cam-software-with-new-robotic-3d-printing-and-cladding-\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi",
+      "storyId": "adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi",
+      "title": "Adient deploys 32 mobile robots at Swedish automotive seat manufacturing plant",
+      "cat": "Robotics",
+      "co": "Adient",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi/",
+      "created": "2026-12-12T15:04:23.877Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Adient has implemented a new automation solution at its automotive seat manufacturing plant located in Sweden.\n\nThe project involves the integration of 32 mobile robots into the facility's operations. This deployment aims to automate processes to enhance production capabilities for the automotive component manufacturer.\n\nFull story: https://techzineer.com/news/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "32 mobile robots are joining the floor! 🤖\n\nAdient is deploying a new automation solution at its Swedish automotive seat manufacturing plant to enhance production.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Adient is boosting production at its Swedish automotive seat factory by integrating 32 mobile robots into its operations. This new automation solution aims to enhance the facility's manufacturing capabilities.\n\nRead it in 60 seconds: https://techzineer.com/news/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Adient deploys 32 mobile robots at its Swedish automotive seat manufacturing plant to enhance production. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Adient Deploys 32 Mobile Robots in Sweden #Shorts\n\nAdient has integrated 32 mobile robots into its Swedish automotive seat manufacturing plant to automate processes and enhance production. Read more here: https://techzineer.com/news/adient-deploys-32-mobile-robots-at-swedish-automotive-seat-manufacturi/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto",
+      "storyId": "ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto",
+      "title": "Ontario Awards $185.5M in Provincial Contracts for Small Nuclear Reactor Construction",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto/",
+      "created": "2026-12-12T15:04:35.235Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Ontario has awarded $185.5 million in provincial contracts to nine companies located in southern Ontario. These funds are designated for the construction of a small nuclear reactor.\n\nThe project involves multiple regional businesses working under provincial agreements to advance nuclear energy infrastructure. This major construction effort will require significant electrical infrastructure and specialized control systems.\n\nFull story: https://techzineer.com/news/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Ontario invests $185.5M in nuclear energy ⚛️\nNine southern Ontario companies secured contracts for small nuclear reactor construction.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Ontario is awarding $185.5 million in contracts to nine companies for the construction of a small nuclear reactor. This project will require significant electrical infrastructure and specialized control systems.\n\nRead it in 60 seconds: https://techzineer.com/news/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Ontario awards $185.5M for small nuclear reactor construction. \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Ontario Awards $185.5M for Small Nuclear Reactor Construction #Shorts\n\nNine companies in southern Ontario have secured contracts to advance nuclear energy infrastructure. The project will require specialized control systems and electrical infrastructure. https://techzineer.com/news/ontario-awards-185-5m-in-provincial-contracts-for-small-nuclear-reacto/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-dte-energy-finishes-significant-power-grid-improvements-in-port-huron",
       "storyId": "dte-energy-finishes-significant-power-grid-improvements-in-port-huron",
       "title": "DTE Energy Finishes Significant Power Grid Improvements in Port Huron",

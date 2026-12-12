@@ -16,12 +16,13 @@
       "image": null,
       "addedAt": "2026-12-12T17:20:28.978Z",
       "score": 9,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T17:19:18.871Z",
       "tint": [
         "#ff0000",
         "#450000"
-      ]
+      ],
+      "decidedAt": "2026-12-12T21:51:49.711Z"
     },
     {
       "id": "quicktron-introduces-modular-warehouse-automation-systems-to-the-unite",
@@ -39,12 +40,13 @@
       "image": null,
       "addedAt": "2026-12-12T17:20:37.840Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T17:19:18.871Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T21:51:49.711Z"
     },
     {
       "id": "hitachi-energy-and-ecodatacenter-form-infrastructure-partnership",
@@ -61,12 +63,13 @@
       "image": null,
       "addedAt": "2026-12-12T17:21:01.893Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T17:19:18.871Z",
       "tint": [
         "#e60027",
         "#4a000d"
-      ]
+      ],
+      "decidedAt": "2026-12-12T21:51:49.711Z"
     },
     {
       "id": "cloud-simulation-technology-enables-pre-construction-stress-testing-fo",
@@ -83,12 +86,13 @@
       "image": null,
       "addedAt": "2026-12-12T17:21:07.053Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T17:19:18.871Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T21:51:49.711Z"
     },
     {
       "id": "stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives",
@@ -106,12 +110,13 @@
       "image": null,
       "addedAt": "2026-12-12T17:21:10.339Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-12T17:19:18.871Z",
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "decidedAt": "2026-12-12T21:51:49.711Z"
     }
   ],
   "decided": [

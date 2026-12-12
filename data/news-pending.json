@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "ge-vernova-selected-to-provide-aeroderivative-units-for-canadian-power",
-      "cat": "Electrical & Power",
-      "co": "GE Vernova",
-      "date": "2026-12-09T02:47:27.000Z",
-      "label": null,
-      "region": "na",
-      "country": "CA",
-      "title": "GE Vernova Selected to Provide Aeroderivative Units for Canadian Power Facility",
-      "body": "GE Vernova has been chosen to supply aeroderivative units for a new power generation plant located in Canada. The agreement ensures the delivery of specialized turbine technology to support the facility's operations. This project represents a significant addition to the Canadian energy infrastructure through the implementation of GE Vernova's power generation equipment.",
-      "why": "The new Canadian power plant project will require specialized electrical and mechanical equipment installation.",
-      "src": "POWER Magazine",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzBOQ05UVFVWTzQ4UzU0NlpfWW9FMkZPcXNNNVA5WEdGbHhrVU8yd0tUVzlYVHdnOWg1X1dEZEdEdU9pd291Wm5EdjhVckM4YVhEeS1JZWhtSWZZNUxpZkNlcU1ZbnBKZFRPdHloNGMxRld5cWN2QVVNTGdZWjllS29zOThCWFc1TU81TERjbC1fOUJrS0pjeG1SVEstQm8?oc=5",
-      "image": null,
-      "addedAt": "2026-12-09T04:37:28.664Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-09T04:37:01.575Z",
-      "tint": [
-        "#005e60",
-        "#00292a"
-      ]
-    },
-    {
       "id": "hirose-introduces-new-connectors-for-battery-backup-and-ups-data-centr",
       "cat": "Electrical & Power",
       "co": "Hirose",
@@ -855,9 +832,39 @@
         "#0057a6",
         "#00172c"
       ]
+    },
+    {
+      "id": "siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million",
+      "cat": "AI & Software",
+      "co": "Siemens",
+      "date": "2026-12-12T04:37:55.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Siemens to Purchase PSCAD Grid Simulation Software for CAD 665 Million",
+      "body": "Siemens has announced plans to buy the PSCAD grid simulation software business. The acquisition is valued at CAD 665 million. This move integrates specialized power grid simulation capabilities into the Siemens portfolio, following the reported deal details from Machine Maker.",
+      "why": "This acquisition changes the ownership and availability of critical grid simulation software used in electrical engineering.",
+      "src": "Machine Maker",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkRKRGxTQnE5bU1DSktPcXVaclVvNWE0VkNwQ2JHRl9xRzNqbnF0TlhYTEYtT2lIeVdJc3E0Uk5USm8xRnJYM2p1NVVnNFBObDZ4UW5wTkh3TkMyVkFReGtPVHMtbWdreFlDaHphb3c0Q0ZwMC1sdFg2UUpwem5Vb0VBN2pDdGZ2a2MyUUZuYUxocXNEQUpoXzdyeXJJOG1fYU12SnhRSk10WWpfb3BlOGln?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T04:39:01.554Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-12T04:38:31.533Z",
+      "tint": [
+        "#00a0a0",
+        "#003c40"
+      ]
     }
   ],
   "decided": [
+    {
+      "id": "ge-vernova-selected-to-provide-aeroderivative-units-for-canadian-power",
+      "title": "GE Vernova Selected to Provide Aeroderivative Units for Canadian Power Facility",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzBOQ05UVFVWTzQ4UzU0NlpfWW9FMkZPcXNNNVA5WEdGbHhrVU8yd0tUVzlYVHdnOWg1X1dEZEdEdU9pd291Wm5EdjhVckM4YVhEeS1JZWhtSWZZNUxpZkNlcU1ZbnBKZFRPdHloNGMxRld5cWN2QVVNTGdZWjllS29zOThCWFc1TU81TERjbC1fOUJrS0pjeG1SVEstQm8?oc=5",
+      "src": "POWER Magazine",
+      "how": "expired",
+      "at": "2026-12-12T04:38:31.533Z"
+    },
     {
       "id": "tesla-plans-1-4-gwh-megapack-energy-storage-project-in-the-netherlands",
       "title": "Tesla Plans 1.4 GWh Megapack Energy Storage Project in the Netherlands",
@@ -2251,7 +2258,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-11T22:13:42.637Z",
+  "updatedAt": "2026-12-12T04:38:31.533Z",
   "screened": [
     {
       "title": "How Canadian businesses are transforming enterprise management through smarter ERP systems",
@@ -6252,6 +6259,26 @@
       "title": "The Department of Know: Keep calm and migrate to PQC",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXhpSU9NRjZGSFVPYUI1VVlBNHY0akc2amlVcjhjUThBZEZXNTkyTk9HT0RJQUdtSE1rV19QZVFHeXRucFNmYXZodEVRNUZjOHZ0M3dyVXhwNjNCOTgxUzQ0SC14U3BqOWhKcVMwYkNvMmttd1hDeXZtZjRUNC1vUQ?oc=5",
       "at": "2026-12-11T22:13:42.637Z"
+    },
+    {
+      "title": "Horizontal Pumps Market To 2035: Water Infrastructure and Efficiency Drive Growth - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXZPUWN2el9IQjd6X3ppaVgxVkcyYTk1cXN1NFZzckstdHpaNFdkYmRNZmQwYU5EMXBla0ZGa2N2Mzl6eG5hSGJCd1gyMWxEWUxFZzU2ekVOMnZ0YmoxVmhsc3c3TlVmaDg5dmlNbi02Mlp2UWlfUG5pRzJmYjYzb0s4TGt0Sk55eVFhcHpJSHZGVDhvSlF5UkZPejZNWFF5dnNXQkdZWEZ5TjRYMDV0Qk05WEhKZmZZVTNrdXc4b0lEMWZmZzdlUlZoTmpMUGs?oc=5",
+      "at": "2026-12-12T04:38:31.533Z"
+    },
+    {
+      "title": "Temperature Probes Market To 2035: Growth Driven by Iiot and Predictive Maintenance - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlBFQ2xZR0VtOGU4ZG5yZ0loSnlzTF9UZnVqRTVqX3Z3bllQR0dkRS1LWkZ1UXoxdmEtWjAyeUM2akJQTFZzYXhteHJ3aXdmYlI3bVVKQko0VXUwRGNZZHZqQUU2cE02TXV4LTU4NDlNQlI5SXhlR0o2OVJYZWs5ZF9BS0xGdjhrYkZZSFBqdEdaY1MzSGZsQlFFWlFvTTlQSi1LQkN3R0U4SlpWdzd5LWQ3WXA5R1hxbm9Eb0ZDZkFiOVBuS2pzTzB4cHRUZw?oc=5",
+      "at": "2026-12-12T04:38:31.533Z"
+    },
+    {
+      "title": "Flour Market Size Set to Reach $280.27 Billion by 2032 Driven by Staple Wheat Consumption – Mordor Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSDQyTERYbTNBZmpuQmJPblNmTVJQR0I5ZlBNSjZUQ1dIZEdOWm5UaTNfSFFSNTI0QVF3ZnM0U1M0Qmd2c1k5Zll6ektGYkpZVDBWbUd2TDhMLWhIcUxnbjNBY0xiNy0wekhEUWZPTGtzWVJnVFpFTjczUHdZc1BrSFplbDRFZjR0RkcyRE50dktocFVmWVpCU0JrSUc3RkNkMGNKX0dSTm5HWC1mTTQxaXZrT2o2cWFyMXJYc3JnckdNTF9qRnNPaE43d2xiZGhsb2dJMzkwTnh1X3phekdub0lNSHNzTENkSHY3ZmhGcGlyZGpZU0txSXVFcmR5b2lVRjRZ?oc=5",
+      "at": "2026-12-12T04:38:31.533Z"
+    },
+    {
+      "title": "Stellantis N.V. (STLA) Stock: Surges as Canada Pledges Up to C$477M in Funding",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXBLVy1LUS0xVWQyM0RRcVZpb1NFcjVNLXVGWDcwRl8tWVA0R2d1V2hNLTZOVG5mTnJJeS1nczBRUUJBS1JjWFcySVBYaWUtRUQyT0dFV21iOEs4N1FjSVBLMXJfenF2SnpiTFNsT29ITEljaFNIX3hSNzNOcWFCc3E4UUJpcEY5VjdxdFRhOW5TbnlaN0xZSm1wak04Zw?oc=5",
+      "at": "2026-12-12T04:38:31.533Z"
     }
   ]
 }

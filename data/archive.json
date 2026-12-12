@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
+   "title": "Texas Regulators Greenlight Amazon Data Center Project Near Nuclear Facility",
+   "body": "The Texas Public Utility Commission has granted approval for a massive 1,200 MW data center agreement involving Amazon. This large-scale energy project will be situated at the Comanche Peak nuclear power plant. The decision facilitates significant power allocation to support the company's growing infrastructure requirements within the state.",
+   "why": "The 1,200 MW project will require substantial electrical infrastructure and substation work.",
+   "cat": "Electrical & Power",
+   "co": "Amazon",
+   "src": "Energy News Beat",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTFTam0tcXZMcjJ6UWxGOGh0bU1fMVJ2Zk5DNWRmV0tGTGhaclZzR3VZZHpkYTdnNEo5V25jUFVHenFBaU8zdnBLWDFZTld6LV9EZkt5OTFBa1FJR2FjZVhDNV9yNklCRjdsT0tUWlI4dUJMc0o2MThZd2tOYlp4MHZqekhDT0tBY2pDdXBMOXdMTjRVYWhBN3JZek5ORlZHMTZ0X1VWNTNhTUVTcFY2X3VEcGZvZVE?oc=5",
+   "date": "2026-12-12T13:13:41.000Z",
+   "addedAt": "2026-12-12T17:19:18.871Z",
+   "region": "na",
+   "country": "US",
+   "tint": [
+    "#ff9900",
+    "#442900"
+   ]
+  },
+  {
    "id": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
    "title": "Schneider Electric releases 800 VDC deployment guidelines for AI server racks",
    "body": "Schneider Electric has published a new deployment guide focused on 800 VDC systems for AI racks. This technical resource provides instructions for implementing high-voltage direct current architectures within data center environments. The guide aims to assist with the integration of these power configurations specifically for artificial intelligence hardware requirements.",
@@ -34,6 +52,38 @@
    ]
   },
   {
+   "id": "censys-confirms-declining-plc-exposure-following-turntag-attack-data-v",
+   "title": "Censys confirms declining PLC exposure following TURNTAG attack data validation",
+   "body": "Censys has validated data regarding the TURNTAG attack by comparing it against internet scans. Their findings indicate that the exposure of programmable logic controllers to the internet is currently decreasing. This research provides updated insights into how industrial control systems are being identified and targeted through global network scanning activities.",
+   "cat": "Cybersecurity",
+   "co": "Censys",
+   "src": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DOFFDcllYZm1TVmxmRnAxRS1Yd3BIcXJ1Y1pjMDFWeHVJRGRUeE9YQ05DazFITlpYcHU0?oc=5",
+   "date": "2026-12-12T03:29:48.000Z",
+   "addedAt": "2026-12-12T17:19:18.871Z",
+   "region": "global",
+   "tint": [
+    "#00a3e0",
+    "#002c3c"
+   ]
+  },
+  {
+   "id": "ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems",
+   "title": "AI rack requirements push data centers to adopt 800 VDC power systems",
+   "body": "The increasing demands of AI racks are causing data centers to transition toward 800 VDC power architectures. This shift in power distribution is driven by the specific requirements of artificial intelligence hardware within these facilities. The move represents a change in how power is managed and delivered to support high-density computing environments.",
+   "cat": "Electrical & Power",
+   "co": "Industry",
+   "src": "ET Datacenters",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTWc1WTl5Zk9XRFZOYkJkSHVWZEdRTDVvMkZyZHlBUTNkdmUybHg5ZzExYk9mcndLbEV3eUxIUlA1dUFsNExHY21zcDZVN2g5SjZLeWlwNzExQm52dHl1Rlg1SmVtcW1uNnNnRjlZSnhUNjY5SnJ0WlFwNGNWZ2VIVUFyWmR3dzNIXzhvTzlENU53X2tLYWNwbDJOb3djNFc4a0kwbHBsVzZnZU5xbHhkVW85YUVkV0RLU01GMG1uRlRrZmxna0NIbGxPS21ZOGxMMjJyVlU3ZFE3dUIxVlpZOW8zS012blpkUkFWWtIB8gFBVV95cUxPaVBCd2ZyMUZzWG9wdDAtaXR2WmdUd3Q4ak1GZEVsMS1pMlRHdGdGdmMySGNUUkNvc2pGcTNyT1pkX1JxZDRacXp5U0lsU2V4Z0RORnRiNmkxaFV0cFpidzhOTm9OVi1maTc2T3VIVWdBem5WRC15dHhtd0sxb3V5dnI0d3Q0UkNOanZVMzBoWWs5Rll4Rmt0S0dSMDhBUUtFUVJvYWRqZ3AzOVd5eHJhTndjSWVxRktuTjFyOUZmbS15OG1vdGF4dUU0NWxmVjM1ZGpDZV9wZENRQi1QMGx0RUktLU1OeHZOdE5oNVF2dlgtZw?oc=5",
+   "date": "2026-12-12T02:20:16.000Z",
+   "addedAt": "2026-12-12T17:19:18.871Z",
+   "region": "global",
+   "tint": [
+    "#0057a6",
+    "#00172c"
+   ]
+  },
+  {
    "id": "festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion",
    "title": "Festo introduces new end plates for remote I/O machine zone expansion",
    "body": "Festo has launched new end plates designed to extend remote I/O capabilities across different machine zones. This hardware allows for expanded connectivity within automated systems. The development aims to facilitate easier integration of I/O modules across various sections of industrial machinery.",
@@ -47,6 +97,40 @@
    "tint": [
     "#0091dc",
     "#003352"
+   ]
+  },
+  {
+   "id": "stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli",
+   "title": "STMicro Launches Compact Time-of-Flight Sensor for Limited Space Applications",
+   "body": "STMicro has introduced a new, miniature time-of-flight sensor designed specifically for hardware with restricted physical dimensions. This small-scale component aims to assist engineers and designers working on space-constrained electronic layouts. The product launch focuses on providing sensing capabilities within highly compact device architectures.",
+   "cat": "Products",
+   "co": "STMicro",
+   "src": "https://megaproject.com/",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDJlZUdXZ2R0bzVNdEtOX1RCaGZkSWhTVHZvQWFmalhjME9NZmdKMHl2N0pZZzgzWGNvT1E1Z3RZeGRQVUNJY3ZtR0psVk1Ua1lQaGM1ZE5ULS10cEFaTXJHSWZHVUc0NFB1UW43dVpmMkF3WThrWkpzMlczUzNiT2FsdWhZajVhYkVHMEdWNWhsWXFMcFZJc1o1dXNkTXZsYzVTS1ZBQjBvVGk1QXh4TA?oc=5",
+   "date": "2026-12-11T21:11:43.000Z",
+   "addedAt": "2026-12-12T17:19:18.871Z",
+   "region": "global",
+   "tint": [
+    "#003399",
+    "#000e29"
+   ]
+  },
+  {
+   "id": "ats-corporation-secures-28-7-million-nuclear-project-in-ontario",
+   "title": "ATS Corporation Secures $28.7 Million Nuclear Project in Ontario",
+   "body": "ATS Corporation has been awarded a contract valued at 28.7 million dollars for a nuclear project located in Ontario. The deal represents a significant contract win for the company within the Canadian nuclear energy sector. This development highlights upcoming industrial work related to nuclear infrastructure and specialized automation requirements in the region.",
+   "why": "A major nuclear project in Ontario will require specialized automation and electrical equipment.",
+   "cat": "Electrical & Power",
+   "co": "ATS Corporation",
+   "src": "ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE5mbUtpbGU3eXhrS3BjUFExTHBtVGdWbm5wVnEwaEx2Y3E0OWlFRXdlYmY3a0pMUTE5Y2hwZW04Z19WZWNEaVZiMUFmN0hDdmdrS2tCNTNwbXhRcjJGN1lWTWVNeld3OWNXVkNFVDRGdjNZMkFramhSVlVtem5MVlN0WnJIYk95WkFTTW12ZEV3ODlhRmh5Z2RzZWtxeVA5d25UaUllb0x5bUxuU05CTUxPbllfMGMzWWN0MjJpX1NGOVRDYjd6U01aWjNsdnM?oc=5",
+   "date": "2026-12-11T21:05:31.000Z",
+   "addedAt": "2026-12-12T17:19:18.871Z",
+   "region": "na",
+   "country": "CA",
+   "tint": [
+    "#0054a6",
+    "#00172d"
    ]
   },
   {
@@ -169,6 +253,22 @@
    ]
   },
   {
+   "id": "helm-ai-introduces-open-box-physical-ai-software-platform",
+   "title": "Helm.ai introduces Open Box physical AI software platform",
+   "body": "Helm.ai has officially released its new Open Box physical AI software platform. This launch, reported by Robotics & Automation News, introduces a new software solution focused on physical artificial intelligence applications. The platform aims to provide new capabilities within the industrial automation and robotics landscape through its specialized software architecture.",
+   "cat": "AI & Software",
+   "co": "Helm.ai",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnNqUkZ4N1laNFNBTWpxdTl4TVdzeUpZLWNBN05CR0t1TGloZm1OYkU2RlcxQ2NYRDE2aXRzcU9tQUs0Z0xJbmVjQ2R2elJzX0dTYzl5SHhfaUZQZ2Y5UUpkazZ4VlY3Zm05RG81Vmk4WjVwTlVBbHEyaDNNakJiOVRKVW51bGdIOExraFk5OGstd1hkNmczZ0w0OWZibU5TV1VReUhYVkFIR20tOGJlZHBn?oc=5",
+   "date": "2026-12-11T18:01:45.000Z",
+   "addedAt": "2026-12-12T17:19:18.871Z",
+   "region": "global",
+   "tint": [
+    "#000000",
+    "#000000"
+   ]
+  },
+  {
    "id": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
    "title": "Crux Secures Financing for EnerSmart Battery Project at UC San Diego",
    "body": "Crux has organized a construction-to-term loan to support EnerSmart in developing a 40 MWh battery storage system. The project is located at the University of California, San Diego. This financing arrangement facilitates the deployment of large-scale energy storage infrastructure for the campus site.",
@@ -218,8 +318,8 @@
    "region": "na",
    "country": "GB",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#0055ff",
+    "#001745"
    ]
   },
   {
@@ -234,8 +334,8 @@
    "addedAt": "2026-12-12T14:52:12.455Z",
    "region": "global",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#ff6600",
+    "#451c00"
    ]
   },
   {
@@ -267,8 +367,8 @@
    "addedAt": "2026-12-12T14:52:12.455Z",
    "region": "global",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#004a99",
+    "#001429"
    ]
   },
   {
@@ -333,8 +433,8 @@
    "addedAt": "2026-12-12T14:52:12.455Z",
    "region": "global",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#000000",
+    "#000000"
    ]
   },
   {
@@ -350,8 +450,8 @@
    "region": "na",
    "country": "AU",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#ffcc00",
+    "#453700"
    ]
   },
   {
@@ -454,8 +554,8 @@
    "region": "na",
    "country": "AU",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#00cc66",
+    "#00371c"
    ]
   },
   {
@@ -524,8 +624,8 @@
    "addedAt": "2026-12-12T14:52:12.455Z",
    "region": "global",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#003399",
+    "#000e29"
    ]
   },
   {
@@ -864,8 +964,8 @@
    "addedAt": "2026-12-02T03:14:41.547Z",
    "region": "global",
    "tint": [
-    "#0057a6",
-    "#00172c"
+    "#ff3300",
+    "#450e00"
    ]
   },
   {

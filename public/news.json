@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-12T16:14:55.842Z",
+  "updatedAt": "2026-12-12T17:21:15.171Z",
   "items": [
+    {
+      "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
+      "cat": "Electrical & Power",
+      "co": "Amazon",
+      "date": "2026-12-12T13:13:41.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Texas Regulators Greenlight Amazon Data Center Project Near Nuclear Facility",
+      "body": "The Texas Public Utility Commission has granted approval for a massive 1,200 MW data center agreement involving Amazon. This large-scale energy project will be situated at the Comanche Peak nuclear power plant. The decision facilitates significant power allocation to support the company's growing infrastructure requirements within the state.",
+      "why": "The 1,200 MW project will require substantial electrical infrastructure and substation work.",
+      "src": "Energy News Beat",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTFTam0tcXZMcjJ6UWxGOGh0bU1fMVJ2Zk5DNWRmV0tGTGhaclZzR3VZZHpkYTdnNEo5V25jUFVHenFBaU8zdnBLWDFZTld6LV9EZkt5OTFBa1FJR2FjZVhDNV9yNklCRjdsT0tUWlI4dUJMc0o2MThZd2tOYlp4MHZqekhDT0tBY2pDdXBMOXdMTjRVYWhBN3JZek5ORlZHMTZ0X1VWNTNhTUVTcFY2X3VEcGZvZVE?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T17:19:18.871Z",
+      "tint": [
+        "#ff9900",
+        "#442900"
+      ],
+      "video": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa.mp4",
+      "poster": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa.jpg",
+      "thumb": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-thumb.jpg",
+      "videoDur": 34.5,
+      "videoTint": "#ff9900",
+      "videoStyle": 2,
+      "vvideo": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-vertical.mp4",
+      "vposter": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-vertical.jpg"
+    },
     {
       "id": "schneider-electric-releases-800-vdc-deployment-guidelines-for-ai-serve",
       "cat": "Electrical & Power",
@@ -56,6 +84,60 @@
       "vposter": "videos/siemens-to-purchase-pscad-grid-simulation-software-for-cad-665-million-vertical.jpg"
     },
     {
+      "id": "censys-confirms-declining-plc-exposure-following-turntag-attack-data-v",
+      "cat": "Cybersecurity",
+      "co": "Censys",
+      "date": "2026-12-12T03:29:48.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Censys confirms declining PLC exposure following TURNTAG attack data validation",
+      "body": "Censys has validated data regarding the TURNTAG attack by comparing it against internet scans. Their findings indicate that the exposure of programmable logic controllers to the internet is currently decreasing. This research provides updated insights into how industrial control systems are being identified and targeted through global network scanning activities.",
+      "why": null,
+      "src": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DOFFDcllYZm1TVmxmRnAxRS1Yd3BIcXJ1Y1pjMDFWeHVJRGRUeE9YQ05DazFITlpYcHU0?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T17:19:18.871Z",
+      "tint": [
+        "#00a3e0",
+        "#002c3c"
+      ],
+      "video": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v.mp4",
+      "poster": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v.jpg",
+      "thumb": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v-thumb.jpg",
+      "videoDur": 27.6,
+      "videoTint": "#00a3e0",
+      "videoStyle": 2,
+      "vvideo": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v-vertical.mp4",
+      "vposter": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v-vertical.jpg"
+    },
+    {
+      "id": "ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "date": "2026-12-12T02:20:16.000Z",
+      "label": null,
+      "region": "global",
+      "title": "AI rack requirements push data centers to adopt 800 VDC power systems",
+      "body": "The increasing demands of AI racks are causing data centers to transition toward 800 VDC power architectures. This shift in power distribution is driven by the specific requirements of artificial intelligence hardware within these facilities. The move represents a change in how power is managed and delivered to support high-density computing environments.",
+      "why": null,
+      "src": "ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTWc1WTl5Zk9XRFZOYkJkSHVWZEdRTDVvMkZyZHlBUTNkdmUybHg5ZzExYk9mcndLbEV3eUxIUlA1dUFsNExHY21zcDZVN2g5SjZLeWlwNzExQm52dHl1Rlg1SmVtcW1uNnNnRjlZSnhUNjY5SnJ0WlFwNGNWZ2VIVUFyWmR3dzNIXzhvTzlENU53X2tLYWNwbDJOb3djNFc4a0kwbHBsVzZnZU5xbHhkVW85YUVkV0RLU01GMG1uRlRrZmxna0NIbGxPS21ZOGxMMjJyVlU3ZFE3dUIxVlpZOW8zS012blpkUkFWWtIB8gFBVV95cUxPaVBCd2ZyMUZzWG9wdDAtaXR2WmdUd3Q4ak1GZEVsMS1pMlRHdGdGdmMySGNUUkNvc2pGcTNyT1pkX1JxZDRacXp5U0lsU2V4Z0RORnRiNmkxaFV0cFpidzhOTm9OVi1maTc2T3VIVWdBem5WRC15dHhtd0sxb3V5dnI0d3Q0UkNOanZVMzBoWWs5Rll4Rmt0S0dSMDhBUUtFUVJvYWRqZ3AzOVd5eHJhTndjSWVxRktuTjFyOUZmbS15OG1vdGF4dUU0NWxmVjM1ZGpDZV9wZENRQi1QMGx0RUktLU1OeHZOdE5oNVF2dlgtZw?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T17:19:18.871Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ],
+      "video": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems.mp4",
+      "poster": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems.jpg",
+      "thumb": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems-thumb.jpg",
+      "videoDur": 27.8,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems-vertical.mp4",
+      "vposter": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems-vertical.jpg"
+    },
+    {
       "id": "festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion",
       "cat": "PLCs & Controls",
       "co": "Festo",
@@ -81,6 +163,53 @@
       "videoStyle": 2,
       "vvideo": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion-vertical.mp4",
       "vposter": "videos/festo-introduces-new-end-plates-for-remote-i-o-machine-zone-expansion-vertical.jpg"
+    },
+    {
+      "id": "stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli",
+      "cat": "Products",
+      "co": "STMicro",
+      "date": "2026-12-11T21:11:43.000Z",
+      "label": null,
+      "region": "global",
+      "title": "STMicro Launches Compact Time-of-Flight Sensor for Limited Space Applications",
+      "body": "STMicro has introduced a new, miniature time-of-flight sensor designed specifically for hardware with restricted physical dimensions. This small-scale component aims to assist engineers and designers working on space-constrained electronic layouts. The product launch focuses on providing sensing capabilities within highly compact device architectures.",
+      "why": null,
+      "src": "https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDJlZUdXZ2R0bzVNdEtOX1RCaGZkSWhTVHZvQWFmalhjME9NZmdKMHl2N0pZZzgzWGNvT1E1Z3RZeGRQVUNJY3ZtR0psVk1Ua1lQaGM1ZE5ULS10cEFaTXJHSWZHVUc0NFB1UW43dVpmMkF3WThrWkpzMlczUzNiT2FsdWhZajVhYkVHMEdWNWhsWXFMcFZJc1o1dXNkTXZsYzVTS1ZBQjBvVGk1QXh4TA?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T17:19:18.871Z",
+      "tint": [
+        "#003399",
+        "#000e29"
+      ],
+      "video": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli.mp4",
+      "poster": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli.jpg",
+      "thumb": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli-thumb.jpg",
+      "videoDur": 28.2,
+      "videoTint": "#003399",
+      "videoStyle": 2,
+      "vvideo": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli-vertical.mp4",
+      "vposter": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli-vertical.jpg"
+    },
+    {
+      "id": "ats-corporation-secures-28-7-million-nuclear-project-in-ontario",
+      "cat": "Electrical & Power",
+      "co": "ATS Corporation",
+      "date": "2026-12-11T21:05:31.000Z",
+      "label": null,
+      "region": "na",
+      "country": "CA",
+      "title": "ATS Corporation Secures $28.7 Million Nuclear Project in Ontario",
+      "body": "ATS Corporation has been awarded a contract valued at 28.7 million dollars for a nuclear project located in Ontario. The deal represents a significant contract win for the company within the Canadian nuclear energy sector. This development highlights upcoming industrial work related to nuclear infrastructure and specialized automation requirements in the region.",
+      "why": "A major nuclear project in Ontario will require specialized automation and electrical equipment.",
+      "src": "ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE5mbUtpbGU3eXhrS3BjUFExTHBtVGdWbm5wVnEwaEx2Y3E0OWlFRXdlYmY3a0pMUTE5Y2hwZW04Z19WZWNEaVZiMUFmN0hDdmdrS2tCNTNwbXhRcjJGN1lWTWVNeld3OWNXVkNFVDRGdjNZMkFramhSVlVtem5MVlN0WnJIYk95WkFTTW12ZEV3ODlhRmh5Z2RzZWtxeVA5d25UaUllb0x5bUxuU05CTUxPbllfMGMzWWN0MjJpX1NGOVRDYjd6U01aWjNsdnM?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T17:19:18.871Z",
+      "tint": [
+        "#0054a6",
+        "#00172d"
+      ]
     },
     {
       "id": "zglobal-to-design-microgrids-for-california-firefighter-support-operat",
@@ -260,6 +389,25 @@
       ]
     },
     {
+      "id": "helm-ai-introduces-open-box-physical-ai-software-platform",
+      "cat": "AI & Software",
+      "co": "Helm.ai",
+      "date": "2026-12-11T18:01:45.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Helm.ai introduces Open Box physical AI software platform",
+      "body": "Helm.ai has officially released its new Open Box physical AI software platform. This launch, reported by Robotics & Automation News, introduces a new software solution focused on physical artificial intelligence applications. The platform aims to provide new capabilities within the industrial automation and robotics landscape through its specialized software architecture.",
+      "why": null,
+      "src": "Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnNqUkZ4N1laNFNBTWpxdTl4TVdzeUpZLWNBN05CR0t1TGloZm1OYkU2RlcxQ2NYRDE2aXRzcU9tQUs0Z0xJbmVjQ2R2elJzX0dTYzl5SHhfaUZQZ2Y5UUpkazZ4VlY3Zm05RG81Vmk4WjVwTlVBbHEyaDNNakJiOVRKVW51bGdIOExraFk5OGstd1hkNmczZ0w0OWZibU5TV1VReUhYVkFIR20tOGJlZHBn?oc=5",
+      "image": null,
+      "addedAt": "2026-12-12T17:19:18.871Z",
+      "tint": [
+        "#000000",
+        "#000000"
+      ]
+    },
+    {
       "id": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
       "cat": "Electrical & Power",
       "co": "Crux",
@@ -315,8 +463,8 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#0055ff",
+        "#001745"
       ]
     },
     {
@@ -334,8 +482,8 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#ff6600",
+        "#451c00"
       ]
     },
     {
@@ -372,8 +520,8 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#004a99",
+        "#001429"
       ]
     },
     {
@@ -448,8 +596,8 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#000000",
+        "#000000"
       ]
     },
     {
@@ -468,8 +616,8 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#ffcc00",
+        "#453700"
       ]
     },
     {
@@ -587,8 +735,8 @@
       "image": null,
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#00cc66",
+        "#00371c"
       ]
     },
     {
@@ -666,8 +814,8 @@
       "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot.jpg",
       "addedAt": "2026-12-12T14:52:12.455Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#003399",
+        "#000e29"
       ]
     },
     {
@@ -1076,8 +1224,8 @@
       "image": "https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg",
       "addedAt": "2026-12-02T03:14:41.547Z",
       "tint": [
-        "#0057a6",
-        "#00172c"
+        "#ff3300",
+        "#450e00"
       ],
       "videoTint": "#0057a6",
       "videoStyle": 2
@@ -1572,128 +1720,6 @@
         "#0b4f1f"
       ],
       "videoTint": "#3dcd58"
-    },
-    {
-      "id": "rockwell-automation-announces-acquisition-of-agilox",
-      "cat": "Business",
-      "co": "Rockwell",
-      "date": "2026-11-30T22:30:36.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Rockwell Automation Announces Acquisition of AGILOX",
-      "body": "Rockwell Automation has reached an agreement to purchase AGILOX, according to reports from Wisevoter. This strategic acquisition involves two major players within the industrial sector. While specific details regarding the transaction terms were not provided, the move marks a significant change in the competitive landscape for automation technology providers.",
-      "why": "Major acquisitions by industry leaders like Rockwell signal shifts in automation technology and market capabilities.",
-      "src": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hBTVJZbWdrdkZOVHlnbFVRVHdtX2tPcGsxYnpKYVdpTGdnbFJrR0FJTnVKTHhvcWhJdkdjOE9iWmxKZ1h4YWl4eWRETzBwNDk1ZVlCNTVMckdERVMxYXpBVUc3N0ZLVUhtbzJPN2hfd1AzX29GVWhzcUV6M0Y0SlpTaFNiR01SQkE?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z",
-      "tint": [
-        "#b0213a",
-        "#3b0812"
-      ],
-      "videoTint": "#b0213a"
-    },
-    {
-      "id": "tesla-introduces-powercore-solution-designed-for-data-center-energy-ne",
-      "cat": "Electrical & Power",
-      "co": "Tesla",
-      "date": "2026-11-30T22:30:36.000Z",
-      "label": null,
-      "region": "global",
-      "country": "US",
-      "title": "Tesla introduces Powercore solution designed for data center energy needs",
-      "body": "Tesla has announced the launch of Powercore, a new product specifically engineered to provide power for data center applications. The company unveiled this technology to address the energy requirements of large-scale computing facilities. This development marks a new entry into the specialized power infrastructure market for high-demand digital environments.",
-      "why": "New power infrastructure products directly impact data center electrical design and installation projects.",
-      "src": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmN6czYwYVphS0hFaThJRTRsSnlzTVZvbDlDNktEQmFNTk1aRm9udVJlX09mTFh6eVJ5MFMzM1VoWl92Qm1pa2JNaDNXUHEzTXRsX2d3enVRWWQ1dXU3UjFlSzhCQWZ5SzY2SkwtQkhkT2RGZ1NwTDZ1YS1zNVhTd3V6SkszWGo4S1dfV2psUzlIWDM0?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z",
-      "videoTint": "#e31937",
-      "tint": [
-        "#e31937",
-        "#3d060e"
-      ]
-    },
-    {
-      "id": "vertiv-increases-800-vdc-power-architecture-options-for-ai-data-center",
-      "cat": "Electrical & Power",
-      "co": "Vertiv",
-      "date": "2026-11-30T21:33:49.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Vertiv Increases 800-VDC Power Architecture Options for AI Data Center Applications",
-      "body": "Vertiv is growing its range of 800-VDC power architectures. These systems are specifically designed to support the power requirements of AI data centers. The expansion focuses on providing more robust electrical infrastructure to meet the increasing energy demands of artificial intelligence computing environments.",
-      "why": "High-voltage DC architectures are critical for managing power density in modern AI data center builds.",
-      "src": "EnergyTech",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzA4UmJxUk12TENLWW9XeU4tLS1yTGN5aEFsbFppQktES0pxUWRKbXYtTThtVldUSUhoSHNDUTZFemVTZU9jV056bFJGNVluUldvdVRFNjZ2T0w5LTVCQ1BhV2FWaGY0cWNKN09qYm4wNkZZNVVzRFZ2WHRvMS0yR1BUT210dVVnNEpsS2JvUzdiMGN5Z1loZTIxRVJoSmVudjgyOW56dVZQekg3ZFJYSS1Iako0WExic1pOOU1R?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z",
-      "videoTint": "#fe5b1a",
-      "tint": [
-        "#fe5b1a",
-        "#441807"
-      ]
-    },
-    {
-      "id": "new-150-mw-battery-storage-facility-starts-service-in-utah",
-      "cat": "Electrical & Power",
-      "co": "Industry",
-      "date": "2026-11-30T21:18:49.000Z",
-      "label": null,
-      "region": "na",
-      "country": "US",
-      "title": "New 150-MW Battery Storage Facility Starts Service in Utah",
-      "body": "A large-scale battery storage installation has officially commenced operations in Utah. The project features a 150-MW capacity designed to support the regional energy infrastructure. This development marks a significant addition to the local power grid, providing utility-scale energy storage capabilities as reported by EnergyTech on November 30, 2026.",
-      "why": "Large-scale battery storage projects involve significant electrical infrastructure, grid integration, and power management systems.",
-      "src": "EnergyTech",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaG1VcTV3SmY5UldzWERpbjRSbXE0cVdTaXJwcHZlY1FzY3ZJOW5TQk5mQ2E3MXVnYUxtQkhzUWhSczYtNE9hWWl1TmNWLVJrSE9Qd1duNk11SE8wb1ZkajJiUnN6Zk9aYmlEVnBEYWdhSXNVekYwek5zWFRNNUZtekFkbkl4UzYwR1Y0bFNKT1hkUjlwYnVGWWExemw0cDJrTHp1TXJjY0haMTlVRmRPSnJn?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T05:50:43.263Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ],
-      "videoTint": "#0057a6"
-    },
-    {
-      "id": "innomotics-introduces-new-motor-integrated-line-at-sps-2026",
-      "cat": "Drives & Motors",
-      "co": "Innomotics",
-      "date": "2026-11-30T21:02:17.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Innomotics introduces new Motor Integrated Line at SPS 2026",
-      "body": "Innomotics has revealed its Motor Integrated Line during the SPS 2026 exhibition. This announcement highlights the company's latest developments in integrated motor technology. While specific technical details were not provided in the initial report, the unveiling marks a significant product update for the manufacturer within the industrial automation sector.",
-      "why": "New motor integration technology is critical for engineers and integrators designing compact automation systems.",
-      "src": "The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWZxMy1uY1dnMVRYSU5TMG9OcnZFQmNlR1BtUTNTWG5sUGJ1TlZ5RHpRai1IUXdRTjktUk9zMnVLYXJMM2JfeXZfaGx4djFpNVBFS01JQzkwQjRIdExnZFhhQkY5OVJic3NqOE9yTjhiRW1ub2xIZWJWRmlqR0N6RFdTZGZzazU0U1ZiUzZuUnhzYVlhX1ZoUzk3WmJUbGI2YmJPUUpMbW1wM3hqNXZjSS1mNElUVUhMT2RkUkdYcjNBRjVFZkREMlRYSXQzVGZpMW5lSDJkd9IB1wFBVV95cUxOLWZxMy1uY1dnMVRYSU5TMG9OcnZFQmNlR1BtUTNTWG5sUGJ1TlZ5RHpRai1IUXdRTjktUk9zMnVLYXJMM2JfeXZfaGx4djFpNVBFS01JQzkwQjRIdExnZFhhQkY5OVJic3NqOE9yTjhiRW1ub2xIZWJWRmlqR0N6RFdTZGZzazU0U1ZiUzZuUnhzYVlhX1ZoUzk3WmJUbGI2YmJPUUpMbW1wM3hqNXZjSS1mNElUVUhMT2RkUkdYcjNBRjVFZkREMlRYSXQzVGZpMW5lSDJkdw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T05:50:43.263Z",
-      "tint": [
-        "#ffcc00",
-        "#453700"
-      ],
-      "videoTint": "#ffcc00"
-    },
-    {
-      "id": "exida-launches-software-to-assist-manufacturers-with-eu-cyber-resilien",
-      "cat": "Cybersecurity",
-      "co": "exida",
-      "date": "2026-11-30T20:35:18.000Z",
-      "label": null,
-      "region": "global",
-      "title": "exida launches software to assist manufacturers with EU Cyber Resilience Act compliance",
-      "body": "exida has released new software designed to help manufacturers meet the requirements of the EU Cyber Resilience Act. This tool aims to simplify the compliance process for companies producing digital products. The release focuses on streamlining how manufacturers navigate the regulatory landscape established by the European Union regarding cybersecurity standards.",
-      "why": "Helps manufacturers navigate mandatory cybersecurity regulations for products sold within the European Union.",
-      "src": "Automation World",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaUdkbTBNRmJ4RUp0cmxtYmtaTGZ3ZHNtTFQ5c2dXbDZudVFhcEc5RExvRHVjNE1MOFNhLUVDMHJqRmdNWTRWUlRkMmxtT0pqNmNSa3pGNUhQN0doQ1c4UTJLUzRpb2hQSTN5UG1ETnJOaUlOSnlwaV9RT3ZXT3h6VTNLaWdJbkZpejZQYWtaZnh1a2pfYjc4bFNlVHY2anBxTGVYZEZlcFlnQVJUZnVUblc3UEw0X3ZFM3pPVnhnX2ljSGFWTTdNUWI5UTg4M00tcjV2czFlbktHWWtHeDhfOUhYQXJkTTNqM2YwRGZFcw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-01T02:54:48.735Z",
-      "tint": [
-        "#0054a6",
-        "#00172d"
-      ],
-      "videoTint": "#0054a6"
     }
   ]
 }

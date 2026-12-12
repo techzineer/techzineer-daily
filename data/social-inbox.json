@@ -1,6 +1,228 @@
 {
   "posts": [
     {
+      "id": "p-texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
+      "storyId": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
+      "title": "Texas Regulators Greenlight Amazon Data Center Project Near Nuclear Facility",
+      "cat": "Electrical & Power",
+      "co": "Amazon",
+      "region": "na",
+      "thumb": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-thumb.jpg",
+      "poster": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa.jpg",
+      "video": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa.mp4",
+      "vvideo": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-vertical.mp4",
+      "vposter": "videos/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa-vertical.jpg",
+      "link": "https://techzineer.com/news/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa/",
+      "created": "2026-12-12T17:30:38.964Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The Texas Public Utility Commission has approved a massive 1,200 MW data center agreement for Amazon. The project will be located near the Comanche Peak nuclear power plant.\n\nThis large-scale energy project is designed to support the company's growing infrastructure requirements within the state. The scale of the project will necessitate substantial electrical infrastructure and substation work.\n\nFull story: https://techzineer.com/news/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Amazon is heading to Texas! ⚡️\n\nA new 1,200 MW data center project near a nuclear plant just got the green light.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Texas regulators just approved a massive 1,200 MW data center project for Amazon near the Comanche Peak nuclear plant. This project will require significant electrical infrastructure and substation work.\n\nRead it in 60 seconds: https://techzineer.com/news/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Amazon's new 1,200 MW Texas data center project near a nuclear plant is officially approved! \n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Amazon Gets Greenlight for 1,200 MW Texas Data Center #Shorts\n\nTexas regulators approved a massive data center project near the Comanche Peak nuclear plant. This 1,200 MW project will require significant electrical infrastructure work. https://techzineer.com/news/texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-censys-confirms-declining-plc-exposure-following-turntag-attack-data-v",
+      "storyId": "censys-confirms-declining-plc-exposure-following-turntag-attack-data-v",
+      "title": "Censys confirms declining PLC exposure following TURNTAG attack data validation",
+      "cat": "Cybersecurity",
+      "co": "Censys",
+      "region": "global",
+      "thumb": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v-thumb.jpg",
+      "poster": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v.jpg",
+      "video": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v.mp4",
+      "vvideo": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v-vertical.mp4",
+      "vposter": "videos/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v-vertical.jpg",
+      "link": "https://techzineer.com/news/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v/",
+      "created": "2026-12-12T17:30:47.357Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Censys has validated data regarding the TURNTAG attack by comparing it against internet scans. Their findings indicate that the exposure of programmable logic controllers to the internet is currently decreasing.\n\nThis research provides updated insights into how industrial control systems are being identified and targeted through global network scanning activities.\n\nFull story: https://techzineer.com/news/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "PLC internet exposure is on the decline 📉\n\nCensys has validated data regarding the TURNTAG attack through internet scans. \n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Is PLC exposure to the internet actually decreasing? Censys has validated data regarding the TURNTAG attack using internet scans to provide updated insights on industrial control system targeting.\n\nRead it in 60 seconds: https://techzineer.com/news/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Censys confirms declining PLC exposure following TURNTAG attack data validation. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Censys confirms declining PLC exposure #Shorts\n\nCensys has validated data regarding the TURNTAG attack through internet scans. Their findings indicate that PLC exposure to the internet is currently decreasing. https://techzineer.com/news/censys-confirms-declining-plc-exposure-following-turntag-attack-data-v/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems",
+      "storyId": "ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems",
+      "title": "AI rack requirements push data centers to adopt 800 VDC power systems",
+      "cat": "Electrical & Power",
+      "co": "Industry",
+      "region": "global",
+      "thumb": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems-thumb.jpg",
+      "poster": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems.jpg",
+      "video": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems.mp4",
+      "vvideo": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems-vertical.mp4",
+      "vposter": "videos/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems-vertical.jpg",
+      "link": "https://techzineer.com/news/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems/",
+      "created": "2026-12-12T17:30:58.644Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "The increasing demands of AI racks are driving a significant shift in data center infrastructure. To support high-density computing environments, facilities are transitioning toward 800 VDC power architectures.\n\nThis change in power distribution is necessitated by the specific requirements of artificial intelligence hardware. The move represents a fundamental evolution in how power is managed and delivered within these facilities.\n\nFull story: https://techzineer.com/news/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "AI racks are changing the power game ⚡\nData centers are shifting to 800 VDC architectures to meet high-density computing demands.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "AI hardware requirements are pushing data centers to adopt 800 VDC power systems. This shift helps manage the high-density computing environments needed for modern AI racks.\n\nRead it in 60 seconds: https://techzineer.com/news/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "AI rack demands are forcing data centers to move to 800 VDC power systems. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "AI Racks Drive Shift to 800 VDC Power Systems #Shorts\n\nData centers are transitioning to 800 VDC architectures to support the specific requirements of AI hardware. Learn how high-density computing is changing power distribution: https://techzineer.com/news/ai-rack-requirements-push-data-centers-to-adopt-800-vdc-power-systems/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli",
+      "storyId": "stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli",
+      "title": "STMicro Launches Compact Time-of-Flight Sensor for Limited Space Applications",
+      "cat": "Products",
+      "co": "STMicro",
+      "region": "global",
+      "thumb": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli-thumb.jpg",
+      "poster": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli.jpg",
+      "video": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli.mp4",
+      "vvideo": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli-vertical.mp4",
+      "vposter": "videos/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli-vertical.jpg",
+      "link": "https://techzineer.com/news/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli/",
+      "created": "2026-12-12T17:31:09.809Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "STMicroelectronics has introduced a new, miniature time-of-flight sensor designed specifically for hardware with restricted physical dimensions.\n\nThis small-scale component aims to assist engineers and designers working on space-constrained electronic layouts. The product launch focuses on providing sensing capabilities within highly compact device architectures.\n\nFull story: https://techzineer.com/news/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Small size, big sensing power 🔍\nSTMicro launches a miniature time-of-flight sensor for space-constrained layouts.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "STMicro has launched a new miniature time-of-flight sensor designed for hardware with limited physical dimensions. This component is built to help engineers provide sensing capabilities within highly compact device architectures.\n\nRead it in 60 seconds: https://techzineer.com/news/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "STMicro launches a miniature time-of-flight sensor for space-constrained electronic layouts. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "STMicro Launches Compact Time-of-Flight Sensor #Shorts\n\nSTMicroelectronics has introduced a miniature time-of-flight sensor for hardware with restricted physical dimensions. Read the full story here: https://techzineer.com/news/stmicro-launches-compact-time-of-flight-sensor-for-limited-space-appli/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-ats-corporation-secures-28-7-million-nuclear-project-in-ontario",
+      "storyId": "ats-corporation-secures-28-7-million-nuclear-project-in-ontario",
+      "title": "ATS Corporation Secures $28.7 Million Nuclear Project in Ontario",
+      "cat": "Electrical & Power",
+      "co": "ATS Corporation",
+      "region": "na",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/ats-corporation-secures-28-7-million-nuclear-project-in-ontario/",
+      "created": "2026-12-12T17:31:25.030Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "ATS Corporation has been awarded a $28.7 million contract for a nuclear project in Ontario. This deal marks a significant win within the Canadian nuclear energy sector.\n\nThe project is expected to drive demand for specialized automation and electrical equipment related to nuclear infrastructure.\n\nFull story: https://techzineer.com/news/ats-corporation-secures-28-7-million-nuclear-project-in-ontario/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Big win for ATS Corporation! ☢️\n\nA $28.7 million nuclear project in Ontario is officially underway. This development highlights upcoming needs for specialized automation.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "ATS Corporation just secured a $28.7 million contract for a nuclear project in Ontario. This major win highlights the growing need for specialized automation and electrical equipment in the region.\n\nRead it in 60 seconds: https://techzineer.com/news/ats-corporation-secures-28-7-million-nuclear-project-in-ontario/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "ATS Corporation wins $28.7M nuclear project in Ontario! ☢️\n\n#automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "ATS Corporation Secures $28.7M Nuclear Project in Ontario #Shorts\n\nATS Corporation has been awarded a $28.7 million contract for a nuclear project in Ontario. This deal highlights upcoming requirements for specialized automation and electrical equipment. Full story: https://techzineer.com/news/ats-corporation-secures-28-7-million-nuclear-project-in-ontario/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
+      "id": "p-helm-ai-introduces-open-box-physical-ai-software-platform",
+      "storyId": "helm-ai-introduces-open-box-physical-ai-software-platform",
+      "title": "Helm.ai introduces Open Box physical AI software platform",
+      "cat": "AI & Software",
+      "co": "Helm.ai",
+      "region": "global",
+      "thumb": "",
+      "poster": "",
+      "video": "",
+      "vvideo": "",
+      "vposter": "",
+      "link": "https://techzineer.com/news/helm-ai-introduces-open-box-physical-ai-software-platform/",
+      "created": "2026-12-12T17:31:35.130Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "Helm.ai has officially released its new Open Box physical AI software platform. This launch introduces a specialized software solution focused on physical artificial intelligence applications.\n\nThe platform aims to provide new capabilities within the industrial automation and robotics landscape through its specialized software architecture.\n\nFull story: https://techzineer.com/news/helm-ai-introduces-open-box-physical-ai-software-platform/\n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "New physical AI platform alert! 🤖\n\nHelm.ai has released its Open Box software solution for industrial automation and robotics.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "Helm.ai has officially released its new Open Box physical AI software platform. This new solution aims to provide new capabilities within the industrial automation and robotics landscape.\n\nRead it in 60 seconds: https://techzineer.com/news/helm-ai-introduces-open-box-physical-ai-software-platform/\n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "Helm.ai launches Open Box physical AI software for industrial automation and robotics. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "Helm.ai introduces Open Box physical AI software platform #Shorts\n\nHelm.ai has officially released its new Open Box physical AI software platform. The solution aims to provide new capabilities within the industrial automation and robotics landscape. https://techzineer.com/news/helm-ai-introduces-open-box-physical-ai-software-platform/\n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
       "storyId": "antaira-introduces-new-rugged-managed-gigabit-ethernet-switches",
       "title": "Antaira introduces new rugged managed Gigabit Ethernet switches",

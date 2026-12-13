@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:14:41.431Z",
+  "updatedAt": "2026-12-13T22:14:41.795Z",
   "items": [
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
@@ -682,7 +682,7 @@
       "video": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol.mp4",
       "poster": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol.jpg",
       "thumb": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol-thumb.jpg",
-      "videoDur": 28.0,
+      "videoDur": 28,
       "videoTint": "#ff6600",
       "videoStyle": 2,
       "vvideo": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol-vertical.mp4",
@@ -786,7 +786,15 @@
       "tint": [
         "#e30613",
         "#3d0205"
-      ]
+      ],
+      "video": "videos/pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en.mp4",
+      "poster": "videos/pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en.jpg",
+      "thumb": "videos/pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en-thumb.jpg",
+      "videoDur": 28.7,
+      "videoTint": "#e30613",
+      "videoStyle": 2,
+      "vvideo": "videos/pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en-vertical.mp4",
+      "vposter": "videos/pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en-vertical.jpg"
     },
     {
       "id": "turntag-malware-targets-water-utility-settings-via-ics-attacks",
@@ -805,7 +813,15 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks.mp4",
+      "poster": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks.jpg",
+      "thumb": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks-thumb.jpg",
+      "videoDur": 34.5,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks-vertical.mp4",
+      "vposter": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks-vertical.jpg"
     },
     {
       "id": "noble-machines-begins-taking-pre-orders-for-moby-industrial-humanoid-r",

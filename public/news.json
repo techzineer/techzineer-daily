@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:54:37.923Z",
+  "updatedAt": "2026-12-13T05:01:05.964Z",
   "items": [
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
@@ -458,7 +458,15 @@
       "tint": [
         "#1666b0",
         "#002244"
-      ]
+      ],
+      "video": "videos/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-.mp4",
+      "poster": "videos/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase-.jpg",
+      "thumb": "videos/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase--thumb.jpg",
+      "videoDur": 35.4,
+      "videoTint": "#1666b0",
+      "videoStyle": 2,
+      "vvideo": "videos/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase--vertical.mp4",
+      "vposter": "videos/yokogawa-selected-as-primary-automation-provider-for-lng-canada-phase--vertical.jpg"
     },
     {
       "id": "helm-ai-introduces-open-box-physical-ai-software-platform",
@@ -477,7 +485,15 @@
       "tint": [
         "#000000",
         "#000000"
-      ]
+      ],
+      "video": "videos/helm-ai-introduces-open-box-physical-ai-software-platform.mp4",
+      "poster": "videos/helm-ai-introduces-open-box-physical-ai-software-platform.jpg",
+      "thumb": "videos/helm-ai-introduces-open-box-physical-ai-software-platform-thumb.jpg",
+      "videoDur": 29.6,
+      "videoTint": "#000000",
+      "videoStyle": 2,
+      "vvideo": "videos/helm-ai-introduces-open-box-physical-ai-software-platform-vertical.mp4",
+      "vposter": "videos/helm-ai-introduces-open-box-physical-ai-software-platform-vertical.jpg"
     },
     {
       "id": "crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego",
@@ -497,7 +513,15 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego.mp4",
+      "poster": "videos/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego.jpg",
+      "thumb": "videos/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego-thumb.jpg",
+      "videoDur": 33.7,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego-vertical.mp4",
+      "vposter": "videos/crux-secures-financing-for-enersmart-battery-project-at-uc-san-diego-vertical.jpg"
     },
     {
       "id": "anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj",
@@ -517,7 +541,15 @@
       "tint": [
         "#0055ff",
         "#001745"
-      ]
+      ],
+      "video": "videos/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj.mp4",
+      "poster": "videos/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj.jpg",
+      "thumb": "videos/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj-thumb.jpg",
+      "videoDur": 35.9,
+      "videoTint": "#0055ff",
+      "videoStyle": 2,
+      "vvideo": "videos/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj-vertical.mp4",
+      "vposter": "videos/anthropic-secures-long-term-lease-for-new-nova-scotia-data-centre-proj-vertical.jpg"
     },
     {
       "id": "aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-",

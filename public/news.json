@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:35:05.412Z",
+  "updatedAt": "2026-12-13T16:14:41.431Z",
   "items": [
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
@@ -600,7 +600,7 @@
       "video": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership.mp4",
       "poster": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership.jpg",
       "thumb": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership-thumb.jpg",
-      "videoDur": 26.0,
+      "videoDur": 26,
       "videoTint": "#e60027",
       "videoStyle": 2,
       "vvideo": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership-vertical.mp4",
@@ -678,7 +678,15 @@
       "tint": [
         "#ff6600",
         "#451c00"
-      ]
+      ],
+      "video": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol.mp4",
+      "poster": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol.jpg",
+      "thumb": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol-thumb.jpg",
+      "videoDur": 28.0,
+      "videoTint": "#ff6600",
+      "videoStyle": 2,
+      "vvideo": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol-vertical.mp4",
+      "vposter": "videos/oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol-vertical.jpg"
     },
     {
       "id": "abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million",
@@ -697,7 +705,15 @@
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
+      ],
+      "video": "videos/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million.mp4",
+      "poster": "videos/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million.jpg",
+      "thumb": "videos/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million-thumb.jpg",
+      "videoDur": 37.2,
+      "videoTint": "#ff2a2a",
+      "videoStyle": 2,
+      "vvideo": "videos/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million-vertical.mp4",
+      "vposter": "videos/abb-acquires-stake-in-mitsubishi-low-voltage-division-for-495-million-vertical.jpg"
     },
     {
       "id": "rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e",
@@ -716,7 +732,15 @@
       "tint": [
         "#004a99",
         "#001429"
-      ]
+      ],
+      "video": "videos/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e.mp4",
+      "poster": "videos/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e.jpg",
+      "thumb": "videos/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e-thumb.jpg",
+      "videoDur": 30.9,
+      "videoTint": "#004a99",
+      "videoStyle": 2,
+      "vvideo": "videos/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e-vertical.mp4",
+      "vposter": "videos/rasotec-identifies-cybersecurity-vulnerabilities-in-manufacturing-ot-e-vertical.jpg"
     },
     {
       "id": "new-turntag-malware-identified-targeting-rockwell-plc-systems",
@@ -735,7 +759,15 @@
       "tint": [
         "#b0213a",
         "#3b0812"
-      ]
+      ],
+      "video": "videos/new-turntag-malware-identified-targeting-rockwell-plc-systems.mp4",
+      "poster": "videos/new-turntag-malware-identified-targeting-rockwell-plc-systems.jpg",
+      "thumb": "videos/new-turntag-malware-identified-targeting-rockwell-plc-systems-thumb.jpg",
+      "videoDur": 34.6,
+      "videoTint": "#b0213a",
+      "videoStyle": 2,
+      "vvideo": "videos/new-turntag-malware-identified-targeting-rockwell-plc-systems-vertical.mp4",
+      "vposter": "videos/new-turntag-malware-identified-targeting-rockwell-plc-systems-vertical.jpg"
     },
     {
       "id": "pfannenberg-launches-connected-signaling-hardware-for-smart-factory-en",

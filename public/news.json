@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:01:05.964Z",
+  "updatedAt": "2026-12-13T10:35:05.412Z",
   "items": [
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
@@ -569,7 +569,15 @@
       "tint": [
         "#0055ff",
         "#001745"
-      ]
+      ],
+      "video": "videos/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-.mp4",
+      "poster": "videos/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in-.jpg",
+      "thumb": "videos/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in--thumb.jpg",
+      "videoDur": 36.8,
+      "videoTint": "#0055ff",
+      "videoStyle": 2,
+      "vvideo": "videos/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in--vertical.mp4",
+      "vposter": "videos/aukera-secures-financing-for-loch-fergus-solar-and-battery-project-in--vertical.jpg"
     },
     {
       "id": "hitachi-energy-and-ecodatacenter-form-infrastructure-partnership",
@@ -588,7 +596,15 @@
       "tint": [
         "#e60027",
         "#4a000d"
-      ]
+      ],
+      "video": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership.mp4",
+      "poster": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership.jpg",
+      "thumb": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership-thumb.jpg",
+      "videoDur": 26.0,
+      "videoTint": "#e60027",
+      "videoStyle": 2,
+      "vvideo": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership-vertical.mp4",
+      "vposter": "videos/hitachi-energy-and-ecodatacenter-form-infrastructure-partnership-vertical.jpg"
     },
     {
       "id": "cloud-simulation-technology-enables-pre-construction-stress-testing-fo",
@@ -607,7 +623,15 @@
       "tint": [
         "#0057a6",
         "#00172c"
-      ]
+      ],
+      "video": "videos/cloud-simulation-technology-enables-pre-construction-stress-testing-fo.mp4",
+      "poster": "videos/cloud-simulation-technology-enables-pre-construction-stress-testing-fo.jpg",
+      "thumb": "videos/cloud-simulation-technology-enables-pre-construction-stress-testing-fo-thumb.jpg",
+      "videoDur": 27.2,
+      "videoTint": "#0057a6",
+      "videoStyle": 2,
+      "vvideo": "videos/cloud-simulation-technology-enables-pre-construction-stress-testing-fo-vertical.mp4",
+      "vposter": "videos/cloud-simulation-technology-enables-pre-construction-stress-testing-fo-vertical.jpg"
     },
     {
       "id": "automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range",
@@ -627,7 +651,15 @@
       "tint": [
         "#ff0000",
         "#450000"
-      ]
+      ],
+      "video": "videos/automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range.mp4",
+      "poster": "videos/automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range.jpg",
+      "thumb": "videos/automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range-thumb.jpg",
+      "videoDur": 22.7,
+      "videoTint": "#ff0000",
+      "videoStyle": 2,
+      "vvideo": "videos/automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range-vertical.mp4",
+      "vposter": "videos/automationdirect-adds-pinnacle-fd80-to-its-ac-drive-product-range-vertical.jpg"
     },
     {
       "id": "oymotion-introduces-new-two-finger-gripper-with-force-feedback-technol",

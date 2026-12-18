@@ -1,73 +1,6 @@
 {
   "items": [
     {
-      "id": "abb-robotics-enables-ai-model-training-and-control-for-omnicore-robots",
-      "cat": "Robotics",
-      "co": "ABB",
-      "date": "2026-12-15T04:13:05.000Z",
-      "label": null,
-      "region": "global",
-      "title": "ABB Robotics enables AI model training and control for OmniCore robots",
-      "body": "ABB Robotics has announced that its OmniCore robot systems are now accessible for artificial intelligence control. This update allows users to implement AI-driven management and perform model training directly on the hardware. The move integrates advanced machine learning capabilities with the existing OmniCore robotic platform to enhance operational control.",
-      "why": "Enables integrators to implement AI-driven control and machine learning models on ABB OmniCore hardware.",
-      "src": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa2RQUXFiSjAySEVmYzdza3d0VGRZUFZwVUthcVQwVFBYcEg5VkNsU25WQVdfa0dtTTh5MWJCMG9UZUNWU0pBZ2MwbF9jT2J4RVpfczc4eHZ4RDlpLU10TzFlRWk0NmVfWnZWTk9rTlNEYWs1YWI0MEVaSGo5THJCV1BnejNubTJ2VHRuSFV1ZHBncUE?oc=5",
-      "image": null,
-      "addedAt": "2026-12-15T04:42:58.795Z",
-      "score": 9,
-      "status": "waiting",
-      "foundAt": "2026-12-15T04:42:31.864Z",
-      "tint": [
-        "#ff2a2a",
-        "#4d0005"
-      ]
-    },
-    {
-      "id": "cisa-issues-alert-regarding-increasing-ai-driven-cyberattacks-on-ot-sy",
-      "cat": "Cybersecurity",
-      "co": "Industry",
-      "date": "2026-12-14T19:38:56.000Z",
-      "label": null,
-      "region": "global",
-      "country": "US",
-      "title": "CISA Issues Alert Regarding Increasing AI-Driven Cyberattacks on OT Systems",
-      "body": "A recent alert from CISA highlights the rapid acceleration of cyberattacks utilizing artificial intelligence. These threats specifically target operational technology environments. The warning emphasizes the growing danger that AI-enabled methods pose to industrial cybersecurity, signaling a shift in the landscape for professionals managing automated systems and critical infrastructure protection.",
-      "why": null,
-      "src": "Automation.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeExUbU1JckFZR0xNWkU4VXhZODFqQ2FTSy1kRnhKT1BjR0hvZEJnVk1DRnpqUGktWFFQTzVIQXpXWV9GcGxFWHNqWXQ5ZnVwZ1N5b3dSQ0g5WnhYd3NfUzVrdld1ZHpWMlp1LVQ2ay1rWXR3OVRORU5pM1RCa0tMaGRZRWR2T2ZHSkVHUmltb3pVS0oxd3RRV1JKTVZzU1paTXN0blZKc0JaakdueWhFd2g1a21jWldxNmc?oc=5",
-      "image": null,
-      "addedAt": "2026-12-15T04:43:24.497Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-15T04:42:31.864Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
-    },
-    {
-      "id": "new-malware-threats-identified-including-turntag-ics-and-various-softw",
-      "cat": "Cybersecurity",
-      "co": "Industry",
-      "date": "2026-12-14T19:03:13.000Z",
-      "label": null,
-      "region": "global",
-      "title": "New Malware Threats Identified Including TURNTAG ICS and Various Software Vulnerabilities",
-      "body": "New cybersecurity threats have been identified, including the TURNTAG ICS malware. Other reported vulnerabilities involve NemesIIS, BIG-IP APM, FortiManager, HashiCorp CI Bots, and Artex AI. These findings highlight multiple security risks across industrial control systems and various software platforms, according to a report from Howl.Link released in December 2026.",
-      "why": "The identification of TURNTAG ICS malware directly impacts the security of industrial control systems.",
-      "src": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43dHlSNUkyeDNKUlZRYlVzSVA0OUY5WC13X1JHbkllRnFWVmFqTlpaNEVvTkp6OHdndHBR?oc=5",
-      "image": null,
-      "addedAt": "2026-12-15T04:43:28.173Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-15T04:42:31.864Z",
-      "tint": [
-        "#0057a6",
-        "#00172c"
-      ]
-    },
-    {
       "id": "abb-allocates-usd-200-million-to-boost-european-production-for-electri",
       "cat": "Electrical & Power",
       "co": "ABB",
@@ -694,9 +627,101 @@
         "#2b88d8",
         "#0a2a45"
       ]
+    },
+    {
+      "id": "schneider-electric-introduces-ecocare-service-to-boost-data-center-inf",
+      "cat": "Electrical & Power",
+      "co": "Schneider",
+      "date": "2026-12-18T09:47:05.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Schneider Electric introduces EcoCare service to boost data center infrastructure reliability",
+      "body": "Schneider Electric has released EcoCare for data centers. This new offering aims to enhance the reliability of critical infrastructure within data center environments. The launch focuses on improving how these facilities manage their essential electrical and power systems to ensure consistent uptime and operational stability.",
+      "why": null,
+      "src": "ARC Advisory",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3d6VFJLMkJEcXNxZHczWTQ4SzdtX3RJcjFFSUVIY1Uyc1kydDRVVDdBdDRzM1MybElUc25YZzJobEpVUC02dms5WXVNX1YtbEhzTVpreFFORG9TTVFNRFFtNDNPRmp3YkVaUTl0WnlIZHF3eG1KQ2cxRE80cjVidWpMM3k2N0NmbVllQzl3Q3JBM1ducjlRSmE1VjFEckttTEFpZUtXWVMzV1NRS2NWRg?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T09:52:21.880Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-18T09:51:49.607Z",
+      "tint": [
+        "#3dcd58",
+        "#0b4f1f"
+      ]
+    },
+    {
+      "id": "nist-suggests-new-security-overlays-for-super-intelligence-systems",
+      "cat": "Cybersecurity",
+      "co": "NIST",
+      "date": "2026-12-18T09:39:16.000Z",
+      "label": null,
+      "region": "global",
+      "country": "US",
+      "title": "NIST suggests new security overlays for super intelligence systems",
+      "body": "The National Institute of Standards and Technology has introduced a proposal to mitigate cybersecurity threats within super intelligence systems. The suggested approach utilizes security overlays based on existing SP 800-53 controls. This initiative aims to establish a framework for managing risks associated with advanced intelligence technologies through standardized security measures.",
+      "why": "NIST is proposing new security standards and control overlays for super intelligence systems.",
+      "src": "Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYUpqOUdPM0tqa2VVSXptMzhLNHd5UzBOWEVBSE5xQ1FYcE1Wc0xMZ1MtLTFuc25Yd3doMWdRenBNM1NMdmV4WkVuS3B2cW9LVUNRQ3FscTJ4VjFmcWZIX2J3MjUwNXNnVlNYQ2VCa3VBWTdRSE1GMDJsVVFXRGoyZURzelVvbzBrWndvbk5ZeDkyTjdVNVJvMGZ4UV96VGc5VWZHTXNkNXN3dUNpS0QyTWhCajl2SWJJNXM0aFpLaThWMFU1Mk04emkxWTZPWk9mZEZITl9rajVxYzBmdWVPV3hmNnd4VWU3aEE?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T09:52:27.833Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-18T09:51:49.607Z",
+      "tint": [
+        "#003366",
+        "#000e1c"
+      ]
+    },
+    {
+      "id": "schneider-electric-buys-22-6-stake-in-bulgarian-firm-shelly",
+      "cat": "Business",
+      "co": "Schneider",
+      "date": "2026-12-18T09:20:04.000Z",
+      "label": null,
+      "region": "global",
+      "country": "BG",
+      "title": "Schneider Electric buys 22.6% stake in Bulgarian firm Shelly",
+      "body": "Schneider Electric has completed the acquisition of a 22.6% stake in Shelly, a company based in Bulgaria. This strategic move involves the major electrical equipment manufacturer taking a significant minority position in the Bulgarian entity, according to reports from SeeNews.",
+      "why": "This acquisition by Schneider Electric changes the ownership structure of a key industry player.",
+      "src": "SeeNews",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkI1U3RpemVwS0xzc3JjNFV5cHUzc3hZb2xLanlkT0tnUVFJWjRTVGZDZWtpdEdOZVdmTGlUS0F4ZUJIQ3RnWnNsRHljTWlkZXhQMzFMdUxZUWlILVNsOVM5OEdtRmhSYUtSeENUX2ZmTkdRRzRDSFpvUGRPYWJmUXB0N3IzTzE1ZjdPd2Q1aVhTaGwwaUp3Wm9NXy1sZ1ot?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T09:52:51.767Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-18T09:51:49.607Z",
+      "tint": [
+        "#3dcd58",
+        "#0b4f1f"
+      ]
     }
   ],
   "decided": [
+    {
+      "id": "new-malware-threats-identified-including-turntag-ics-and-various-softw",
+      "title": "New Malware Threats Identified Including TURNTAG ICS and Various Software Vulnerabilities",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43dHlSNUkyeDNKUlZRYlVzSVA0OUY5WC13X1JHbkllRnFWVmFqTlpaNEVvTkp6OHdndHBR?oc=5",
+      "src": "Howl.Link",
+      "how": "expired",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "id": "cisa-issues-alert-regarding-increasing-ai-driven-cyberattacks-on-ot-sy",
+      "title": "CISA Issues Alert Regarding Increasing AI-Driven Cyberattacks on OT Systems",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeExUbU1JckFZR0xNWkU4VXhZODFqQ2FTSy1kRnhKT1BjR0hvZEJnVk1DRnpqUGktWFFQTzVIQXpXWV9GcGxFWHNqWXQ5ZnVwZ1N5b3dSQ0g5WnhYd3NfUzVrdld1ZHpWMlp1LVQ2ay1rWXR3OVRORU5pM1RCa0tMaGRZRWR2T2ZHSkVHUmltb3pVS0oxd3RRV1JKTVZzU1paTXN0blZKc0JaakdueWhFd2g1a21jWldxNmc?oc=5",
+      "src": "Automation.com",
+      "how": "expired",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "id": "abb-robotics-enables-ai-model-training-and-control-for-omnicore-robots",
+      "title": "ABB Robotics enables AI model training and control for OmniCore robots",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa2RQUXFiSjAySEVmYzdza3d0VGRZUFZwVUthcVQwVFBYcEg5VkNsU25WQVdfa0dtTTh5MWJCMG9UZUNWU0pBZ2MwbF9jT2J4RVpfczc4eHZ4RDlpLU10TzFlRWk0NmVfWnZWTk9rTlNEYWs1YWI0MEVaSGo5THJCV1BnejNubTJ2VHRuSFV1ZHBncUE?oc=5",
+      "src": "Unite.AI",
+      "how": "expired",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
     {
       "id": "tdk-launches-automotive-smd-ntc-sensors-capable-of-measuring-temperatu",
       "title": "TDK launches automotive SMD NTC sensors capable of measuring temperatures up to 175 °C",
@@ -2786,7 +2811,7 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-18T03:50:41.300Z",
+  "updatedAt": "2026-12-18T09:51:49.607Z",
   "screened": [
     {
       "title": "Renewable Friday: More Coal, More CO2, More Renewables",
@@ -6787,6 +6812,51 @@
       "title": "Siemens and Globalfoundries hook up to advance eMRAM",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2J0cFIwSndaci1HU0NIUTA4ZUI3Smk0OVhkaVZpRF9ORGh0eXZPVkVONnJycFdVUWVPNHVNRmR2OWJUQUV1MVZJXzhmWlk3S1ludExVbkVqZ0dqUk9MejYtYVRKT0NtODJyRXZzdXBjU0tUUEhHSnctRlhIWWVjbjRhZG9abk12cjFNWHpubWNZeGlqMWNJ?oc=5",
       "at": "2026-12-18T03:50:41.300Z"
+    },
+    {
+      "title": "Building-to-Grid Technology Market Outlook 2036: Size",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzJQanZtZmstX0VpdjRlbWtzQVZ2RERPZ2lSTUhHWlIyemhmRkFpOGtfejFYVGM2c2hLNEQxVl9NVkNXNnQ3NDRhYzcyTEdYczdVNWViRFdrcnFaczY2SjdiRFN3NlJuOW1BUmpPcnF0aEMtQW9LN3FldHNRN3RGQ0dQZEZXSlhxVzkxbm5iZ25Mdw?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "Magnet-Free Motor Market to Reach USD 73.75 Billion by 2035 as",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0R2clNxNWZVQVZDOGZUSnYyQWRaV3dMNkVTMFZ0OWhXNWd6dVNIcEc3eS1vUnplbzlYYVRnZGs2aFRTRzZNeVRpbXBmYnRTQS00aEMyN3B0RFhsczhiVERORWNBdXZtdUtTMVRWbzhkU0tRZ18yNmFoUE5JcGtYcVdRSDRSVXhCVmY4azRRRU5OYklSS2Flc2tNWUZ1QWM?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "DonahueFavret Projects Win Five ABC Excellence Awards",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnozbS15UXh5SURaSlU4ZzBfNXVUalJJRUFpMHlhb2o0aG5WMVR2Q2FFLVVhTUpBZmRIR1JIbkcwVWRfVXp0YndYNXVJOWtWOGxick5ucy1sWmtKYWlVNTVQa3kxd3ZNN3VjRzlva2V3bUo0VEpBYW1ZODE2THRkT0FsOEp1ZzVoZnFBa25EaW9LOE5uV3dWc1U1N2hYbEZTR2xPWGdaaUpwejVHWEtB?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "Industrial Reactors Market in 2035: Aging Chemical Capacity Drives Replacement and Modernization Demand",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGlPRzFYdkVDeV9iUTB6WEZJZi1CM0RsQVA1RF9EQWQwRjVLSWN3ZFhHc3BsNnh0LS1kb2NRYzI5b3dqUk8wYVkwaTZjVDh0RFhSTk0tZmE5M3lGS0k0RkNzVUJDZVdfWGswNnBTY3RDZVhxRTlRM3RGRUtMYXJ3QlpfNnRTNW90ZXVTTW9lVlB0TG5ObmNKaGk1R0tVQ2JCVWhYS2lKU0Q4a0ZHdnlNVnZIdUJPM2VWOXM2ajNac1RCNFo0djdZWms4NW0?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "How Did Recurrent Energy Bring 150 MW of Solar and 600 MWh of Storage Online for Canadian Solar (NASDAQ:CSIQ)?",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOUdQdzhZOFkzREY5X21QS0tlRlFCMDU0OXlTbm1hQzA2bENPOG9Wc2pzR0paM3NUREV1UDVmM0cwcXI2bnNyMXpJNzd0c3U4RE14eENpNjk5WWwzNmNURVBmaV9YRThkbDlNMDhPMVk5TzZqb09XYmRnc0RkdVpCZDM1ZjlhYUY3NDVBNzEwU3BxSF9vc09Sak0wQlpJZnRHR0hwZ21MbWhnb1Fnbl8tcVV2WFFEel81TDh3SWliRTYtMEtmYUwwUXJ5MmZ3dTZOeUQtN3NRZE8?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "Generator Protection Relay Market Growth, Share and Trends",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ed1p2ZmZ1VjNpbGtRVFpxbUhneGg0LVAtNmtFOFlmSmZKY2pUVThFdGk0aC1oVUJyUHpEOHRGak1JckcybDB2cjJmM1c2a1M4ZXJOY0Fvc244alpTQlpaSzZLc0laYks1dUtfaEIxTW9SUmFfMmtF?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "Food Packaging Machine Market to Reach US$ 33.6 Billion by 2036,",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZHOHBQY1E0cHVST09oenNaYXlqS3RONDFZeW0xRHdvQVhuYVQxSEh2c3BxRVExZEF6M2JjbENJUjdrQmxPMlRxRTJtOUx1aEpBRGdSTjRweDdJYmQ1VjEyVGZ5VzdraUlJSGpIWWZEaUVnSGxXb2JoWXpqb1JqVkIzTURQNUlRZC01Zk9CNF9pdkhKTGtiRVRJZjJSNDQ?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "Two-Hand Controls Market Growth Extends to 2035 as Factory Safety Upgrades Support Demand",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeXY5cFFxbDdqWEtGWWtpd1o3SWl1d0J4YWQ0Y0MwejBkZVUxdy1vWHpmQnFlcnZlT3NjZ1dFaC0tcjdnV1QwTlJkXzUyNEJRSFhtSWhGanQ2LWxrd1JwY253Y09SQUwxaFJiajdXRlBuRHhCYU5RYmZlaW55WmtkWG1sWFYyQU5PWUFCQlZiS1VvS3A1dTVGVXQ3Mm9pT1ZRYjc0OVU2Y0FqVHU5cEY1SEJib3p5LXpfLUhN?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "SKS Technologies (ASX:SKS): ASX Listed Electrical Contractor Lands a Data Centre Win",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzlRemd4M19UUUdSVTVLdV9VdlFfX0xCMTczeDRXNTFqdmRZY2hZZTM3cmVseDVoRjdZc2t0b3B2dTZ4MjZYS0lOeDBPQmlLVlJiMFVaM3huN3F6VFBfRWxGSFNWVTFmZkpvdkJPWjExdTNTa0RzOG1xVGJGdVM0SXhYck04elU3em5hdi1KSzA0Y2h0TmpfR3d1dlZhRW5ndFZ6aWtKdEVXMWFqMno2ZGEtOHMtZElrbmk4MHFpWQ?oc=5",
+      "at": "2026-12-18T09:51:49.607Z"
     }
   ]
 }

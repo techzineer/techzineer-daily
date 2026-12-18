@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "id": "abb-allocates-usd-200-million-to-boost-european-production-for-electri",
-      "cat": "Electrical & Power",
-      "co": "ABB",
-      "date": "2026-12-15T08:21:09.000Z",
-      "label": null,
-      "region": "na",
-      "title": "ABB allocates USD 200 million to boost European production for electrification and data centers",
-      "body": "ABB is committing USD 200 million toward expanding its manufacturing capabilities within Europe. This investment specifically targets the electrification and data center sectors. The move aims to increase production capacity to meet growing demand in these critical markets through enhanced regional manufacturing operations.",
-      "why": null,
-      "src": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1NfdUV3ME51aFZfczZTaVh6a0VNWjgySGVBVXJfSkxlb1hjamFzUUlGbS1iNTl4V2RpQjRBNzZQNk5weWhobVpaS3U2TDZUaW4tM1VKMlU0TXdFN3Y2MHc3Q29HRGpBdTRtek1fVERfTWtUUjVLVVRQN0hyVFRVZ28zMHJrOHJuSEMwc2t3bE5wNmdTSHNtVnI0YnI0VERoMV92YkxYdjk4MmNuVHpIU3ZpclhHVGpxVDhwODJoZ29pd2lrV0tJbjhFV19LMVRYMkN2anBqZw?oc=5",
-      "image": null,
-      "addedAt": "2026-12-15T10:50:53.720Z",
-      "score": 7,
-      "status": "waiting",
-      "foundAt": "2026-12-15T10:50:30.575Z",
-      "tint": [
-        "#ff2a2a",
-        "#4d0005"
-      ]
-    },
-    {
-      "id": "abb-invests-200-million-to-increase-production-for-electrification-and",
-      "cat": "Electrical & Power",
-      "co": "ABB",
-      "date": "2026-12-15T06:58:08.000Z",
-      "label": null,
-      "region": "global",
-      "title": "ABB invests $200 million to increase production for electrification and data center equipment",
-      "body": "ABB is allocating $200 million toward the expansion of its manufacturing facilities. This capital investment aims to boost the production of electrification components and hardware specifically designed for data center applications. The move focuses on scaling up capacity to meet the growing requirements for these critical infrastructure sectors.",
-      "why": null,
-      "src": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQlp5NGNPTFFrbDNON3RSQm9FdnMwVF9LdklvRWdqQ1hKamxXQUFCN3Jmb2ZGaE8zWnRSSkJPamRnSzBYV0tQaHltYUJvUE13a09qTTYxVEg4bklXSHNlUGNjTElrSUZwcG5DNVhza0tKMXliNHp2blAwSnhmUWxONnRfVS1sV0N3Z1hoSGUzTnJYOUdhZTlfcTctVDZ3WGJJYlpTLUZRUGlGWmtFV1RaQ21idXlfbG00dEVaM21FTmJLUW04RHpmeVZ1ZU1nUzRoQ1lHZTBEdmlob0drMnpfX09NRDVONnJPNVZRQTFEUdIB9AFBVV95cUxOYmMyN0E3RXNmVGxUSjBMMHREZk9oOEZKdERuSjFKZldBcWpWWmF6MmJ1YjRMR2NwdFNna1BHSmJZSHFXeTlTZk9MX2Q0WkZqNGpWTXdjNmFMZ0RoM3V1RXFkU0F4eDBnN3FicDRiMnBVMnIxZFZhTmdIOW5zUGJKWFgwV2Ezb0JmMWVOYVptc0tCeEpEdEFpWElVc0tmMmVpdGl0a0hablk5bVlqd2MxQl8zd2RRTWhzeTRLLXBkSUhlVGY2R1BISkFlRWk4dW45V2FHalNBb3loakpvUXlDSGJFWmhMTFdnZzlFcldqTUZMZHoz?oc=5",
-      "image": null,
-      "addedAt": "2026-12-15T10:50:57.207Z",
-      "score": 8,
-      "status": "waiting",
-      "foundAt": "2026-12-15T10:50:30.575Z",
-      "tint": [
-        "#ff2a2a",
-        "#4d0005"
-      ]
-    },
-    {
       "id": "tdk-introduces-new-four-line-emc-filters-for-motor-drives-and-ev-charg",
       "cat": "Electrical & Power",
       "co": "TDK",
@@ -695,9 +651,137 @@
         "#3dcd58",
         "#0b4f1f"
       ]
+    },
+    {
+      "id": "otobrite-introduces-plug-and-play-camera-kits-for-nvidia-jetson-develo",
+      "cat": "AI & Software",
+      "co": "oToBrite",
+      "date": "2026-12-18T13:19:25.000Z",
+      "label": null,
+      "region": "global",
+      "title": "oToBrite introduces plug-and-play camera kits for NVIDIA Jetson developer platforms",
+      "body": "oToBrite has released two new plug-and-play camera kits designed specifically for use with NVIDIA Jetson developer kits. These new hardware solutions aim to simplify integration for users working with the Jetson platform. The announcement was reported by The Robot Report on December 18, 2026.",
+      "why": null,
+      "src": "The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTUFOXzZCeXJDRU44NDFjMFAxc2xkbVh4dHFnbVB6aUxFQmpRVEtwR3RlOTFmNFJLRU00el9vUFBXYTJYT3JVTFljQ2VWWXdGVFh5ck04azVEQm9xaVVkVnhQSFVKUkdqNTY4UjY1MmJFYXl6aXpjc2JhQTJuNFVldDA1QkNsdU8xZVNZaTRxeXYxZ1pHR0JyQkhKMWdFWThDam5hbUlNTQ?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T15:43:27.179Z",
+      "score": 9,
+      "status": "waiting",
+      "foundAt": "2026-12-18T15:42:49.119Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "ls-electric-announces-168-million-expansion-of-utah-switchgear-manufac",
+      "cat": "Electrical & Power",
+      "co": "LS ELECTRIC",
+      "date": "2026-12-18T14:40:42.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "LS ELECTRIC Announces $168 Million Expansion of Utah Switchgear Manufacturing Facility",
+      "body": "LS ELECTRIC is committing $168 million to grow its switchgear campus located in Utah. This significant investment aims to expand the existing manufacturing capabilities at the site. The project focuses on increasing production capacity for electrical switchgear components within the region.",
+      "why": null,
+      "src": "EC&M",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3hpWllMcUpXZlFfMnZMSE5HMzE0WkIwU2p6T3dVOW9maEIyRVN6dldaNnhYNkNqUl9mcWRNcUpvVW9CaEQ0cDh1czhuODBuWE5pa051T01tUDU5YTFFOHZheVNJSHRmUUxoUmptNHN6WHNiNHlqWElsTTNGWGI0UVMta1hYUXZWTHNWOVk2Zk9UdTUwRXhXZktzd3VtZngwV3FJV19BUFJHdXM5MUQ1V0kzVHo0OWFQWmU0UmRmV1lDNnhsSlE?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T15:43:44.059Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-18T15:42:49.119Z",
+      "tint": [
+        "#ed1c24",
+        "#40080a"
+      ]
+    },
+    {
+      "id": "self-spreading-malware-increases-cyber-risks-for-power-and-industrial-",
+      "cat": "Cybersecurity",
+      "co": "Industry",
+      "date": "2026-12-18T12:57:18.000Z",
+      "label": null,
+      "region": "global",
+      "title": "Self-Spreading Malware Increases Cyber Risks for Power and Industrial Systems",
+      "body": "A rise in cyber threats targeting industrial and power systems has been reported. These attacks involve self-spreading malware designed to move through networks. The surge in these specific types of digital threats poses a growing risk to the security of critical infrastructure and automated industrial environments.",
+      "why": null,
+      "src": "GBHackers News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FWHZJZzFQbU9ZLS1rWjA2WGdZLW9rX3FqU3BuRklmMGp3dWJlYk9oWGVvVzJ1TDF2YUtQVFRFeE8tLVB0Sy1iUXRIUkEtcmIwOWs3UDQwTzTSAV5BVV95cUxQTEZhU1FvSFd2ZGdmRDBBVERYUGJOeWRDbklHaG9fazk5TjZrTEhvY2ZjLW1fY1NFczRyWl9vXzF4WVJ1S1ZjWlBkeHJPY2I0SEo3ejdxUzhkZncyeFZR?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T15:43:47.903Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-18T15:42:49.119Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
+    },
+    {
+      "id": "tract-and-x-energy-collaborate-on-smr-nuclear-solutions-for-us-data-ce",
+      "cat": "Electrical & Power",
+      "co": "X-energy",
+      "date": "2026-12-18T11:30:25.000Z",
+      "label": null,
+      "region": "na",
+      "country": "US",
+      "title": "Tract and X-energy collaborate on SMR nuclear solutions for US data centers",
+      "body": "Tract has entered into a partnership with X-energy to investigate the use of small modular reactor nuclear plants. The collaboration focuses on providing power solutions for data center campuses located within the United States. This initiative explores how SMR technology can support the energy requirements of large-scale digital infrastructure projects.",
+      "why": "New nuclear power projects for data centers will require significant electrical infrastructure and power distribution equipment.",
+      "src": "ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSjVBQy1ZQWF0bE5NRVQ0dHRKdVozSVFYOC1Cd3ZVM2RLbWRPcDRGMkJ6enNrWU1ZZzZDSVRCOE1MMG00SFBBUUhBTDI2SUpsVzZEd2dtaENsUjdSQ3VLajVHM2RlbzQ2cFk1Q2JpS2k4WTdabDhXVkJraDh3aTZGTFlTMlJQV25mcmJEazhXMEZiMVRvajVDcXNUS2VfbVI5LUZVZUpDYUUzNUhnYzFrRzVwa3pjV3hTLW92ajg5V25kdFZKRktoRmRLZXhqeENuNUJQUGtSVDBPaXNvNW4yM2ZPTERRNGVaUmZGdHRqTTVjTlNZem5CemN5bVNGVTRNUEdNWnpCTjJudndKa29z0gGPAkFVX3lxTE1KNUFDLVlBYXRsTk1FVDR0dEp1WjNJUVg4LUJ3dlUzZEttZE9wNEYyQnp6c2tZTVlnNkNJVEI4TUwwbTRIUEFRSEFMMjZJSmxXNkR3Z21oQ2xSN1JDdUtqNUczZGVvNDZwWTVDYmlLaThZN1psOFdWQmtoOHdpNkZMWVMyUlBXbmZyYkRrOFcwRmIxVG9qNUNxc1RLZV9tUjktRlVlSkNhRTM1SGdjMWtHNXBremNXeFMtb3ZqODlXbmR0VkpGS2hGZEtleGp4Q241QlBQa1JUME9pc281bjIzZk9MRFE0ZVpSZkZ0dGpNNWNOU1l6bkJ6Y3ltU0ZVNE1QR01aekJOMm52d0prb3M?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T15:44:34.882Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-18T15:42:49.119Z",
+      "tint": [
+        "#000000",
+        "#000000"
+      ]
+    },
+    {
+      "id": "new-contracts-awarded-for-humain-ai-data-center-electrical-infrastruct",
+      "cat": "Electrical & Power",
+      "co": "Humain",
+      "date": "2026-12-18T11:25:00.000Z",
+      "label": null,
+      "region": "na",
+      "title": "New Contracts Awarded for Humain AI Data Center Electrical Infrastructure",
+      "body": "Two separate agreements have been finalized to build the electrical infrastructure required for Humain AI data centers. These contracts focus on developing the necessary power systems to support the artificial intelligence facilities. The project aims to establish the foundational electrical components essential for the operation of these specialized data center environments.",
+      "why": "Major data center projects create significant opportunities for electrical contractors and power equipment suppliers.",
+      "src": "صحيفة مال",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSE8xdnNxT3Y4NXdkaHdSQ3Y4N3JLa2ZnTWxfcG1uajFMSWpBNGsxRk9tVFZQNVRjakRkUWxxMVJUVG5OVWdVUVQ2VFBJaXhOTDNiMGhPM3FVT0h3TVQ4MmFuSFZkRFZDa3M0cEZuZmRFREdTd1FiS3hVNEwyQkNTN0RGWld6dHRtczk2T2t2TjZVSFp6U2Ew?oc=5",
+      "image": null,
+      "addedAt": "2026-12-18T15:44:39.518Z",
+      "score": 7,
+      "status": "waiting",
+      "foundAt": "2026-12-18T15:42:49.119Z",
+      "tint": [
+        "#0057a6",
+        "#00172c"
+      ]
     }
   ],
   "decided": [
+    {
+      "id": "abb-invests-200-million-to-increase-production-for-electrification-and",
+      "title": "ABB invests $200 million to increase production for electrification and data center equipment",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQlp5NGNPTFFrbDNON3RSQm9FdnMwVF9LdklvRWdqQ1hKamxXQUFCN3Jmb2ZGaE8zWnRSSkJPamRnSzBYV0tQaHltYUJvUE13a09qTTYxVEg4bklXSHNlUGNjTElrSUZwcG5DNVhza0tKMXliNHp2blAwSnhmUWxONnRfVS1sV0N3Z1hoSGUzTnJYOUdhZTlfcTctVDZ3WGJJYlpTLUZRUGlGWmtFV1RaQ21idXlfbG00dEVaM21FTmJLUW04RHpmeVZ1ZU1nUzRoQ1lHZTBEdmlob0drMnpfX09NRDVONnJPNVZRQTFEUdIB9AFBVV95cUxOYmMyN0E3RXNmVGxUSjBMMHREZk9oOEZKdERuSjFKZldBcWpWWmF6MmJ1YjRMR2NwdFNna1BHSmJZSHFXeTlTZk9MX2Q0WkZqNGpWTXdjNmFMZ0RoM3V1RXFkU0F4eDBnN3FicDRiMnBVMnIxZFZhTmdIOW5zUGJKWFgwV2Ezb0JmMWVOYVptc0tCeEpEdEFpWElVc0tmMmVpdGl0a0hablk5bVlqd2MxQl8zd2RRTWhzeTRLLXBkSUhlVGY2R1BISkFlRWk4dW45V2FHalNBb3loakpvUXlDSGJFWmhMTFdnZzlFcldqTUZMZHoz?oc=5",
+      "src": "The Economic Times",
+      "how": "expired",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "id": "abb-allocates-usd-200-million-to-boost-european-production-for-electri",
+      "title": "ABB allocates USD 200 million to boost European production for electrification and data centers",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN1NfdUV3ME51aFZfczZTaVh6a0VNWjgySGVBVXJfSkxlb1hjamFzUUlGbS1iNTl4V2RpQjRBNzZQNk5weWhobVpaS3U2TDZUaW4tM1VKMlU0TXdFN3Y2MHc3Q29HRGpBdTRtek1fVERfTWtUUjVLVVRQN0hyVFRVZ28zMHJrOHJuSEMwc2t3bE5wNmdTSHNtVnI0YnI0VERoMV92YkxYdjk4MmNuVHpIU3ZpclhHVGpxVDhwODJoZ29pd2lrV0tJbjhFV19LMVRYMkN2anBqZw?oc=5",
+      "src": "marketscreener.com",
+      "how": "expired",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
     {
       "id": "new-malware-threats-identified-including-turntag-ics-and-various-softw",
       "title": "New Malware Threats Identified Including TURNTAG ICS and Various Software Vulnerabilities",
@@ -2811,268 +2895,8 @@
       "at": "2026-11-30T02:03:21.716Z"
     }
   ],
-  "updatedAt": "2026-12-18T09:51:49.607Z",
+  "updatedAt": "2026-12-18T15:42:49.119Z",
   "screened": [
-    {
-      "title": "Renewable Friday: More Coal, More CO2, More Renewables",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpVejMzcGlfbU1PNHBkU1VsQXU3OVk5MW9nUXdCY1dyb3Fsbmx2RFNtdV9sUDFKSUVMNF9oU2ZCaVZNSnFoY0s2Nm9yY1l5ODhjcUYtRncwMXhxd1k1RzkyS2tNMnB5UnhudV92REI4OVBUei0tdFRoZ3RfQ2ZhVWVHYlNQekpKeUZza2oyVGZia3ZJc2xxTmJLNy0tLUhrcEo5V1psMnN2eWNFdTdfWmI4QldheGs?oc=5",
-      "at": "2026-12-12T14:52:12.455Z"
-    },
-    {
-      "title": "Marine Winch Motors Market in the United Kingdom: Size, Trends and Forecast to 2035",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVpZZl9rNmpScDVHcExJWWtwV3ItWjdyNlM4WTZ5ckJ2U3ZFQkhRbExaM2UtWlNJZ0V5T05nZFRZajk4UjZ6b3l5VlN3Zk14RUUtSEE2T0FlbkdZcHhmenBHZnpjLTF2QWI4c0JYVFlfRUtSb0dtc0FGOUIzS3NvZFpwWWRMMFJ2WUpfX1RFaTBjOE1XaGY1QjlnNE5ITkxFOENka1YwOTVVV0dycnNIbkxkQ3VxUQ?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Oil Insulated Commercial Switchgear Market To 2035: Retrofit Demand Supports Forward Growth - News and Statistics",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUtGb1RjV2RCLU96UW1aMWhfVTZ0Yk1nT3Q0cGxnOW1DZUdxMkJCRktuTzZIN28zSUp3ZWlsNEU5M25RMi1oREFaN3ZSVWcyRHVqaWhYa1pWcElIeE9KYXNXQUZCUzZ5SDlUNmh6T3VHQ05maGFmQ1JoWk9aaTlodWhCWmY4TklIS3dBMHdxZEtTa2RxZ3d2TElpMDl4bkJQM1ZvZDNWa01udGx1bzIwc3d6dHRXNUhLaGxwOXhqWEVDNjlD?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Inductive Proximity Switches Market Forecast to 2035: Iiot Retrofits and Replacement Demand Drive 5–6% CAGR",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa0ZZc2tIcWFyMDF5QjdYdVVUYlRuV1lIc040SWdLMmVsQUxlUlpEVGRpNWZlSWtoOURUVnBKQWpuTWtIZExlWnNvbFRGcGdvcXc3X2Ztc1otLXQwTm1lSDFMN0F5SVN6SkNjT1U4MzZvTmJQcHA2T2gzZEU2UjJjZ2NlMGtpd2NsV05WWllhOGg3NVVOYkx6Zzc1M2I0c1QydEh4TVJOTDZlb1BqVlFLX3ZVdXlkbkI3X0Z0WlFRWS1XMTRCWjI3MUdBU01vV2Zi?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Frequency Counters Market Forecast to 2035: 5G/6G Network Rollout and Aerospace Demand Drive 4% CAGR",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0NndVlrSlhBUmNVX3hBMWxuR1NlOXY1a2I3MVVwbFZSbnotYmQ1a2pRSGZncl9hbWFiNkFoLWRmQXZzUy1tYVF1VXN1Tl9yM3hIZ05ERU9TWnhiWEkzY0VDTF9QSlViRm1ydXFTeTBrbnBtVFFINlJGTkZTRUlzS1hpNkRRTWNiRkpzbkM0OXV2QzZUU3RRYmF1RnJjTlpWeUlTamdKTDE1WHpIUHNhUWttSlJFM0ExMWJhdW1FLW1rWkpaT0lr?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Grid Interconnection Testing Equipment Market Forecast to 2035: Renewable Integration and Storage Testing to Drive Double-Digit Growth",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbjZRV2hKWVl4STU3WmxfSHliZWhNeTFGQWdUdjZYakttRVIzOHhGWHNoWllJSmdGRWtDMUVyNGQ1dEZkSzdnYkRCbGhtOUkwSVhUS0JlNUI2LUVtdEh0MVJkZV9nS2FIOVJzekx6UnN2MXhZTHlCeVY4QXg3RWpoMVRsN2VoRG94Uy1kelF6b1JLb2twT2tNbi1JQmE2bGF2ak90MmJKX2ZGZ1E0X3RybXR0VlhPYlpsQWVLdU5nU1VwQXFZSFoxbGh0dkkxWXlxdE9JQWVCODJoalFIZU04Y1NrZUI1bElpc0tPSFd4YVNPUnJRa1E?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Integrated Circuits Market to Reach US$3.04 Trillion by 2035 as",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2J6SHZETE51YXFFNTRvczdMRHdpRzcwbWxiejh3X1BPYnd0dndONk5MQThfRURHcWZKNWpHTkNDS3hiZi1IUnEwQWNVMjBCQ0RyQ2wzZmhDR0t6MnJ4MEZJWWJYWDBtN2doWEI2RHlZSGdxVUNNU1p0U1JnczlNMS0wYnpORVFkeFB1LWthc1VvcnBiVVZUQTJGWDczRC1F?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "AC-DC Power Rectifier Units Market To 2035: Green Hydrogen Demand Supports 6.5% CAGR - News and Statistics",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRk5BTmREdlRjUnRWbGZRNjFDaGpzVjg3NFhyU21pOTZkWkJVaHd3ZzRfWjVLRDY1a1Q0WTNOX1Joek40REdwMDRvb0pXVXRWdUdDZ3VWRFp3UzRVNHZYSlFWUnpQRlRQV0V2OTVGU2RLc2NHYzZaQnRTdnJXZXozVVVtemlKb3JLWlh0YndSUE43RkNOcGNfNC1iVURocnRpNjJnZ1E0bTZsSmZ4NjgwZ2VFTnVIMkp1YllQM0Q4VG5QYnZCTlNr?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Mapped: What Powers Each U.S. State and Canadian Province? – Visual Capitalist",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTVF6czNndm1fbVdJSXpjbVV4bDVNUjZLZkh3OEFZYjA2cUgtRVJtcFkwNDJVM1kyUzUtUXJmN0xJTHVjWXc2NGxFWDdZYXQyUzlfOU9NaGhUWjZtSWotMTFHaVlPd1Q1SDZPdzkyWk1xdU40aHp4U1pWdUpjMUdsZVlLb0FBX2U2MElxT0NtZkZzaVZ4MXBmbEU1YmZIOXBsOGF5OVF3?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Safety Organization Establishes Cheryl M. Ambrose Leadership in Safety Award",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWJxTzd6TUFkU1YxQWJfMTRBVTk2VjNvY21NZFJzS3ZaLWdBMC1MM0tQWS1YZGlLV3VaTDJYZ2NQeHBmb3ByYzg1RWFXRHhENzNyU0ZfWG10ZlA4Qi1Lb2ZTY1dPbVYzVFBjZzVhLUpDUFZ4VWNHVURPVUdLUnRmanpUSEp2R1BJS1dvSnlfclZCLWUxUXFqVllXczRndGl6Z2pqU0U4STVCbEZQdVowX3FmbURVZw?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "YouthEnergy: Closing Event with Youth at the Center of the Just Energy Transition",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSemdMalVJa0xCOC1Db1FPV2Z2Y0hjVHFXUXEyendVSUpsQUExSEZhNWJ1R19NcGpyeWFRT2ZFamNqNzFmNkdFeVFkZ0JUUGJlWEZkdEF3?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "80/20 Appoints Mark McElhinny As President And CEO To Expand Industrial Automation And Modular Framing Business",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcUFIakw3ODdKeUcwdEw2Z3g2RVBzMElMbkltZGZ4TmZuMXlOeFFDeVB0VWlaNnFXWkVFTkozaEhGZlBfS3A3VWpteEYtNENYUzZEYXdtcmg3T0l0SDAzQUtLRlNXdDVzWEhBNW5TakNKSG45TTBEOVdpU2t6MkNldlhrZlhwb2htUEJBQkYzeEtMX05lWktPWi1qc3g0VUdDWGFDVkNUSGNDZEhuR25PM1lqc1ktYXROQzRVZmhKeEU4MTJqUTV5X3F1WQ?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "The Robotisation of the Battlefield: How the War in Ukraine Is Reshaping Autonomous Warfare - Military Power and the Global Defence Industry",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMy1HcGFFNmZsRE8tWDFuQ3NYTG5PSlFWNG9hd3l5VkxRako2aS1lN2MtMDMyR1RoaTJYbUpScmVCOGpwX3Rxei02MFZ5aXFQSV9PenFtcUVXZ01LWWJxcURpbE9iSVNuUjNORnA2MnI2X1lUSnVLRnBOTU5jenh4Mm9JMUZKVmR6V3ZwU3hJUlNENDByV3pWcS13NFgtVF9QRWZxay12SGpVSkFIaDNlelVIUXI5cjlLUnRxU3ZTY05keEVqcDMwc3dodjdJWEpKczVDQndDM2o4cDdwYjBYc01vcnVQRUtwUU9jNzBaUmZtOU93eGtsNXZRN052Q1Ix?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "CEO of fast-growing Raleigh company goes all in on AI",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlRqTTFrV2hSeTR3bVp1blVDR1VqWTBxMHVYcGZBdU9oaWpjSER3WmRuODg4MFdVS2lTR1pqdU9zeWhBa2VYZ3NjRmZTbVNZbXdlQ0pPTUFvYmQ3WDR5a3FBTUlxRDhhLUtGT2RTdy1nakRsTVdoaHE1TUhGZFMyRExidDd4d1l3eHFKelRmN3pmS0RVdjVmU3VvMndJV28?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "AI literacy, domain expertise and human judgement will define future of work: Industry experts",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZU5RNmdqWEg1STZTU1BhNTRCTTBGU2NZRzFvMFB1QlVyX2sxOEItcEVSNDFFVTVGV1B4ellyM2R4TkowYzNoUm5RcS1wbEVEU3pOeHZScUhjSmhhSlJSZWgtOExGNjRJSVFMdkRWbmZFY0JCSGJwM2NLNE1UYUlQS3Y5NDdoU1BaemdMWV9qQWppT0VEcGtrbUFVZjI3MDBvbGJpdEpjUm1oQlBUZllBTDVZajZxSk1CLW5QWkFpS0FjTERHMkwtV3hFazhEYWJ0SWdMSnlyTW15U1BHWHFxTG5JTzQ5OEtTUC1hU2lmM3NLd1V6TXF5aEF30gH_AUFVX3lxTE1aY21iOXR1UGVENXVtRVlSM2s3ZUM5LTJwZ1RyWjI0LU5OWGpaaVBreUFyMGVjV3lHMHUyT0ZvR0Z1Zk9RbFAwZGNMYWNtaW5Wa096YW5JVVQyRDc5V0RKc1JhUndUdzBQTUtsTENyZGFKVk5JWVFMRGtIVXlxNkVMVTJCUk5GQ0JQMUhuM3JsREVGa3RpTGJSNnpKNmxvNUROUE0xLU5leDZRSU8wX0k1VGg4VVRNaFEzZExRV19QbGkyelhqbG5wT2NjTVZMVndZZzdyYXA2UERKZGxWa3BvNjExckN0bndUV241cEZHa0t0X2VZbUgzemQ2SEM2OA?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Ely Echo Editorial: Data center proposed for Atikokan, could that be done here as well?",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1hCSjZWQmotV0pSVVlKYkdIcV9lUjhuUVRJNGRiRFpxVEt2a18zWG1kaGF2TjVhMWtXS3R2OUtmeXI5aUcxZlZTQmRkUDh3aGQtdm04RWkwd1dqLVVmMnlYS1ZBR1hydjI0MmlGaGhVSXloM1ZuTF9KaDc3VEdkYmxqREsxbWhHVkV0LU44SnpGYnlaRE5WMXE2bjZmM2plcjY2cTNtdXh3X3Mya3MyR3JHbm9xME5BdVpIR2dn?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Review of 20 Energy Prototypes Finds Optimization and Automation Gaps",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM3dKQW5fbFNrc3ZWak5kX1VHSzNLR1VEdm50NXlGbGVxZ21vdmRDWVFJNUxac0xlOFB3SnozcGdlbGlXblc4MU50MXI4XzNGRk9TOVJGWTdwLXY5Vm83ank3V1BIbGtwQU1rUDJCbVZNTm1GMC1wOTRuWkQwSmc2YzZfSzhMcXVkTnpRLWlyc2JNSy1YZi1iOEVB?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "SXKH Automation Showcases Mould and Die Solutions at ALUCAST 2026",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeW5ubHpQemczcFRBWkdXSURJYTVkTXgydjIwaTBQVjlpZGx0Yi1rNEtVVzhCc0tOWlhTcEFRR1VJRFVjWllLUTZWN1V6cWdHTWtSaGd6N0VxZDdycDJzdkt3di1xNTY3bDB0WTZFWGEzNGFNNjNiczY0dVAtOW5KclVvZzdmU1BPZjZROUhVdkR5MHdPRkY3UVozY2VCdXctM2d0M240Vlh5blNmYWQzd1FzVDJ6aElacU1BSnVZc2RUcWd6RkNjZW90Q191YzlJZ1kwMy1QSkdaV0U0YmFtMHZGdw?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Tiger Data builds Postgres-based platform for industrial telemetry and energy monitoring",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFdhWE92dGV2b0N5aEN5akVvbXN2N3pwWFRvQ0MweVZTTnVPWWNwZnlUeVdJbVJ4amZUSVBhdTJTb1ZsWlpxWEFwNlB0YVZMRjdDMjZuS3o3RTVoUVZ4OEdxRHdKUVZHM3gxNVFSM0NfbWRBOHMwZUhNX0gxQjMxZUhUaEdNRmtseEpfeEVJRHpRVjNiVTFsZnBlaF9DWVdQdlVHdU8tT3ZNdzVaRXVDdHJnR0R6c2tC?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "LG cyberattack shows how uncertainty can drive plant shutdowns",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUG5ndDZ0MTIzMEV0dEdKdkNSeHRtUTZKOC1TRjBzd0h2QUozWHd3Z3pVM1JoeGhVcFc1OEREOXhmVlVwc1FHMkE3b1FEZThOYzhaX1huc2lXSXZqenk0Zk9xbDN6RkJYWWNmWk5rQXhvOHREVDBpNGVSTTdhOVdSUDg5ck9Dbmt2bDZFNmcwV1lBY0loMUlwY1MwV292em9ldzl5Mg?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Industrial AI And Edge Computing to Automate Quality Control",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUpOWTZZdVZFUG1NVkdlb1hKZlFGTThzYTc3a1VDRktmd25LemdyRDNLcUtIbnEtZVFIeGZfZFJyXzh6bTVvanU4eXdOWlhuNG8tNTljOEQxRTlGTXhnQjh5dzNFS1ZyWm45Ykd0TFdjUEVteWVKRzVwREtPcXVMRWcyVlBpWU1Ub0dZeTBVVXFRbnpISHhnZHN2UURtdlR0Ul9pQ3piMVFnNnBIbkdxVA?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Siemens and CAPHENIA accelerate scale-up of SAF",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEVNU2taWFZtQzN2ODJLdUJSN2VIbkNvMjFkS2xCTWtnMC1tLVNlSzZyR2htUjFobzNMUFRmYU1OZng0dkFRODBvb0VTMTI1S3ItSGFRWDB0Y1htMENoQnZweVpXVElSOWVvTlNmclR2UjRrcTZKejEwMGZ5ZHRtUmlkZkRGV3lyckU1Tg?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "How to Seize the Robot Opportunity",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzlCc284YkZzN2h2YlRlcVVhdzFQUkJQUkNxMERYdHJJcWZDYUVFRjVsNHQtcmRlbWprTWdUVTNhM3pxcnotWTAxcWFnbnRvUkpMYllKS0duV3pvXzNPaWxHTDBYVkhiQzd0dDBkRFJuUlpyYnVoLUJydGxzRGdPYmFpMEcxVE85amlERENGTQ?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Data Center Expansion Outpaces Monitoring, Survey Finds",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnBMbWZvQ2xpN2VRT01BUlB4dEExbDh4ZlFOb2p4WWp5RzMteVlpdVAzczVyaF9NaDFNWkRFYi1UVzZyYVlnZlpxQ01FT2pXQW9OeDFoS3pZbS1QOWNZR0lxZVAzTE5reDJXby05WjRscWxmSFZ3Y3k3LWhJRmZrazhDT2dkNUV1V0J1aXBfSHF1Mkd1N3QtU0wzTWRMTU0?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "CynLr, Tech Mahindra partner to scale AI-powered automation",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVnc4QUhCNEpSMkQtaWVUbjRDSjFQZHA4cWZXNDFPYzVhMGdyWXh5YTZaVmVjZThrTDlfQ25OSzJHXzVza3EtZ0NrSTJGOWI0UG80ZGNkbThpaEJRT2RfU2hyQWdIRXdYUHRhS0Y5c3NmX1pDQ25tMEI5TnZfUlFnLWpLMTVrVzFSLVJFRWstR2psWFhoLTJ6UU1BRlBSVlpfNmlHV18tQ25GRmp5aExERzdRRlZSVzljY1V3WkM3QWRITl9faG1pUWJ4TnRXeEZYVFRTU3JKdzJxNDhLU1HSAeMBQVVfeXFMUGFOajFOWFJVT2pMamZZR3AydHZPb3V0TzdmQ2ZjNTJRNVlwLVdOZ2cwc3F6dl9DcGZmTmdzSHFaQV9vMktxTG1QM0RSQjg5RTNmcDVlZWM5S0twaW94TUxBVXdwdFVzZ0VuaWFlSnVpbEs2YzJEX0dRUjF6d3VEbXJYSU9hM2ZTbDV6MjdpVVFHT0cwcnlRT01ZU0dQQnNHZ2ZCT0t1ckRXeGNPYy1Rd1FPYS03UXNxUTVVbGJSZXh3LUJicks4U2xtc1ZkMWJEYk5DajZDU3hLVnVBQlRTUTlIWnM?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Flex sets Jan. 4 spin-off for Axiom, its AI data center power unit",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS3ZkZHEwNmtQOXF2Vk9uX3ZCZXc3Rm9pZXBUU0lFVWM2VjFQRHdqOFdxdXVYWDZHT2RGX0xkYXIxU1AtdjhHUEdGbzdRT2Z0TXg5emItQ1ZoU1dfREtyNG54WjVfcU82UUJnWWVIV1VTaUx6N09mbmpWSmhwaGIwRGpWc1B6cVRoSldXUkFn?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "AEMC consults on mandatory firming obligation for Australian data centres",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQThXSjdIampQdUNLQnF1X1ptSm0yNkJmcWZORTQtLTA0TGZLRFpjMlk2U0Z6UEVyNU14WEszaThvc1RaRVBBMEgxUHBLXzUzbnVfRWYwWElQMUNPNjNONDRxejhmaGxub2lNN19kM2paY1RUT3czalNDd1Utamh5cEk5Z3BmRTB2cVhubEdieUdFTnBTMm1HOFFtcUVtVDcyTE1QSXB5bGphUXMzdVl4Ulloc3FLbkVIaFlLMUs4OG8tOTlIdUtEWEJNcjYzWjFyMjB6ejVDWWZKNm1ZUXlLeXZObWNrRW8ycnNWNmJsX29IajJfdjItOVJmNnh1cGND0gGAAkFVX3lxTE9BOFdKN0hqalB1Q0tCcXVfWm1KbTI2QmZxZk5FNC0tMDRMZktEWmMyWTZTRnpQRXI1TXhYSzNpOG9zVFpFUEEwSDFQcEtfNTNudV9FZjBYSVAxQ082M040NHF6OGZobG5vaU03X2QzalpjVFRPdzNqU0N3VS1qaHlwSTlncGZFMHZxWG5sR2J5R0VOcFMybUc4UW1xRW1UNzJMTVBJcHlsamFRczN1WXhSWWhzcUtuRUhoWUsxSzg4by05OUh1S0RYQk1yNjNaMXIyMHp6NUNZZko2bVlReUt5dk5tY2tFbzJyc1Y2Ymxfb0hqMl92Mi05UmY2eHVwY0M?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Vision Systems Design Welcomes Theresa Houck as Senior Editor",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3Z3UTc4SFd2ZUxIZEFBNHowM1p4VGtXdklqellNdDVsOUVwNGhBS1I5Ylk5LXk1cFBiTzBwRlJRT3BtcW1NME85NXp1RDhDX3Ryb2JjaHpMVGdMNWh3UjkwUEc4NXFuaEZNUVQ4ZlN0MWEtcFZmcU9fdmttNFB6TDNBUkVRZkoyN1JCbWRLM2F1T25mRzNlOGRIZnRJeTJSZHB6NHJWdEF4NjZmdTlnU1dVZ3M?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "DCF Signal: Capital Meets Reality | December 7–11, 2026",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWNac0hTZTlNZkpsRFhYcWFhVnpJcl9HbDQ4Z0pEZDhPN0JSZlVVdE1RQmdqMkZjQmlfa0FpUm5mOWxGbUlSUlkyQ2ZfdzJjY1h2NlBoMWN1S2xIbEJVUVV6YlVOMVZDUFF1YlFsNHNwRWNkWVJrTUF4cnFHaE1fMGVhY0V2UHk5YlNPTWdqTUJiRmJsS2ppWll3RkJBcWdBYnBjc1RFUGM4ZlNjLXVyZzdTclk?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Trump’s trade war is hurting Canada, but Carney’s privatization agenda is turning the screws",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjJWUWt6M0VNT20xbjR6THU5SlFIX2FvUUV1VEVucll4MUk5SVR3Nkk4N0RSS010dk4xM25nazM5dWt6SnhsbmsyeUJaNkR1TTk1cGl5cGx6eUpoSlFGbk9CUktvSjdlZlM1T3FwUFhCM2cwUW10eXAxMTlzS2t4VEJlR0ttdVR6cFhRWGlxY0hvTHlsaVJ2Vk1yZkk?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "CTMA celebrates leadership, apprentices at its annual meeting",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRklXTUFsVmtCSV80VTRYVmVHYmlQOUstUmxlSGdfVjh3VnlFb0lnMy1SMnA4MlBIZVczQ0hxaWNmOW1ZZVk4REVua1hLaXBFSi1UTVFPaE56VWNiaFZEUC1WS0lWZENCc3BCbmQwVUlia0h3eDVNcGkxY1hkbEtwRXljTW52RWt3OHRObFlGQ294VkhGbE1EdHk1M2U4Z3VvRnRab190UHN3bGlOMno3RUprcW9WQlRHUVZvNFRMUzltaGxjcVQxV0RCYm1nU2VySmc?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Rising to the Challenge: Canada’s Defence Industrial Opportunity",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeExFNjFUUlNUZFFqV3R4bGZRWVIxX3dNZl8tS3lWTkRPWC1RbFBWSUtUT2IzMDlla2NpOHhPWGV4ZEtpV0NaNmE3aWp4d2hUTWVJYTF2Xzd3czBENGFxUGVpMXBrOHNyNFd1dzI0R2RjbHRrRlJ2dG1lTFZXbUFwWV8xNVZFQklJbU1JVThiREt4SGk5T2RBVGxDc0FFNE1hU0ltVzhkYXVMTUc2LVdZQ1laWDA1Yy1aYlFZRTU4SDBzNzZoaVE2YnpzYl9USUw2LXRwRnlKSXE1ZXhxcEZXeXVkZzg4cHFVdGw1NHRmS1BZbG5z?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Stellantis Rises on Deal to Retain Canadian Facility",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCOV90cGJ1QWhSS2otQVRlSDZLa1Qtc1hpREs5SzJPYkc0ZERRVC1CM05LT1hfNU8xNFFoQjdWdW9ERnNZZWZ6ZVphTjVWZ2duTUI2OW5GUmtyaGRKbTFFekRB?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Roofing Alliance Opens Applications for 2027-28 Scholarship Program",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2JOdjQwOHVpWndmSXhsQkNpa0EyazFXWm9nclBhbHpRUUsyeVZ1WG1HbUpjbFdoRDJ2V2x0NmVuR1ZTdzdvLWFMNGR5dUlFdGt3LVJIVS1VcFFEQXZOcFJ3T1dBSnZzem9pM1M4cG4tbTlwVWx4UWZUU3pXTmVKYjRYUWhKcW1ncWh2MjhJNExuc29DZnJzcHU4TlNick93cWhnMUJ0cXBFNnM?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Hackman Capital Sells Culver City Industrial Property for $30M",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzhFeFp2dlF3TkJQQmZvX1BEQlVXenlRUmY2N2RWNGxBS213aGtFMVd6ZUZ6bFMyZDVyaHlOUmRqY1ZHakVKZmU3ZTZPSFZHMm5Gdm5SMDBvODBuVVJFM2NzRE5MZnVsZENiRkJpZklldV9kYXZaeUg2Yjg4dlFJaXdMaTd6RjVtY0RSUERGZW0yamNKTC1zVnR2M1Y0V3RpQmstU3FLX0hmOUQwclc3WGZRaWZ6ellYTVE?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Selling Eaton Shares at a Lower Price Than Current Market Value May Have Been a Costly Mistake for Insiders",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDQxMnJ5WHlFdzRuRU9vM0NnVHFFT2huZlUzRWZIaUFZc3RMODFScUFnY3dpTlVBVFpQUk5UVWNqMGJNTVVaZ2dveXctWUI5V0toWTZ5UXJGLXJFeTNOUzNESmctWjhFaWZOU3lGZVc2TE42NkRLaWFjdW5ETnRTYTZpa1VIVldkTjh2aF9qdVMtNU9OZVBuaWxLYXhmbno0NWpr?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Executive Sponsorship Key to Multi-Plant Auto Digital Rollouts",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUVyUU91SXZzMDR2a0pKaGhIdVdhRWJKSWpQRWprZUtPbWIxV3dmUE1qVkotTk1HeXNwZGhOV2lHYkRBalNBTXJ1MlZGOElvRG9GRVFjUnJIUzdaN2E3c1VUdU9HVE5hWFdORkFlVWgxMmZ4eHd4R0xJTlFCU3pJeGRRYUtpYkpSelZjQW8waDNNMkxwY3JMMXNzSGc2SHR1STlOSzZ3?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "US Trade Representative defends Trump's targeted tariff policy",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVjRfaHBJSDFPZ3doQVpReDdtalo2cHlheE9HSUlZdTUwSEkwaWVVSG9UR2NETUNZXzJCN3pOazlpZlN0UnhSVUhNQ1lnN3JRcUlGM1Y3NWk1dVhwYWJ2eTh5a2EzWGI2SmcwVTRsU1BpRWs3UmNQS3JReThTd1RSdEZmRk9LbTU4SkQ5ckNhVGVmSlRrOENlaUx1YUZYRWpKa2FBQV84YkFQTUFqQ0ozSjhGbWNaeThHM2VMaWJmMA?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Third Paekdu power plant to be completed by May – DPRK media",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVjUxTFE2UXpfTnZHUmZFTjhHWEpIZkVVT1lobE1UWm9Rc09pcC00OEpXN0JqblJBS0JBZWtycW1aQ1ZuX3hEUDBoekh5UjRWczNTUXByXzBKTGozVV9QSjFvOG13bVBXODJDUlhIUFE4NVhTZkJrQUh3ODJ1b2I1bklIaDlkVkNfN296dTRucUV5MVE?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "aetherEV brings subscription-free EV charging model to Ontario",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEg1X0FBZUlDT1ZTTW1ROXBRWlpubXhXb05VOV9YY0RKUDYyUk5adFI4UVBiaGRnVGNDT2hjWmlNdTZPRVBuSl9tQUhnWXduUXFLbGtGRkE2alpZRFNGeXp2WTRHcFlqTjBZSFQ3YV9RTVBGMVB1UW1pa09Gd09zNnB1MFM5bFN5LTJkU2J3?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "Nissan to Invest $1.4 Billion into American Manufacturing of Trucks, SUVs, and Powertrains",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUFobTNsM0wzNXd2MDJPQ2M5emVxVjhIMDJmdC1QUzBFSGQtVkdza2ZqMWlVS2NfaVVuRTlFS3dzb2FESE1sN3U2dko3UXdOcHJNS2NMSktzWGZRQ2lXMGNqTm1ISGVEYTNWZzRkUGhYV2hEWDRQYk91MFp0NHJjRkw0OWR1cVZxSFNPTXdhcDFpN3RTdUl1WU0yWjhXNnE4bWs2NnZ2RUhyNmk0enFiNGZjOUQxR3ZiaU1nSXBUV29WQdIBxwFBVV95cUxPQjBrZmJ6Z3FfV2lDX3ZINnVlYUN4ZzE1SFVCRGtzaGN0RlpIRjMxUm9Yc25KblhCMF9Va3RaVUtNZElEUjJjMUs1cWtqR2Jfd2l0YlJDVkM3Y19lbDZfeWU5M1RscEdobXV0SjFOU0ZGcGZzQjgxYzVlYURxcE1URW84c0o5ckNWcURxYVhiR2hZRkFsdy1oMllrS0RueWpXbzJLc1VXYWoxZXd2UlRxR1RUSFJGTkM5RFZja2lVTmdSMTE1b2pB?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "TARS Robotics Completes Shareholding Reform",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3lTY2pVLV8zdnBGbGJHd0lZMkNCWXFpUE1Hei1pM0pieGJtNFBHWFg5RGY0TE52MGg2WXNQTlJ4Uzg5Q19CYlJ2SkdXYUVfX0IwUzRNZnRRMmp4NzNOaHVBMVVDQWN1TXkyRjZmckVQQ3RWVGtNYXdxaDZOTWxkRjJSUWhETU9QRHdQUlNpbElKaV9uRDl4UHhQQnByblVCN2tBYnZmdU5sNTNTcjAxcUc1bS1yR1U?oc=5",
-      "at": "2026-12-12T16:13:07.970Z"
-    },
-    {
-      "title": "ICYMI: Invisible Infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTJkVk1TOHBieFVCYnlaTTZ4UHAtYjBMY0JEYTRtVVFzQ0haTEEwMkZvVHRCX0EzbjBQRW5aTjJWWGdfN24zZVE2ZkVkMzlSOHRQMWplYkQwN0RnSG1mY1BfeC1mQ2l2ZVJ3VEdMcmZ4TFBHVjdHV196SV9Vemo1Ri1ab2M0bTNyLUJJ?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Award of Merit, Airport/Port: YYC West Runway Rehabilitation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHcxTGxMNnZEMFJCLVk4Ym9MaUVQX3lpdmlONDhrb28xR241RzM3dWh5ZWdSX1llTXM2TnVKMGtMdkZua3gwNldudnUyZTNrYWZtb2RsRW5fY1pDRXpYa01YXzY5QWl0a0RtM3F5YWtGRXVuLUlJTGRUN09IWlAxWm12a3hHLXFpZWFwSW1ocjFTcnREdU5PaQ?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Johnson Controls Approves $9B Share Repurchase Plan",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2o2d3llalhIOU5PX3ZRdVhHd3ROOGRhbC1uRzZxd2tXNW4zY3prdVBENXVUZl9UMWxxSl9FMWF6VEtMZHhuSC1QYnJTOFZzU3ZnZDRFLXY4Uzg3Mk5CX2FpLXVDNC1VaE9UWkF0THhpTWNIRmpWYmstVlg5cDM3ejZpMXg4bjRuODJGR0hXemhkVTJMbVdsLVRHNy1BbEVJQkowZEFQM1pxQQ?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Canada’s First Tesla Megacharger Breaks Ground, Targets February 2027 Opening",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGcxQ2NIRnp5Y0pGNUxrbzZMLUw5Slg2am1mMGJLR0RCQ2xIQUtXOWdub3dKZDZ5XzgxV2NWWDBUbXlya1ozVmFfdFB2S2F2dlVzVEtLVWtRelJXLXp0cldfem5ONzVwMWhxRU93VmNIenRVcENwcm55aXB6SmVvUHNRMkxSZw?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "ABB (SWX:ABBN) Stock May Be 9% Undervalued Despite Grid Automation Forecasts",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDlMY2l2ZFh5ODVxRmVKWVdLaDJSZzJPMWJzN2dteUJCZnd6aGtJbkJEeVNHNFNTWWcxZGRUOVJvS0c3Z1l4N0tlbV9zX0szcDV3OTVOMndGdGdaYnZpb25qNTBSYldPWkN5NWNXMVp5RzBCRzh2Zmcybi0yNUttQnZKcnBJaDFadmlqcWV0TDM?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Applied Optoelectronics Races to Expand Output as Data Center Demand Outstrips Supply",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRDVkVjVmSzcyT1dIc3BFNC1uN0oyc2ZoX3Nlbi1BcndYeDc4MGVrQXo4RXJMY1V3bk1kczlFMXZtYVF4Y2VITXVMSUtZNUhURWZoNVRsV0V4cmJ0dEhFNzU3SmhfMFZENXgtLXhCVjR6LWMyU2xMYlNYUnNlVzNJb0RkektzOF9NU2xLTkNfUFpzZDZrUVczRFdfMTlEc01HRTVZQW44YzNGTlllOGpFYXlTaURyUnFzalM3Zk5BbUg3bzJnRXZtSjhxNzhld3RUS0ppZi1DdE1IU3d0OGRR?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Festo rolls out free online tool to streamline OEM machine design",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbEhYWmFKV0lDUmZ5aVJxM2dYaEREeklaQ3RXRG1HeTRWRTZBVzVKMElCbnJSd2hQQlgxdmVVd24teDg0RHZwNnRyOHY5WVpNQnhudm1wbnpDZk9YVkpnOEt4UWt1Z1RVM051eTNmZHM1T2pXTWNsTzIyN1YwMnRFSk9Fa25QdFJTRDBQUW8tQXZXdw?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Built around the application: how Combi develops custom end-of-line systems across industries",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDFYSDhhUnozV0hiakgtNDkwYXVVWTB2NkdjZ252VVlLNDdsSmVMcWxvMHJHUDdJa0hFTXpoMkhMLU42Uy1rcWlQajVGWGhJYzhsc2N0cG55dFdvM1JrUWJqdVEwZF9ENGI3V01XSW53WFh6b2NnVXIwSG9RcXhOaXVQX1prVEtKX1lpaFEzaTJ6MllFWVhuQy1oaHNTUnhsZG0wSHYzWHc3M01RRnlKNFA4bFFBSHBFYkdLNjFxaER4aEQ1RWc?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "FBI-Datenraub: Warum gestohlene Informationen die Sicherheit des Staates gefährden",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Pb0RiVUgtMV9BcFNkNWJtNFluT01mSloxZkE4ZXJlX01WUnkzRUdoQTI2Wk9oZTRkYmFzNlB0bEF0bTgzU0h5X2NGOHZlb1pORmfSAVpBVV95cUxOd0p5azZfZllVQmNSd1RtcmNyMDFZeHlIbEk1bVc2TzVHaC1tSkp4eUlnTDhiSDhNQ184Ti1rSkNtQnhtS3JPY2tOTW1qd0VUSld0SkxnRkRuQmc?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
-    {
-      "title": "Packaging line flexibility: AI, changeovers and robotics",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWp5dUFfOUNrMmN6WUVxMnp1djA2RG02MnlUMnF2VENUcXVIMHBuTDA4VVhoRnI5Qk13Vzh5SUROMVAxdGx5aENlcTVOTjJ1bWtxRm1DRDQyQTN5a1F3N1RIX1JmamdJNnZuYzZJR3k4X29aQzYtVTdCYUlBNXI3aFVvT2ViSU9PdkVYRlVKczRYREZNM0E?oc=5",
-      "at": "2026-12-12T17:19:18.871Z"
-    },
     {
       "title": "Beyond the conveyor: How automation connects packaging lines to the warehouse",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWdoUHdNNzNVS2tPQnA0T1FzckI2VlBNWFNiQmd4VTREOXZOZXJsa3p3cUwxWDZuaVFwdVhuVW1XZjZ3d3Y5eEhFV0cza01tRXBsV1J0cXdtWVlJUUJzU1huWkpGdTNUdTNCbkE1TnM4NkNoVVluWjBfdzQtaHNfdWotNjRwUlY0anBUS3djd1F5LVdleUx4T3FTR0xqV1BpVElNbHBmWEd0SW5wNmg2TA?oc=5",
@@ -6857,6 +6681,221 @@
       "title": "SKS Technologies (ASX:SKS): ASX Listed Electrical Contractor Lands a Data Centre Win",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzlRemd4M19UUUdSVTVLdV9VdlFfX0xCMTczeDRXNTFqdmRZY2hZZTM3cmVseDVoRjdZc2t0b3B2dTZ4MjZYS0lOeDBPQmlLVlJiMFVaM3huN3F6VFBfRWxGSFNWVTFmZkpvdkJPWjExdTNTa0RzOG1xVGJGdVM0SXhYck04elU3em5hdi1KSzA0Y2h0TmpfR3d1dlZhRW5ndFZ6aWtKdEVXMWFqMno2ZGEtOHMtZElrbmk4MHFpWQ?oc=5",
       "at": "2026-12-18T09:51:49.607Z"
+    },
+    {
+      "title": "Mechatronics Hydrogen Burner Market to Grow at 44.2% CAGR by 2032",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWpZS01ZZktZeENPcGZmXzhieS1jWDFhU1RvZ1FuSFdDa091WGE2bFc0c0FXNkI4ZFd2N1JIUXo1OVgyNVJMTlhoQnpBcnhKU0VxMi1UME4yTWZaQVZjcE9LcDVlWWJOT1cydm5HVThKVHVHNFdvdG1GN2JPc0NiaUhHY244YlJCZkh1QjVLLUF3ZUtvY08yRDJVRDFXU1ZINUE?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Needle Guide Sleeves Market Growth to 2035 Supported by Wearable Injector System Expansion - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZG9PdWxVTzl0bGZFWVBiYkZFX1Q2UnZBZEtYVTN4akJRZ2cxN3ZuN3gxbURPNEM0XzIyN1ZER0VhLXE4VDdVYlZwTTNpaGFrMlBpT3VoUHhqSU9xREIwZTFWWkVWcWNqeTBYYXFsVnJHZ2ppQUVTRm9wT0hLTnBtZkZHTXp5MEpLX3NIbHFqZkt6LU5LQ0p1VnNoalA5bndwbFZtQTZQRzhOM2FWdmh0NHVMWTFyaDUxTlRtWXBGSEpxUQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Darkfield Microscopes Market Demand Rises Toward 2035 as Semiconductor Inspection and Diagnostics Expand",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb2VjQy1kMTMybmJvR3pXNnFTdlhiajdLM0VIWXdldmFHSUtFSEczQTMyM0hNOVBSNmlpZW9ma0x3ZkxrSHR5eVozdEpXX2lzYWxVRTdBV0RtbmxlajIwUWFkM0NDUDZZTkY1enRRWUVQOGhhY2VBNzA1Z1RFMm93N3JaVWMwY3hqUTNQd3dBeXZoeFg4bEUwWGRRVUJOdDg1SmNZUFE3dFh5akxhd0dwVHNJZkE3MXdBRjNremZTQUxXVTBWeDNLcWVWb2dScU0?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Canada to commit $250 billion in India investments under trade deal, minister says",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTl3eFh1QnhoaFk0TXJaS2NrU2Y3X3lLRnpTbzZ2R3ZGd29ZcV80d1daQUhwQ2ozSFp0UXRGVkdHRWxBUkI5V204ZTYzM18yZGpaQkgwTUNlZW01U3R3WWZxQ1h6V1Jyd3Z3WDJoNFc4b3ZjQ2hvbW1JWHlncU43dGpWRzNZQWFZcXozOFVGdFZwM1g4MnJtNWZjRlJScGNZQ1BhVm1XTmZNYVZRQjNpaDdLZnBQbFQwWXVfWndNWkNyOGlpamFn?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Automated Dispersive Liquid-Liquid Extraction Systems Market Advances Toward 2035 as Food Testing and Semiconductor Quality Needs Rise - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOck42S3FWREU4VFk3OGx5SUlOTkJDRjB3NndvUWd4dURJT0VtNEEyLWlWemZBbl85UkQ0OWxqQlluWWphYVVjQkV6UmNGd2g5V2dtcnM1QVIzVGRsTDBQYU94YTUxcV9mb19YMzY0bmJmeUhKYV9reFVXcDFVbmxPS2w2MGViRjl2UFJucWZENTk5Nk4wdUhiN2VMdktjTV9ia2xXY1V4RHdkdTJhZVNqYmxpQ3lJWVBpaXZtbHh2OFBRWGtEeTdXU3htRWF3VmM3RDRJa3lkVVVuZEp6YlE?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Precision Milliamp Current Sources Market Advances Toward 2035 as Semiconductor Testing Demand Expands",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR1FyN0N4Q19PWHBMSzNpSnFTanI0YktZMUM4SXJ4V21RYnBTa1FlZ2ZKeU40VU5hc3FoenpxU2ZvUjRKYVFLOHphRHU0S21sYnRpVXJJYURNSm5mRGdUa3cyOS0tTTZVd1hBOGplTnRMNFFBNVFmZDFieVUxbS1XcllhVEpDT0JCeWRxZzNwaWtXY3pCaHl0cHlSY2Ixd1p2eTRLLXhyVEswQnEwV0Zrdko5bEdVZmVTa3E1bFVNODhQUjI2RkdweWtBZXI?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Power Factor Correction Modules Market Growth to 2035 Supported by Semiconductor Fabs and AI Data Centers - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNejFzYUg4RlFIaWYxN3BRcXg1S3h2NXdmUWtjVzBOU2pyV2VXNjZqZjhiaGdvTl91bWp3czlRbmFiS1EtRzQ5Qm5qY0c2LVpBMmRSQjdtMzk4b01SQVQ5amY2enBGdXVXd1otdGZQbjhDTE9EbDg3bUJhZ1VJUlZpOG0tYkszdWFrc1VCendZQTk4N1hNTUNYT2ZTUU52bHVaM0dpbXg2OGJwWTR5ZnBfMXJnQnpGZ1VSWTRlZUxwektCMTk4RWdLQlRWMzVXdm5HMzNHd1ZrREw5VDZ4NG1F?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Power Quality Monitoring Market worth $13.13 billion by 2031 | MarketsandMarkets™",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmZOUmk5Tm1vVzAyTzBuTDlXbVA5aF95NkQ0WlVfUGFBVi1CcWIyaUt0UHA3MlhEcnRIcmNLS0lrcGRWUUx5VlpHLW5OZzNaWk9CODJKNHpWa05MdGx6d0h5bEFOaXVIbUZxUF9kZlBnM2ZCSDhyTXQ2MFRUZm1OQ0hhN1A5NFB2cWs5aGRIbUVuWGJQZ3VnOHpITHRXWnZmSHlyc09hTWNoeXNrOFQxMG5BdVpjSXBjN3dmLWpLQmZZMG9uSWpEaW9BN2dsZ1U?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Improving safety with bellows leak detection in PRVs",
+      "url": "https://www.plantengineering.com/improving-safety-with-bellows-leak-detection-in-prvs/",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Giving Back in the Line Trade, Part 2: Featuring Paul Koehler of Climbin4kids",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVWpjeEJNdTZwVUIyRkdUQ01JZ3BnU2xWWFlXUFdOWEhHeHU0Vkp4RS1nVXdzX2tIUnFmWGRRZzZIN3lybTRVLTlFbnlNSWtwNkxydFM2OVctcTNsUEZ4TGo2dGdobWpWS2NDbzdsdnR3elNLLTg0VFJ1eWRGdWM0eGlHN01WQnZIX1hqVkNDWGhYeWw2U2J1UUJkU09NdVFhczJJSzMwU1NURXFpcGRHX1c2eDNUXzNwamRHUGZuN2xMLTBocjd6SkRLZDJyU21KdGpHNGhUcE9lZ28t?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "McGough Examines Data Center Delivery Under Compressed Schedules",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlhwNE9fYTc2cEZMVmdaN1FPeFdaTktIbDZWS3NsTzlNUWx4OGVtZU01U2VmNVV4Rk9EbEVLN3FUNDA0MFU1UzBScnZvS3NRVzAxYmpwSVU0d2Nhb3JiemEycUdMenR3YlpPM3dRb1E2c2VJYTdqVURoLU10V1l0YlVDd3dfYVZtV0EwbFc0SGpibElyR00zRnZoV3FfZGNVZHkxWEZucVYtRXlmLVByUHhPN2NNTlRmRDJLWHlBR3ZOd0d4RzYycA?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Tesla Secures Permits for Nearly 88,000-Square-Foot Robotaxi Hub in Orlando",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qamNhTjZ1YWx5WFBjT3ZjQVJ0VHZWNTV6aE12bjE4akQ5RGZrUkNfT0E4MS1qSkFaTFRoaUdrYW8wc1EzOVotWXd4M0xvTHViS3d1emFDekFSbUFDejBZa1F1cTl4V2poRHVRUFhsT3hjdTBSZVpz?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "AI Cyber Threat Will Spur Consolidation as Manufacturers Try to Keep Up",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWNILURhblpBNXM2LTBEdmh5U2RULXR1emFzZUhxZHRneHc2THBuc1c3YkpnSkxOQU53eHQ5TE9YbElUaHdrUmhsdGY1M2xJWWVmZEY4X21VbktYLVY2SFlEdkU5NVJlWVFQUjBrcE5hdXhka0duRzBIeFdaNVZzUGRIbzlwZGlnTjNLdGoteHdQS2haYWwwMVhacGJTZWdmaXNUUnJUYmRXR1l3aUZhRk9yVnpOaDE2akhXd3NtQzJqWjYwMHNUWjc2OA?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Voyageur Services and Aecon form Indigenous-led partnership for integrated solutions for civil, energy, defence projects",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWWZ0NVZKZlBVRk9OdHJCMGNJMENoUkZzU2x5T3lMUmtYMGFUd3NXdlc4UlVUY1ZTc0VSMFcwdE5fYVlNMlg5c3cxM0hjdUg4c2FfTTMyd24xR2JpN2QteDVDcFAtU3QyVkgzVE5nanVZcVF2bWROd1o0WDFVeHZKcE1XaHNteGRJaW1JVldZYlpCTEdCbFhxRUFwOHFsc201SUxQRk5ldFd2MHVyTjB3TExJSlJoalc5d3VSamxRZWMyWFBEV2xpdGxNdGdud2NNOVY2U1djMnN6UHJZem43bFd2Sm43WVBtN042VGcwZmRtd1pJRnpiMEVrd3BOWXVoNVItVzF4aE9VWHI3?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Ohio Orders New Data Center Energy Tariffs",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFBOUW5yUFh0YXBlX0J6SmZERkRzVmxaZEV2ZmEyellyMGhnX0VtWkF3alN0NlJ5SVNPSzNSS01LLWd6QjY5eW8xZy1qWHJ6YUZUZ1pnNnNVUG0zbmJFS2Y0VTVLSTJxNE9uWkg5WWZKNG1iSUYyTVRFci01S2hncHcxNG5iZFFoQkRjRHVqdml2QQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Click Mechanism Assemblies Market Grows as Self-Injection Device Production Rises Through 2035",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUNaSHFTV3RJYjJKZUNkdXV4X2hYd2g2SXpycXNld09HV0pGc0JiX1FrZHN3WjFVS0IzM3NaY182cmhQakJUY1lIUzQxWmZtZlpCdTR0NkgxQkV0T2NOdXZuc0VQTzhQQURRSlM0ek9tdC1PalFJYThOTnZiQlcwanQwOUQtYnM3aEZYamhVV3lEN1pvb0k5MjBCZHFrbTVmRlM3enBXVEoxOFdtd3ZQcUNudFJiemZUWk9sa29nZVNQUQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "What Could Go Wrong At Eaton From Here?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWG1YQU51LXRSS2Z3b2o5bTVDLXJjNzNKVk9JQVdVaHFaNm1TY2ZiOThVYWZpU3A4Z3RyQjM3eTFLRzREV0tjeUtvRk9PTTJaZ0ZqbFlmZnF0MEJ2dG1uWkxYMXVPMzhMSmxIM3RNaDktNF8ya0h0RHRSSGNFNm96Vy1Sa09Cb1JSdUl1R2JFNWxlVjFqWldGdkN2Z0RUb0k?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "The Most Memorable Safety-Related Articles of 2026",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdk93LUlwWjJWZEZmTnFJVm1HR0RBa3JLVEIwaXZMOGxZRDE5SHFhR2d5N0dEc1E1MUdsa0RVVmFhTmVRTVRCZUVTNTJkdk1sNmIzVzB2VjNEbTZvQVBiWjl6OVdaMDZRNEdtWXhmNFZzdHpacGZwcGZQXzBlU1h6LWt0TktmdGR0b1JIaGt2d2pwSWpnT2J6cVRCd3h3UQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Pakistan reports 45% decline in power distribution losses after reforms",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFRiM05hRV81T3JFcjY5VzRlU04xajdJTjhVWFhDazlpNGJuMjYtV3BncExaRnJEQi1INHFDcW5aczRPRDdyYkl2d3M2STVfenlkenNNSllLNjlYWlB1NEpqVXdrSlhQMlpRbEIwMzlhNWNYZGdneENSbl9YMzJaUmVYc1E4d0tjTWJMd3VHaW93bVU2ZnhrcGdpRXlSVkJjMFN1MU1qRUpxTTlm0gFTQVVfeXFMUGZUNlBwYy1TazR6dUdzVXY4VVNpb2MzWHktMXowSkZqdTBYZ0pSdDE3QlNQU082WGthR2pqX25Gd1V3UW4wX3FocjZzSm5LdUdnZTQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Renewing U.S. competitiveness in textile manufacturing: The Textile Innovation Engine of North Carolina",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGNvT0NyLXdqWFFyU3ZaQ3FKTXZwWE5peGJvVlhXU1ZEWE5FZm9NcjhaSXFnS2lWTG91cmJ5cFp1MTVnVVU4TkdzOUIwVV9rQmp4d3phUTBEREhXRUVoaVVndVZBN0RfWV9DeHJyX1dJamFIWExMY0V0NjB1Q05ESFd3?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "15 years of CISO Radars: what they reveal about cybersecurity",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbFNvSk41aDRoUXZvNlZ0dWUwaWFUODNRNW9SSi1IVnRMc1dsY3MzZTFIQTh6c0JrSmNZaGhKTDNIQWpUT3RJZm9Qb1NfcjMyaHVQbGVUQTVHN1h0emd5OW1xSXBYTGxNTFlwNTZJQXd0ejVvc2dUSHk4S1JUYXB3MA?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Beyond Tariffs: Strategic trade diplomacy of Bharat to a new geography of global trade with the US, EU & Canada",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUjlPMzkzaWhmdTNNbG9mUmVId1YwazAxRXlJTjRUTHJDQ3l6RHFpQXliaXpJXzI2Y2k0VC1NZWlkOEVORmFCZnV1SkNlV0ZMWWpCVDhBS255dGNBT3NScTNCTnNlVXoxWEJZTDhhR0VrSWxtVWxXRDZyZldzbWxRQ0NqdXg3c2xLaXVqVm1odzhESkF6cm5abXpyQ2R3QTRzVDgyNkJ3VFMxV21OS3BxZWtUeDN3SE1SRHVlcTJCU3BDYU5HUjRvTGZYem9VOFJVQzE0ejA1SHZMTGJUQUFnMTEtbWVCVGFPQ2k40gHwAUFVX3lxTE1sUlBFSVVodUI1UWJtOXA2N0FiNkpxVkRRX3ZueGp1R2sxczVSaG90MVhDYmp5Skt0T2ZzSGZ2WTN0MDBlQ29KMktHLU9uWHZYa3g0ekI4NUFzanU2LUpCN3RJOXJLZEJCLXJEbktIVTVHODMzR3NZeEl3Tm8yMDEwOHhRSUVFNzRaTVRQbmN2QkZreWJzRzhBem5YdEtUVFJxeWZZVDlEbEhKM2t6OWdNZXdJT2NzdUNOVVlCYVR4RklHclNJLTdmVkZaZ01vbUhZT0JjRG9xNGt1MEw5THk4UGJmTmJFcTZuRzJnYjVNYw?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Precision Gearbox Housings Market Grows as Aircraft Deliveries and Automation Lift Demand Through 2035",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQktycWJFYU5oMlRWU29NRnFZUXRKS29kQkJ0SnRUOVFLc1g3WUlFLXhHU1o3VFhDaTNxZHB2blZ1QTRRRW9VOXZuWTBMOTFNSURZSFI4eHlvT29vdEJ3X2F2S211WDlOc0xzdV9IcjRHZl9IMkc2aWtkR29hUDRHQVdJTGd6b3lTenNNeURtZ0pjblVBb2xCbXR1VGFtYXJMdk1idTNjczJldXlsc0ZqdS1icVIxZE5EZXU5cGJaazExWmdnVW1ORldpTGo?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Physical AI, US nearshoring and real pre-seed traction: Alpaca VC's Raymond Updyke on backing industrial tech",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOEJTaWhyUFRoRTJGTktHQUxtQ0RBYV9Ea3RNOFZXZ3N2dmFoR1ZQQzVFQ1FPUFpHNVBDaVhLMkpaemlJYjdoakVOelVKUjZiTG4tZ2xkbURqdDhvWTN0STV5Ym1TenJEalZYRFhmNUVTaDhyMGU5LUJTV1dWdTUxUXoyOVFTRUlUZ2podEozYkxjdGFJX3NwMUhwOHNpVHVKcXdGRnJpOXdUal9sbW0xVDA0YzRZZ0d5bHFJNkJjS3VoRXFxaE02dXkzbjdOWkU4anJvbWxabkg?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "China Is Struggling to Track Its Growing Robot Workforce, So It's Giving Every Machine an ID",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVQ2MkRoUHdZaVRYc1BZYy1JVGFKYnNhZF9rMHRUTEZUYUVpajlCOXdNUlJ6NTdNeEVRbGJia0lxaDRPeWV2UGhVMFg4aXVpZWZMeGVydHhhbDM5dnM2SHZRZ0tSTkV1NkhnNlRXc0M2d2hPYVFRNU9PRW5jbi1RazB3b0VyNGgtZk1OZw?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Volvo agrees to sell its Chengdu plant to Geely Auto for 1.428 billion CNY and a 75% stake in its Ghent plant for a preliminary 343 million euros",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdTF5NURNbEl1eklKdm9vVHlTOFRkUGdqN09sbVprTkI4YnhPN3JxWnhHazh5bTctMmFEMm9oN1ZwbVlBS0NNNXhHUEh2THFrbTRZWW10OUxCX1R6d1p4V0hkOFNRUXhlNU9WcENTVWdVTEFpQ1h6TEJHaVBWVGdLZ3VmRjZRTm1CVVhMYmM1ZlloZWhYYVg2eVRyNFZra1d4U2hWanRZVFEzaHFGdFZ0M3Q1MnF6eTllYUI2LUpkYTJoTzIzSDFuTzNmMGtKVjl1am5lcnlQV2hTUV9odkxYRy0yYnZlcHBLNGdtZkpBN0daYzlXU2FWeTVDbWxYbWNDbEVCRk80SUw2QQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Hammond Manufacturing Stock Retreats as Trade Uncertainty and Expansion Costs Temper Market Optimism",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEtFVjNjLUNMaFc0S2ZlVVJHcm9FdlcyYUJoYjhMXzNNbFYtN3M1Q2lrend1UFhNS01rbE1oWDNBZkRsYzg4VkJUSnQzQlB5NnlpV0VncVRscGdydlZLUkdwQ0MzUXM2SEZUaEFqUjZCMmFyVl82M1k5TFFGYUhVR0c3eGtxOEFSZ3JMZHNuZU9RNTlhMGlzakdFQ3gzTThnaTZDU0NUYUQybFh6OF9ReW1kclo5SjNsek54LTZsTmZqTzlmamVheU81WC1uUFJWOEE?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Automated Microplate Sealing and Piercing Systems Market Demand Accelerates on Lab Automation Through 2035",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMjNwUl9lU3FTa2N5b1VYLVJSSjZnbFA5ZW1MOHdzbWMwdjM1ajlFWEh6bE5WYVNzZUNONkljeVV1ODZ1aXh6LWc5SmxJZnQ1UDhZZXF0TjdxbW9QTXk4ZU9Qc2pQZ0gwZmlqTGtEQWZXYTdseUlYWmRaZU1laXNNX1hPUGpnbGZ1eng3Qkp6SUZVVVdFVmdfUGNkNDFCamhxQVZCY1RWS3hpN1loSnpMUVdBWTlVbWtwU1YxcDlBbkM3eXE2WEVZYlJGYUpjcUZfZ2c?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Amazon Supply Chain Services is open for business",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTREVG5KY1NkdExtd3dLMEJRT2ZJTjJwRkppak9vOC1YUWQ0REdnU0J3dU44aDlMR1B4eUJQQWNwMjdLQk53WHZzYXF5WEIyRkRVSF9yRUNFaXlVN1ZVYnVqcHIteVlnakpCWDlhaFljczN2MzM3SGZSa3VDUS1vNEZaVnptZXZWY184VWRQYzg?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Automated Cell Counter and Analyzer Systems Market Expands as Labs Replace Installed Analyzers Through 2035",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGZjMm42ZGVzMjhSTTVTTXhOWFFBa3V5UzBpZGQ1aEZ4R0d0NkdrTElKRFhJYUJXUm5vZFFsN1c3aUFZS0lHbkR4QmpuSXB6c1h2eUg3bUtfZnJyVUJYODVPVnFxLW8ya3RtQ0RDZno5WUd0eTlSc3cyRTR6WlVlVDdUd2Y1M1BDWG9RZXBiem01ektiODh6NzhrZXNKQ3lCMEtFZjRWQmlUWlBZVXJMY0tnWGowaG4taWpIY1g1cndfUzJfRy1UQjAtSnJsbUh5VlIw?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Gloster Cables Drives Growth in India's Cable Industry",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVpMWk1rSGlWX2l0em9WXzFrbEJMeUY3MU1WSE9zM2JURDBxMDcwOW16MU0zOGJkTDJFT3AwcGlpVzV4RGQ4alpIWWl1V3kwSnQ5QUZkMEVjX3N5Nm9hQ0N1OVBHVy1nRnBDSWJMVkJCOU9Db1BOM0JkRUt1MjY0Vm9jaUxOdUhXLXk1LWU0b3dOWEloV1B0NmtGcU5SSTd6RWZSeUdiMDgwYXdONmdzcjIzVzNwQUdEaGs5RGFHdHJpLXV2T0RoVVg0ZWRieDA1TzBINXpZWEROdw?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Oracle CEO: Port Washington project 'going incredibly well,' snags PSC nod",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmNrZ2hKY29LR0M3eGN5RGwyZ0dMUG9OVmpHWlZLcnp6WGdMMnNjT1FhM2IzOVpMNTJpcTIwM3V0eGFnYzZGeG4zOHZVR05CR1p4N0dadjB5TXZfMmxwckhsQlNQS3NmYUVoaDVBNEVmdEdGakF6X0hPTEJSR29qSk43M3l5Ul9haVVWTnFNbjFFdUpTdkNOSw?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Three Deals in One Week: Can India’s New Trade Architecture Survive The Age Of Donald Trump & Xi Jinping?",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLVljbURmQjQzWEVqeVBRdm83NUoxS2dTY0JJbThLWmRhT2lzZWpVMUlweF9uZy1WNUZVV2JpeEtBZlZsQ2lXODM2azVrMWtMcGFYVzQzanZaMmgzSS1LTVVzOTYyMkw2VzUtNG1FbFRwN01qY2RmYjlpS0dEWnM1WVdJMVRLZXNNWGtVRFNrZ3g4cmwzeUROWHhnd1pZczFXYkRTRlJwX1N0U1NIUXd6S1AwdnpsdkItV3EzdzdmQzJ2WDc4LXBabnZfcUxqT1FzT1HSAdIBQVVfeXFMTi1ZY21EZkI0M1hFanlQUXZvNzVKMUtnU2NCSW04S1pkYU9pc2VqVTFJcHhfbmctVjVGVVdiaXhLQWZWbENpVzgzNms1azFrTHBhWFc0M2p2WjJoM0ktS01Vczk2MjJMNlc1LTRtRWxUcDdNamNkZmI5aUtHRFpzNVlXSTFUS2VzTVhrVURTa2d4OHJsM3lETlh4Z3daWXMxV2JEU0ZScF9TdFNTSFF3ektQMHZ6bHZCLVdxM3c3ZkMydlg3OC1wWm52X3FMak9Rc09R?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "105 storeys tall, 2,000MW capacity! China's mega dam set to become world's tallest; 10 key details to know",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSTVNRlN0T0VjX003T0FTZ2c0RFRNZE90aWYzenpEamlnY2RhTF9SVi1ZbUtRU2VFRHNEY1ZyYnZfUlBVVFJxblQyUHRUUG1mN0hzQnpRWVRMajBmZnBEQlBhRFRnOXd2ZGRCdHVDZTk3NHdSdnFheEVETnoyT1VZMkhkSk9OY3p5RDZnZmdLZFNSZUd4YURmdXduQ2N1MjItRkVBcFd1b3RtY0xULU44RjhZdjlXODdzLXdGU3pFT0k4c1Y0Z3ZTNkRmQXdmYW4tVFlramlEQXdmWVVVT3hBTllMWFZweXNsdHVLR3g3a180bmFWQkRNdW9vcGVWMjTSAYQCQVVfeXFMUFhOdy02eldYTmEyUFEyZU5ZNzdCRUtGdTVmc1VyR3lmSUdoY1VVSWp0RjJabTRhWTRoUnVWSnFKOWs3dm55RFJqNk1yOERfQUhhOFhaOFhDbU1iNU1MSHhMS0tENnlwTGlLdzcxUEdLdlhjMHUtS05PU3lTa29iLU1tTXFGcG1BVmg5dEJUdzZJOC1DWkRnQWNOOFhwN05UOXhseTZ1Z3NYb0RmU3BpMnF5Z0ZZek1LekZXQmFGM2Vpam13QXg1WlVkdzVCTVR0c3ZKU2xmYzBNLThSc2VWV1lERVUyYXZYY2xleWo2ZE5fVVFrdDBETkRGQWlTdkxTN2g3U1U?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend?",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUDQ1Q0JQN3BOUEtjNnRQUUZnR0tpSlU0QmRUbldHWGpPS2s5amNCdTNJeEEtM1lDY0JUSVdfRFpqRVBudk1fazhITzFWZFljUE4ta0dMUnZ0dzFqcWstUUR5M1NGb0NKZmtLclhJd05GRmJ6TFFpRXNnV0E3UE00bUYzTGxTWGNRaXQ4V2IyLUFxWVJZWGlHQzhoRHFXM3k5cXFMTzItcHRCa3M1N0FoVEhGSDh6d3F6bjcybEJ6V0pnbVFrN0p6SV81c19DM1AzV2lULUNTY3JWWGtDR01fT3lCaDNUdWhTZVhvTHZEX3Q?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "What a 35.5% Solar Cell Means for Rooftop Panels",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JclZkMnpiT201ZnE5VkI1dFRySENpRFBrS0NLajZ2YklqelcwaUFyamhHTFY5aEtGY0pUZlItUkxjaGYtem8xalVXS251d0k3MkU4OFB6SGg4elg2czNMWEdYZGdlZjEyZVpDS0t1VE0?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Variable Magnification Lenses Market Grows as Machine Vision Expands in Pharmaceutical Production Through 2035",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU1VNlBoT1h4bVhZSFd2c2N6MnVqNTUxN1ctOG1MVzJlMzI5WDNQa3VISFBkc29VRWRGN19hNFBYSnIwT3lpanB4NGFLWkJtWUdReV9MTjJYQXhibHhRRm5DT3ozdnVqbmEzajRwQmUzREtCLVhBOHUxSURUNUNqOWVEdjhKd1Q4b0hoN05rZ1VGUUItQVRRLWFKdzhuQ1NIemNlMXhsNUphRDM4cHZScmk0eVJBc1NwOGtyNXZPSl9LSzZBVWhjM1ltOVdGM0NPd0xBZTlXQQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Montera’s Craig Pennington on designing for AI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekkxM0pfRlZZWjlEQXV3MjdqY09kS1ZLdG1IemVubTBZb3MwWEwxWTZPVnoxZWpOV0xYSUVYaEcwdmpla3M3X09uMmxWbjMxQUEzY2VnckFRVXE2VWluQjRDY3pJR1pDQWRPWmNSZDUzY2E3OUtfbFpBRnZlYmxjX052d29CV0lFYnlLT01B?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Canada Invests $36.6M in 14 B.C. Businesses to Compete Globally",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUp5S3JNVktwM0kzemtVRFRYR0g3V2R5bnF0c1lITmlIUDNoVmFYeE10M2hLYW85SDFNYVprTXRzYmg0SkkzSUZ2WGFmYUpsQ2ZvOWRTVmxkN1RxLUV5ck11MXhPbVJEQ2pnaHJheUJYUnFzUVhjUGJSLXBRREZvWTdIalM4SjdVNXJPMy1vTmItWXdhN3JYQjVUYkE?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Texas is making big power users pay more. Will that affect your electric bill?",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2psa2FYSkZJVXVBQ2NFZDZTYWlJUWJWQ0Y0Zk1mRWZOQVZxQ1IwVGQ3LW44bWRpaU9GYXRJX2d1RmJEWEZjUnhGR05id3hwLUNuQ1Z1VkU0N2hJYzZDcTlES293dUxRRGpFQ2JWUW1XOGJVWUh2bHQ3TU1nNlF3enc2YkphaU5VeGN3MHAwUy1JbnRrNnpKR2FtNGtIZHROdElScVlzSTJKekpoNGdwX3FINzZyUQ?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "Three trade deals with US, EU, Canada will propel economy to new heights: PM Modi",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcFBsTXcyTmwweDJGUDFzVlBqZXFXOGxKQzNDUGRCX0JYVmtKNERObE9YZ0VCOTN4N1dGbVdFTXFmZ0lNOURIX1ZqMWhiM3VPenBoQ0NXMUtTU2JnNENGWXRYSkJ1MGRFQ2JlNWs2QjdrSFBTQy1MaGdNa19LZDJTMGowTHpaQWkzcWQyQUlEUnl0bmV0ekl0YWhfck1vb1J4c3JuYklyeGkwQ1ZHUHhSSXpjVDlsWG1HZzkzZ1pfUEhzeFB3b0o4bFoyQmFXYWJBbDJhUFRTVktNV3NGektYUDRqNFFsbnZU0gHuAUFVX3lxTE5VMnhxOHd6WHh6MWVZclFHNHA1T1NtS2NzdEtGR2dSLVBsQ0E5Yk5uZWRUdWZPWkpmVnluQ0dka0F0c0o2OFpySjFTdkVFTlhtZHBoTTdNbnhKOVFsYVJsS0pwZlBqRXZ4NDFjZlBKZ3lzZjBFdV9nN255OEhlOG1TMmUtYXd0UWFqaDdUdUZTekIwMmYyODl2SkNBRnJXbjl3dFI2VGFpRW42MFJuOTlwT1RzYUt5T3RDQVFtdkY2YjFDeEdSdDNtbS1GbGpWeXpVdnllR0NkWFNTOVNRbTF3SVRqcU8zZ2gxb1F1Zmc?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "ATS Announces Normal Course Issuer Bid",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMjZwTWkzbDEyV1dRZUpFUUs3NEV5akFONlRQZ21hNldyT2gtZWgyT1gtSVBfZlhXeUhaY3lsV1dNd0NrcEZQRnI5dEprTmpSR0p1S2lacWo4bm1CbVZiVXJNY0t6UFlLOEFtSzIwM2FZVEhZRm16eUVUQnp0TGNNeGtaTTBwYlYxa29yOFdfb0dLRUx2eWRjZk81c19qYXI5aDlralBLWVZwMGtINXVGWHRURGRjSXZRbVpJTVZabDc4QXhM?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
+    },
+    {
+      "title": "US pressing govt to agree to updated Amaila Falls environmental study",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTBZMGJkQi0xTjdEQjh5c2YxM1hNOS11U0VFbkRoaHRxVnh6LUpKTWZtb2xRSS1YN2ZLc0RDVmlxdGk1NGtacmY2eWFuOWVKMEhqN0lfUWZaRXRKTkVLWE82dXpBOS1DbWg3SzktbzhDU2hFZkd0Y0RRcDhIaEhGY0hiS0dJLVAzRnBoR0VmYTd1c1pDb1NaT0ZPZ1EtZHpabUFUSXRRUkgwdkE?oc=5",
+      "at": "2026-12-18T15:42:49.119Z"
     }
   ]
 }

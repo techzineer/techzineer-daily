@@ -117,6 +117,23 @@
    "note": "Check dates with the organizer"
   },
   {
+   "id": "aerodef-2027-2027",
+   "name": "AeroDef 2027",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "city": "Detroit",
+   "region": "MI",
+   "country": "US",
+   "venue": "",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLUlPeVdoMkNRcDJUOFNzcVlRSzNOYUlMS3NTeDRnanBQN1A2X0xUUXA2Qk1qNDFBcWRDUDR1a2p6dFpxUFU3ZmRSc0JWS1FSaC05Zk1DQ19QM2tpdFpJbHVwWDdmMG1pMk50UnpKNUFZZzdVMkg5V1VQODk5QjlYczdIMWpkeEt1bFN6U2VoQlhDM3l2ckw0NlZ6dHI1dldzSnFTLWhpVG9FMmx0Q3R5RGpFNllET250VFR1LVROaWJZU3VuVG0tZlRIYzB5eGZjM0I5Mm9vaHB4Y2xQZ2RNU29VMVo0MWdxYVBvZ1h0bF9jZk5WSzhGYXlrLWk?oc=5",
+   "about": "An advanced manufacturing trade show taking place in Detroit.",
+   "note": "Found in the news: find the organizer's site before approving",
+   "source": "auto",
+   "status": "pending",
+   "foundIn": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLUlPeVdoMkNRcDJUOFNzcVlRSzNOYUlMS3NTeDRnanBQN1A2X0xUUXA2Qk1qNDFBcWRDUDR1a2p6dFpxUFU3ZmRSc0JWS1FSaC05Zk1DQ19QM2tpdFpJbHVwWDdmMG1pMk50UnpKNUFZZzdVMkg5V1VQODk5QjlYczdIMWpkeEt1bFN6U2VoQlhDM3l2ckw0NlZ6dHI1dldzSnFTLWhpVG9FMmx0Q3R5RGpFNllET250VFR1LVROaWJZU3VuVG0tZlRIYzB5eGZjM0I5Mm9vaHB4Y2xQZ2RNU29VMVo0MWdxYVBvZ1h0bF9jZk5WSzhGYXlrLWk?oc=5",
+   "foundAt": "2026-12-20T21:54:47.112Z"
+  },
+  {
    "id": "hannover-messe-2027",
    "name": "Hannover Messe 2027",
    "start": "2027-04-05",

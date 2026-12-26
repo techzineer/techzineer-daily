@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-25T22:08:48.135Z",
+  "lastRun": "2026-12-26T01:36:41.823Z",
   "connected": {
     "linkedin": false,
     "instagram": false,
@@ -9,12 +9,6 @@
   },
   "results": {},
   "runs": [
-    {
-      "at": "2026-12-01T04:05:38.988Z",
-      "posted": 0,
-      "ready": 0,
-      "failed": 0
-    },
     {
       "at": "2026-12-01T06:38:29.052Z",
       "posted": 0,
@@ -1205,6 +1199,12 @@
     },
     {
       "at": "2026-12-25T22:08:48.135Z",
+      "posted": 0,
+      "ready": 0,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-26T01:36:41.823Z",
       "posted": 0,
       "ready": 0,
       "failed": 0

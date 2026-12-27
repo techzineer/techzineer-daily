@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "id": "p-planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-",
+      "storyId": "planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-",
+      "title": "PLANET Technology USA introduces post-quantum cryptography for OT and edge networks",
+      "cat": "Cybersecurity",
+      "co": "PLANET Technology",
+      "region": "global",
+      "thumb": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and--thumb.jpg",
+      "poster": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-.jpg",
+      "video": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-.mp4",
+      "vvideo": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and--vertical.mp4",
+      "vposter": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and--vertical.jpg",
+      "link": "https://techzineer.com/news/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-/",
+      "created": "2026-12-27T14:13:48.010Z",
+      "platforms": {
+        "linkedin": {
+          "on": true,
+          "caption": "PLANET Technology USA is implementing post-quantum cryptography within edge and operational technology networks. This development aims to secure industrial environments against future cryptographic threats.\n\nThe announcement focuses on bringing advanced security measures to the network level for industrial users.\n\nFull story: https://techzineer.com/news/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-/ \n\n#IndustrialAutomation #Manufacturing #PLC"
+        },
+        "instagram": {
+          "on": false,
+          "caption": "Securing the future of OT networks 🛡️\nPLANET Technology USA introduces post-quantum cryptography for edge and industrial environments.\n\nFull story: link in bio\n\n#automation #engineering #robotics #manufacturing #techzineer"
+        },
+        "facebook": {
+          "on": false,
+          "caption": "PLANET Technology USA is bringing post-quantum cryptography to edge and operational technology networks to protect industrial environments from future threats. \n\nRead it in 60 seconds: https://techzineer.com/news/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-/ \n\n#Automation #Manufacturing"
+        },
+        "tiktok": {
+          "on": false,
+          "caption": "PLANET Technology USA introduces post-quantum cryptography for OT and edge networks to secure industrial environments. #automation #engineering #technews #robotics"
+        },
+        "youtube": {
+          "on": true,
+          "caption": "PLANET Technology USA introduces post-quantum cryptography #Shorts\n\nPLANET Technology USA is implementing post-quantum cryptography within edge and operational technology networks to secure industrial environments. Read more here: https://techzineer.com/news/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-/ \n\n#Shorts #Automation #Engineering"
+        }
+      }
+    },
+    {
       "id": "p-stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives",
       "storyId": "stv-to-provide-cybersecurity-guidance-for-rural-electric-cooperatives",
       "title": "STV to Provide Cybersecurity Guidance for Rural Electric Cooperatives",

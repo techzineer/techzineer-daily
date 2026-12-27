@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-",
+   "title": "PLANET Technology USA introduces post-quantum cryptography for OT and edge networks",
+   "body": "PLANET Technology USA is implementing post-quantum cryptography within edge and operational technology networks. This development aims to secure industrial environments against future cryptographic threats. The announcement focuses on bringing advanced security measures to the network level for industrial users.",
+   "cat": "Cybersecurity",
+   "co": "PLANET Technology",
+   "src": "Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXNUa2JMQUhJck12bzFDTHRXYXhuV2VXZklCdkg2NVNOTllKT0czeDM3OGRod05yOUdGMll5ZUwza0ZfYXJic01QcDJnZlIwX245czdPUlA1R29ldGJhTTRiOVUzT21nRnRHdV9QczJ5UHc2eFFYN0tSTS1pNzZmNjJEVTVpdzJsVFhUZVFwMTI0cXZiU2dJVDBBNDdtR3Z0NEhSMVZIVWZhU1hpWjNUY2dTU2FwQnd0OG1XQXV6bi02eVk2b1lXcnlhUm9pM0gydE5HMGh3dm1jQm1Odzd1UDgyYU0?oc=5",
+   "date": "2026-12-23T20:25:00.000Z",
+   "addedAt": "2026-12-27T14:08:34.742Z",
+   "region": "global",
+   "country": "US",
+   "tint": [
+    "#0055a5",
+    "#00172d"
+   ]
+  },
+  {
    "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
    "title": "Texas Regulators Greenlight Amazon Data Center Project Near Nuclear Facility",
    "body": "The Texas Public Utility Commission has granted approval for a massive 1,200 MW data center agreement involving Amazon. This large-scale energy project will be situated at the Comanche Peak nuclear power plant. The decision facilitates significant power allocation to support the company's growing infrastructure requirements within the state.",

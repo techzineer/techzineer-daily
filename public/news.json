@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-27T03:55:22.182Z",
+  "updatedAt": "2026-12-27T14:10:25.806Z",
   "items": [
+    {
+      "id": "planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-",
+      "cat": "Cybersecurity",
+      "co": "PLANET Technology",
+      "date": "2026-12-23T20:25:00.000Z",
+      "label": null,
+      "region": "global",
+      "country": "US",
+      "title": "PLANET Technology USA introduces post-quantum cryptography for OT and edge networks",
+      "body": "PLANET Technology USA is implementing post-quantum cryptography within edge and operational technology networks. This development aims to secure industrial environments against future cryptographic threats. The announcement focuses on bringing advanced security measures to the network level for industrial users.",
+      "why": null,
+      "src": "Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXNUa2JMQUhJck12bzFDTHRXYXhuV2VXZklCdkg2NVNOTllKT0czeDM3OGRod05yOUdGMll5ZUwza0ZfYXJic01QcDJnZlIwX245czdPUlA1R29ldGJhTTRiOVUzT21nRnRHdV9QczJ5UHc2eFFYN0tSTS1pNzZmNjJEVTVpdzJsVFhUZVFwMTI0cXZiU2dJVDBBNDdtR3Z0NEhSMVZIVWZhU1hpWjNUY2dTU2FwQnd0OG1XQXV6bi02eVk2b1lXcnlhUm9pM0gydE5HMGh3dm1jQm1Odzd1UDgyYU0?oc=5",
+      "image": null,
+      "addedAt": "2026-12-27T14:08:34.742Z",
+      "tint": [
+        "#0055a5",
+        "#00172d"
+      ],
+      "video": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-.mp4",
+      "poster": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-.jpg",
+      "thumb": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and--thumb.jpg",
+      "videoDur": 26.0,
+      "videoTint": "#0055a5",
+      "videoStyle": 2,
+      "vvideo": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and--vertical.mp4",
+      "vposter": "videos/planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and--vertical.jpg"
+    },
     {
       "id": "texas-regulators-greenlight-amazon-data-center-project-near-nuclear-fa",
       "cat": "Electrical & Power",
@@ -814,14 +842,8 @@
         "#0057a6",
         "#00172c"
       ],
-      "video": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks.mp4",
-      "poster": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks.jpg",
-      "thumb": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks-thumb.jpg",
-      "videoDur": 34.5,
       "videoTint": "#0057a6",
-      "videoStyle": 2,
-      "vvideo": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks-vertical.mp4",
-      "vposter": "videos/turntag-malware-targets-water-utility-settings-via-ics-attacks-vertical.jpg"
+      "videoStyle": 2
     },
     {
       "id": "noble-machines-begins-taking-pre-orders-for-moby-industrial-humanoid-r",

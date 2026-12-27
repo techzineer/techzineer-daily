@@ -16,12 +16,13 @@
       "image": null,
       "addedAt": "2026-12-24T03:56:32.938Z",
       "score": 7,
-      "status": "waiting",
+      "status": "approved",
       "foundAt": "2026-12-24T03:55:20.168Z",
       "tint": [
         "#0055a5",
         "#00172d"
-      ]
+      ],
+      "decidedAt": "2026-12-27T14:07:12.552Z"
     },
     {
       "id": "dragos-detects-simple-malware-affecting-hundreds-of-industrial-and-wat",

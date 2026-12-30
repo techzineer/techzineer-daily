@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:46:10.464Z",
+  "updatedAt": "2026-12-30T10:37:15.546Z",
   "items": [
     {
       "id": "planet-technology-usa-introduces-post-quantum-cryptography-for-ot-and-",
@@ -1215,45 +1215,6 @@
       "tint": [
         "#ff2a2a",
         "#4d0005"
-      ]
-    },
-    {
-      "id": "hirose-introduces-new-connectors-for-battery-backup-and-ups-data-centr",
-      "cat": "Electrical & Power",
-      "co": "Hirose",
-      "date": "2026-12-09T08:50:17.000Z",
-      "label": null,
-      "region": "global",
-      "title": "Hirose introduces new connectors for battery backup and UPS data centre systems",
-      "body": "Hirose has broadened its selection of connectors specifically designed for use in data centre environments. The updated product range targets uninterruptible power supply (UPS) and battery backup systems. This expansion provides more component options for managing power reliability within critical data infrastructure applications.",
-      "why": null,
-      "src": "Data Centre Solutions",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEs1aHRkU1BjdjZJYVVLZkcwY0tJYnh0Zjl6ekk1T3BYdTJMcnhqY1hNc2tMTHl3V05zRzc1VUdGRFRSXzdUdVJ3a2tvTUFjUThlWkFpdnFfOE1wQVVMRU5sUDViY3B4TEdiS2M4cEJiZkxhZzBLYlMxZXpEbXF3VnJFY2lBSkFJSE0ta2xYR1JjSHZ5R3ZoOVhnZk4tTHRtak9pYm5CNlBibVNQN0poN2JBYXYxS0VQRkE?oc=5",
-      "image": null,
-      "addedAt": "2026-12-12T14:52:12.455Z",
-      "tint": [
-        "#0054a6",
-        "#00172d"
-      ]
-    },
-    {
-      "id": "schneider-electric-implements-smart-technology-at-cucina-lenta-food-fa",
-      "cat": "AI & Software",
-      "co": "Schneider",
-      "date": "2026-12-09T08:06:51.000Z",
-      "label": null,
-      "region": "na",
-      "country": "RO",
-      "title": "Schneider Electric implements smart technology at Cucina Lenta food facility",
-      "body": "Schneider Electric has completed a significant automation project for the Cucina Lenta factory. This landmark initiative introduces smart technology into the food industry production site. The project marks a major technological upgrade for the facility, utilizing Schneider's solutions to enhance the manufacturing environment through advanced digital integration and smart systems.",
-      "why": "The project involves a major factory automation installation using Schneider Electric technology.",
-      "src": "The Diplomat Bucharest",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWQybjVQN0pRSEZwblJ3OXk4TnlYc0o1MnRaZ0ZOQzZRMnZoVDgyNFBMdXMzUjU3bHJId0Rxcy10UUFEcmc3Zk5MMHpmUHBSWDMtclJnMFdCODBRRmlFTno3cVJDSS1BLVhQYmhIcWhEVUNrWGZYcTBwbDVQd0FYWi1OSGhld1ctaXdnbEREckU4RnZFY3hqNGp4eVRLMnc0UE9XeGRUbGdld1R4RnloTW81ajh1bE1UbERFbDZoT3JBODFDOHd2eWJyeko2a3hiMW55a05ocHY?oc=5",
-      "image": null,
-      "addedAt": "2026-12-12T14:52:12.455Z",
-      "tint": [
-        "#3dcd58",
-        "#0b4f1f"
       ]
     }
   ]
